@@ -181,5 +181,24 @@
   "slot": "Daily",
   "voice": "VEDA",
   "kind": "short"
+ },
+ "upload": {
+  "video_id": "C2odXN0Oshk",
+  "url": "https://youtube.com/shorts/C2odXN0Oshk",
+  "video_file": "2026-11-29_04-22_ep06_tigers-in-india_veda.mp4",
+  "slot": "08:30",
+  "slot_mode": "fixed",
+  "uploaded": "2026-11-29 04:22",
+  "publish_at": "2026-11-29T08:30+05:30",
+  "title": "India's tigers: from 1,411 to 3,682 in 16 years 🐅",
+  "hashtags": [
+   "#Tigers",
+   "#ProjectTiger",
+   "#IndiaFacts",
+   "#Shorts",
+   "#Wildlife",
+   "#IndiaInNumbers"
+  ],
+  "error": null
  }
 }
