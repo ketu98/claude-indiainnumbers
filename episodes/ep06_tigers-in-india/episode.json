@@ -5,7 +5,12 @@
  "format": "then-now",
  "hook": {
   "text": "How many tigers live in India right now?",
-  "lines": ["How many", "tigers live", "in India", "right now?"]
+  "lines": [
+   "How many",
+   "tigers live",
+   "in India",
+   "right now?"
+  ]
  },
  "welcome": true,
  "lines": [
@@ -13,52 +18,168 @@
    "spk": "TARA",
    "say": "About three thousand six hundred and eighty two! That's the latest official count, from twenty twenty-two.",
    "cap": "About 3,682 TIGERS! The latest official count, from 2022.",
-   "visual": {"type": "bigstat", "value": 3682, "label": "wild tigers in India (2022 estimate)", "count_at": "3,682",
-              "then": {"text": "All India Tiger Estimation", "at": "official"}}
+   "visual": {
+    "type": "bigstat",
+    "value": 3682,
+    "label": "wild tigers in India (2022 estimate)",
+    "count_at": "3,682",
+    "then": {
+     "text": "All India Tiger Estimation",
+     "at": "official"
+    }
+   }
   },
   {
    "spk": "VEDA",
    "say": "Back in two thousand six, India counted just one thousand four hundred and eleven. Today it's about two point six times more.",
    "cap": "In 2006: just 1,411. Today: about 2.6x MORE.",
-   "visual": {"type": "vs", "title": "Tigers in India", "subtitle": "national estimate",
-              "a": ["2006", 1411], "b": ["2022", 3682], "unit": "", "decimals": 0, "highlight": "b",
-              "pill": {"text": "≈ 2.6x in 16 years", "at": "2.6x"}}
+   "visual": {
+    "type": "vs",
+    "title": "Tigers in India",
+    "subtitle": "national estimate",
+    "a": [
+     "2006",
+     1411
+    ],
+    "b": [
+     "2022",
+     3682
+    ],
+    "unit": "",
+    "decimals": 0,
+    "highlight": "b",
+    "pill": {
+     "text": "≈ 2.6x in 16 years",
+     "at": "2.6x"
+    }
+   }
   },
   {
    "spk": "REGINALD",
    "say": "And India now holds nearly seventy percent of all the world's wild tigers. Rather a large share, old chap.",
    "cap": "India holds nearly 70% of the world's WILD tigers. Rather a large share, old chap.",
-   "visual": {"type": "fact", "kicker": "India's share of the world's wild tigers", "big": "~70%",
-              "lines": [{"text": "58 tiger reserves, 18 states (2026)", "at": "WILD"},
-                        {"text": "Growth: about 6.1% a year", "at": "share,"}]}
+   "visual": {
+    "type": "fact",
+    "kicker": "India's share of the world's wild tigers",
+    "big": "~70%",
+    "lines": [
+     {
+      "text": "58 tiger reserves, 18 states (2026)",
+      "at": "WILD"
+     },
+     {
+      "text": "Growth: about 6.1% a year",
+      "at": "share,"
+     }
+    ]
+   }
   },
   {
    "spk": "VEDA",
    "say": "Madhya Pradesh leads with seven hundred and eighty five. A fresh nationwide count is under way, with results due in twenty twenty-seven.",
    "cap": "Madhya Pradesh LEADS with 785. A fresh count is under way, results due in 2027.",
-   "visual": {"type": "bars", "title": "Most tigers by state · 2022", "subtitle": "Source: NTCA / WII",
-              "items": [["Madhya Pradesh", 785], ["Karnataka", 563], ["Uttarakhand", 560], ["Maharashtra", 444]],
-              "unit": "", "decimals": 0, "highlight": 0,
-              "badges": [{"text": "Tiger State", "at": "LEADS"}]}
+   "visual": {
+    "type": "bars",
+    "title": "Most tigers by state · 2022",
+    "subtitle": "Source: NTCA / WII",
+    "items": [
+     [
+      "Madhya Pradesh",
+      785
+     ],
+     [
+      "Karnataka",
+      563
+     ],
+     [
+      "Uttarakhand",
+      560
+     ],
+     [
+      "Maharashtra",
+      444
+     ]
+    ],
+    "unit": "",
+    "decimals": 0,
+    "highlight": 0,
+    "badges": [
+     {
+      "text": "Tiger State",
+      "at": "LEADS"
+     }
+    ]
+   }
   },
   {
    "spk": "TARA",
    "say": "Which tiger reserve is on your bucket list? Tell us below, and share this with a wildlife fan!",
    "cap": "Which tiger reserve is on your bucket list? Tell us below, and share this with a wildlife fan!",
-   "visual": {"type": "cta", "title": "Your tiger trip?", "chips": ["Corbett", "Ranthambore", "Bandhavgarh", "Sundarbans"], "button": "COMMENT"}
+   "visual": {
+    "type": "cta",
+    "title": "Your tiger trip?",
+    "chips": [
+     "Corbett",
+     "Ranthambore",
+     "Bandhavgarh",
+     "Sundarbans"
+    ],
+    "button": "COMMENT"
+   }
   }
  ],
  "title": "India's tigers: from 1,411 to 3,682 in 16 years 🐅",
  "description": "India's latest official tiger estimate is 3,682 (2022), up from just 1,411 in 2006, about 2.6 times more. India now holds nearly 70% of the world's wild tigers, and Madhya Pradesh leads with 785. A new count is under way, with results due in 2027. Which tiger reserve would you visit first?",
- "hashtags": ["#Tigers", "#ProjectTiger", "#IndiaFacts", "#Wildlife"],
+ "hashtags": [
+  "#Tigers",
+  "#ProjectTiger",
+  "#IndiaFacts",
+  "#Wildlife"
+ ],
  "youtube": {
-  "tags": ["how many tigers in india", "india tiger population", "tiger census india", "india tiger population 2022", "all india tiger estimation", "project tiger", "tiger state of india", "madhya pradesh tigers", "india wildlife facts", "tigers 1411 to 3682"]
+  "tags": [
+   "how many tigers in india",
+   "india tiger population",
+   "tiger census india",
+   "india tiger population 2022",
+   "all india tiger estimation",
+   "project tiger",
+   "tiger state of india",
+   "madhya pradesh tigers",
+   "india wildlife facts",
+   "tigers 1411 to 3682"
+  ]
  },
  "sources": [
-  {"name": "PIB / MoEFCC — All India Tiger Estimation 2022 detailed report (29 Jul 2023)", "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1943922"},
-  {"name": "PIB feature — Global Tiger Day 2026 (58 reserves, nearly 70% of wild tigers)", "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026728934401.pdf"},
-  {"name": "AIR News — International Tiger Day 2026 (nearly 70% of world's tigers)", "url": "https://newsonair.gov.in/international-tiger-day-2026-being-observed-today-india-leads-global-tiger-conservation-with-nearly-70-of-worlds-tigers/"},
-  {"name": "Organiser — tigers up from 1,411 in 2006 to 3,682 in 2022 (Aug 2023)", "url": "https://organiser.org/2023/08/07/188398/bharat/the-roar-is-back-indias-tiger-population-increases-from-1411-in-2006-to-3682-in-2022/"},
-  {"name": "GKToday — All-India Tiger Estimation 2026 (results expected 2027)", "url": "https://www.gktoday.in/all-india-tiger-estimation-2026/"}
- ]
+  {
+   "name": "PIB / MoEFCC — All India Tiger Estimation 2022 detailed report (29 Jul 2023)",
+   "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1943922"
+  },
+  {
+   "name": "PIB feature — Global Tiger Day 2026 (58 reserves, nearly 70% of wild tigers)",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026728934401.pdf"
+  },
+  {
+   "name": "AIR News — International Tiger Day 2026 (nearly 70% of world's tigers)",
+   "url": "https://newsonair.gov.in/international-tiger-day-2026-being-observed-today-india-leads-global-tiger-conservation-with-nearly-70-of-worlds-tigers/"
+  },
+  {
+   "name": "Organiser — tigers up from 1,411 in 2006 to 3,682 in 2022 (Aug 2023)",
+   "url": "https://organiser.org/2023/08/07/188398/bharat/the-roar-is-back-indias-tiger-population-increases-from-1411-in-2006-to-3682-in-2022/"
+  },
+  {
+   "name": "GKToday — All-India Tiger Estimation 2026 (results expected 2027)",
+   "url": "https://www.gktoday.in/all-india-tiger-estimation-2026/"
+  }
+ ],
+ "github": {
+  "issue": 7,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-11/2026-11-29_04-22_ep06_tigers-in-india_veda.mp4",
+  "video_file": "2026-11-29_04-22_ep06_tigers-in-india_veda.mp4",
+  "path": "videos/2026-11/2026-11-29_04-22_ep06_tigers-in-india_veda.mp4",
+  "made": "2026-11-29 04:22",
+  "slot": "Daily",
+  "voice": "VEDA",
+  "kind": "short"
+ }
 }
