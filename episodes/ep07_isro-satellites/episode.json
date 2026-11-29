@@ -135,5 +135,15 @@
    "name": "ISRO — DoS/ISRO satellites launched so far (list; Aryabhata, 19 Apr 1975)",
    "url": "https://www.isro.gov.in/media_isro/pdf/Satellites_launched_so_far_10th_April_2025.pdf"
   }
- ]
+ ],
+ "github": {
+  "issue": 8,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-11/2026-11-30_04-22_ep07_isro-satellites_veda.mp4",
+  "video_file": "2026-11-30_04-22_ep07_isro-satellites_veda.mp4",
+  "path": "videos/2026-11/2026-11-30_04-22_ep07_isro-satellites_veda.mp4",
+  "made": "2026-11-30 04:22",
+  "slot": "Daily",
+  "voice": "VEDA",
+  "kind": "short"
+ }
 }
