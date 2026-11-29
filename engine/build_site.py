@@ -93,8 +93,10 @@ def load(include_all=False):
         folder = os.path.dirname(p); art = os.path.join(folder, 'article.md')
         if not os.path.exists(art): continue
         d = json.load(open(p, encoding='utf-8')); u = d.get('upload') or {}
-        if not (u.get('published') or include_all): continue
-        when = (u.get('published') or (d.get('github') or {}).get('made') or '2026-01-01')[:10]
+        now = dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).strftime('%Y-%m-%dT%H:%M')
+        live = u.get('published') or (u.get('video_id') and not u.get('error') and (u.get('publish_at') or '9')[:16] <= now)
+        if not (live or include_all): continue
+        when = (u.get('published') or (u.get('publish_at') or '')[:10] or (d.get('github') or {}).get('made') or '2026-01-01')[:10]
         eps.append(entry(d, folder, open(art, encoding='utf-8').read().strip(), ep=int(d['ep']), slug=d['slug'], q=d['topic'],
                          title=clean_title(d['title']), date=when, cat=cats.get(int(d['ep']), ''), vid=u.get('video_id'),
                          long=d.get('kind') == 'long', url=f"/facts/{d['slug']}/", sect='facts', vis=visuals_of(d)))
