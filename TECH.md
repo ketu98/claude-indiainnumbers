@@ -33,6 +33,9 @@ One research article a day on a hot tech topic, told through **Indian data**. No
      **Topic photos (always)**: add `"photos": ["<3 short Wikimedia Commons search queries for the subject>"]` (e.g.
      `["Bengal tiger Bandhavgarh", "Bengal tiger Ranthambore", "Tadoba tiger"]`: concrete things that photograph well, no
      people's names). The "Topic photos" workflow finds freely licensed photos for them, credits them and rebuilds the site.
+     About 2 minutes after your push, `git pull` and **look at** `site/photos/<slug>/*.jpg` (Read the files). If one is off-topic
+     (wrong place, wrong subject, odd), delete it, remove its entry from `credits.json`, add its `title` to
+     `site/photos/blocklist.json`, replace its query with a better one, and push again.
      Never use images from news sites or Google Images. See `engine/build_site.py` (top) for the format.
 5. **Check**: `python3 engine/build_site.py` must list the post; open `_site/tech/<slug>/index.html` and read it once for wrong numbers.
 6. **Publish**: `git add tech && git commit -m "Tech: <title>" && git push` (pull --rebase first if the push is refused).

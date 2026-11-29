@@ -127,6 +127,9 @@ YouTube refuses to pay channels whose videos look template-made with little vari
      **Topic photos (always)**: add `"photos": ["<3 short Wikimedia Commons search queries for the subject>"]` (e.g.
      `["Bengal tiger Bandhavgarh", "Bengal tiger Ranthambore", "Tadoba tiger"]`: concrete things that photograph well, no
      people's names). The "Topic photos" workflow finds freely licensed photos for them, credits them and rebuilds the site.
+     About 2 minutes after your push, `git pull` and **look at** `site/photos/<slug>/*.jpg` (Read the files). If one is off-topic
+     (wrong place, wrong subject, odd), delete it, remove its entry from `credits.json`, add its `title` to
+     `site/photos/blocklist.json`, replace its query with a better one, and push again.
      Never use images from news sites or Google Images. See `engine/build_site.py` (top) for the format.
 
 6. **Preview and check**: `python3 engine/make_episode.py episodes/<folder> --preview <times>`, using times about 2 s into each line
