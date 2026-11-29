@@ -11,11 +11,13 @@ One folder per episode: `episodes/epNN_<slug>/episode.json`. See ep01–ep03 for
     "text": "Is Bangalore traffic really the worst in India?",   // the opening question (shown on screen, spoken by VEDA or the narrator)
     "lines": ["Is Bangalore", "traffic really", "the worst", "in India?"],  // optional manual line breaks (≤ 5 lines)
     "clip": "q25",                 // optional: SIGMA asks it with this voice-bank clip (text must match the clip exactly)
-    "intro": "i01"                 // optional: SIGMA's opener before the question ("Sigma here. Question for the panel.")
+    "intro": "i01",                // optional: SIGMA's opener before the question (long-form only; not on Shorts)
+    "stat": "1,411 → 3,682",       // Shorts (required): the surprise number, ≤ 14 chars, shown full size from the first frame
+    "stat_label": "wild tigers in India · 2006 → 2022"   // Shorts: ≤ 40 chars under the stat
   },
   "format": "myth",                // classic | myth | versus | then-now | ranking | guess | viewer | tracker (RUNBOOK step 3); "long" for long-form
-  "welcome": true,                 // Shorts: one quick ~3 s intro line (host rotates by ep number); long-form: full VEDA / REGINALD / TARA intros. "full" forces the full intro (avoid on Shorts). Keep it on.
-  "lines": [ LINE, LINE, ... ],    // 4–5 lines after the welcome
+  "welcome": false,                // Shorts: false (no intro beat; the engine skips it on Shorts unless "beat"). Long-form: true = full VEDA / REGINALD / TARA intros.
+  "lines": [ LINE, LINE, ... ],    // Shorts: 3 lines + the cta (25–35 s total); long-form: see LONGFORM.md
   "last_word": {"react": "r08", "close": "s03"},   // SIGMA's closing card "THE LAST WORD" (voice-bank clips; skipped if missing)
   "title": "YouTube title, ≤ 70 chars, 1 emoji max",
   "description": "2–3 sentences + a question for comments",

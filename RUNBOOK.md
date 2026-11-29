@@ -1,6 +1,6 @@
 # RUNBOOK — make one India in Numbers Short
 
-You are making ONE new episode of **India in Numbers** (YouTube @IndiaInNumbersPanel): a 40–55 second vertical Short where three
+You are making ONE new episode of **India in Numbers** (YouTube @IndiaInNumbersPanel): a 25–35 second vertical Short where three
 animated hosts answer one question about India with real, sourced data, opened and closed by **SIGMA (Σ)**, the channel's anonymous narrator.
 One Short is made per day. For the weekly long-form video, follow **LONGFORM.md** instead.
 After you publish to GitHub (step 9), the YouTube uploader workflow posts the episode automatically: it checks it, uploads it as private and
@@ -77,11 +77,20 @@ YouTube refuses to pay channels whose videos look template-made with little vari
 
 5. **Write `episodes/epNN_<slug>/episode.json`** following `SCHEMA.md` (copy the newest episode as a template).
    - NN = highest existing episode number + 1 (pull main first).
-   - **Hook**: with a SIGMA question: `"hook": {"text": "<the clip's exact text>", "clip": "qNN", "intro": "i01"}` (alternate `i01`/`i02`,
-     or leave `intro` out sometimes). Without one: a curiosity question of 10 words or fewer.
-   - **Get to the first number fast**: after the hook comes one ~3 s intro beat (automatic), so the first host line must state the
-     headline number straight away (no warm-up sentence). Keep the hook short: viewers swipe away in the first seconds.
-   - Then 4–5 host lines, the last one a `cta`. Each `say` about 25 words max, each `cap` about 20 words max.
+   - **The first 2 seconds decide everything.** On Shorts, YouTube only pushes a video to more people when most viewers
+     "stay to watch" instead of swiping (aim for 60–70%+; our early Shorts sat at ~40% because the first number came at ~6.5 s
+     after a channel intro). So:
+     - **`hook.stat` (required)**: the episode's most surprising number, ≤ 14 characters (`"1,411 → 3,682"`, `"9,500/sec"`,
+       `"₹1 lakh cr/day"`), plus `hook.stat_label` (≤ 40 chars, what it is and the year). It is on screen, full size, from the
+       very first frame.
+     - **Hook line**: with a SIGMA question: `"hook": {"text": "<the clip's exact text>", "clip": "qNN", "stat": ..., "stat_label": ...}`.
+       No `intro` clip on Shorts (it delays the question by ~2 s). Without a SIGMA clip, VEDA says a **tension statement**
+       of 8 words or fewer, not a plain question: a surprise, a contradiction or an open loop
+       ("India's tigers almost tripled. Here's the catch.", "This number beats every country on Earth.").
+     - **No intro beat**: set `"welcome": false` (the engine skips it on Shorts anyway). The first host line comes straight after
+       the hook and pays it off at once.
+   - Then **3 host lines + the `cta`** (4 lines total). Each `say` about 20 words max, each `cap` about 16 words max.
+     Every line adds something new: a twist ("but…"), a comparison, a "so what". Cut any line that only repeats.
    - **The `cta` line asks for support in one quick, warm beat**: the comment question, then 3–7 words of nudge, different every day
      and matching the topic, e.g. "…Tell us below, and follow for tomorrow's number!", "…Like it if that surprised you!",
      "…Share this with your chai buddy!". Never pushy, never more than one sentence of it. (LIKE · SHARE · SUBSCRIBE pills appear on
@@ -90,7 +99,7 @@ YouTube refuses to pay channels whose videos look template-made with little vari
    - **The Last Word**: `"last_word": {"react": "rNN", "close": "sNN"}`, using clips that exist in the bank (`voice_bank.py status`;
      each clip's tone is in `bank.json`). Pick the reaction whose tone fits the result (`wow` surprising · `ouch` a bad number ·
      `proud` India does well · `fun` only if it truly matches what happened in this script · `calm` neutral). Avoid the react/close
-     used in the last 2 episodes when there's a choice (see LOG). Total length target: 40–55 s.
+     used in the last 2 episodes when there's a choice (see LOG). Total length target: 25–35 s including the Last Word (shorter Shorts are watched to the end and replayed more).
    - Use a different visual type on consecutive lines. Give every number a visual.
    - Spell out years and big numbers in `say` ("twenty twenty-six", "seven hundred and forty one crore"); use digits in `cap`.
    - Title: ≤ 70 chars, punchy, at most 1 emoji, with the main search words (e.g. "UPI", "Indian Railways", "tigers") in the first 40 chars.
@@ -102,7 +111,8 @@ YouTube refuses to pay channels whose videos look template-made with little vari
      - `youtube.tags`: 8–12 search phrases a viewer would type.
 
 6. **Preview and check**: `python3 engine/make_episode.py episodes/<folder> --preview <times>`, using times about 2 s into each line
-   (it prints line start times) plus one in the hook and one in the Last Word. Open `work/preview.jpg`: text fits, nothing overlaps,
+   (it prints line start times) plus `0` (the very first frame: the `stat` must be big and readable there), one in the hook and one in the Last Word.
+   Open `work/preview.jpg`: text fits, nothing overlaps, the total (`T_END`) is 25–35 s,
    numbers are right, the header shows the format. If it printed "note: ... not in the voice bank", fix the clip id or drop it.
 
 7. **Render**: `python3 engine/make_episode.py episodes/<folder>`. The file ends in `_sigma.mp4` when SIGMA's voice was used.

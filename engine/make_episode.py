@@ -176,6 +176,8 @@ def build_lines():
     HOOK_ENV = env_of(HOOK)
     seq = []
     wel = EP.get('welcome', True)
+    if EP.get('kind') != 'long' and wel not in ('beat', 'full'):
+        wel = False   # Shorts: no intro beat (viewers swipe in the first 2 s). "beat" forces the old ~3 s line.
     if wel:
         full = wel == 'full' or EP.get('kind') == 'long'
         rows = WELCOME if full else [WELCOME_SHORT[int(EP.get('ep', 0)) % len(WELCOME_SHORT)]]
@@ -472,18 +474,30 @@ def hook_times():
 def hook_panel(img, d, t):
     end = HOOK_AT + len(HOOK) / SR
     out = eo(prog(t, end + 0.05, end + 0.33)); a0 = eo(prog(t, 0, 0.3)) * (1 - out)
-    tag = 'VEDA ASKS' if HOOK_MODE == 'veda' else f'{SGLYPH}  {SNAME} ASKS'
+    hk = EP['hook']; stat = hk.get('stat')
+    verb = 'ASKS' if hk['text'].rstrip().endswith('?') else 'SAYS'
+    tag = f'VEDA {verb}' if HOOK_MODE == 'veda' else f'{SGLYPH}  {SNAME} {verb}'
     tc = CAST['VEDA']['col'] if HOOK_MODE == 'veda' else SCOL
     tw = F('Inter-Bold.otf', 22).getlength(tag) + 70
-    d.rounded_rectangle((540 - tw / 2, 318, 540 + tw / 2, 362), 22, outline=tc + (int(200 * a0),), width=2)
-    put_text(img, (540, 340), tag, F('Inter-Bold.otf', 22), (230, 230, 245), a0)
-    hl = hook_lines(); n = len(hl); lh = 130 if n <= 4 else 110
+    ty = 280 if stat else 340
+    d.rounded_rectangle((540 - tw / 2, ty - 22, 540 + tw / 2, ty + 22), 22, outline=tc + (int(200 * a0),), width=2)
+    put_text(img, (540, ty), tag, F('Inter-Bold.otf', 22), (230, 230, 245), a0)
+    y0, lh, fs = 480, 130, 120
+    if stat:
+        # The surprise number, fully visible from the very first frame (no fade-in): it is what stops the swipe.
+        sa = 1 - out; pulse = 1 + 0.04 * math.sin(t * 6) * (1 - prog(t, 0, 1.5))
+        put_text(img, (540, 420 - 40 * out), stat, fit_font('InterDisplay-Black.otf', 170, stat, 980), (255, 160, 90), sa, 'mm', pulse)
+        if hk.get('stat_label'):
+            sl = hk['stat_label']; put_text(img, (540, 530 - 40 * out), sl, fit_font('Inter-Bold.otf', 40, sl, 940), (230, 230, 245), sa)
+        y0, lh, fs = 650, 96, 84
+    hl = hook_lines(); n = len(hl)
+    if not stat and n > 4: lh = 110
     for k, (s, at) in enumerate(zip(hl, hook_times())):
         p = prog(t, at, at + 0.25)
         if p <= 0: continue
-        c = (255, 160, 90) if k == 0 else ((255, 214, 120) if k == n - 1 else (255, 255, 255))
-        f = fit_font('InterDisplay-Black.otf', 120, s, 940)
-        put_text(img, (540, 480 + k * lh - 40 * out), s, f, c, eo(p) * (1 - out), 'mm', 1 + 0.25 * (1 - back(p)) if p < 1 else 1)
+        c = (255, 255, 255) if stat else ((255, 160, 90) if k == 0 else ((255, 214, 120) if k == n - 1 else (255, 255, 255)))
+        f = fit_font('InterDisplay-Black.otf', fs, s, 940)
+        put_text(img, (540, y0 + k * lh - 40 * out), s, f, c, eo(p) * (1 - out), 'mm', 1 + 0.25 * (1 - back(p)) if p < 1 else 1)
     i = int((t - HOOK_AT) * FPS)
     for b in range(25):
         e = HOOK_ENV[i] if 0 <= i < len(HOOK_ENV) else 0
