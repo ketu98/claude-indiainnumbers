@@ -3,8 +3,9 @@
 
 Runs in GitHub Actions (.github/workflows/photos.yml), which has internet access, and commits the results.
 For every article that lists search queries under "photos" (in extras.json next to an episode's article.md, or in a
-tech post.json) and has no site/photos/<slug>/credits.json yet, it searches Commons, keeps only files under
-CC0 / public domain / CC BY / CC BY-SA, downloads a 1280px JPEG per query and writes the credits.
+tech post.json) and has fewer than 3 photos (site/photos/<slug>/credits.json), it searches Commons, keeps only files under
+CC0 / public domain / CC BY / CC BY-SA, downloads a 1280px JPEG per new query and writes the credits.
+Titles in site/photos/blocklist.json (photos a human rejected) are never used.
 
     python3 engine/fetch_photos.py            # all articles missing photos
     python3 engine/fetch_photos.py --force    # redo all
@@ -57,15 +58,22 @@ def articles():
 
 def main():
     force = '--force' in sys.argv; changed = 0
+    block = set(json.load(open(os.path.join(OUT, 'blocklist.json')))) if os.path.exists(os.path.join(OUT, 'blocklist.json')) else set()
     for slug, queries in articles():
         dest = os.path.join(OUT, slug); cj = os.path.join(dest, 'credits.json')
-        if os.path.exists(cj) and not force: continue
-        os.makedirs(dest, exist_ok=True); used, credits = set(), []
-        for i, q in enumerate(queries[:4]):
+        credits = [] if force or not os.path.exists(cj) else json.load(open(cj))
+        have = {c['query'] for c in credits}
+        missing = [q for q in queries[:4] if q not in have]
+        if not missing or len(credits) >= 3: continue
+        os.makedirs(dest, exist_ok=True); used = {c['title'] for c in credits} | block
+        for q in missing:
+            if len(credits) >= 3: break
             try:
                 hit = search(q, used)
                 if not hit: print(f'{slug}: no free photo for "{q}"'); continue
-                fn = f'{i + 1}.jpg'; open(os.path.join(dest, fn), 'wb').write(get(hit['thumb']))
+                n = 1
+                while os.path.exists(os.path.join(dest, f'{n}.jpg')): n += 1
+                fn = f'{n}.jpg'; open(os.path.join(dest, fn), 'wb').write(get(hit['thumb']))
                 used.add(hit['title']); credits.append(dict(hit, file=fn, query=q))
                 print(f'{slug}: "{q}" -> {hit["title"]} ({hit["license"]}, {hit["artist"]})')
                 time.sleep(1)
