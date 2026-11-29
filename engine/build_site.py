@@ -80,7 +80,10 @@ def entry(d, folder, body, **kw):
         if k in d and k not in ex: ex[k] = d[k]
     vis = kw.pop('vis')
     if ex.get('flow'): vis = vis[:1] + [dict(ex['flow'], type='flow')] + vis[1:]
-    return dict(d=d, body=body, summary=first_para(body), quiz=jload(os.path.join(folder, 'quiz.json'), []),
+    cj = os.path.join(ROOT, 'site', 'photos', kw['slug'], 'credits.json')
+    photos = [dict(c, src=f"/photos/{kw['slug']}/{c['file']}") for c in jload(cj, [])
+              if os.path.exists(os.path.join(ROOT, 'site', 'photos', kw['slug'], c['file']))]
+    return dict(d=d, body=body, summary=first_para(body), photos=photos, quiz=jload(os.path.join(folder, 'quiz.json'), []),
                 vis=vis[:9], hero=ex.get('hero') or auto_hero(d, vis), image=ex.get('image'), videos=ex.get('videos', []),
                 sources=d.get('sources', []), **kw)
 
@@ -179,6 +182,9 @@ def visual(V):
 # ------------------------------------------------------------------ blocks
 def hero_art(e, small=False):
     a, b = CAT_COL.get(e['cat'], ('#5b3fd6', '#ff7a2f')); h = e.get('hero') or {}
+    if small and e.get('photos'):
+        return (f'<div class="thumb photo-thumb" style="--a:{a};--b:{b}"><img src="{E(e["photos"][0]["src"])}" alt="" loading="lazy">'
+                f'<b>{E(h.get("big", ""))}</b></div>')
     bars = ''.join(f'<rect x="{20 + i * 34}" y="{120 - hgt}" width="22" height="{hgt}" rx="4" style="--i:{i}"/>'
                    for i, hgt in enumerate((30, 52, 40, 70, 58, 88, 76, 104)))
     deco = f'<svg class="deco" viewBox="0 0 300 130" aria-hidden="true">{bars}</svg>'
@@ -216,6 +222,11 @@ def share_block(e):
             f'<a href="https://www.linkedin.com/sharing/share-offsite/?url={quote(u)}" rel="noopener">LinkedIn</a>'
             f'<button type="button" data-copy="{E(u)}">Copy link</button></div>')
 
+def commons_fig(ph, cls='photo'):
+    lic = f'<a href="{E(ph["license_url"])}" rel="noopener nofollow">{E(ph["license"])}</a>' if ph.get('license_url') else E(ph['license'])
+    return (f'<figure class="{cls} reveal"><img src="{E(ph["src"])}" alt="{E(ph.get("desc") or ph.get("query", ""))}" loading="lazy">'
+            f'<figcaption>Photo: {E(ph["artist"])} / <a href="{E(ph["page"])}" rel="noopener nofollow">Wikimedia Commons</a>, {lic}</figcaption></figure>')
+
 def image_block(im):
     if not im: return ''
     link = f' <a href="{E(im["link"])}" rel="noopener nofollow">source</a>' if im.get('link') else ''
@@ -240,7 +251,18 @@ LOGO = ('<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32
 
 VER = hashlib.md5((CSS + JS).encode()).hexdigest()[:8]   # cache-buster: a new stylesheet/script gets a new URL
 
-def page(path, title, desc, body, extra_head='', og_image='', band='', wide=False):
+SPLASH_HEAD = ("<script>(function(){try{var n=(performance.getEntriesByType('navigation')[0]||{}).type,r=document.referrer,i=false;"
+               "try{i=!!r&&new URL(r).origin===location.origin}catch(e){}"
+               "if(n==='reload'||(!i&&n!=='back_forward'))document.documentElement.classList.add('splash')}catch(e){}})();</script>")
+
+def splash_html():
+    def letters(word, start, cls=''):
+        return ''.join(f'<span class="{cls}" style="--i:{start + k}">{E(ch)}</span>' for k, ch in enumerate(word))
+    t = letters('India', 0) + ' ' + letters('in', 5) + ' ' + letters('Numbers', 7, 'accent')
+    return (f'<div id="splash" role="presentation"><div class="sp"><div class="bars"><i></i><i></i><i></i><i></i><i></i></div>'
+            f'<h1>{t}</h1><p class="by">A vision by <b>{AUTHOR}</b></p><div class="load"><i></i></div></div></div>')
+
+def page(path, title, desc, body, extra_head='', og_image='', band='', wide=False, splash=False):
     url = SITE + path; t = title if title == NAME else f'{title} | {NAME}'
     og = f'<meta property="og:image" content="{E(og_image)}">' if og_image else ''
     return f"""<!doctype html>
@@ -249,8 +271,8 @@ def page(path, title, desc, body, extra_head='', og_image='', band='', wide=Fals
 <meta property="og:type" content="website"><meta property="og:site_name" content="{NAME}"><meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}">{og}<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#05060f"><link rel="icon" href="/favicon.svg" type="image/svg+xml">{FONTS}<link rel="stylesheet" href="/style.css?v={VER}">
-<link rel="alternate" type="application/rss+xml" title="{NAME}" href="/feed.xml">{extra_head}<script src="/site.js?v={VER}" defer></script>
-</head><body><canvas id="stars" aria-hidden="true"></canvas><div id="progress"></div>
+<link rel="alternate" type="application/rss+xml" title="{NAME}" href="/feed.xml">{SPLASH_HEAD if splash else ''}{extra_head}<script src="/site.js?v={VER}" defer></script>
+</head><body>{splash_html() if splash else ''}<canvas id="stars" aria-hidden="true"></canvas><div id="progress"></div>
 <header class="top"><div class="wrap"><a class="logo" href="/">{LOGO}<span>{NAME}<small>by {AUTHOR}</small></span></a>
 <nav><a href="/facts/">Facts</a><a href="/tech/">Tech</a><a href="/exam-pack/">Exam pack</a><a href="{YT}" rel="noopener">YouTube</a></nav></div></header>
 {band}<main class="wrap{" wide" if wide else ""}">{body}</main>
@@ -281,7 +303,14 @@ def article_page(e, others):
     vis = [V for V in e['vis'] if not (V.get('type') == 'bigstat' and hb == fmt(V['value'], V))]   # don't repeat the hero number
     cards = [c for c in (visual(V) for V in vis) if c]
     parts = md.split('</p>', 1)
-    md = parts[0] + '</p>' + image_block(e.get('image')) + (cards[0] if cards else '') + (parts[1] if len(parts) > 1 else '')
+    rest_md = parts[1] if len(parts) > 1 else ''
+    ph = e.get('photos', [])
+    if len(ph) > 1:   # put the other photos before the 2nd and 4th sections
+        secs = rest_md.split('<h2>')
+        for k, extra in zip((2, 4), ph[1:3]):
+            if k < len(secs): secs[k] = commons_fig(extra) + secs[k]
+        rest_md = '<h2>'.join(secs)
+    md = parts[0] + '</p>' + image_block(e.get('image')) + (cards[0] if cards else '') + rest_md
     rest = cards[1:]
     vids = ''
     if e['vid']: vids += yt_block(e['vid'], ('Watch: ' if e['long'] else 'Watch the 60-second Short: ') + e['title'], not e['long'])
@@ -294,11 +323,12 @@ def article_page(e, others):
     ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': e['q'], 'description': e['summary'][:300],
           'datePublished': e['date'], 'dateModified': e['date'], 'mainEntityOfPage': SITE + e['url'],
           'author': {'@type': 'Person', 'name': AUTHOR, 'url': SITE + '/about/'}, 'publisher': {'@type': 'Organization', 'name': NAME, 'url': SITE}}
-    img = (e.get('image') or {}).get('src') or (f'https://i.ytimg.com/vi/{e["vid"]}/hqdefault.jpg' if e['vid'] else '')
+    img = (SITE + e['photos'][0]['src'] if e.get('photos') else '') or (e.get('image') or {}).get('src') or (f'https://i.ytimg.com/vi/{e["vid"]}/hqdefault.jpg' if e['vid'] else '')
     if img: ld['image'] = img
     sect = 'Tech in Numbers' if e['sect'] == 'tech' else 'Facts'
     body = (f'<article><p class="crumb label"><a href="/{e["sect"]}/">{sect}</a>{E(" · " + cat if cat and e["sect"] != "tech" else "")} · {nice_date(e["date"])}</p>'
-            f'<h1>{E(e["q"])}</h1><p class="byline">{photo("me.webp", AUTHOR, "av")}<span>By <a href="/about/"><b>{AUTHOR}</b></a> · {NAME}</span></p>{hero_art(e)}{md}'
+            f'<h1>{E(e["q"])}</h1><p class="byline">{photo("me.webp", AUTHOR, "av")}<span>By <a href="/about/"><b>{AUTHOR}</b></a> · {NAME}</span></p>'
+            f'{commons_fig(e["photos"][0], "photo lead-photo") if e.get("photos") else ""}{hero_art(e)}{md}'
             + (f'<p class="label" style="margin-top:44px">The key numbers</p><div class="grid">{"".join(rest)}</div>' if rest else '')
             + vids + quiz_block(e['quiz']) + share_block(e)
             + f'<h2>Sources</h2><ol class="sources">{src}</ol></article>' + EXAM_BOX + related)
@@ -371,6 +401,8 @@ def build(include_all=False):
     open(os.path.join(OUT, 'site.js'), 'w').write(JS.strip())
     open(os.path.join(OUT, '_headers'), 'w').write('/*.html\n  Cache-Control: public, max-age=0, must-revalidate\n/\n  Cache-Control: public, max-age=0, must-revalidate\n')
     open(os.path.join(OUT, 'favicon.svg'), 'w').write(LOGO.replace('aria-hidden="true"', 'xmlns="http://www.w3.org/2000/svg"'))
+    if os.path.isdir(os.path.join(ROOT, 'site', 'photos')):
+        shutil.copytree(os.path.join(ROOT, 'site', 'photos'), os.path.join(OUT, 'photos'), ignore=shutil.ignore_patterns('*.json'))
     for e in eps: write(e['url'], article_page(e, eps))
     for t in tech: write(t['url'], article_page(t, tech))
     nums = ''.join(f'<a href="{x["url"]}"><b>{E(x["hero"]["big"])}</b><span>{E(x["q"])}</span></a>' for x in allp if x.get('hero'))
@@ -393,7 +425,7 @@ def build(include_all=False):
             + (sec('02', 'Tech in Numbers', 'Tech, told through Indian data', '<a href="/tech/">All tech →</a>')
                + f'<div class="grid2">{"".join(tile(t) for t in tech[:6])}</div>' if tech else '')
             + sec('03', 'For aspirants', 'Exam prep, the smart way') + EXAM_BOX + creator)
-    write('/', page('/', NAME, TAGLINE + ' New facts every day: transport, money, nature, space, tech and more.', home, wide=True))
+    write('/', page('/', NAME, TAGLINE + ' New facts every day: transport, money, nature, space, tech and more.', home, wide=True, splash=True))
     write('/facts/', page('/facts/', 'All facts', f'Every {NAME} article: sourced answers to questions about India.',
                           f'<div class="grid2" style="margin-top:28px">{"".join(tile(e) for e in eps)}</div>',
                           band=band('Facts', 'All facts', f'{len(eps)} questions about India, answered with sourced numbers.'), wide=True))

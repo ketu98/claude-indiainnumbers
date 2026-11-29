@@ -30,6 +30,9 @@ One research article a day on a hot tech topic, told through **Indian data**. No
      `"hero": {"big": "<≤ 12 chars>", "label": "..."}` to choose the headline number card, `"videos": [{"id": "<YouTube id>", "title": "..."}]`
      only for an official video (ministry, ISRO, the company itself), and `"image": {"src", "alt", "credit", "link"}` only for a
      Wikimedia Commons photo whose licence (CC0, public domain, CC BY, CC BY-SA) you checked on its file page; credit as the page says.
+     **Topic photos (always)**: add `"photos": ["<3 short Wikimedia Commons search queries for the subject>"]` (e.g.
+     `["Bengal tiger Bandhavgarh", "Bengal tiger Ranthambore", "Tadoba tiger"]`: concrete things that photograph well, no
+     people's names). The "Topic photos" workflow finds freely licensed photos for them, credits them and rebuilds the site.
      Never use images from news sites or Google Images. See `engine/build_site.py` (top) for the format.
 5. **Check**: `python3 engine/build_site.py` must list the post; open `_site/tech/<slug>/index.html` and read it once for wrong numbers.
 6. **Publish**: `git add tech && git commit -m "Tech: <title>" && git push` (pull --rebase first if the push is refused).

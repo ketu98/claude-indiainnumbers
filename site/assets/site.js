@@ -1,5 +1,11 @@
 document.documentElement.classList.add('js');
 (function(){
+  var H=document.documentElement,sp=document.getElementById('splash');
+  if(sp&&H.classList.contains('splash')){var quick=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function done(){if(sp.classList.contains('out'))return;sp.classList.add('out');setTimeout(function(){H.classList.remove('splash');},700);}
+    setTimeout(done,quick?600:2400);sp.addEventListener('click',done);addEventListener('keydown',done,{once:true});}
+})();
+(function(){
   var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   // starfield
   var c=document.getElementById('stars');

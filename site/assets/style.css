@@ -133,3 +133,28 @@ ol.flow{list-style:none;padding:0;margin:10px 0 0}
 footer{border-top:1px solid var(--line);margin-top:70px;padding:34px 0 48px;color:var(--soft);font-size:14px;background:rgba(5,6,15,.6)}
 footer a{color:#cfd3ff;margin-right:14px}footer .sig{font:700 22px "Space Grotesk";color:#fff;margin:0 0 4px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.photo-thumb{height:170px;background:#111}.photo-thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.photo-thumb::after{background:linear-gradient(180deg,transparent 25%,rgba(5,6,15,.85)),linear-gradient(135deg,color-mix(in srgb,var(--a) 45%,transparent),transparent 60%)!important}
+.photo-thumb b{align-self:flex-end;margin-bottom:14px;z-index:2}.tile:hover .photo-thumb img{transform:scale(1.06)}
+.lead-photo{margin:8px 0 18px}.lead-photo img{aspect-ratio:16/9;object-fit:cover;max-height:460px}
+.photo img{aspect-ratio:16/10;object-fit:cover}
+/* splash (home page, first load only) */
+#splash{display:none}
+html.splash #splash{display:grid;position:fixed;inset:0;z-index:100;place-items:center;background:radial-gradient(800px 500px at 50% 40%,#1b1450,#05060f 70%);transition:opacity .7s,visibility .7s}
+html.splash body{overflow:hidden}
+#splash.out{opacity:0;visibility:hidden}
+#splash .sp{text-align:center;padding:0 20px}
+#splash .bars{display:flex;gap:10px;justify-content:center;align-items:flex-end;height:90px;margin-bottom:22px}
+#splash .bars i{width:16px;border-radius:5px;background:linear-gradient(180deg,var(--acc),var(--acc2));transform-origin:bottom;animation:spbar 1s cubic-bezier(.2,.8,.2,1) both;box-shadow:0 0 18px rgba(139,123,255,.6)}
+#splash .bars i:nth-child(1){height:34%;animation-delay:.05s}#splash .bars i:nth-child(2){height:58%;animation-delay:.15s}#splash .bars i:nth-child(3){height:46%;animation-delay:.25s}
+#splash .bars i:nth-child(4){height:78%;animation-delay:.35s}#splash .bars i:nth-child(5){height:100%;animation-delay:.45s}
+@keyframes spbar{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+#splash h1{font:700 clamp(34px,8vw,64px) "Space Grotesk",sans-serif;margin:0;letter-spacing:-.02em}
+#splash h1 span{display:inline-block;opacity:0;transform:translateY(24px);animation:spl .55s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(.5s + var(--i)*45ms)}
+#splash h1 .accent{background:linear-gradient(90deg,var(--acc2),var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes spl{to{opacity:1;transform:none}}
+#splash .by{font:500 13px var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin-top:14px;opacity:0;animation:spl .6s ease 1.3s forwards}
+#splash .by b{color:var(--acc);font-weight:500}
+#splash .load{width:180px;height:3px;background:rgba(255,255,255,.1);border-radius:3px;margin:26px auto 0;overflow:hidden}
+#splash .load i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cy),var(--acc));animation:spload 2s ease forwards .2s}
+@keyframes spload{to{width:100%}}

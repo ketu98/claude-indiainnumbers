@@ -1,0 +1,45 @@
+name: Topic photos
+
+# Finds freely licensed topic photos on Wikimedia Commons for website articles (engine/fetch_photos.py),
+# commits them to site/photos/<slug>/ with their credits, then rebuilds the website.
+on:
+  push:
+    branches: [main]
+    paths: ['episodes/**/extras.json', 'tech/**/post.json', 'engine/fetch_photos.py', '.github/workflows/photos.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: photos
+  cancel-in-progress: false
+
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            episodes
+            engine
+            tech
+            site
+          sparse-checkout-cone-mode: true
+      - name: Fetch photos
+        run: python3 engine/fetch_photos.py
+      - name: Commit and rebuild the site
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "India in Numbers bot"
+          git config user.email "iin-bot@users.noreply.github.com"
+          git add site/photos
+          if git diff --cached --quiet; then echo "No new photos"; exit 0; fi
+          git commit -m "Website: topic photos from Wikimedia Commons"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin main && break; sleep 5; done
+          gh workflow run site.yml --ref main
