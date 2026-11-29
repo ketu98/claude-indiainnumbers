@@ -350,7 +350,7 @@ PIB, RBI, NPCI, ISRO, the Census, the World Bank, the UN, research firms, or rep
 <li>No opinions on politics or religion. Just the numbers.</li></ul>
 <h2>Who's behind it</h2>
 <div class="creator">{photo("me.webp", AUTHOR)}<div><p style="margin:0">{NAME} is a vision by <b>{AUTHOR}</b>, a software engineer from India who
-builds AI systems by day and is an author and explorer by instinct. This project is about making India's official data easy, visual
+builds AI systems by day and is an author and explorer by instinct. {NAME} makes India's official data easy, visual
 and fun to explore, one question at a time.</p><p style="margin:10px 0 0"><a href="{PORTFOLIO}" rel="noopener">See more of {AUTHOR.split()[0]}'s work ↗</a></p></div></div>
 <div class="gallery">{photo("explorer.webp", AUTHOR + " at a scenic mountain overlook")}{photo("author.webp", AUTHOR + " writing, with books and a telescope")}{photo("mountain.webp", AUTHOR + " at a scenic lookout")}</div>
 <h2>Videos</h2><p>Many articles also have a short video on our <a href="{YT}">YouTube channel</a>, presented by our panel of animated hosts.</p>
@@ -416,8 +416,8 @@ def build(include_all=False):
             f'{photo("universe.webp", "")}<span class="tag t1">{len(allp)} STORIES</span><span class="tag t2">EVERY NUMBER SOURCED</span>'
             f'<span class="tag t3">NEW EVERY DAY</span></div></section>')
     creator = (f'{sec("04", "The creator", "Made by " + AUTHOR)}<div class="box reveal"><div class="creator">{photo("me.webp", AUTHOR)}<div>'
-               f'<p style="margin:0">Software engineer, AI builder, author and explorer. {NAME} is {AUTHOR.split()[0]}\'s project to make India\'s data '
-               f'easy, visual and fun, one question at a time.</p><div class="cta"><a class="btn ghost" href="/about/">About the project</a>'
+               f'<p style="margin:0">Software engineer, AI builder, author and explorer. {NAME} is {AUTHOR.split()[0]}\'s way of making India\'s data '
+               f'easy, visual and fun, one question at a time.</p><div class="cta"><a class="btn ghost" href="/about/">About India in Numbers</a>'
                f'<a class="btn ghost" href="{PORTFOLIO}" rel="noopener">Portfolio ↗</a></div></div></div></div>')
     home = (hero + marquee
             + sec('01', 'Latest facts', 'Questions about India, answered', '<a href="/facts/">All facts →</a>')
