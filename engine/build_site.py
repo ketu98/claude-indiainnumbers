@@ -199,7 +199,7 @@ def yt_block(vid, title, short):
             f'<noscript><a href="https://www.youtube.com/watch?v={E(vid)}">Watch on YouTube</a></noscript>'
             f'<p class="cap">{E(title)}</p></div>')
 
-def quiz_block(quiz):
+def quiz_block(quiz, label='Quick quiz', title='Test yourself', qid=''):
     if not quiz: return ''
     qs = []
     for n, q in enumerate(quiz):
@@ -208,7 +208,7 @@ def quiz_block(quiz):
         qs.append(f'<div class="q"><p class="qq">{E(q["q"])}</p><div class="opts">{opts}</div>'
                   f'<p class="why">{E(q.get("why", ""))}</p><button type="button" class="btn qnext">{nxt}</button>'
                   f'<noscript><p>Answer: {E(q["options"][q["answer"]])}. {E(q.get("why", ""))}</p></noscript></div>')
-    return (f'<section class="quiz reveal"><div class="in2"><div class="qhead"><div><span class="label">Quick quiz</span><h2>Test yourself</h2></div>'
+    return (f'<section class="quiz reveal"{f' id="{qid}"' if qid else ''}><div class="in2"><div class="qhead"><div><span class="label">{E(label)}</span><h2>{E(title)}</h2></div>'
             f'<span class="qcount">1 / {len(quiz)}</span></div><div class="qbar"><i></i></div>{"".join(qs)}'
             f'<div class="result" aria-live="polite"><span class="label">Your score</span><div class="scorebig"></div><p class="msg"></p>'
             f'<div class="cta"><a class="btn wa" href="#" rel="noopener">Challenge a friend on WhatsApp</a><button type="button" class="btn ghost retry">Try again</button></div></div>'
@@ -302,7 +302,7 @@ def page(path, title, desc, body, extra_head='', og_image='', band='', wide=Fals
 <link rel="alternate" type="application/rss+xml" title="{NAME}" href="/feed.xml">{SPLASH_HEAD if splash else ''}{extra_head}<script src="/site.js?v={VER}" defer></script>
 </head><body>{splash_html() if splash else ''}<canvas id="stars" aria-hidden="true"></canvas><div id="progress"></div>
 <header class="top"><div class="wrap"><a class="logo" href="/">{LOGO}<span>{NAME}<small>by {AUTHOR}</small></span></a>
-<nav><a href="/facts/">Facts</a><a href="/tech/">Tech</a><a href="/exam-pack/">Exam pack</a><a href="{YT}" rel="noopener">YouTube</a></nav></div></header>
+<nav><a href="/facts/">Facts</a><a href="/tech/">Tech</a><a href="/exam-pack/">Free prep</a><a href="/saved/">♡ Saved</a><a href="{YT}" rel="noopener">YouTube</a></nav></div></header>
 {band}<main class="wrap{" wide" if wide else ""}">{body}</main>
 <footer><div class="wrap"><p class="sig">{NAME}</p><p>A vision by <a href="/about/">{AUTHOR}</a></p><p>{E(TAGLINE)} Every number links to its source.</p>
 <p><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/feed.xml">RSS</a></p>
@@ -319,9 +319,9 @@ def tile(e):
     return (f'<a class="tile reveal" href="{e["url"]}">{hero_art(e, small=True)}<div class="body">'
             f'<span class="meta">{E(cat + " · " if cat else "")}{nice_date(e["date"])}</span><h3>{E(e["q"])}</h3><p>{E(s)}</p></div></a>')
 
-EXAM_BOX = ('<div class="box reveal"><span class="kicker">For aspirants</span><h2>Preparing for an exam?</h2><p>Every month we collect the most '
-            'useful India numbers (economy, transport, environment, science, records) into one sourced fact pack for UPSC, SSC, '
-            'banking and state exams.</p><a class="btn" href="/exam-pack/">See the exam fact pack</a></div>')
+EXAM_BOX = ('<div class="box reveal"><span class="kicker">For aspirants · free</span><h2>Preparing for an exam?</h2><p>Free practice sets: '
+            '10 exam-style questions for each topic (economy, geography, environment, transport, science and tech), every answer '
+            'sourced and explained. Great for UPSC, SSC, banking and state exams.</p><a class="btn" href="/exam-pack/">Start practising free ↗</a></div>')
 
 # ------------------------------------------------------------------ pages
 def article_page(e, others):
@@ -355,7 +355,9 @@ def article_page(e, others):
     if img: ld['image'] = img
     sect = 'Tech in Numbers' if e['sect'] == 'tech' else 'Facts'
     body = (f'<article><p class="crumb label"><a href="/{e["sect"]}/">{sect}</a>{E(" · " + cat if cat and e["sect"] != "tech" else "")} · {nice_date(e["date"])}</p>'
-            f'<h1>{E(e["q"])}</h1><p class="byline">{photo("me.webp", AUTHOR, "av")}<span>By <a href="/about/"><b>{AUTHOR}</b></a> · {NAME}</span></p>'
+            f'<h1>{E(e["q"])}</h1><p class="byline">{photo("me.webp", AUTHOR, "av")}<span>By <a href="/about/"><b>{AUTHOR}</b></a> · {NAME}</span>'
+            f'<button type="button" class="fav" data-url="{E(e["url"])}" data-title="{E(e["q"])}" data-big="{E((e.get("hero") or {}).get("big", ""))}" '
+            f'data-img="{E(e["photos"][0]["src"] if e.get("photos") else "")}" aria-pressed="false"><span class="h">♡</span> <span class="t">Save</span></button></p>'
             f'{commons_fig(e["photos"][0], "photo lead-photo") if e.get("photos") else ""}{hero_art(e)}{md}'
             + (f'<p class="label" style="margin-top:44px">The key numbers</p><div class="grid">{"".join(rest)}</div>' if rest else '')
             + vids + quiz_block(e['quiz']) + share_block(e)
@@ -393,7 +395,7 @@ and fun to explore, one question at a time.</p><p style="margin:10px 0 0"><a hre
 <p>{NAME} ({SITE.replace('https://', '')}) is a free information website. This page explains what data is collected when you use it.</p>
 <h2>What we collect</h2><p>We do not ask you to create an account, and we do not use our own cookies or tracking scripts.
 Our hosting provider (Cloudflare) processes basic technical data, such as IP addresses, to deliver the site and protect it from abuse.
-Fonts are loaded from Google Fonts. Quiz answers stay in your browser and are never sent to us.</p>
+Fonts are loaded from Google Fonts. Quiz answers and your ♡ saved articles are stored only in your own browser and are never sent to us.</p>
 <h2>Videos and links</h2><p>Videos are loaded from YouTube (in privacy-enhanced mode) only when you press play. Articles also link to the
 sources of our numbers. Those sites have their own privacy policies.</p>
 <h2>Advertising</h2><p>We may show advertising in future, for example through Google AdSense. If we do, third-party vendors, including Google,
@@ -401,15 +403,6 @@ may use cookies to serve ads based on your visits to this and other websites. Yo
 <a href="https://adssettings.google.com">Google's Ads Settings</a>. We will update this page before any advertising is added.</p>
 <h2>Purchases</h2><p>If you buy a fact pack, the payment is handled by the payment platform shown at checkout. We never see your card or bank details.</p>
 <h2>Contact</h2><p>Questions about privacy: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p></article>""")
-    P['/exam-pack/'] = ('Exam fact pack', 'A monthly pack of sourced India numbers for UPSC, SSC, banking and state exams.', f"""
-<article><p class="crumb label">Coming soon</p><h1>The monthly India in Numbers exam pack</h1>
-<p class="lead">The most exam-worthy India numbers of the month, in one clean, printable PDF. Every figure sourced.</p>
-<ul><li>Economy and digital payments: UPI, GDP, inflation, trade</li><li>Transport and infrastructure: railways, flights, roads</li>
-<li>Environment and wildlife: forests, tigers, energy</li><li>Science, tech and space: ISRO, phones, 5G, records</li>
-<li>Each number with its year and official source, so you can quote it with confidence</li><li>A practice quiz at the end of every pack</li></ul>
-<p>Built for UPSC, SSC, banking, railway and state PSC aspirants. The first pack is being prepared now.</p>
-<p>Want it when it's ready? Email <a href="mailto:{EMAIL}?subject=Exam%20pack">{EMAIL}</a> with the subject "Exam pack",
-or follow us on <a href="{YT}">YouTube</a>.</p></article>""")
     return P
 
 def band(kicker, h1, p, extra=''):
@@ -417,6 +410,48 @@ def band(kicker, h1, p, extra=''):
 
 def sec(n, label, title, link=''):
     return f'<div class="sec reveal"><div class="row"><div><span class="label"><b>{n}</b> / {label}</span><h2>{title}</h2></div>{link}</div></div>'
+
+PREP_TOPICS = [  # (anchor, title, categories of fact articles; 'tech' = all Tech in Numbers posts)
+    ('economy', 'Economy & Digital India', ('digital', 'prices', 'manufacturing')),
+    ('geography', 'Geography', ('geography',)),
+    ('environment', 'Environment & Wildlife', ('nature', 'energy')),
+    ('transport', 'Transport & Infrastructure', ('transport', 'cities')),
+    ('scitech', 'Science & Technology', ('tech', 'space', 'science')),
+    ('glance', 'India at a Glance', ('everyday', 'world', 'food', 'culture', 'sports', 'tourism', 'education', 'records')),
+]
+
+def prep_page(allp):
+    """Free exam prep: 10 questions per topic, picked round-robin from the newest articles' quizzes."""
+    chips, secs, total = [], [], 0
+    for n, (aid, title, cats) in enumerate(PREP_TOPICS, 1):
+        arts = [x for x in allp if x['cat'] in cats and x['quiz']]
+        if not arts: continue
+        pools = [list(x['quiz']) for x in arts]; picked = []
+        while len(picked) < 10 and any(pools):
+            for pool, x in zip(pools, arts):
+                if pool and len(picked) < 10:
+                    q = dict(pool.pop(0)); q['why'] = (q.get('why', '') + f' (From: {x["q"]})').strip(); picked.append(q)
+        total += len(picked)
+        chips.append(f'<a href="#{aid}">{E(title)}</a>')
+        based = ' · '.join(f'<a href="{x["url"]}">{E(x["q"])}</a>' for x in arts[:5])
+        secs.append(f'{sec(f"{n:02d}", "Practice set", title)}' + quiz_block(picked, f'{title} · {len(picked)} questions', 'Practice set', aid)
+                    + f'<p class="meta" style="margin-top:-24px">Based on: {based}</p>')
+    body = (f'<section class="pagehead"><span class="label">Free prep · {total} questions</span><h1>Free exam practice, topic by topic</h1>'
+            f'<p>10 exam-style questions per topic for UPSC, SSC, banking, railway and state exams. Every answer is explained and comes '
+            f'from an article with official sources. New questions are added as new articles are published.</p>'
+            f'<div class="chips">{"".join(chips)}</div></section>' + ''.join(secs)
+            + '<div class="box reveal"><span class="kicker">Coming soon</span><h2>The full monthly fact pack</h2><p>A printable PDF of the '
+              'month\'s most exam-worthy India numbers, with sources and a longer practice test. Want it when it\'s ready? Email '
+              f'<a href="mailto:{EMAIL}?subject=Exam%20pack">{EMAIL}</a> with the subject "Exam pack".</p></div>')
+    return page('/exam-pack/', 'Free exam prep', 'Free exam practice questions on India: economy, geography, environment, transport, '
+                'science and tech. 10 questions per topic, every answer sourced and explained.', body)
+
+def saved_page():
+    body = ('<section class="pagehead"><span class="label">♡ Saved</span><h1>Your saved articles</h1><p>Tap ♡ Save on any article to keep it here. '
+            'Saved articles stay on this device and browser; no account needed.</p></section>'
+            '<div class="grid2" id="saved-list"></div><p id="saved-empty" class="meta" style="display:none">Nothing saved yet. '
+            '<a href="/facts/">Browse the facts →</a></p>')
+    return page('/saved/', 'Saved articles', 'Your saved India in Numbers articles.', body, extra_head='<meta name="robots" content="noindex">')
 
 def build(include_all=False):
     eps = load(include_all); tech = load_tech(); allp = sorted(eps + tech, key=lambda x: x['date'], reverse=True)
@@ -462,11 +497,12 @@ def build(include_all=False):
                          f'<div class="grid2" style="margin-top:28px">{"".join(tile(t) for t in tech)}</div>',
                          band=band('Tech in Numbers', 'Tech, explained with Indian data', 'Research articles on the biggest tech stories, with every number sourced.'), wide=True))
     for path, (t, desc, body) in static_pages().items(): write(path, page(path, t, desc, body))
+    write('/exam-pack/', prep_page(allp)); write('/saved/', saved_page())
     write('/404.html', page('/404.html', 'Page not found', 'Page not found.', '<p style="margin:30px 0"><a href="/">Go to the latest facts →</a></p>',
                             band=band('404', 'That page isn\'t here', 'It may have moved.')))
     today = dt.date.today().isoformat()
     urls = [('/', allp[0]['date'] if allp else today), ('/facts/', eps[0]['date'] if eps else today), ('/tech/', tech[0]['date'] if tech else today)] + \
-           [(x['url'], x['date']) for x in allp] + [(p, today) for p in static_pages()]
+           [(x['url'], x['date']) for x in allp] + [(p, today) for p in list(static_pages()) + ['/exam-pack/']]
     open(os.path.join(OUT, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         + ''.join(f'<url><loc>{SITE}{u}</loc><lastmod>{m}</lastmod></url>' for u, m in urls) + '</urlset>\n')
     open(os.path.join(OUT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
