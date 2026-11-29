@@ -1,0 +1,51 @@
+name: Website
+
+# Builds indiainnumbers.org from the episodes (engine/build_site.py) and deploys it to Cloudflare Pages.
+# Needs two repository secrets: CLOUDFLARE_API_TOKEN (permission: Account > Cloudflare Pages > Edit) and CLOUDFLARE_ACCOUNT_ID.
+# Runs on pushes that touch articles or the builder, and every 4 hours (the YouTube uploader's own commits
+# mark episodes as public but can't trigger workflows, so the schedule picks those up).
+on:
+  push:
+    branches: [main]
+    paths: ['episodes/**/article.md', 'episodes/**/episode.json', 'engine/build_site.py', '.github/workflows/site.yml']
+  schedule:
+    - cron: '17 */4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: website
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            episodes
+            engine
+          sparse-checkout-cone-mode: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build
+        run: |
+          pip install -q markdown
+          python3 engine/build_site.py
+      - name: Deploy to Cloudflare Pages
+        if: env.CLOUDFLARE_API_TOKEN != ''
+        run: |
+          npx --yes wrangler@3 pages project create indiainnumbers --production-branch=main || true
+          npx --yes wrangler@3 pages deploy _site --project-name=indiainnumbers --branch=main --commit-dirty=true
+      - name: Not deployed yet
+        if: env.CLOUDFLARE_API_TOKEN == ''
+        run: echo "::warning::Site built but not deployed. Add the CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID repository secrets (see site/SETUP.md)."

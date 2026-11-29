@@ -112,6 +112,12 @@ YouTube refuses to pay channels whose videos look template-made with little vari
        automatically. WebSearch which hashtags are in use for the topic this week; pick only ones directly about the episode.
      - `youtube.tags`: 8–12 search phrases a viewer would type.
 
+   - **Website article**: write `episodes/<folder>/article.md` (it becomes the page `indiainnumbers.org/facts/<slug>/` once the video
+     is public). 150–300 words, plain neutral writing (no host voices, jokes or emojis). The **first paragraph answers the question
+     directly in 1–2 sentences** with the main number and its year (Google shows it as the summary). Then 2–4 `## ` sections with the
+     other numbers, context and the "so what". Every number must come from the episode's `sources`; a small markdown table is fine.
+     Charts, the video link and the sources list are added automatically.
+
 6. **Preview and check**: `python3 engine/make_episode.py episodes/<folder> --preview <times>`, using times about 2 s into each line
    (it prints line start times) plus `0` (the very first frame: the `stat` must be big and readable there), one in the hook and one in the Last Word.
    Open `work/preview.jpg`: text fits, nothing overlaps, the total (`T_END`) is 25–35 s,

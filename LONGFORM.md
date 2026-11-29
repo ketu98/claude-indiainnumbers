@@ -43,6 +43,8 @@ since Shorts-feed watch time doesn't count toward it) and shows the depth that Y
 5. **Render**: `python3 engine/make_episode.py episodes/<folder>` takes about 2 minutes per minute of video. It also writes a
    thumbnail (set `"thumb_number"`: the one most striking number, ≤ 10 chars, e.g. "2 CRORE", and `"thumb_text"`: at most 3–4 words under it, e.g. "people a day"; it must read at phone size, never repeat the whole title) (`*_thumb.jpg`) and chapter times (`*_chapters.json`) into `out/`.
 
+   **Website article**: also write `episodes/<folder>/article.md` as in RUNBOOK step 5, but 400–700 words with one `## ` section per chapter.
+
 6. **Deliver**: SendUserFile the thumbnail (not the mp4, it's large) plus a short SendUserMessage: question, chapter list, length,
    the most striking numbers, and the Issue link once published.
 

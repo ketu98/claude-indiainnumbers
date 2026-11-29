@@ -5,3 +5,4 @@
 *.wav
 __pycache__/
 !videos/**/*.mp4
+_site/
