@@ -21,7 +21,7 @@ EMAIL = 'hello@indiainnumbers.org'
 CAT_LABEL = {'transport': 'Transport', 'digital': 'Digital India', 'geography': 'Geography', 'everyday': 'Everyday India',
              'nature': 'Nature & Wildlife', 'space': 'Space & Science', 'science': 'Space & Science', 'energy': 'Energy',
              'food': 'Food', 'tourism': 'Tourism', 'sports': 'Sports', 'cities': 'Cities', 'prices': 'Money & Prices',
-             'culture': 'Culture', 'world': 'India vs the World', 'education': 'Education', 'records': 'Records'}
+             'culture': 'Culture', 'world': 'India vs the World', 'education': 'Education', 'records': 'Records', 'tech': 'Tech in Numbers'}
 E = html.escape
 
 # ------------------------------------------------------------------ data
@@ -48,8 +48,24 @@ def load(include_all=False):
         first = re.sub(r'[*_`\[\]]|\(http[^)]*\)', '', body.split('\n\n')[0]).strip()
         eps.append(dict(d=d, ep=int(d['ep']), slug=d['slug'], q=d['topic'], title=clean_title(d['title']), date=when,
                         cat=cats.get(int(d['ep']), ''), body=body, summary=first,
-                        vid=u.get('video_id'), long=d.get('kind') == 'long'))
+                        vid=u.get('video_id'), long=d.get('kind') == 'long', url=f"/facts/{d['slug']}/", sect='facts',
+                        charts=charts_for(d), sources=d.get('sources', [])))
     return sorted(eps, key=lambda e: (e['date'], e['ep']), reverse=True)
+
+def load_tech():
+    """Tech in Numbers posts: tech/<date>_<slug>/post.json + article.md. Published once their date has arrived."""
+    posts, today = [], dt.date.today().isoformat()
+    for p in sorted(glob.glob(os.path.join(ROOT, 'tech', '*', 'post.json'))):
+        folder = os.path.dirname(p); art = os.path.join(folder, 'article.md')
+        if not os.path.exists(art): continue
+        d = json.load(open(p, encoding='utf-8'))
+        if d['date'] > today: continue
+        body = open(art, encoding='utf-8').read().strip()
+        first = re.sub(r'[*_`\[\]]|\(http[^)]*\)', '', body.split('\n\n')[0]).strip()
+        posts.append(dict(d=d, ep=0, slug=d['slug'], q=d['title'], title=d['title'], date=d['date'], cat='tech', body=body,
+                          summary=first, vid=None, long=False, url=f"/tech/{d['slug']}/", sect='tech',
+                          charts=[c for c in (chart(V) for V in d.get('charts', [])) if c], sources=d.get('sources', [])))
+    return sorted(posts, key=lambda e: (e['date'], e['slug']), reverse=True)
 
 # ------------------------------------------------------------------ number formatting
 def indian(n):
@@ -181,7 +197,7 @@ def page(path, title, desc, body, extra_head='', og_image=''):
 <link rel="alternate" type="application/rss+xml" title="{NAME}" href="/feed.xml">{extra_head}
 </head><body>
 <header class="top"><div class="wrap"><a class="logo" href="/">{LOGO}<span>{NAME}</span></a>
-<nav><a href="/facts/">All facts</a><a href="/exam-pack/">Exam pack</a><a href="{YT}" rel="noopener">YouTube</a></nav></div></header>
+<nav><a href="/facts/">All facts</a><a href="/tech/">Tech</a><a href="/exam-pack/">Exam pack</a><a href="{YT}" rel="noopener">YouTube</a></nav></div></header>
 <main class="wrap">{body}</main>
 <footer><div class="wrap"><p>{E(TAGLINE)} Every number links to its source.</p>
 <p><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/feed.xml">RSS</a></p>
@@ -195,7 +211,7 @@ def nice_date(s):
 def item(e):
     cat = CAT_LABEL.get(e['cat'], '')
     return (f'<li><span class="meta">{E(cat + " · " if cat else "")}{nice_date(e["date"])}</span>'
-            f'<h2><a href="/facts/{e["slug"]}/">{E(e["q"])}</a></h2><p>{E(e["summary"][:180])}{"…" if len(e["summary"]) > 180 else ""}</p></li>')
+            f'<h2><a href="{e["url"]}">{E(e["q"])}</a></h2><p>{E(e["summary"][:180])}{"…" if len(e["summary"]) > 180 else ""}</p></li>')
 
 EXAM_BOX = ('<div class="box"><h2>Preparing for an exam?</h2><p>Every month we collect the most useful India numbers '
             '(economy, transport, environment, science, records) into one sourced fact pack for UPSC, SSC, banking and state exams.</p>'
@@ -205,28 +221,28 @@ EXAM_BOX = ('<div class="box"><h2>Preparing for an exam?</h2><p>Every month we c
 def article_page(e, others):
     d = e['d']; md = markdown.markdown(e['body'], extensions=['tables'])
     md = md.replace('<p>', '<p class="lead">', 1)
-    charts = charts_for(d)
+    charts = e['charts']
     vid = ''
     if e['vid']:
         url = f'https://www.youtube.com/watch?v={e["vid"]}' if e['long'] else f'https://youtube.com/shorts/{e["vid"]}'
         vid = (f'<a class="video" href="{url}" rel="noopener"><img src="https://i.ytimg.com/vi/{e["vid"]}/hqdefault.jpg" alt="" loading="lazy" width="120" height="90">'
                f'<div><b>Watch the {"video" if e["long"] else "60-second Short"}</b><span>{E(e["title"])}</span></div></a>')
-    src = ''.join(f'<li><a href="{E(s["url"])}" rel="noopener nofollow">{E(s["name"])}</a></li>' for s in d.get('sources', []))
+    src = ''.join(f'<li><a href="{E(s["url"])}" rel="noopener nofollow">{E(s["name"])}</a></li>' for s in e['sources'])
     rel = [o for o in others if o['slug'] != e['slug']][:3]
-    related = ('<h2>More India numbers</h2><ul class="list">' + ''.join(item(o) for o in rel) + '</ul>') if rel else ''
+    related = (f'<h2>More {"Tech in Numbers" if e["sect"] == "tech" else "India numbers"}</h2><ul class="list">' + ''.join(item(o) for o in rel) + '</ul>') if rel else ''
     cat = CAT_LABEL.get(e['cat'], '')
     ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': e['q'], 'description': e['summary'][:300],
-          'datePublished': e['date'], 'dateModified': e['date'], 'mainEntityOfPage': f'{SITE}/facts/{e["slug"]}/',
+          'datePublished': e['date'], 'dateModified': e['date'], 'mainEntityOfPage': SITE + e['url'],
           'author': {'@type': 'Organization', 'name': NAME, 'url': SITE},
           'publisher': {'@type': 'Organization', 'name': NAME, 'url': SITE}}
     if e['vid']: ld['image'] = f'https://i.ytimg.com/vi/{e["vid"]}/hqdefault.jpg'
-    body = (f'<article><p class="meta" style="margin-top:28px"><a href="/facts/">Facts</a>{E(" · " + cat if cat else "")} · {nice_date(e["date"])}</p>'
+    body = (f'<article><p class="meta" style="margin-top:28px"><a href="/{e["sect"]}/">{"Tech in Numbers" if e["sect"] == "tech" else "Facts"}</a>{E(" · " + cat if cat and e["sect"] != "tech" else "")} · {nice_date(e["date"])}</p>'
             f'<h1>{E(e["q"])}</h1>{md}'
             + (f'<h2>The key numbers</h2><div class="grid">{"".join(charts)}</div>' if charts else '')
             + vid + f'<h2>Sources</h2><ol class="sources">{src}</ol></article>' + EXAM_BOX + related)
     head = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
     og = ld.get('image', '')
-    return page(f'/facts/{e["slug"]}/', e['q'], e['summary'][:155], body, head, og)
+    return page(e['url'], e['q'], e['summary'][:155], body, head, og)
 
 def static_pages():
     P = {}
@@ -271,7 +287,7 @@ or follow us on <a href="{YT}">YouTube</a>.</p></article>""")
     return P
 
 def build(include_all=False):
-    eps = load(include_all)
+    eps = load(include_all); tech = load_tech()
     if os.path.exists(OUT): shutil.rmtree(OUT)
     os.makedirs(OUT)
     def write(path, text):
@@ -279,12 +295,19 @@ def build(include_all=False):
         os.makedirs(os.path.dirname(f), exist_ok=True); open(f, 'w', encoding='utf-8').write(text)
     open(os.path.join(OUT, 'style.css'), 'w').write(CSS.strip())
     open(os.path.join(OUT, 'favicon.svg'), 'w').write(LOGO.replace('aria-hidden="true"', 'xmlns="http://www.w3.org/2000/svg"'))
-    for e in eps: write(f'/facts/{e["slug"]}/', article_page(e, eps))
+    for e in eps: write(e['url'], article_page(e, eps))
+    for t in tech: write(t['url'], article_page(t, tech))
+    tech_box = (f'<h2 style="margin-top:36px">Tech in Numbers</h2><ul class="list">{"".join(item(t) for t in tech[:4])}</ul>'
+                f'<p><a href="/tech/">All tech articles →</a></p>') if tech else ''
     latest = ''.join(item(e) for e in eps[:10])
     write('/', page('/', NAME, TAGLINE + ' New facts every day: transport, money, nature, space and more.',
                     f'<section class="hero"><span class="kicker">New facts every day</span><h1>India, explained in numbers</h1>'
                     f'<p>{E(TAGLINE)} Every figure links to its source.</p></section>'
-                    f'<ul class="list">{latest}</ul><p><a href="/facts/">All facts →</a></p>' + EXAM_BOX))
+                    f'<ul class="list">{latest}</ul><p><a href="/facts/">All facts →</a></p>' + tech_box + EXAM_BOX))
+    write('/tech/', page('/tech/', 'Tech in Numbers', 'Research articles on the hottest tech topics, told through Indian data: phones, AI, 5G, startups, chips and more.',
+                         f'<section class="hero"><span class="kicker">Tech in Numbers</span><h1>Tech, explained with Indian data</h1>'
+                         f'<p>Research articles on the biggest tech stories, with every number sourced.</p></section>'
+                         f'<ul class="list">{"".join(item(t) for t in tech)}</ul>'))
     write('/facts/', page('/facts/', 'All facts', f'Every {NAME} article: sourced answers to questions about India.',
                           f'<section class="hero"><h1>All facts</h1><p>{len(eps)} questions about India, answered with sourced numbers.</p></section>'
                           f'<ul class="list">{"".join(item(e) for e in eps)}</ul>'))
@@ -293,17 +316,19 @@ def build(include_all=False):
                             '<section class="hero"><h1>That page isn\'t here</h1><p><a href="/">Go to the latest facts →</a></p></section>'))
     today = dt.date.today().isoformat()
     urls = [('/', eps[0]['date'] if eps else today), ('/facts/', eps[0]['date'] if eps else today)] + \
-           [(f'/facts/{e["slug"]}/', e['date']) for e in eps] + [(p, today) for p in static_pages()]
+           [(e['url'], e['date']) for e in eps] + [('/tech/', tech[0]['date'] if tech else today)] + \
+           [(t['url'], t['date']) for t in tech] + [(p, today) for p in static_pages()]
     open(os.path.join(OUT, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         + ''.join(f'<url><loc>{SITE}{u}</loc><lastmod>{m}</lastmod></url>' for u, m in urls) + '</urlset>\n')
     open(os.path.join(OUT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
     def rfc(s): return dt.datetime.fromisoformat(s).strftime('%a, %d %b %Y 06:00:00 +0530')
     open(os.path.join(OUT, 'feed.xml'), 'w', encoding='utf-8').write(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{NAME}</title><link>{SITE}/</link><description>{E(TAGLINE)}</description>'
-        + ''.join(f'<item><title>{E(e["q"])}</title><link>{SITE}/facts/{e["slug"]}/</link><guid>{SITE}/facts/{e["slug"]}/</guid>'
-                  f'<pubDate>{rfc(e["date"])}</pubDate><description>{E(e["summary"])}</description></item>' for e in eps[:30])
+        + ''.join(f'<item><title>{E(e["q"])}</title><link>{SITE}{e["url"]}</link><guid>{SITE}{e["url"]}</guid>'
+                  f'<pubDate>{rfc(e["date"])}</pubDate><description>{E(e["summary"])}</description></item>'
+                  for e in sorted(eps + tech, key=lambda x: x['date'], reverse=True)[:30])
         + '</channel></rss>\n')
-    print(f'site: {len(eps)} articles -> {OUT}')
+    print(f'site: {len(eps)} fact articles, {len(tech)} tech articles -> {OUT}')
 
 if __name__ == '__main__':
     build('--all' in sys.argv)

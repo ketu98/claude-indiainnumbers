@@ -1,0 +1,131 @@
+{
+ "slug": "india-smartphone-slump-2026",
+ "title": "Why are Indians buying fewer smartphones in 2026?",
+ "date": "2026-11-29",
+ "topic": "smartphones",
+ "charts": [
+  {
+   "type": "vs",
+   "title": "Smartphones shipped in India, July–September",
+   "subtitle": "million units · IDC (Q3 2025 calculated from the 23.3% fall)",
+   "a": [
+    "Q3 2025",
+    48.0
+   ],
+   "b": [
+    "Q3 2026",
+    36.8
+   ],
+   "unit": " M",
+   "decimals": 1,
+   "highlight": "b",
+   "pill": {
+    "text": "-23.3% in a year"
+   }
+  },
+  {
+   "type": "fact",
+   "kicker": "Average selling price, Q3 2026 · IDC",
+   "big": "US$371",
+   "lines": [
+    {
+     "text": "A record high, up 26.1% in a year"
+    },
+    {
+     "text": "Total market value still fell 3.3%"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Share of phones shipped, by price · Q3 2026",
+   "subtitle": "% of units · IDC (US$600–800 calculated from the other bands)",
+   "unit": "%",
+   "decimals": 1,
+   "items": [
+    [
+     "Under US$100",
+     1.9
+    ],
+    [
+     "US$100–200",
+     40.6
+    ],
+    [
+     "US$200–600",
+     42.9
+    ],
+    [
+     "US$600–800",
+     3.6
+    ],
+    [
+     "US$800+",
+     11.0
+    ]
+   ],
+   "highlight": 2
+  },
+  {
+   "type": "bars",
+   "title": "Top brands in India · Q3 2026",
+   "subtitle": "% of units shipped · IDC",
+   "unit": "%",
+   "decimals": 1,
+   "items": [
+    [
+     "Samsung",
+     17.7
+    ],
+    [
+     "vivo",
+     16.8
+    ],
+    [
+     "OPPO",
+     13.3
+    ],
+    [
+     "Apple",
+     10.1
+    ],
+    [
+     "Motorola",
+     8.8
+    ],
+    [
+     "Xiaomi",
+     8.3
+    ]
+   ],
+   "highlight": 0
+  },
+  {
+   "type": "bigstat",
+   "value": 47,
+   "suffix": "%",
+   "label": "drop in phones sold under ₹20,000 (Q3 2026 vs Q3 2025)",
+   "then": {
+    "text": "Counterpoint Research"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "IDC — India smartphone shipments, Q3 2026 (17 Nov 2026)",
+   "url": "https://www.idc.com/?p=123521"
+  },
+  {
+   "name": "Counterpoint Research — India smartphone market slumps 20% YoY in Q3 (Oct 2026)",
+   "url": "https://www.counterpointresearch.com/en/insights/india-smartphone-market-slumps-20-yoy-in-q3-sub-inr-20000-shipments-nearly-halve"
+  },
+  {
+   "name": "Omdia — India's smartphone shipments fell 26% to a decade-low Q3 (19 Oct 2026)",
+   "url": "https://omdia.tech.informa.com/pr/2026/oct/indias-smartphone-shipments-fell-26percent-to-a-decade-low-third-quarter-level-despite-festive-season"
+  },
+  {
+   "name": "Digit — Samsung regains top spot as shipments fall 26% (21 Oct 2026)",
+   "url": "https://www.digit.in/news/mobile-phones/india-smartphone-shipments-fall-26-pct-in-q3-2026-as-samsung-regains-top-spot-report.html"
+  }
+ ]
+}
