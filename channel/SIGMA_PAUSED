@@ -1,0 +1,5 @@
+SIGMA recordings are paused (since 2026-11-29). While this file exists:
+- Daily and long-form runs skip the voice bank: VEDA says the hook, no SIGMA lines, no Last Word.
+- Don't mention the missing SIGMA voice in messages; it is expected.
+- The Friday task still plans next week's questions (they are the daily topics) but sends no recording request.
+Delete this file to bring SIGMA back.

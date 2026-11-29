@@ -26,6 +26,8 @@ YouTube refuses to pay channels whose videos look template-made with little vari
      `git clone --depth 1 --filter=blob:none --sparse https://github.com/ketu98/claude-indiainnumbers ~/claude-indiainnumbers && cd ~/claude-indiainnumbers && git sparse-checkout set --no-cone '/*' '!/videos/'`
    - `git config user.name "India in Numbers bot"` and `git config user.email "iin-bot@users.noreply.github.com"`.
    - `bash setup.sh`, then run the `export IIN_FONTS=...` line it prints.
+   - **SIGMA paused?** If `channel/SIGMA_PAUSED` exists, skip the voice bank entirely (don't attach or clone it): VEDA says the hook,
+     leave out `clip`, `intro` and `last_word`, and don't mention SIGMA in your message. Today's planned `q` question is still the topic.
    - **Voice bank** (private): attach `ketu98/iin-voice-bank` with the add_repo tool (access "push") and clone it to `~/iin-voice-bank`
      (`git clone --depth 1 https://github.com/ketu98/iin-voice-bank ~/iin-voice-bank`), then `export IIN_VOICE_BANK=~/iin-voice-bank`.
      - If `~/iin-voice-bank/inbox/` has new recordings: `python3 engine/voice_bank.py inbox`. It matches each file to its script by name

@@ -19,6 +19,8 @@ The owner records one short script a week (about a minute). Plan next week (Sund
    Lines in order: Short questions by date, then the long-form question, then any fresh lines. New ids continue from the highest used
    (`q`, `L`, `r`, `s`, `x`), never reuse one. Each question line carries its date (YYYY-MM-DD).
    Then `python3 engine/voice_bank.py scripts`, and commit + push: `git add channel/sigma_script.json sigma-scripts && git commit -m "SIGMA script for week N" && git push`.
+   If `channel/SIGMA_PAUSED` exists: still do steps 1–4 (the questions are the daily topics) but skip fresh lines (step 3) and step 5:
+   send no message.
 5. **Send it to the owner** (SendUserMessage, status proactive): "Next week's SIGMA script (about a minute):", the numbered lines
    exactly as in the file (just the sentences, each on its own line), then: "Record in one go, pausing ~2 s between lines, save as
    Script_NN and send it in a Claude chat or upload it to iin-voice-bank/inbox." Mention any older script that isn't Completed yet.
