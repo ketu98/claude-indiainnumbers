@@ -292,6 +292,19 @@ def splash_html():
             f'<div class="sp"><div class="bars"><i></i><i></i><i></i><i></i><i></i></div>'
             f'<h1>{t}</h1><p class="by">A vision by <b>{AUTHOR}</b></p><div class="load"><i></i></div></div></div>')
 
+TABS = [('/', 'Home', '<path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/>'),
+        ('/facts/', 'Facts', '<path d="M5 20V10M10 20V4M15 20v-8M20 20V7"/>'),
+        ('/tech/', 'Tech', '<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/>'),
+        ('/exam-pack/', 'Prep', '<path d="M4 6h11v14H4zM8 2h12v14"/><path d="M7 11h5M7 15h5"/>'),
+        ('/saved/', 'Saved', '<path d="M12 21s-7-4.5-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.5-9 9-9 9z"/>')]
+
+def tabbar(path):
+    out = []
+    for href, label, icon in TABS:
+        on = (path == href) or (href != '/' and path.startswith(href))
+        out.append(f'<a href="{href}"{" class=on" if on else ""}><svg viewBox="0 0 24 24" aria-hidden="true">{icon}</svg><span>{label}</span></a>')
+    return ''.join(out)
+
 def page(path, title, desc, body, extra_head='', og_image='', band='', wide=False, splash=False):
     url = SITE + path; t = title if title == NAME else f'{title} | {NAME}'
     og = f'<meta property="og:image" content="{E(og_image)}">' if og_image else ''
@@ -302,10 +315,11 @@ def page(path, title, desc, body, extra_head='', og_image='', band='', wide=Fals
 <meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}">{og}<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#05060f"><link rel="icon" href="/favicon.svg" type="image/svg+xml">{FONTS}<link rel="stylesheet" href="/style.css?v={VER}">
 <link rel="alternate" type="application/rss+xml" title="{NAME}" href="/feed.xml">{SPLASH_HEAD if splash else ''}{extra_head}<script src="/site.js?v={VER}" defer></script>
-</head><body>{splash_html() if splash else ''}<canvas id="stars" aria-hidden="true"></canvas><div id="progress"></div>
+</head><body class="{'home' if path == '/' else 'inner'}">{splash_html() if splash else ''}<canvas id="stars" aria-hidden="true"></canvas><div id="progress"></div>
 <header class="top"><div class="wrap"><a class="logo" href="/">{LOGO}<span>{NAME}<small>by {AUTHOR}</small></span></a>
 <nav><a href="/facts/">Facts</a><a href="/tech/">Tech</a><a href="/exam-pack/">Free prep</a><a href="/saved/">♡ Saved</a><a href="{YT}" rel="noopener">YouTube</a></nav></div></header>
 {band}<main class="wrap{" wide" if wide else ""}">{body}</main>
+<nav class="tabbar" aria-label="Main">{tabbar(path)}</nav>
 <footer><div class="wrap"><p class="sig">{NAME}</p><p>A vision by <a href="/about/">{AUTHOR}</a></p><p>{E(TAGLINE)} Every number links to its source.</p>
 <p><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/feed.xml">RSS</a></p>
 <p>© {dt.date.today().year} {NAME} · {AUTHOR}</p></div></footer>
@@ -487,10 +501,10 @@ def build(include_all=False):
                f'<a class="btn ghost" href="{PORTFOLIO}" rel="noopener">Portfolio ↗</a></div></div></div></div>')
     home = (hero + marquee
             + sec('01', 'Latest facts', 'Questions about India, answered', '<a href="/facts/">All facts →</a>')
-            + f'<div class="grid2">{"".join(tile(e) for e in eps[:9])}</div>'
+            + f'<div class="grid2 home-list">{"".join(tile(e) for e in eps[:9])}</div>'
             + (sec('02', 'Tech in Numbers', 'Tech, told through Indian data', '<a href="/tech/">All tech →</a>')
-               + f'<div class="grid2">{"".join(tile(t) for t in tech[:6])}</div>' if tech else '')
-            + sec('03', 'For aspirants', 'Exam prep, the smart way') + EXAM_BOX + creator)
+               + f'<div class="grid2 home-list">{"".join(tile(t) for t in tech[:6])}</div>' if tech else '')
+            + sec('03', 'For aspirants', 'Exam prep, the smart way') + EXAM_BOX + f'<div class="creator-wrap">{creator}</div>')
     write('/', page('/', NAME, TAGLINE + ' New facts every day: transport, money, nature, space, tech and more.', home, wide=True, splash=True))
     write('/facts/', page('/facts/', 'All facts', f'Every {NAME} article: sourced answers to questions about India.',
                           f'<div class="grid2" style="margin-top:28px">{"".join(tile(e) for e in eps)}</div>',
