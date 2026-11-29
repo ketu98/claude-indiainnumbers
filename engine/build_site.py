@@ -26,6 +26,7 @@ NAME = 'India in Numbers'
 TAGLINE = 'Big questions about India, answered with real, sourced numbers.'
 YT = 'https://www.youtube.com/@IndiaInNumbersPanel'
 EMAIL = 'hello@indiainnumbers.org'
+AUTHOR = 'Aniket Ghosh'   # the site's creator credit (owner's choice, Nov 2026). Never connect it to SIGMA anywhere.
 CAT_LABEL = {'transport': 'Transport', 'digital': 'Digital India', 'geography': 'Geography', 'everyday': 'Everyday India',
              'nature': 'Nature & Wildlife', 'space': 'Space & Science', 'science': 'Space & Science', 'energy': 'Energy',
              'food': 'Food', 'tourism': 'Tourism', 'sports': 'Sports', 'cities': 'Cities', 'prices': 'Money & Prices',
@@ -231,7 +232,10 @@ a{color:var(--acc2)}a:hover{color:var(--acc)}
 #progress{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2));z-index:9}
 header.top{background:var(--head);color:#fff;position:sticky;top:0;z-index:5}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:60px;flex-wrap:wrap;max-width:1100px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:#fff;text-decoration:none}.logo svg{width:30px;height:30px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:#fff;text-decoration:none;line-height:1.1}.logo small{display:block;font:600 12px Inter,sans-serif;color:#ffb98a;letter-spacing:.04em}
+.byline{display:flex;align-items:center;gap:10px;margin:-6px 0 16px;color:var(--soft);font-size:15px}.byline b{color:var(--ink)}
+.av{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--acc2),var(--acc));color:#fff;display:grid;place-items:center;font:700 14px "Space Grotesk",sans-serif}
+.vision{color:#ffcf9e;font-weight:600;margin-top:14px!important}.logo svg{width:30px;height:30px}
 nav{display:flex;gap:4px;flex-wrap:wrap}nav a{color:#d8d2f2;text-decoration:none;font-size:15px;padding:6px 10px;border-radius:999px}
 nav a:hover{background:#ffffff1a;color:#fff}
 .band{background:radial-gradient(1200px 400px at 10% -10%,#5b3fd6aa,transparent),radial-gradient(900px 400px at 100% 0,#ff7a2f88,transparent),var(--head);color:#fff;padding:52px 0 40px}
@@ -353,12 +357,12 @@ def page(path, title, desc, body, extra_head='', og_image='', band='', wide=Fals
 <meta name="theme-color" content="#17122b"><link rel="icon" href="/favicon.svg" type="image/svg+xml">{FONTS}<link rel="stylesheet" href="/style.css?v={VER}">
 <link rel="alternate" type="application/rss+xml" title="{NAME}" href="/feed.xml">{extra_head}<script src="/site.js?v={VER}" defer></script>
 </head><body><div id="progress"></div>
-<header class="top"><div class="wrap"><a class="logo" href="/">{LOGO}<span>{NAME}</span></a>
+<header class="top"><div class="wrap"><a class="logo" href="/">{LOGO}<span>{NAME}<small>by {AUTHOR}</small></span></a>
 <nav><a href="/facts/">Facts</a><a href="/tech/">Tech</a><a href="/exam-pack/">Exam pack</a><a href="{YT}" rel="noopener">YouTube</a></nav></div></header>
 {band}<main class="wrap{" wide" if wide else ""}">{body}</main>
-<footer><div class="wrap"><p>{E(TAGLINE)} Every number links to its source.</p>
+<footer><div class="wrap"><p><b style="color:#fff">{NAME}</b> · A vision by {AUTHOR}</p><p>{E(TAGLINE)} Every number links to its source.</p>
 <p><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/feed.xml">RSS</a></p>
-<p>© {dt.date.today().year} {NAME}</p></div></footer>
+<p>© {dt.date.today().year} {NAME} · {AUTHOR}</p></div></footer>
 </body></html>"""
 
 def nice_date(s):
@@ -379,7 +383,9 @@ EXAM_BOX = ('<div class="box"><span class="kicker">For aspirants</span><h2>Prepa
 def article_page(e, others):
     md = markdown.markdown(e['body'], extensions=['tables']).replace('<p>', '<p class="lead">', 1)
     # the first chart goes right after the lead paragraph; the rest in "The key numbers"
-    cards = [c for c in (visual(V) for V in e['vis']) if c]
+    hb = (e.get('hero') or {}).get('big')
+    vis = [V for V in e['vis'] if not (V.get('type') == 'bigstat' and hb == fmt(V['value'], V))]   # don't repeat the hero number
+    cards = [c for c in (visual(V) for V in vis) if c]
     parts = md.split('</p>', 1)
     md = parts[0] + '</p>' + image_block(e.get('image')) + (cards[0] if cards else '') + (parts[1] if len(parts) > 1 else '')
     rest = cards[1:]
@@ -393,12 +399,12 @@ def article_page(e, others):
     cat = CAT_LABEL.get(e['cat'], '')
     ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': e['q'], 'description': e['summary'][:300],
           'datePublished': e['date'], 'dateModified': e['date'], 'mainEntityOfPage': SITE + e['url'],
-          'author': {'@type': 'Organization', 'name': NAME, 'url': SITE}, 'publisher': {'@type': 'Organization', 'name': NAME, 'url': SITE}}
+          'author': {'@type': 'Person', 'name': AUTHOR, 'url': SITE + '/about/'}, 'publisher': {'@type': 'Organization', 'name': NAME, 'url': SITE}}
     img = (e.get('image') or {}).get('src') or (f'https://i.ytimg.com/vi/{e["vid"]}/hqdefault.jpg' if e['vid'] else '')
     if img: ld['image'] = img
     sect = 'Tech in Numbers' if e['sect'] == 'tech' else 'Facts'
     body = (f'<article><p class="crumb meta"><a href="/{e["sect"]}/">{sect}</a>{E(" · " + cat if cat and e["sect"] != "tech" else "")} · {nice_date(e["date"])}</p>'
-            f'<h1>{E(e["q"])}</h1>{hero_art(e)}{md}'
+            f'<h1>{E(e["q"])}</h1><p class="byline"><span class="av">AG</span><span>By <b>{AUTHOR}</b> · {NAME}</span></p>{hero_art(e)}{md}'
             + (f'<h2>The key numbers</h2><div class="grid">{"".join(rest)}</div>' if rest else '')
             + vids + quiz_block(e['quiz']) + share_block(e)
             + f'<h2>Sources</h2><ol class="sources">{src}</ol></article>' + EXAM_BOX + related)
@@ -418,6 +424,8 @@ PIB, RBI, NPCI, ISRO, the Census, the World Bank, the UN, research firms, or rep
 <li>We show the year of every figure, and update articles when newer data is released.</li>
 <li>We calculate "per day" and "per second" numbers from the official totals and say so.</li>
 <li>No opinions on politics or religion. Just the numbers.</li></ul>
+<h2>Who's behind it</h2><p>{NAME} is a vision by <b>{AUTHOR}</b>: a project to make India's official data easy, visual and fun to
+explore, one question at a time.</p>
 <h2>Videos</h2><p>Many articles also have a short video on our <a href="{YT}">YouTube channel</a>, presented by our panel of animated hosts.</p>
 <p>Spotted a mistake? Please <a href="/contact/">tell us</a> and we'll fix it.</p></article>""")
     P['/contact/'] = ('Contact', f'How to contact {NAME}.', f"""
@@ -473,7 +481,7 @@ def build(include_all=False):
             + EXAM_BOX + '</div>')
     write('/', page('/', NAME, TAGLINE + ' New facts every day: transport, money, nature, space, tech and more.', home,
                     band=band('New facts every day', 'India, explained in numbers', E(TAGLINE) + ' Every figure links to its source.',
-                              f'<div class="tickers">{tick}</div>'), wide=True))
+                              f'<p class="vision">A vision by {AUTHOR}</p><div class="tickers">{tick}</div>'), wide=True))
     write('/facts/', page('/facts/', 'All facts', f'Every {NAME} article: sourced answers to questions about India.',
                           f'<div class="grid2" style="margin-top:28px">{"".join(tile(e) for e in eps)}</div>',
                           band=band('Facts', 'All facts', f'{len(eps)} questions about India, answered with sourced numbers.'), wide=True))

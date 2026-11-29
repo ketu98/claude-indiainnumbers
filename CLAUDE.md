@@ -5,7 +5,8 @@ This repo makes YouTube Shorts for **India in Numbers** (@IndiaInNumbersPanel).
 - To make the daily Short, follow **RUNBOOK.md** step by step. Weekly long-form (16:9): **LONGFORM.md**. Friday: next week's SIGMA script, **WEEKLY_SCRIPT.md**.
 - **SIGMA (Σ)** is the anonymous narrator: pre-recorded clips in the PRIVATE repo `ketu98/iin-voice-bank` (`engine/voice_bank.py`,
   scripts to read in `sigma-scripts/` (generated from `channel/sigma_script.json`; renamed `Completed_…` once recorded)). Never name or hint at the person behind SIGMA, never write the
-  owner's name in this public repo, never copy voice clips into it.
+  owner's name in this public repo (one exception, the owner's choice: the website's creator credit, `AUTHOR` in
+  `engine/build_site.py`; never connect that name to SIGMA, the voice or the recordings), never copy voice clips into it.
 - Episode file format: **SCHEMA.md**. Working examples: `episodes/ep01…ep03`.
 - Engine: `engine/make_episode.py` (render Shorts and long-form), `engine/clean_voice.py` (one-off recording cleanup). Setup: `bash setup.sh`.
 - Topic ideas: `topics/backlog.md`. Owner's pitches: Issues labelled `idea` (form: "💡 Episode idea") come first, then `topics/requests.md`. History: `episodes/LOG.md`.
