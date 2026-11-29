@@ -16,7 +16,7 @@ Per article, optional files next to article.md:
   Tech posts may put the same keys straight into post.json.
 Deployed by .github/workflows/site.yml to Cloudflare Pages. No tracking; one small JS file for animations, quizzes and videos.
 """
-import glob, html, json, os, re, shutil, sys, datetime as dt
+import glob, hashlib, html, json, os, re, shutil, sys, datetime as dt
 import markdown
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -340,6 +340,8 @@ LOGO = ('<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32
         '<rect x="7" y="17" width="4" height="8" rx="1.5" fill="#22b8d6"/><rect x="14" y="11" width="4" height="14" rx="1.5" fill="#ffb347"/>'
         '<rect x="21" y="6" width="4" height="19" rx="1.5" fill="#ff7a2f"/></svg>')
 
+VER = hashlib.md5((CSS + JS).encode()).hexdigest()[:8]   # cache-buster: a new stylesheet/script gets a new URL
+
 def page(path, title, desc, body, extra_head='', og_image='', band='', wide=False):
     url = SITE + path; t = title if title == NAME else f'{title} | {NAME}'
     og = f'<meta property="og:image" content="{E(og_image)}">' if og_image else ''
@@ -348,8 +350,8 @@ def page(path, title, desc, body, extra_head='', og_image='', band='', wide=Fals
 <title>{E(t)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="{NAME}"><meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}">{og}<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#17122b"><link rel="icon" href="/favicon.svg" type="image/svg+xml">{FONTS}<link rel="stylesheet" href="/style.css">
-<link rel="alternate" type="application/rss+xml" title="{NAME}" href="/feed.xml">{extra_head}<script src="/site.js" defer></script>
+<meta name="theme-color" content="#17122b"><link rel="icon" href="/favicon.svg" type="image/svg+xml">{FONTS}<link rel="stylesheet" href="/style.css?v={VER}">
+<link rel="alternate" type="application/rss+xml" title="{NAME}" href="/feed.xml">{extra_head}<script src="/site.js?v={VER}" defer></script>
 </head><body><div id="progress"></div>
 <header class="top"><div class="wrap"><a class="logo" href="/">{LOGO}<span>{NAME}</span></a>
 <nav><a href="/facts/">Facts</a><a href="/tech/">Tech</a><a href="/exam-pack/">Exam pack</a><a href="{YT}" rel="noopener">YouTube</a></nav></div></header>
@@ -459,6 +461,7 @@ def build(include_all=False):
         os.makedirs(os.path.dirname(f), exist_ok=True); open(f, 'w', encoding='utf-8').write(text)
     open(os.path.join(OUT, 'style.css'), 'w').write(CSS.strip())
     open(os.path.join(OUT, 'site.js'), 'w').write(JS.strip())
+    open(os.path.join(OUT, '_headers'), 'w').write('/*.html\n  Cache-Control: public, max-age=0, must-revalidate\n/\n  Cache-Control: public, max-age=0, must-revalidate\n')
     open(os.path.join(OUT, 'favicon.svg'), 'w').write(LOGO.replace('aria-hidden="true"', 'xmlns="http://www.w3.org/2000/svg"'))
     for e in eps: write(e['url'], article_page(e, eps))
     for t in tech: write(t['url'], article_page(t, tech))
