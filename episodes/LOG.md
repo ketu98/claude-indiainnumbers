@@ -8,3 +8,4 @@
 | 04 | 2026-11-28 | geography | myth | short | - | - | Is India's coastline really 7,516 km long? | India's coastline is NOT 7,516 km. It's 11,098 km 🌊 |
 | 05 | 2026-11-28 | everyday | long | long | L01 | - | What does one single day in India look like, in numbers? | One Day in India in Numbers: Births, Milk, Trains, UPI & Power 🇮🇳 |
 | 06 | 2026-11-29 | nature | then-now | short | q01 | - | How many tigers live in India right now? | India's tigers: from 1,411 to 3,682 in 16 years 🐅 |
+| 07 | 2026-11-30 | space | guess | short | q02 | - | How many satellites has ISRO launched so far? | ISRO has launched 434 foreign satellites for 34 countries 🚀 |

@@ -1,0 +1,13 @@
+{
+ "hero": {"big": "434", "label": "foreign satellites launched by ISRO (Mar 2026)"},
+ "flow": {
+  "title": "How a foreign satellite rides an Indian rocket",
+  "steps": [
+   "A country or company books space on an ISRO launch",
+   "The satellite is shipped to Sriharikota and tested",
+   "It is mounted beside India's main satellite on the rocket",
+   "After launch, each satellite is released into its own orbit"
+  ]
+ },
+ "photos": ["PSLV launch Sriharikota", "Satish Dhawan Space Centre launch pad", "PSLV-C37 launch"]
+}

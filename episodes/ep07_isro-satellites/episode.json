@@ -1,0 +1,139 @@
+{
+ "ep": 7,
+ "slug": "isro-satellites",
+ "topic": "How many satellites has ISRO launched so far?",
+ "format": "guess",
+ "hook": {
+  "text": "One Indian rocket once carried 104 satellites.",
+  "lines": [
+   "One Indian rocket",
+   "once carried",
+   "104 satellites."
+  ],
+  "stat": "104 at once",
+  "stat_label": "satellites on one PSLV rocket · 2017"
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "TARA",
+   "say": "That was PSLV C thirty-seven, a world record back then! Now guess: how many foreign satellites has ISRO launched?",
+   "cap": "PSLV-C37, 2017: a WORLD record! Now GUESS: how many foreign satellites has ISRO launched?",
+   "visual": {
+    "type": "fact",
+    "kicker": "Foreign satellites launched by ISRO",
+    "big": "???",
+    "lines": [
+     {
+      "text": "Comment your guess before the reveal",
+      "at": "GUESS:"
+     }
+    ]
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Four hundred and thirty four, for thirty four countries, as of March twenty twenty-six!",
+   "cap": "434 foreign satellites, for 34 COUNTRIES (March 2026).",
+   "visual": {
+    "type": "bigstat",
+    "value": 434,
+    "label": "foreign satellites on Indian rockets",
+    "count_at": "434",
+    "then": {
+     "text": "from 34 countries",
+     "at": "COUNTRIES"
+    }
+   }
+  },
+  {
+   "spk": "REGINALD",
+   "say": "And here's the twist, old chap. Only thirty five went up before twenty fourteen. Three hundred and ninety nine came after.",
+   "cap": "The twist, old chap: only 35 before 2014. 399 AFTER.",
+   "visual": {
+    "type": "vs",
+    "title": "Foreign satellites launched by ISRO",
+    "subtitle": "Source: PIB, June 2026",
+    "a": [
+     "1999–2014",
+     35
+    ],
+    "b": [
+     "2014–Mar 2026",
+     399
+    ],
+    "unit": "",
+    "decimals": 0,
+    "highlight": "b",
+    "pill": {
+     "text": "≈ 92% since 2014",
+     "at": "AFTER."
+    }
+   }
+  },
+  {
+   "spk": "TARA",
+   "say": "So, how close was your guess? Tell us below, and follow for tomorrow's number!",
+   "cap": "How close was your guess? Tell us below, and follow for tomorrow's number!",
+   "visual": {
+    "type": "cta",
+    "title": "Your guess?",
+    "chips": [
+     "Under 100",
+     "100–300",
+     "300–500",
+     "500+"
+    ],
+    "button": "COMMENT"
+   }
+  }
+ ],
+ "title": "ISRO has launched 434 foreign satellites for 34 countries 🚀",
+ "description": "ISRO has launched 434 foreign satellites for 34 countries (as of March 2026), and 399 of them went up after 2014. One PSLV rocket carried a record 104 satellites in a single launch in 2017. What was your guess before the reveal?",
+ "hashtags": [
+  "#ISRO",
+  "#PSLV",
+  "#India",
+  "#SpaceIndia"
+ ],
+ "youtube": {
+  "tags": [
+   "how many satellites has isro launched",
+   "isro foreign satellites",
+   "isro satellites launched so far",
+   "pslv c37 104 satellites",
+   "isro world record 104 satellites",
+   "india space facts",
+   "isro launches for other countries",
+   "indian satellites in space",
+   "isro 2026",
+   "pslv record launch"
+  ]
+ },
+ "sources": [
+  {
+   "name": "PIB Backgrounder — India's Space Odyssey (21 Jun 2026): 35 foreign satellites till 2014, 399 after (as on March 2026)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2276117&reg=3&lang=1"
+  },
+  {
+   "name": "Organiser — PM: 430+ satellites from 34 nations launched on Indian rockets (Sep 2026)",
+   "url": "https://organiser.org/2026/09/10/379863/world/pm-modi-hails-isro-as-430-satellites-from-34-nations-are-launched-on-indian-rocket-calls-for-safe-sustainable-space/"
+  },
+  {
+   "name": "ISRO — PSLV-C37 successfully launches 104 satellites in a single flight (15 Feb 2017)",
+   "url": "https://www.isro.gov.in/ISRO_EN/SuccessfullyLaunches104.html"
+  },
+  {
+   "name": "ISRO — Indian Space Situational Awareness Report 2025 (144 Indian spacecraft launched by end-2025)",
+   "url": "https://www.isro.gov.in/ISRO_EN/Indian_Space_Situational_Awareness_Report_2025.html"
+  },
+  {
+   "name": "ISRO — Foreign satellites launched by ISRO (list)",
+   "url": "https://www.isro.gov.in/ISRO_EN/ForeignSatellites.html"
+  },
+  {
+   "name": "ISRO — DoS/ISRO satellites launched so far (list; Aryabhata, 19 Apr 1975)",
+   "url": "https://www.isro.gov.in/media_isro/pdf/Satellites_launched_so_far_10th_April_2025.pdf"
+  }
+ ]
+}

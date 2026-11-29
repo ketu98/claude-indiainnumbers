@@ -1,0 +1,112 @@
+[
+ {
+  "q": "How many foreign satellites had ISRO launched as of March 2026?",
+  "options": [
+   "134",
+   "434",
+   "1,040",
+   "234"
+  ],
+  "answer": 1,
+  "why": "434 foreign satellites."
+ },
+ {
+  "q": "Satellites from how many countries has ISRO launched?",
+  "options": [
+   "12",
+   "61",
+   "104",
+   "34"
+  ],
+  "answer": 3,
+  "why": "34 countries."
+ },
+ {
+  "q": "How many foreign satellites did ISRO launch up to 2014?",
+  "options": [
+   "35",
+   "99",
+   "144",
+   "10"
+  ],
+  "answer": 0,
+  "why": "Only 35 went up before 2014."
+ },
+ {
+  "q": "How many foreign satellites did ISRO launch from 2014 to March 2026?",
+  "options": [
+   "135",
+   "250",
+   "399",
+   "104"
+  ],
+  "answer": 2,
+  "why": "399 after 2014."
+ },
+ {
+  "q": "Roughly what share of ISRO's foreign launches came after 2014?",
+  "options": [
+   "About 50%",
+   "About 92%",
+   "About 25%",
+   "About 75%"
+  ],
+  "answer": 1,
+  "why": "399 of 434 is about 92%."
+ },
+ {
+  "q": "How many satellites did PSLV-C37 carry in one flight?",
+  "options": [
+   "43",
+   "143",
+   "104",
+   "36"
+  ],
+  "answer": 2,
+  "why": "104 satellites, on 15 February 2017."
+ },
+ {
+  "q": "In which year did PSLV-C37 set its record?",
+  "options": [
+   "2014",
+   "2010",
+   "2021",
+   "2017"
+  ],
+  "answer": 3,
+  "why": "It flew on 15 February 2017."
+ },
+ {
+  "q": "Of PSLV-C37's 104 satellites, how many were Indian?",
+  "options": [
+   "3",
+   "10",
+   "1",
+   "50"
+  ],
+  "answer": 0,
+  "why": "3 Indian and 101 foreign."
+ },
+ {
+  "q": "How many Indian spacecraft had been launched by the end of 2025?",
+  "options": [
+   "44",
+   "144",
+   "434",
+   "1,975"
+  ],
+  "answer": 1,
+  "why": "144, per ISRO's 2025 space situational awareness report."
+ },
+ {
+  "q": "What was India's first satellite, launched in 1975?",
+  "options": [
+   "Bhaskara",
+   "Rohini",
+   "Aryabhata",
+   "INSAT-1A"
+  ],
+  "answer": 2,
+  "why": "Aryabhata, launched in 1975."
+ }
+]
