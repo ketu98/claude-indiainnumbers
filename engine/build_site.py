@@ -255,11 +255,23 @@ SPLASH_HEAD = ("<script>(function(){try{var n=(performance.getEntriesByType('nav
                "try{i=!!r&&new URL(r).origin===location.origin}catch(e){}"
                "if(n==='reload'||(!i&&n!=='back_forward'))document.documentElement.classList.add('splash')}catch(e){}})();</script>")
 
+SPLASH_NUMS = []   # filled in build(): the site's real headline numbers
+
 def splash_html():
+    """Cinematic opener: columns of real India numbers flash and race up and down, then the title slams in."""
+    import random
+    rnd = random.Random(7)
+    pool = [n for n in SPLASH_NUMS if n] + ['741 crore', '25.47 bn', '1.4 bn', '₹1 lakh cr', '270.8 GW', '11,098 km', '3,682',
+            '69,000', '2 crore', '9,500/sec', '357.7 MT', '−23%', '28 states', '22 languages', '1,46,000 km', '58 reserves']
+    cols = []
+    for c in range(12):
+        items = ''.join(f'<span style="--d:{rnd.random() * 0.5:.2f}s" class="c{rnd.randrange(4)}">{E(rnd.choice(pool))}</span>' for _ in range(14))
+        cols.append(f'<div class="col {"up" if c % 2 else "down"}" style="--sp:{rnd.uniform(1.6, 2.6):.2f}s;--o:{rnd.uniform(.35, 1):.2f}">{items}</div>')
     def letters(word, start, cls=''):
         return ''.join(f'<span class="{cls}" style="--i:{start + k}">{E(ch)}</span>' for k, ch in enumerate(word))
     t = letters('India', 0) + ' ' + letters('in', 5) + ' ' + letters('Numbers', 7, 'accent')
-    return (f'<div id="splash" role="presentation"><div class="sp"><div class="bars"><i></i><i></i><i></i><i></i><i></i></div>'
+    return (f'<div id="splash" role="presentation"><div class="rain">{"".join(cols)}</div><div class="flash"></div>'
+            f'<div class="sp"><div class="bars"><i></i><i></i><i></i><i></i><i></i></div>'
             f'<h1>{t}</h1><p class="by">A vision by <b>{AUTHOR}</b></p><div class="load"><i></i></div></div></div>')
 
 def page(path, title, desc, body, extra_head='', og_image='', band='', wide=False, splash=False):
@@ -405,6 +417,7 @@ def build(include_all=False):
         shutil.copytree(os.path.join(ROOT, 'site', 'photos'), os.path.join(OUT, 'photos'), ignore=shutil.ignore_patterns('*.json'))
     for e in eps: write(e['url'], article_page(e, eps))
     for t in tech: write(t['url'], article_page(t, tech))
+    SPLASH_NUMS[:] = [x['hero']['big'] for x in allp if x.get('hero')]
     nums = ''.join(f'<a href="{x["url"]}"><b>{E(x["hero"]["big"])}</b><span>{E(x["q"])}</span></a>' for x in allp if x.get('hero'))
     marquee = f'<div class="marquee" aria-label="Latest numbers"><div class="track">{nums}{nums}</div></div>' if nums else ''
     hero = (f'<section class="hero"><div><span class="label">India in Numbers / {dt.date.today().year}</span>'
