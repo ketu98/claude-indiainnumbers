@@ -12,7 +12,8 @@ The owner records one short script a week (about a minute). Plan next week (Sund
      (an official data release, an anniversary, a big event), and open `idea` Issues that have no date (the owner's pitches: include them).
    - **Check each one is answerable**: a quick WebSearch must show at least 3 solid, official or reputable numbers exist. Replace any that don't.
    - Each Short question ≤ 10 words, spoken naturally, curiosity-first ("How many…", "Is it true that…", "Which…"). The long-form
-     question can be broader (≤ 14 words).
+     question (≤ 14 words) must be one people actually search on YouTube: a specific how / why / how much about one thing
+     ("Why are Indian train tickets so cheap?"), not a broad compilation (see LONGFORM.md step 1).
 3. **Fresh lines (optional, max 4)**: if the bank has fewer than 8 reactions or 4 sign-offs, or the same ones keep repeating in the LOG,
    add 2–4 new short reactions / sign-offs in SIGMA's voice (dry, calm, a little mysterious; ≤ 10 words; never reveal who SIGMA is).
 4. **Write it** into `channel/sigma_script.json` as a new section `Script_NN` (next number) titled `Week N (<Sun date> - <Sat date>)`.
