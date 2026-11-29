@@ -806,6 +806,18 @@ def make_thumb():
         L = robot_layer(spk, 0.5 if spk == 'TARA' else 0.0, False, 1.0 + i, True, 0.0)
         sc = 0.78 if spk == 'VEDA' else 0.66; L = L.resize((int(420 * sc), int(520 * sc)), Image.BICUBIC)
         x = [830, 990, 1150][i]; img.alpha_composite(L, (int(x - L.width / 2), int(690 - L.height)))
+    if EP.get('thumb_number'):
+        # Simple layout that reads at phone size: one huge number + at most a few words under it.
+        num = EP['thumb_number']; sub = EP.get('thumb_text', '').upper()
+        fn = fit_font('InterDisplay-Black.otf', 230, num, 660); fs = fit_font('InterDisplay-Black.otf', 96, sub, 660)
+        ny = 330 if sub else 380
+        for dx, dy in ((5, 6), (0, 0)):
+            put_text(img, (60 + dx, ny + dy), num, fn, (0, 0, 0) if dx else acc, 0.55 if dx else 1, 'lm')
+            if sub: put_text(img, (60 + dx, ny + 150 + dy), sub, fs, (0, 0, 0) if dx else (255, 255, 255), 0.55 if dx else 1, 'lm')
+        d.rounded_rectangle((60, 34, 60 + F('Inter-Bold.otf', 30).getlength('INDIA IN NUMBERS') + 40, 84), 25, fill=acc + (255,))
+        put_text(img, (80, 59), 'INDIA IN NUMBERS', F('Inter-Bold.otf', 30), (20, 14, 30), 1, 'lm')
+        glow_text(img, (1190, 95), SGLYPH, F('InterDisplay-Black.otf', 110), SCOL, 1.0, 1.0, 14)
+        return img.convert('RGB')
     text = EP.get('thumb_text') or re.sub(r'[^\w\s,.?!%₹-]', '', EP.get('title', EP['hook']['text'])).strip()
     words = text.split()
     for size in (120, 108, 96, 84, 72):

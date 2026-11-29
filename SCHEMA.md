@@ -45,7 +45,8 @@ are filled in automatically. Never edit them by hand.
   ],
   "lines": [ CTA LINE ],                       // after the chapters
   "last_word": {"react": "r04", "close": "x05"},
-  "thumb_text": "2 CRORE people a day",        // big text on the thumbnail
+  "thumb_number": "2 CRORE",                   // thumbnail: one huge number (≤ 10 chars)
+  "thumb_text": "people a day",                // thumbnail: ≤ 4 words under it
   "title": "...", "description": "...", "hashtags": [...], "youtube": {"tags": [...]}, "sources": [...]
 }
 ```
