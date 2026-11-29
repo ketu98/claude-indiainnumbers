@@ -23,9 +23,9 @@ One research article a day on a hot tech topic, told through **Indian data**. No
      "charts": [3–5 visuals], "sources": [{"name": "...", "url": "..."}]}`. Charts use the SCHEMA.md visual types
      `bars` (positive values only), `vs`, `bigstat`, `fact`; give each a `title` and a `subtitle` naming the source.
      Use `tech/2026-11-29_india-smartphone-slump/` as the template.
-   - **Quiz and extras** (same folder; `flow`, `hero`, `videos`, `image` can go straight into post.json): `quiz.json` with 3–4 multiple-choice questions on the article's numbers,
+   - **Quiz and extras** (same folder; `flow`, `hero`, `videos`, `image` can go straight into post.json): `quiz.json` with **10** multiple-choice questions on the article's numbers and context (each answerable from the article),
      `[{"q": "...", "options": ["a", "b", "c", "d"], "answer": <index of the right option>, "why": "<one sentence with the number>"}]`
-     (plausible wrong options, the right one not always in the same position). Optional `extras.json`:
+     (plausible wrong options; spread the right answers evenly across A–D). Optional `extras.json`:
      `{"flow": {"title": "...", "steps": ["3–6 short steps"]}}` for a cause → effect or "how it works" chain (animated flowchart),
      `"hero": {"big": "<≤ 12 chars>", "label": "..."}` to choose the headline number card, `"videos": [{"id": "<YouTube id>", "title": "..."}]`
      only for an official video (ministry, ISRO, the company itself), and `"image": {"src", "alt", "credit", "link"}` only for a

@@ -3,33 +3,110 @@
   "q": "What is India's latest official tiger estimate (All India Tiger Estimation 2022)?",
   "options": [
    "1,411",
-   "2,967",
    "3,682",
+   "2,967",
    "5,575"
   ],
-  "answer": 2,
+  "answer": 1,
   "why": "3,682 on average, within a range of 3,167 to 3,925."
  },
  {
   "q": "Which state has the most tigers?",
   "options": [
-   "Karnataka",
-   "Madhya Pradesh",
+   "Maharashtra",
    "Uttarakhand",
-   "Maharashtra"
+   "Madhya Pradesh",
+   "Karnataka"
   ],
-  "answer": 1,
+  "answer": 2,
   "why": "Madhya Pradesh, with 785 tigers."
  },
  {
   "q": "Roughly what share of the world's wild tigers live in India?",
   "options": [
-   "About 20%",
    "About 45%",
+   "Over 95%",
    "Nearly 70%",
-   "Over 95%"
+   "About 20%"
   ],
   "answer": 2,
   "why": "Nearly 70%, according to the government's 2026 figures."
+ },
+ {
+  "q": "How many tigers did India count in 2006?",
+  "options": [
+   "411",
+   "1,411",
+   "2,226",
+   "3,167"
+  ],
+  "answer": 1,
+  "why": "1,411 tigers in 2006."
+ },
+ {
+  "q": "By about how many times has India's tiger population grown since 2006?",
+  "options": [
+   "10x",
+   "5x",
+   "2.6x",
+   "1.2x"
+  ],
+  "answer": 2,
+  "why": "From 1,411 to 3,682: about 2.6 times."
+ },
+ {
+  "q": "What was the minimum number of tigers actually photographed by camera traps (2022)?",
+  "options": [
+   "3,167",
+   "2,461",
+   "3,925",
+   "3,080"
+  ],
+  "answer": 0,
+  "why": "3,167 tigers were camera-trapped."
+ },
+ {
+  "q": "What was the upper estimate of India's tiger population in 2022?",
+  "options": [
+   "4,500",
+   "5,000",
+   "3,682",
+   "3,925"
+  ],
+  "answer": 3,
+  "why": "The upper limit was 3,925."
+ },
+ {
+  "q": "How many tiger reserves does India have (2026)?",
+  "options": [
+   "38",
+   "53",
+   "58",
+   "18"
+  ],
+  "answer": 2,
+  "why": "58 tiger reserves across 18 states."
+ },
+ {
+  "q": "Which state has the second-most tigers?",
+  "options": [
+   "Uttarakhand",
+   "Karnataka",
+   "Assam",
+   "Maharashtra"
+  ],
+  "answer": 1,
+  "why": "Karnataka, with 563."
+ },
+ {
+  "q": "At what annual rate did India's tigers grow, according to the 2022 report?",
+  "options": [
+   "About 6.1%",
+   "About 3%",
+   "About 12%",
+   "About 1%"
+  ],
+  "answer": 0,
+  "why": "About 6.1% a year."
  }
 ]

@@ -3,11 +3,11 @@
   "q": "How many passengers did Indian Railways carry in FY 2025-26?",
   "options": [
    "74 crore",
-   "741 crore",
    "7,410 crore",
-   "1,670 crore"
+   "1,670 crore",
+   "741 crore"
   ],
-  "answer": 1,
+  "answer": 3,
   "why": "741 crore, about 2 crore journeys a day."
  },
  {
@@ -24,12 +24,89 @@
  {
   "q": "How many passengers couldn't travel because their waitlisted tickets never got confirmed in FY 2025-26?",
   "options": [
-   "39 lakh",
-   "1.65 crore",
+   "12 crore",
    "3.39 crore",
-   "12 crore"
+   "39 lakh",
+   "1.65 crore"
+  ],
+  "answer": 1,
+  "why": "3.39 crore, according to RTI data: about 92,877 a day."
+ },
+ {
+  "q": "About how many train journeys happen in India every day?",
+  "options": [
+   "2 crore",
+   "20 crore",
+   "20 lakh",
+   "2,000 crore"
+  ],
+  "answer": 0,
+  "why": "741 crore a year ÷ 365 is about 2 crore a day."
+ },
+ {
+  "q": "How many passengers did Vande Bharat trains carry in FY 2024-25?",
+  "options": [
+   "97 lakh",
+   "29.7 crore",
+   "2.97 crore",
+   "3.98 crore"
   ],
   "answer": 2,
-  "why": "3.39 crore, according to RTI data: about 92,877 a day."
+  "why": "2.97 crore, rising to 3.98 crore in FY 2025-26."
+ },
+ {
+  "q": "How many passengers did Vande Bharat carry in FY 2025-26?",
+  "options": [
+   "1.98 crore",
+   "3.98 crore",
+   "39.8 crore",
+   "9.8 crore"
+  ],
+  "answer": 1,
+  "why": "3.98 crore passengers."
+ },
+ {
+  "q": "About how many waitlisted passengers a day couldn't travel in FY 2025-26?",
+  "options": [
+   "9.28 lakh",
+   "92,877",
+   "29,000",
+   "9,287"
+  ],
+  "answer": 1,
+  "why": "3.39 crore a year is about 92,877 a day."
+ },
+ {
+  "q": "How many passengers couldn't travel on waitlisted tickets in FY 2021-22?",
+  "options": [
+   "3.39 crore",
+   "65 lakh",
+   "5 crore",
+   "1.65 crore"
+  ],
+  "answer": 3,
+  "why": "1.65 crore, and it has risen every year since."
+ },
+ {
+  "q": "Where does the waitlist data come from?",
+  "options": [
+   "A private survey",
+   "A railway press release",
+   "RTI (Right to Information) data",
+   "Social media"
+  ],
+  "answer": 2,
+  "why": "It was obtained through RTI."
+ },
+ {
+  "q": "Which ministry reported the 741 crore passenger figure?",
+  "options": [
+   "Railway Ministry",
+   "Ministry of Finance",
+   "Ministry of Civil Aviation",
+   "Ministry of Home Affairs"
+  ],
+  "answer": 0,
+  "why": "The Railway Ministry."
  }
 ]

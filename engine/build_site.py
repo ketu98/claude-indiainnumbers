@@ -8,7 +8,7 @@ Pages
   /facts/<slug>/  every public episode with episodes/<folder>/article.md
   /tech/<slug>/   every tech/<date>_<slug>/post.json + article.md whose date has arrived
 Per article, optional files next to article.md:
-  quiz.json   [{"q": "...", "options": ["a", "b", "c", "d"], "answer": 1, "why": "..."}]   (3-5 questions, answer = index)
+  quiz.json   [{"q": "...", "options": ["a", "b", "c", "d"], "answer": 1, "why": "..."}]   (10 questions, answer = index)
   extras.json {"hero": {"big": "3,682", "label": "..."},                                   (headline number card)
                "image": {"src": "https://upload.wikimedia.org/...", "alt": "...", "credit": "Photo: X / Wikimedia Commons, CC BY-SA 4.0", "link": "https://commons.wikimedia.org/wiki/File:..."},
                "flow": {"title": "...", "steps": ["...", "..."]},                         (animated flowchart)

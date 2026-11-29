@@ -2,34 +2,111 @@
  {
   "q": "Which Indian city had the highest traffic congestion level in the TomTom Traffic Index 2025?",
   "options": [
-   "Mumbai",
-   "Pune",
    "Bengaluru",
-   "New Delhi"
+   "New Delhi",
+   "Mumbai",
+   "Pune"
   ],
-  "answer": 2,
+  "answer": 0,
   "why": "Bengaluru was #1 in India at 74.4% and #2 in the world."
  },
  {
   "q": "About how long does it take to drive 10 km in Bengaluru on average?",
   "options": [
+   "About 36 minutes",
    "About 18 minutes",
    "About 26 minutes",
-   "About 36 minutes",
    "About 52 minutes"
   ],
-  "answer": 2,
+  "answer": 0,
   "why": "About 36 minutes on average, and about 45½ minutes in the evening rush."
  },
  {
   "q": "Which city was only 3.3 points behind Bengaluru?",
   "options": [
-   "Pune",
-   "Kolkata",
+   "Chennai",
    "Mumbai",
-   "Chennai"
+   "Kolkata",
+   "Pune"
+  ],
+  "answer": 3,
+  "why": "Pune's congestion level was 71.1%, against Bengaluru's 74.4%."
+ },
+ {
+  "q": "Where does Bengaluru rank in the world for traffic congestion (TomTom 2025)?",
+  "options": [
+   "#1",
+   "#10",
+   "#2",
+   "#5"
+  ],
+  "answer": 2,
+  "why": "Bengaluru is #2 in the world and #1 in India."
+ },
+ {
+  "q": "What was Bengaluru's congestion level in 2025?",
+  "options": [
+   "94.4%",
+   "58.9%",
+   "74.4%",
+   "44.4%"
+  ],
+  "answer": 2,
+  "why": "74.4%: trips take about 74% longer than on empty roads."
+ },
+ {
+  "q": "How long does a 10 km drive take in Bengaluru's evening rush?",
+  "options": [
+   "About 36 minutes",
+   "About 25 minutes",
+   "About 1 hour",
+   "About 45½ minutes"
+  ],
+  "answer": 3,
+  "why": "About 45 minutes 27 seconds in the evening rush."
+ },
+ {
+  "q": "How many hours a year does a Bengaluru commuter lose in rush-hour traffic?",
+  "options": [
+   "About 96",
+   "About 48",
+   "About 365",
+   "About 168"
+  ],
+  "answer": 3,
+  "why": "About 168 hours, roughly 7 full days."
+ },
+ {
+  "q": "168 hours stuck in traffic is roughly how many full days?",
+  "options": [
+   "3",
+   "5",
+   "7",
+   "10"
+  ],
+  "answer": 2,
+  "why": "168 ÷ 24 = 7 days."
+ },
+ {
+  "q": "What was Mumbai's congestion level in the 2025 index?",
+  "options": [
+   "63.2%",
+   "74.4%",
+   "58.9%",
+   "71.1%"
   ],
   "answer": 0,
-  "why": "Pune's congestion level was 71.1%, against Bengaluru's 74.4%."
+  "why": "Mumbai was at 63.2%, third in India."
+ },
+ {
+  "q": "Which of these cities had the lowest congestion of the five compared?",
+  "options": [
+   "Pune",
+   "Mumbai",
+   "New Delhi",
+   "Kolkata"
+  ],
+  "answer": 3,
+  "why": "Kolkata was at 58.9%."
  }
 ]

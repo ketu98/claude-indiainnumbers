@@ -3,44 +3,110 @@
   "q": "According to IDC, how many smartphones were shipped in India in July–September 2026?",
   "options": [
    "12.4 million",
-   "36.8 million",
    "48 million",
-   "92 million"
+   "92 million",
+   "36.8 million"
   ],
-  "answer": 1,
+  "answer": 3,
   "why": "36.8 million, down 23.3% from a year earlier."
  },
  {
   "q": "What is the main reason research firms give for the fall?",
   "options": [
+   "A 5G network outage",
    "A ban on imports",
-   "Record-high memory chip prices",
    "A new phone tax",
-   "A 5G network outage"
+   "Record-high memory chip prices"
   ],
-  "answer": 1,
+  "answer": 3,
   "why": "Memory chips got much more expensive, so phones cost more and discounts shrank."
  },
  {
   "q": "Which brand became India's #1 smartphone brand again in Q3 2026?",
   "options": [
-   "vivo",
-   "Apple",
+   "Xiaomi",
    "Samsung",
-   "Xiaomi"
+   "vivo",
+   "Apple"
   ],
-  "answer": 2,
+  "answer": 1,
   "why": "Samsung, with 17.7% of shipments in IDC's count."
  },
  {
   "q": "What happened to the average smartphone price in India?",
   "options": [
-   "It fell 10%",
    "It stayed flat",
    "It hit a record US$371",
-   "It halved"
+   "It halved",
+   "It fell 10%"
+  ],
+  "answer": 1,
+  "why": "IDC says the average price rose 26.1% to a record US$371."
+ },
+ {
+  "q": "By how much did India's smartphone shipments fall in Q3 2026, according to IDC?",
+  "options": [
+   "23.3%",
+   "47%",
+   "10.1%",
+   "35.8%"
+  ],
+  "answer": 0,
+  "why": "23.3% year on year."
+ },
+ {
+  "q": "Which research firm put the Q3 2026 decline at 26%?",
+  "options": [
+   "Omdia",
+   "Gartner",
+   "IDC",
+   "Counterpoint"
+  ],
+  "answer": 0,
+  "why": "Omdia: 35.8 million phones, down 26%."
+ },
+ {
+  "q": "How much did shipments of phones under US$100 fall (IDC)?",
+  "options": [
+   "21.3%",
+   "79.8%",
+   "90.9%",
+   "47%"
   ],
   "answer": 2,
-  "why": "IDC says the average price rose 26.1% to a record US$371."
+  "why": "They fell 90.9%, to just 1.9% of the market."
+ },
+ {
+  "q": "Which price band grew fastest, by 79.8%?",
+  "options": [
+   "US$800+",
+   "US$400–600",
+   "US$100–200",
+   "Under US$100"
+  ],
+  "answer": 1,
+  "why": "Phones priced US$400–600 grew 79.8%."
+ },
+ {
+  "q": "What was Apple's share of India's smartphone shipments in Q3 2026 (IDC)?",
+  "options": [
+   "17.7%",
+   "5.2%",
+   "10.1%",
+   "25%"
+  ],
+  "answer": 2,
+  "why": "10.1%; Apple's shipments fell 25% overall."
+ },
+ {
+  "q": "What did IDC forecast for India's full-year 2026 smartphone shipments?",
+  "options": [
+   "150–155 million",
+   "125–127 million",
+   "85–90 million",
+   "200 million"
+  ],
+  "answer": 1,
+  "why": "125–127 million, 16–18% below 2025."
  }
 ]

@@ -2,10 +2,10 @@
  {
   "q": "About how many births are registered in India each day (2023)?",
   "options": [
-   "About 6,900",
+   "About 25 lakh",
    "About 69,000",
    "About 6.9 lakh",
-   "About 25 lakh"
+   "About 6,900"
   ],
   "answer": 1,
   "why": "2.52 crore births in 2023, about 69,000 a day."
@@ -13,23 +13,100 @@
  {
   "q": "India's milk production in 2024-25 was about…",
   "options": [
-   "48 million tonnes",
-   "148 million tonnes",
    "248 million tonnes",
-   "480 million tonnes"
+   "480 million tonnes",
+   "148 million tonnes",
+   "48 million tonnes"
   ],
-  "answer": 2,
+  "answer": 0,
   "why": "247.9 million tonnes, the most in the world."
  },
  {
   "q": "What was India's all-time peak power demand, reached on 21 May 2026?",
   "options": [
-   "135.9 GW",
-   "200 GW",
    "270.8 GW",
-   "552 GW"
+   "552 GW",
+   "200 GW",
+   "135.9 GW"
+  ],
+  "answer": 0,
+  "why": "270.8 GW, almost double the 2013-14 peak of 135.9 GW."
+ },
+ {
+  "q": "How many births did India register in 2023?",
+  "options": [
+   "25 lakh",
+   "1.2 crore",
+   "2.52 crore",
+   "5 crore"
   ],
   "answer": 2,
-  "why": "270.8 GW, almost double the 2013-14 peak of 135.9 GW."
+  "why": "2.52 crore births."
+ },
+ {
+  "q": "About how many eggs does India produce a day (2024-25)?",
+  "options": [
+   "41 crore",
+   "410 crore",
+   "1 crore",
+   "4 crore"
+  ],
+  "answer": 0,
+  "why": "149.1 billion eggs a year, about 41 crore a day."
+ },
+ {
+  "q": "India's record foodgrain production in 2024-25 was…",
+  "options": [
+   "157.7 million tonnes",
+   "357.7 million tonnes",
+   "457.7 million tonnes",
+   "257.7 million tonnes"
+  ],
+  "answer": 1,
+  "why": "357.7 million tonnes."
+ },
+ {
+  "q": "About how many domestic flyers a day did India have in FY 2025-26?",
+  "options": [
+   "4.6 crore",
+   "4.6 lakh",
+   "46,000",
+   "46 lakh"
+  ],
+  "answer": 1,
+  "why": "About 4.6 lakh flyers a day."
+ },
+ {
+  "q": "What share of new vehicles sold in FY 2025-26 were two-wheelers?",
+  "options": [
+   "32%",
+   "72%",
+   "52%",
+   "92%"
+  ],
+  "answer": 1,
+  "why": "72% had two wheels."
+ },
+ {
+  "q": "About how much money moves through UPI every second?",
+  "options": [
+   "₹11.8 lakh",
+   "₹1.18 crore",
+   "₹1.18 lakh",
+   "₹11.8 crore"
+  ],
+  "answer": 1,
+  "why": "About ₹1.18 crore every second."
+ },
+ {
+  "q": "How much electricity did each Indian use in 2024-25?",
+  "options": [
+   "4,600 units",
+   "1,460 units",
+   "460 units",
+   "146 units"
+  ],
+  "answer": 1,
+  "why": "About 1,460 units, roughly 4 a day."
  }
 ]

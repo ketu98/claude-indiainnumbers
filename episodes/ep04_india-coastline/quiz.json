@@ -2,10 +2,10 @@
  {
   "q": "What is India's officially re-measured coastline length (2025)?",
   "options": [
-   "7,516.6 km",
+   "13,500 km",
    "9,200 km",
    "11,098.81 km",
-   "13,500 km"
+   "7,516.6 km"
   ],
   "answer": 2,
   "why": "11,098.81 km, about 48% longer than the old 7,516.6 km figure."
@@ -13,23 +13,100 @@
  {
   "q": "Which state or UT has the longest coastline after the re-measurement?",
   "options": [
-   "Gujarat",
-   "Andaman & Nicobar Islands",
    "Tamil Nadu",
-   "Maharashtra"
+   "Maharashtra",
+   "Andaman & Nicobar Islands",
+   "Gujarat"
   ],
-  "answer": 1,
+  "answer": 2,
   "why": "The Andaman & Nicobar Islands, at 3,083.5 km. Gujarat is second with 2,340.62 km."
  },
  {
   "q": "Why did the coastline get longer?",
   "options": [
-   "New land was reclaimed",
    "Sea levels fell",
+   "Islands were added to India",
    "It was measured in much finer detail",
-   "Islands were added to India"
+   "New land was reclaimed"
   ],
   "answer": 2,
   "why": "The new survey traced every creek and inlet. This is called the coastline paradox."
+ },
+ {
+  "q": "What was the old, textbook length of India's coastline?",
+  "options": [
+   "11,098 km",
+   "5,422 km",
+   "7,516.6 km",
+   "9,000 km"
+  ],
+  "answer": 2,
+  "why": "7,516.6 km, measured in the 1970s."
+ },
+ {
+  "q": "By roughly what percentage did the coastline grow after re-measurement?",
+  "options": [
+   "48%",
+   "27%",
+   "12%",
+   "95%"
+  ],
+  "answer": 0,
+  "why": "From 7,516.6 km to 11,098.81 km: about 48%."
+ },
+ {
+  "q": "What is Gujarat's revised coastline length?",
+  "options": [
+   "1,600 km",
+   "2,340.62 km",
+   "1,215 km",
+   "3,083.5 km"
+  ],
+  "answer": 1,
+  "why": "2,340.62 km, almost double the old figure."
+ },
+ {
+  "q": "West Bengal's coastline grew about how many times?",
+  "options": [
+   "1.5x",
+   "2x",
+   "10x",
+   "4.6x"
+  ],
+  "answer": 3,
+  "why": "From 157.5 km to 721 km, about 4.6 times."
+ },
+ {
+  "q": "Which region's creeks explain West Bengal's longer coast?",
+  "options": [
+   "The Konkan",
+   "The Rann of Kutch",
+   "Chilika Lake",
+   "The Sundarbans"
+  ],
+  "answer": 3,
+  "why": "The winding creeks of the Sundarbans."
+ },
+ {
+  "q": "Which organisations carried out the new survey?",
+  "options": [
+   "Survey of India and the National Hydrographic Office",
+   "ISRO and IMD",
+   "NITI Aayog",
+   "Indian Navy only"
+  ],
+  "answer": 0,
+  "why": "The Survey of India and the National Hydrographic Office."
+ },
+ {
+  "q": "Which state ranks third for coastline length after the revision?",
+  "options": [
+   "Kerala",
+   "Andhra Pradesh",
+   "Tamil Nadu",
+   "Maharashtra"
+  ],
+  "answer": 2,
+  "why": "Tamil Nadu, with 1,068.69 km."
  }
 ]
