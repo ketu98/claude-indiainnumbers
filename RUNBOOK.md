@@ -9,7 +9,7 @@ schedules it to go public at 8:30 AM IST (`short_slots` in `channel/youtube.json
 ## The cast (keep them in character)
 - **SIGMA (Σ)**: the narrator. A recorded human voice (pre-recorded clips from the private voice bank), never TTS. SIGMA asks the hook and has
   **The Last Word**. SIGMA is a mystery handle: never name, describe, hint at or speculate about the person behind it, anywhere (scripts,
-  captions, titles, descriptions, Issues, messages). Never write the owner's name in this repo.
+  captions, titles, descriptions, Issues, messages). Never write the owner's name in this repo (only exception: the website credit `AUTHOR` in `engine/build_site.py`, which you leave as it is).
 - **VEDA** (cyan, calm American female): precise, warm, the "here's what the data says" voice.
 - **REGINALD** (gold, posh British butler): dry wit, verdicts and roasts. "I'm afraid", "old chap", "splendid". Never mean about people or places.
 - **TARA** (pink, bright American female): excited reactions, relatable comparisons (web series, chai, traffic), usually the closing question.
