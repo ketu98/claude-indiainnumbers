@@ -173,3 +173,6 @@ html.splash body{overflow:hidden}
 #splash .load{width:180px;height:3px;background:rgba(255,255,255,.1);border-radius:3px;margin:24px auto 0;overflow:hidden}
 #splash .load i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cy),var(--acc));animation:spload 3.2s linear forwards}
 @keyframes spload{to{width:100%}}
+.share .ico{width:46px;height:46px;padding:0;display:grid;place-items:center;border-radius:14px;border:1px solid var(--line);background:var(--card);transition:transform .2s,box-shadow .2s}
+.share .ico svg{width:26px;height:26px;border-radius:6px}.share .ico:hover{transform:translateY(-3px);box-shadow:0 8px 24px -6px rgba(139,123,255,.6)}
+.share .copied{font:500 12px var(--mono);color:var(--ok);font-style:normal}

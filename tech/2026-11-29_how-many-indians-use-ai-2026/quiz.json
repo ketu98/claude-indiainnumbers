@@ -1,0 +1,112 @@
+[
+ {
+  "q": "According to Sensor Tower, how many monthly ChatGPT users did India have in May 2026?",
+  "options": [
+   "100 million",
+   "229 million",
+   "330 million",
+   "72 million"
+  ],
+  "answer": 2,
+  "why": "Sensor Tower counted 330 million monthly ChatGPT users in India in May 2026."
+ },
+ {
+  "q": "How many weekly ChatGPT users in India did OpenAI report in February 2026?",
+  "options": [
+   "More than 100 million",
+   "About 20 million",
+   "About 1 billion",
+   "About 50 million"
+  ],
+  "answer": 0,
+  "why": "OpenAI's chief executive reported more than 100 million weekly users in India."
+ },
+ {
+  "q": "What did OpenAI say in November 2026 about India?",
+  "options": [
+   "It had stopped growing",
+   "It is ChatGPT's largest market by weekly users",
+   "It is ChatGPT's tenth-largest market",
+   "Its users had halved"
+  ],
+  "answer": 1,
+  "why": "OpenAI said India had overtaken the US and its user base had doubled since January."
+ },
+ {
+  "q": "Which AI app had 229 million monthly users in India in May 2026?",
+  "options": [
+   "Perplexity",
+   "Claude",
+   "Meta AI",
+   "Gemini"
+  ],
+  "answer": 3,
+  "why": "Google's Gemini had 229 million monthly users, per Sensor Tower."
+ },
+ {
+  "q": "What was ChatGPT's share of India's AI assistant market in May 2026?",
+  "options": [
+   "45.6%",
+   "59.1%",
+   "31.6%",
+   "10%"
+  ],
+  "answer": 0,
+  "why": "It fell to 45.6% from 59.1% in December 2024."
+ },
+ {
+  "q": "In BCG's 2026 survey, what share of Indian employees use AI regularly?",
+  "options": [
+   "85%",
+   "62%",
+   "96%",
+   "45%"
+  ],
+  "answer": 2,
+  "why": "96%, the highest of nine Asia-Pacific markets."
+ },
+ {
+  "q": "About how many hours a week do Indian employees say AI saves them (BCG)?",
+  "options": [
+   "9.4",
+   "15",
+   "3",
+   "40"
+  ],
+  "answer": 1,
+  "why": "About 15 hours, against 9.4 hours across Asia-Pacific."
+ },
+ {
+  "q": "What share of India's working-age people used AI in June 2026, per Microsoft?",
+  "options": [
+   "73.3%",
+   "33.0%",
+   "50.0%",
+   "18.5%"
+  ],
+  "answer": 3,
+  "why": "18.5%, just below the world average of 18.8%."
+ },
+ {
+  "q": "Which country leads Microsoft's AI diffusion ranking?",
+  "options": [
+   "UAE",
+   "United States",
+   "China",
+   "Singapore"
+  ],
+  "answer": 0,
+  "why": "The UAE, at 73.3% of working-age people."
+ },
+ {
+  "q": "At what subsidised price does the IndiaAI Mission offer GPU computing?",
+  "options": [
+   "About ₹650 per GPU hour",
+   "About ₹6.5 per GPU hour",
+   "About ₹65 per GPU hour",
+   "About ₹1,500 per GPU hour"
+  ],
+  "answer": 2,
+  "why": "About ₹65 per GPU hour, according to PIB."
+ }
+]

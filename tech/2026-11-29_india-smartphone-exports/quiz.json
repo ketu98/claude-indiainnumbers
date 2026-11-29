@@ -1,0 +1,12 @@
+[
+ {"q": "How much were India's smartphone exports worth in 2025-26, according to Commerce Ministry data?", "options": ["$29.36 billion", "$13.4 billion", "$45.2 billion", "$19.52 billion"], "answer": 0, "why": "Commerce Ministry data put 2025-26 smartphone exports at $29.36 billion."},
+ {"q": "Which item did smartphones beat to become India's top export in 2025-26?", "options": ["Diamonds", "Automotive diesel", "Medicines", "Rice"], "answer": 1, "why": "Smartphones ($29.36 billion) were ahead of automotive diesel ($19.52 billion)."},
+ {"q": "What were India's smartphone exports in April–September 2026, according to ICEA?", "options": ["$9.84 billion", "$32 billion", "$18.17 billion", "$8.31 billion"], "answer": 2, "why": "ICEA counted $18.17 billion, up 35.7% on a year earlier."},
+ {"q": "What full-year 2026-27 smartphone export figure does ICEA expect?", "options": ["$20–22 billion", "$29–30 billion", "$50–55 billion", "$38–40 billion"], "answer": 3, "why": "ICEA expects $38–40 billion for 2026-27."},
+ {"q": "Roughly what share of 2025-26 smartphone exports went to the US (calculated)?", "options": ["About 67%", "About 25%", "About 41%", "About 90%"], "answer": 0, "why": "$19.7 billion of $29.36 billion is about 67%."},
+ {"q": "About what share of all iPhones were assembled in India in 2025, according to Bloomberg?", "options": ["About 10%", "About one in four", "About half", "About 75%"], "answer": 1, "why": "About 55 million of 220–230 million iPhones, roughly one in four."},
+ {"q": "What value of iPhone exports in 2025-26 does ICEA give?", "options": ["$9.8 billion", "$29.4 billion", "$19.5 billion", "$38 billion"], "answer": 2, "why": "ICEA puts 2025-26 iPhone exports at $19.5 billion; other reports give higher estimates."},
+ {"q": "How much investment did the large-scale electronics PLI scheme attract up to June 2026 (PIB)?", "options": ["₹7,000 crore", "₹1,69,249 crore", "₹2.59 lakh crore", "₹20,580 crore"], "answer": 3, "why": "₹20,580 crore, nearly three times the ₹7,000 crore target."},
+ {"q": "What was India's total electronics production in 2025-26, according to PIB?", "options": ["₹13.11 lakh crore", "₹6.27 lakh crore", "₹4.24 lakh crore", "₹25 lakh crore"], "answer": 0, "why": "Electronics production rose 15.8% to ₹13.11 lakh crore."},
+ {"q": "What share of mobile phones used in India are now made in the country, according to PIB?", "options": ["56.8%", "99.2%", "75%", "48%"], "answer": 1, "why": "PIB says 99.2% of mobile phones used in India are made domestically."}
+]

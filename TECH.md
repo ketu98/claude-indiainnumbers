@@ -15,6 +15,7 @@ One research article a day on a hot tech topic, told through **Indian data**. No
    - Off-limits as in RUNBOOK step 2. No stock tips, no "buy this" advice. Company and product names are fine as facts.
 3. **Research** as RUNBOOK step 4: cross-check key numbers, and when trackers disagree **say so and show both** (that is useful
    analysis, not a problem). Compute derived numbers in Python and label them as calculated.
+   **Rupees first**: readers are Indian. Prefer official ₹ figures when a source gives them; when a source gives US$, show the ₹ equivalent in brackets ("$29.4 billion (about ₹2.7 lakh crore)"), using lakh/crore, at the latest RBI/market rate, and add one italic line at the end saying which rate was used. Dollars alone are fine only for global comparisons.
 4. **Write** `tech/YYYY-MM-DD_<slug>/` (today's IST date):
    - `article.md`: 450–800 words, plain neutral writing. First paragraph answers the question directly in 2–3 sentences with the
      headline number and its date. Then 4–6 `## ` sections: how big, why, who is winning/losing, what's next, what it means for an

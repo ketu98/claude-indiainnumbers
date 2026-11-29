@@ -214,13 +214,29 @@ def quiz_block(quiz):
             f'<div class="cta"><a class="btn wa" href="#" rel="noopener">Challenge a friend on WhatsApp</a><button type="button" class="btn ghost retry">Try again</button></div></div>'
             f'</div></section>')
 
+ICONS = {
+ 'wa': '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25D366" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/>'
+       '<path fill="#fff" d="M17.2 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1a7 7 0 0 1-3.5-3c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.5l-.9-2.1c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 5 4.3 1.8.8 2.6.8 3.5.7.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/></svg>',
+ 'x': '<svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#000"/>'
+      '<path fill="#fff" d="M13.6 10.8 19 4.5h-1.3l-4.7 5.5-3.8-5.5H4.9l5.7 8.3-5.7 6.7h1.3l5-5.8 4 5.8h4.3l-5.9-8.7zm-1.8 2-.6-.8-4.6-6.6h2l3.7 5.3.6.8 4.8 6.9h-2l-3.9-5.6z"/></svg>',
+ 'li': '<svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#0A66C2"/>'
+       '<path fill="#fff" d="M7.1 9.5h2.4V18H7.1zM8.3 5.6a1.4 1.4 0 1 1 0 2.8 1.4 1.4 0 0 1 0-2.8zM11 9.5h2.3v1.2c.3-.6 1.1-1.4 2.4-1.4 2.5 0 3 1.7 3 3.8V18h-2.4v-4.3c0-1 0-2.3-1.4-2.3s-1.6 1.1-1.6 2.2V18H11z"/></svg>',
+ 'tg': '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#229ED9"/>'
+       '<path fill="#fff" d="m5.4 11.7 11.6-4.5c.5-.2 1 .1.8.9l-2 9.3c-.1.7-.5.8-1.1.5l-3-2.2-1.5 1.4c-.2.2-.3.3-.6.3l.2-3.1 5.6-5c.2-.2 0-.3-.4-.1l-6.9 4.3-3-.9c-.6-.2-.7-.6.3-1z"/></svg>',
+ 'link': '<svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#2a2343"/><path fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" '
+         'd="M10.5 13.5a3.5 3.5 0 0 0 5 0l2.5-2.5a3.5 3.5 0 0 0-5-5l-1 1M13.5 10.5a3.5 3.5 0 0 0-5 0L6 13a3.5 3.5 0 0 0 5 5l1-1"/></svg>',
+}
+
 def share_block(e):
-    u = SITE + e['url']; t = e['q']
     from urllib.parse import quote
-    return (f'<div class="share"><span>Share:</span><a href="https://wa.me/?text={quote(t + " " + u)}" rel="noopener">WhatsApp</a>'
-            f'<a href="https://twitter.com/intent/tweet?text={quote(t)}&url={quote(u)}" rel="noopener">X</a>'
-            f'<a href="https://www.linkedin.com/sharing/share-offsite/?url={quote(u)}" rel="noopener">LinkedIn</a>'
-            f'<button type="button" data-copy="{E(u)}">Copy link</button></div>')
+    u = SITE + e['url']; t = e['q']
+    links = [('wa', 'WhatsApp', f'https://wa.me/?text={quote(t + " " + u)}'),
+             ('x', 'X', f'https://twitter.com/intent/tweet?text={quote(t)}&url={quote(u)}'),
+             ('li', 'LinkedIn', f'https://www.linkedin.com/sharing/share-offsite/?url={quote(u)}'),
+             ('tg', 'Telegram', f'https://t.me/share/url?url={quote(u)}&text={quote(t)}')]
+    out = ''.join(f'<a class="ico" href="{h}" rel="noopener" title="Share on {n}" aria-label="Share on {n}">{ICONS[k]}</a>' for k, n, h in links)
+    return (f'<div class="share"><span>Share</span>{out}<button type="button" class="ico" data-copy="{E(u)}" title="Copy link" aria-label="Copy link">'
+            f'{ICONS["link"]}</button><em class="copied" aria-live="polite"></em></div>')
 
 def commons_fig(ph, cls='photo'):
     lic = f'<a href="{E(ph["license_url"])}" rel="noopener nofollow">{E(ph["license"])}</a>' if ph.get('license_url') else E(ph['license'])

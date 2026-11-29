@@ -1,0 +1,182 @@
+{
+ "slug": "how-many-indians-use-ai-2026",
+ "title": "How many Indians use AI tools in 2026?",
+ "date": "2026-11-29",
+ "topic": "ai",
+ "hero": {
+  "big": "330 M",
+  "label": "monthly ChatGPT users in India, May 2026 (Sensor Tower)"
+ },
+ "flow": {
+  "title": "How free offers spread AI apps in India",
+  "steps": [
+   "Cheap or free plans: ChatGPT Go, Perplexity via Airtel, Gemini via Jio",
+   "AI app downloads in India rise 60% in a year (H1 2026, calculated)",
+   "India becomes ChatGPT's largest market by weekly users",
+   "Time spent soars: 5.82 billion hours in H1 2026",
+   "But spending stays tiny: US$38 million, about 0.9% of the world total"
+  ]
+ },
+ "charts": [
+  {
+   "type": "bars",
+   "title": "Monthly users of AI assistant apps in India · May 2026",
+   "subtitle": "million users · Sensor Tower State of AI 2026, via Business Standard and Digit (Perplexity approximate)",
+   "unit": " M",
+   "decimals": 1,
+   "items": [
+    [
+     "ChatGPT",
+     330.0
+    ],
+    [
+     "Gemini",
+     229.0
+    ],
+    [
+     "Claude",
+     72.3
+    ],
+    [
+     "Perplexity",
+     29.0
+    ]
+   ],
+   "highlight": 0
+  },
+  {
+   "type": "vs",
+   "title": "ChatGPT's share of India's AI assistant market",
+   "subtitle": "% · Sensor Tower, via Business Standard (17 Jun 2026)",
+   "a": [
+    "Dec 2024",
+    59.1
+   ],
+   "b": [
+    "May 2026",
+    45.6
+   ],
+   "unit": "%",
+   "decimals": 1,
+   "highlight": "b",
+   "pill": {
+    "text": "Gemini now 31.6%"
+   }
+  },
+  {
+   "type": "bars",
+   "title": "Share of working-age people using AI · June 2026",
+   "subtitle": "% · Microsoft AI Diffusion Report, Q2 2026",
+   "unit": "%",
+   "decimals": 1,
+   "items": [
+    [
+     "UAE",
+     73.3
+    ],
+    [
+     "USA",
+     33.0
+    ],
+    [
+     "Brazil",
+     20.2
+    ],
+    [
+     "World",
+     18.8
+    ],
+    [
+     "India",
+     18.5
+    ],
+    [
+     "China",
+     17.5
+    ]
+   ],
+   "highlight": 4
+  },
+  {
+   "type": "bigstat",
+   "value": 96,
+   "suffix": "%",
+   "label": "of Indian employees use AI regularly at work (APAC average: 85%)",
+   "then": {
+    "text": "BCG AI at Work, Nov 2026"
+   }
+  },
+  {
+   "type": "fact",
+   "kicker": "IndiaAI Mission compute · PIB, Feb 2026",
+   "big": "38,000+ GPUs",
+   "lines": [
+    {
+     "text": "Subsidised at about ₹65 per GPU hour"
+    },
+    {
+     "text": "20,000 more announced; initial target was 10,000"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Inc42 — India becomes ChatGPT's largest market, user base doubles since January (3 Nov 2026)",
+   "url": "https://inc42.com/buzz/india-becomes-chatgpts-largest-market-globally-user-base-doubles-since-january/"
+  },
+  {
+   "name": "Analytics Insight — ChatGPT's Indian user base doubles since January (3 Nov 2026)",
+   "url": "https://www.analyticsinsight.net/news/chatgpts-indian-user-base-doubles-since-january-report"
+  },
+  {
+   "name": "WION — India has 100M weekly active ChatGPT users, Sam Altman says (Feb 2026)",
+   "url": "https://www.wionews.com/technology/india-has-100m-weekly-active-chatgpt-users-openai-ceo-sam-altman-says-1771233836663"
+  },
+  {
+   "name": "Business Standard — ChatGPT market share slips below 50% as Gemini, Claude gain (Sensor Tower, 17 Jun 2026)",
+   "url": "https://www.business-standard.com/technology/artificial-intelligence/chatgpt-market-share-slips-below-50-google-gemini-anthropic-claude-gain-ground-126061700765_1.html"
+  },
+  {
+   "name": "Digit — ChatGPT vs Claude vs Gemini in India in 2026 (Sensor Tower)",
+   "url": "https://www.digit.in/features/general/chatgpt-vs-claude-vs-gemini-who-is-winning-the-ai-war-in-india-in-2026.html"
+  },
+  {
+   "name": "TechCrunch — Perplexity's free AI offer left it with millions more users in India (18 Aug 2026)",
+   "url": "https://techcrunch.com/2026/08/18/perplexitys-free-ai-offer-left-it-with-millions-more-users-in-india/"
+  },
+  {
+   "name": "Forbes — India becomes ChatGPT's largest market as OpenAI sells ads to Indian brands (5 Nov 2026)",
+   "url": "https://www.forbes.com/sites/jonmarkman/2026/11/05/india-becomes-chatgpts-largest-market-as-openai-sells-ads-to-indian-brands/"
+  },
+  {
+   "name": "OpenAI — How India Uses ChatGPT (Feb 2026)",
+   "url": "https://cdn.openai.com/signals/how-india-uses-chatgpt.pdf"
+  },
+  {
+   "name": "Business Standard — India tops APAC in AI use at work, 96% (BCG, 24 Nov 2026)",
+   "url": "https://www.business-standard.com/companies/news/india-tops-apac-in-ai-use-at-work-96-employees-turn-to-it-regularly-126112401150_1.html"
+  },
+  {
+   "name": "Microsoft — Global AI Diffusion, Q2 2026 (Sep 2026)",
+   "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+  },
+  {
+   "name": "PIB — India's AI Moment (17 Feb 2026)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2229397"
+  },
+  {
+   "name": "Business Standard — India's AI compute race (30 Jun 2026)",
+   "url": "https://www.business-standard.com/technology/artificial-intelligence/india-ai-compute-race-subsidised-gpu-capability-gap-126062900734_1.html"
+  },
+  {
+   "name": "Telangana Today — rupee closes at 93.44 per US dollar (18 Nov 2026)",
+   "url": "https://telanganatoday.com/rupee-closes-higher-at-93-44-despite-strong-dollar-and-market-weakness"
+  }
+ ],
+ "photos": [
+  "smartphone user India",
+  "Bengaluru tech park",
+  "data center server racks"
+ ]
+}

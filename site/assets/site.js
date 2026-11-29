@@ -44,7 +44,7 @@ document.documentElement.classList.add('js');
       q.querySelectorAll('.opts button').forEach(function(o){o.disabled=false;o.classList.remove('ok','bad');});});show(0);});
     show(0);});
   document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){
-    try{navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied!';}catch(e){}});});
+    try{navigator.clipboard.writeText(b.dataset.copy);var m=b.parentNode.querySelector('.copied');if(m)m.textContent='Link copied!';}catch(e){}});});
   var bar=document.getElementById('progress'),art=document.querySelector('article');
   if(bar&&art)addEventListener('scroll',function(){var r=art.getBoundingClientRect(),h=r.height-innerHeight;
     bar.style.width=Math.max(0,Math.min(100,-r.top/(h>0?h:1)*100))+'%';},{passive:true});

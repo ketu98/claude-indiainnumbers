@@ -74,6 +74,7 @@ YouTube refuses to pay channels whose videos look template-made with little vari
      data.gov.in, World Bank, UN), else reputable media quoting them. Use the latest figures and say the year on screen.
    - Cross-check key numbers with a second source where possible. If sources disagree, use the official one or drop the number.
    - Compute derived numbers (per day, per second, % change, ratios) **in Python** and present them as "about …".
+   - **Rupees first**: prefer ₹ figures (lakh/crore). If a source gives US$, add the ₹ equivalent ("about ₹…") at the latest rate.
    - Never invent or round misleadingly. If you can't find 3 solid numbers, pick another topic.
    - Find one genuine insight: a surprising comparison or a "so what does that mean for daily life".
 

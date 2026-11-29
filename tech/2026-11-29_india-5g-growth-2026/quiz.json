@@ -1,0 +1,112 @@
+[
+ {
+  "q": "According to Ericsson's June 2026 report, how many 5G subscriptions did India have at the end of 2025?",
+  "options": [
+   "394 million",
+   "430 million",
+   "570 million",
+   "1.1 billion"
+  ],
+  "answer": 1,
+  "why": "About 430 million, 35% of all mobile subscriptions."
+ },
+ {
+  "q": "What share of India's mobile subscriptions were 5G at the end of 2025 (Ericsson)?",
+  "options": [
+   "35%",
+   "12%",
+   "56%",
+   "81%"
+  ],
+  "answer": 0,
+  "why": "35%, according to the June 2026 Ericsson Mobility Report."
+ },
+ {
+  "q": "How many 5G subscriptions does Ericsson forecast for India by 2031?",
+  "options": [
+   "500 million",
+   "750 million",
+   "More than 1.1 billion",
+   "2 billion"
+  ],
+  "answer": 2,
+  "why": "More than 1.1 billion, or 81% of mobile subscriptions."
+ },
+ {
+  "q": "Which operator crossed 300 million 5G users in July–September 2026?",
+  "options": [
+   "Bharti Airtel",
+   "Vodafone Idea",
+   "BSNL",
+   "Reliance Jio"
+  ],
+  "answer": 3,
+  "why": "Reliance Jio, which added 66 million 5G users in 12 months."
+ },
+ {
+  "q": "How many 5G customers did Airtel say it had at the end of December 2025?",
+  "options": [
+   "181 million",
+   "253 million",
+   "304 million",
+   "90 million"
+  ],
+  "answer": 0,
+  "why": "Airtel ended the quarter with 181 million 5G customers."
+ },
+ {
+  "q": "How many 5G base stations had been installed in India by 30 June 2026?",
+  "options": [
+   "1.2 lakh",
+   "20.4 lakh",
+   "5,62,971",
+   "3,10,000"
+  ],
+  "answer": 2,
+  "why": "5,62,971, up from 5.08 lakh in October 2025."
+ },
+ {
+  "q": "In what share of India's districts is 5G available, according to the government?",
+  "options": [
+   "75%",
+   "99.9%",
+   "50%",
+   "85%"
+  ],
+  "answer": 1,
+  "why": "99.9% of districts."
+ },
+ {
+  "q": "How many 5G fixed wireless access subscribers did TRAI count at the end of September 2026?",
+  "options": [
+   "About 40 lakh",
+   "About 15 crore",
+   "About 5 lakh",
+   "About 1.36 crore"
+  ],
+  "answer": 3,
+  "why": "1,36,05,161, up about 37% from 99.1 lakh in October 2025."
+ },
+ {
+  "q": "How much mobile data did the average Indian smartphone use per month at the end of 2025 (Ericsson)?",
+  "options": [
+   "12 GB",
+   "22 GB",
+   "37 GB",
+   "70 GB"
+  ],
+  "answer": 2,
+  "why": "37 GB a month, against a global average of 22 GB."
+ },
+ {
+  "q": "What did Ericsson forecast for India's 5G subscriptions at the end of 2025 in its November 2025 report?",
+  "options": [
+   "300 million",
+   "394 million",
+   "434 million",
+   "500 million"
+  ],
+  "answer": 1,
+  "why": "394 million; its June 2026 report later put the actual figure at 430 million."
+ }
+]

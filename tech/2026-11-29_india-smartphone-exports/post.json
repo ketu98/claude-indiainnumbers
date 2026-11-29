@@ -1,0 +1,154 @@
+{
+ "slug": "india-smartphone-exports-2026",
+ "title": "How many smartphones does India now make and export?",
+ "date": "2026-11-29",
+ "topic": "manufacturing",
+ "hero": {
+  "big": "₹2.59 lakh cr",
+  "label": "of mobile phones exported by India in 2025-26 (MeitY), about $29.4 bn: its largest export item"
+ },
+ "flow": {
+  "title": "How India became a smartphone exporter",
+  "steps": [
+   "PLI scheme pays makers an incentive on extra sales",
+   "Apple's assemblers expand plants in India",
+   "About 1 in 4 iPhones is assembled in India (2025)",
+   "Most exports go to the US: about 67% in 2025-26",
+   "Smartphones overtake diesel as India's top export"
+  ]
+ },
+ "charts": [
+  {
+   "type": "bars",
+   "title": "India's top export items, 2025-26",
+   "subtitle": "US$ billion · Commerce Ministry data via Business Today",
+   "unit": " bn",
+   "decimals": 2,
+   "items": [
+    [
+     "Smartphones",
+     29.36
+    ],
+    [
+     "Automotive diesel",
+     19.52
+    ]
+   ],
+   "highlight": 0
+  },
+  {
+   "type": "vs",
+   "title": "Smartphone exports, April–September",
+   "subtitle": "US$ billion · ICEA (2025 calculated from the 35.68% rise)",
+   "a": [
+    "Apr–Sep 2025",
+    13.4
+   ],
+   "b": [
+    "Apr–Sep 2026",
+    18.17
+   ],
+   "unit": " bn",
+   "decimals": 1,
+   "highlight": "b",
+   "pill": {
+    "text": "+35.7% in a year"
+   }
+  },
+  {
+   "type": "vs",
+   "title": "Smartphone exports to the US",
+   "subtitle": "US$ billion · ICRIER via Business Today",
+   "a": [
+    "2024-25",
+    10.6
+   ],
+   "b": [
+    "2025-26",
+    19.7
+   ],
+   "unit": " bn",
+   "decimals": 1,
+   "highlight": "b",
+   "pill": {
+    "text": "about 67% of all smartphone exports (calculated)"
+   }
+  },
+  {
+   "type": "fact",
+   "kicker": "PLI for large-scale electronics, to June 2026 · PIB",
+   "big": "₹11.6 lakh cr",
+   "lines": [
+    {
+     "text": "of phones and parts produced under the scheme"
+    },
+    {
+     "text": "₹20,580 crore invested, nearly 3x the target"
+    },
+    {
+     "text": "1,69,249 direct jobs; ₹19,091 crore incentives paid"
+    }
+   ]
+  },
+  {
+   "type": "bigstat",
+   "value": 25,
+   "suffix": "%",
+   "label": "of all iPhones were assembled in India in 2025 (about 55 million)",
+   "then": {
+    "text": "Bloomberg, March 2026"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "Business Today — Smartphones top India's FY26 export basket at $29.36 bn (30 Jul 2026)",
+   "url": "https://www.businesstoday.in/india/story/beyond-smartphones-and-fuel-indias-fy26-export-basket-includes-948-million-worth-of-human-hair-snake-venom-chess-sets-and-exports-you-wouldnt-expect-546121-2026-07-30"
+  },
+  {
+   "name": "Business Standard — Smartphone exports hit $18.2 bn in H1 FY27 (ICEA, 17 Nov 2026)",
+   "url": "https://www.business-standard.com/s/2gAo0RA"
+  },
+  {
+   "name": "Free Press Journal / IANS — Smartphone exports $9.84 bn in Q1 FY27 (29 Jul 2026)",
+   "url": "https://www.freepressjournal.in/tech/apple-led-smartphone-exports-propel-india-to-record-984-billion-in-q1-fy27"
+  },
+  {
+   "name": "News On AIR — Electronics exports grow 44% to $32 bn in six months (17 Nov 2026)",
+   "url": "https://newsonair.gov.in/indias-electronics-exports-grow-44-to-32-bn-in-six-months-this-fiscal/"
+  },
+  {
+   "name": "PIB — The Manufacturing Transformation Powered by PLI (13 Nov 2026)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2335931"
+  },
+  {
+   "name": "Tribune / ANI — Mobile phone exports Rs 2.59 lakh crore in 2025-26, Lok Sabha reply (29 Jul 2026)",
+   "url": "https://www.tribuneindia.com/news/business/indias-mobile-phone-exports-jump-165-fold-in-a-decade-to-rs-2-59-lakh-crore-govt/"
+  },
+  {
+   "name": "Business Today — Smartphones ring in growth for India's exports to US (ICRIER, 21 Jul 2026)",
+   "url": "https://www.businesstoday.in/latest/story/braving-trump-tariffs-smartphones-ring-in-growth-for-indias-exports-to-us-544192-2026-07-21"
+  },
+  {
+   "name": "Business Today — India's iPhone exports cross Rs 2 trillion in FY26 (30 Apr 2026)",
+   "url": "https://www.businesstoday.in/technology/story/india-iphone-exports-rs-2-trillion-fy26-top-branded-export-528219-2026-04-30"
+  },
+  {
+   "name": "Bloomberg Government — Apple now makes about 25% of iPhones in India (10 Mar 2026)",
+   "url": "https://news.bgov.com/international-trade/apple-now-makes-about-25-of-iphones-in-india-after-china-pivot"
+  },
+  {
+   "name": "Free Press Journal — Mobile PLI exceeds investment target, Lok Sabha reply (1 Apr 2026)",
+   "url": "https://www.freepressjournal.in/business/pli-scheme-for-mobile-manufacturing-exceeds-investment-target-by-over-100-production-up-36-parliament-told"
+  },
+  {
+   "name": "Telangana Today — rupee closes at 93.44 per US dollar (18 Nov 2026)",
+   "url": "https://telanganatoday.com/rupee-closes-higher-at-93-44-despite-strong-dollar-and-market-weakness"
+  }
+ ],
+ "photos": [
+  "electronics factory assembly line",
+  "container ship port India",
+  "smartphone assembly"
+ ]
+}

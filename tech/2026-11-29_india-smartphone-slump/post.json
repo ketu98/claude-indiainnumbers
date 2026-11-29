@@ -26,10 +26,10 @@
   {
    "type": "fact",
    "kicker": "Average selling price, Q3 2026 · IDC",
-   "big": "US$371",
+   "big": "₹34,700",
    "lines": [
     {
-     "text": "A record high, up 26.1% in a year"
+     "text": "US$371: a record high, up 26.1% in a year"
     },
     {
      "text": "Total market value still fell 3.3%"
@@ -126,6 +126,10 @@
   {
    "name": "Digit — Samsung regains top spot as shipments fall 26% (21 Oct 2026)",
    "url": "https://www.digit.in/news/mobile-phones/india-smartphone-shipments-fall-26-pct-in-q3-2026-as-samsung-regains-top-spot-report.html"
+  },
+  {
+   "name": "Telangana Today — rupee closes at 93.44 per US dollar (18 Nov 2026)",
+   "url": "https://telanganatoday.com/rupee-closes-higher-at-93-44-despite-strong-dollar-and-market-weakness"
   }
  ],
  "hero": {

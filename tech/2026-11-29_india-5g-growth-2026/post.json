@@ -1,0 +1,172 @@
+{
+ "slug": "india-5g-growth-2026",
+ "title": "How fast is India's 5G growing in 2026?",
+ "date": "2026-11-29",
+ "topic": "telecom",
+ "hero": {
+  "big": "430 M",
+  "label": "5G subscriptions in India at the end of 2025, 35% of all mobile subscriptions (Ericsson Mobility Report, June 2026)"
+ },
+ "flow": {
+  "title": "How India's 5G keeps growing",
+  "steps": [
+   "Operators install 5G base stations: 5.63 lakh by June 2026",
+   "5G reaches 99.9% of districts",
+   "Users upgrade from 4G: Jio passes 300 million 5G users",
+   "5G also reaches homes as fixed wireless broadband: 1.36 crore subscribers",
+   "Data use rises: 37 GB per smartphone a month, 70 GB forecast by 2031"
+  ]
+ },
+ "charts": [
+  {
+   "type": "bars",
+   "title": "India's 5G subscriptions: now and forecast",
+   "subtitle": "million · Ericsson Mobility Report (Nov 2025 forecast vs June 2026 figures)",
+   "unit": " M",
+   "decimals": 0,
+   "items": [
+    [
+     "End-2025 (Nov 2025 forecast)",
+     394
+    ],
+    [
+     "End-2025 (June 2026 report)",
+     430
+    ],
+    [
+     "2031 forecast",
+     1100
+    ]
+   ],
+   "highlight": 1
+  },
+  {
+   "type": "bars",
+   "title": "5G users by operator, December 2025",
+   "subtitle": "million · Reliance Industries results (16 Jan 2026), Airtel earnings call (6 Feb 2026)",
+   "unit": " M",
+   "decimals": 0,
+   "items": [
+    [
+     "Reliance Jio",
+     253
+    ],
+    [
+     "Bharti Airtel",
+     181
+    ]
+   ],
+   "highlight": 0
+  },
+  {
+   "type": "vs",
+   "title": "5G base stations (BTS) installed in India",
+   "subtitle": "lakh · DoT via PIB (Oct 2025), Minister of State for Communications (June 2026)",
+   "a": [
+    "Oct 2025",
+    5.08
+   ],
+   "b": [
+    "June 2026",
+    5.63
+   ],
+   "unit": " lakh",
+   "decimals": 2,
+   "highlight": "b",
+   "pill": {
+    "text": "about 6,900 a month (calculated)"
+   }
+  },
+  {
+   "type": "vs",
+   "title": "5G fixed wireless access (FWA) subscribers",
+   "subtitle": "lakh · TRAI monthly subscription data (Oct 2025 and Sept 2026)",
+   "a": [
+    "Oct 2025",
+    99.1
+   ],
+   "b": [
+    "Sept 2026",
+    136.1
+   ],
+   "unit": " lakh",
+   "decimals": 1,
+   "highlight": "b",
+   "pill": {
+    "text": "+37% in 11 months (calculated)"
+   }
+  },
+  {
+   "type": "fact",
+   "kicker": "Mobile data per smartphone per month · Ericsson",
+   "big": "37 GB",
+   "lines": [
+    {
+     "text": "End of 2025, against a global average of 22 GB"
+    },
+    {
+     "text": "Forecast to reach 70 GB by 2031"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Ericsson — Ericsson Mobility Report: India's 5G subscriptions to reach 1.1 billion by 2031 (16 June 2026)",
+   "url": "https://www.ericsson.com/en/press-releases/2/2026/ericsson-mobility-report-indias-5g-subscriptions-to-reach-1-1-billion-by-2031"
+  },
+  {
+   "name": "TelecomLead — Ericsson Mobility Report 2026: India leads smartphone data consumption (June 2026)",
+   "url": "https://telecomlead.com/5g/ericsson-mobility-report-2026-global-mobile-data-traffic-to-reach-515-eb-by-2031-as-india-leads-smartphone-data-consumption-126290"
+  },
+  {
+   "name": "TelecomTalk — Ericsson Mobility Report November 2025, India figures (21 Nov 2025)",
+   "url": "https://telecomtalk.info/robust-demand-for-fwa-in-india-ericsson/1001817"
+  },
+  {
+   "name": "Reliance Industries — media release, Q3 FY26 results (16 Jan 2026)",
+   "url": "https://www.ril.com/sites/default/files/2026-01/SE_16012026_MR.pdf"
+  },
+  {
+   "name": "Bharti Airtel — Q3 FY26 earnings call transcript (6 Feb 2026)",
+   "url": "https://assets.airtel.in/static-assets/cms/investor/docs/quarterly_results/2025-26/q3/Earning-call-transcript-Q3FY26.pdf"
+  },
+  {
+   "name": "Free Press Journal — Jio Platforms Q2 FY27 results, crosses 300 million 5G users (31 Oct 2026)",
+   "url": "https://www.freepressjournal.in/business/jio-platforms-reports-137-pat-surge-to-8387-crore-in-q2-fy27-crosses-300-million-5g-users"
+  },
+  {
+   "name": "YourStory — Jio Platforms' first post-listing results (Oct 2026)",
+   "url": "https://yourstory.com/2026/10/jio-platforms-first-post-listing-results-user-growth-higher-arpu-drive-137-pc-profit-rise-in-q2"
+  },
+  {
+   "name": "TelecomLead — Bharti Airtel Q2 FY2027 results (5 Nov 2026)",
+   "url": "https://telecomlead.com/4g-lte/bharti-airtel-q2-fy2027-revenue-rises-17-to-%E2%82%B960878-crore-arpu-hits-%E2%82%B9271-subscribers-reach-692-6-million-128569"
+  },
+  {
+   "name": "TelecomTalk — 5G adoption crosses 434 million: Ind-Ra (6 June 2026)",
+   "url": "https://telecomtalk.info/airtel-jio-5g-adoption-crosses-434million-indra/1008338/"
+  },
+  {
+   "name": "PIB — 2025 Year End Review, Department of Telecommunications (19 Dec 2025)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2206477&reg=3&lang=1"
+  },
+  {
+   "name": "Indian Infrastructure — India crosses 0.56 million 5G base stations (27 July 2026)",
+   "url": "https://indianinfrastructure.com/2026/07/27/india-crosses-0-56-million-5g-base-stations-136-telecom-rd-projects-approved-says-minister-of-state-for-communications/"
+  },
+  {
+   "name": "TRAI — Telecom subscription data as on 30 September 2026, PR 140/2026 (27 Oct 2026)",
+   "url": "https://trai.gov.in/sites/default/files/2026-10/PR_No140of2026.pdf"
+  },
+  {
+   "name": "TRAI — Telecom subscription data as on 31 October 2025, PR 141/2025 (28 Nov 2025)",
+   "url": "https://www.trai.gov.in/sites/default/files/2025-11/PR_No.141of2025.pdf"
+  }
+ ],
+ "photos": [
+  "mobile tower India",
+  "5G antenna",
+  "cell tower rooftop Mumbai"
+ ]
+}
