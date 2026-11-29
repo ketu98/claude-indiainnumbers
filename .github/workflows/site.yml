@@ -7,7 +7,7 @@ name: Website
 on:
   push:
     branches: [main]
-    paths: ['tech/**', 'episodes/**/*.md', 'episodes/**/*.json', 'engine/build_site.py', '.github/workflows/site.yml']
+    paths: ['site/**', 'tech/**', 'episodes/**/*.md', 'episodes/**/*.json', 'engine/build_site.py', '.github/workflows/site.yml']
   schedule:
     - cron: '17 */4 * * *'
   workflow_dispatch:
@@ -34,6 +34,7 @@ jobs:
             episodes
             engine
             tech
+            site
           sparse-checkout-cone-mode: true
       - uses: actions/setup-python@v5
         with:
@@ -42,6 +43,16 @@ jobs:
         run: |
           pip install -q markdown
           python3 engine/build_site.py
+      - name: Creator photos
+        run: |
+          mkdir -p _site/img
+          python3 - <<'PY'
+          import json, subprocess
+          for name, url in json.load(open('site/photos.json')).items():
+              if name.startswith('_'): continue
+              r = subprocess.run(['curl', '-fsSL', '--max-time', '30', '-o', f'_site/img/{name}', url])
+              print(name, 'ok' if r.returncode == 0 else 'FAILED')
+          PY
       - name: Deploy to Cloudflare Pages
         if: env.CLOUDFLARE_API_TOKEN != ''
         run: |

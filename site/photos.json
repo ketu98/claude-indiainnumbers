@@ -1,0 +1,9 @@
+{
+ "_about": "The creator's own photos (owner-provided, from his portfolio). The Website workflow downloads them into _site/img/ at build time.",
+ "me.webp": "https://aniketghosh98.netlify.app/assets/hero-portrait.webp",
+ "universe.webp": "https://aniketghosh98.netlify.app/assets/hero-universe-portrait.webp",
+ "mountain.webp": "https://aniketghosh98.netlify.app/assets/mountain-portrait.webp",
+ "explorer.webp": "https://aniketghosh98.netlify.app/assets/travel-explorer-portrait.webp",
+ "author.webp": "https://aniketghosh98.netlify.app/assets/author-space-portrait.webp",
+ "forest.webp": "https://aniketghosh98.netlify.app/assets/forest-portrait.webp"
+}
