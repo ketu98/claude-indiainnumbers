@@ -4,7 +4,7 @@ One research article a day on a hot tech topic, told through **Indian data**. No
 `indiainnumbers.org/tech/<slug>/` within minutes of your push (`.github/workflows/site.yml`).
 
 1. **Setup**: clone this repo as RUNBOOK step 1 says (no voice bank needed), set the git identity, `pip install markdown`.
-2. **Pick the topic**
+2. **Pick the topic** (first: if `tech/` already has a folder dated today in IST, stop here, change nothing and send no message)
    - What is the tech story in India **this week**? WebSearch for fresh reports and official releases: smartphone and PC
      shipments (IDC, Counterpoint, Omdia), TRAI subscriber and 5G data, AI adoption and launches, startup funding (Tracxn, Inc42
      data), semiconductors and electronics manufacturing (MeitY, PIB), EVs (Vahan, SMEV), data centres, satellite internet,
