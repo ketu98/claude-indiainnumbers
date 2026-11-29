@@ -23,6 +23,14 @@ One research article a day on a hot tech topic, told through **Indian data**. No
      "charts": [3–5 visuals], "sources": [{"name": "...", "url": "..."}]}`. Charts use the SCHEMA.md visual types
      `bars` (positive values only), `vs`, `bigstat`, `fact`; give each a `title` and a `subtitle` naming the source.
      Use `tech/2026-11-29_india-smartphone-slump/` as the template.
+   - **Quiz and extras** (same folder; `flow`, `hero`, `videos`, `image` can go straight into post.json): `quiz.json` with 3–4 multiple-choice questions on the article's numbers,
+     `[{"q": "...", "options": ["a", "b", "c", "d"], "answer": <index of the right option>, "why": "<one sentence with the number>"}]`
+     (plausible wrong options, the right one not always in the same position). Optional `extras.json`:
+     `{"flow": {"title": "...", "steps": ["3–6 short steps"]}}` for a cause → effect or "how it works" chain (animated flowchart),
+     `"hero": {"big": "<≤ 12 chars>", "label": "..."}` to choose the headline number card, `"videos": [{"id": "<YouTube id>", "title": "..."}]`
+     only for an official video (ministry, ISRO, the company itself), and `"image": {"src", "alt", "credit", "link"}` only for a
+     Wikimedia Commons photo whose licence (CC0, public domain, CC BY, CC BY-SA) you checked on its file page; credit as the page says.
+     Never use images from news sites or Google Images. See `engine/build_site.py` (top) for the format.
 5. **Check**: `python3 engine/build_site.py` must list the post; open `_site/tech/<slug>/index.html` and read it once for wrong numbers.
 6. **Publish**: `git add tech && git commit -m "Tech: <title>" && git push` (pull --rebase first if the push is refused).
 7. **Tell the owner** (SendUserMessage, status proactive), short: the title, the link `https://indiainnumbers.org/tech/<slug>/`,

@@ -1,0 +1,35 @@
+[
+ {
+  "q": "Which Indian city had the highest traffic congestion level in the TomTom Traffic Index 2025?",
+  "options": [
+   "Mumbai",
+   "Pune",
+   "Bengaluru",
+   "New Delhi"
+  ],
+  "answer": 2,
+  "why": "Bengaluru was #1 in India at 74.4% and #2 in the world."
+ },
+ {
+  "q": "About how long does it take to drive 10 km in Bengaluru on average?",
+  "options": [
+   "About 18 minutes",
+   "About 26 minutes",
+   "About 36 minutes",
+   "About 52 minutes"
+  ],
+  "answer": 2,
+  "why": "About 36 minutes on average, and about 45½ minutes in the evening rush."
+ },
+ {
+  "q": "Which city was only 3.3 points behind Bengaluru?",
+  "options": [
+   "Pune",
+   "Kolkata",
+   "Mumbai",
+   "Chennai"
+  ],
+  "answer": 0,
+  "why": "Pune's congestion level was 71.1%, against Bengaluru's 74.4%."
+ }
+]

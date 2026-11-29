@@ -1,0 +1,35 @@
+[
+ {
+  "q": "About how many births are registered in India each day (2023)?",
+  "options": [
+   "About 6,900",
+   "About 69,000",
+   "About 6.9 lakh",
+   "About 25 lakh"
+  ],
+  "answer": 1,
+  "why": "2.52 crore births in 2023, about 69,000 a day."
+ },
+ {
+  "q": "India's milk production in 2024-25 was about…",
+  "options": [
+   "48 million tonnes",
+   "148 million tonnes",
+   "248 million tonnes",
+   "480 million tonnes"
+  ],
+  "answer": 2,
+  "why": "247.9 million tonnes, the most in the world."
+ },
+ {
+  "q": "What was India's all-time peak power demand, reached on 21 May 2026?",
+  "options": [
+   "135.9 GW",
+   "200 GW",
+   "270.8 GW",
+   "552 GW"
+  ],
+  "answer": 2,
+  "why": "270.8 GW, almost double the 2013-14 peak of 135.9 GW."
+ }
+]

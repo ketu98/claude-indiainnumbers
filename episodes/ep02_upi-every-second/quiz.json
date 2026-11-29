@@ -1,0 +1,35 @@
+[
+ {
+  "q": "How many UPI payments did Indians make in October 2026?",
+  "options": [
+   "7.3 billion",
+   "15.2 billion",
+   "25.47 billion",
+   "40 billion"
+  ],
+  "answer": 2,
+  "why": "25.47 billion, a record according to NPCI."
+ },
+ {
+  "q": "Roughly how many UPI payments happen every second?",
+  "options": [
+   "About 950",
+   "About 9,500",
+   "About 95,000",
+   "About 9.5 lakh"
+  ],
+  "answer": 1,
+  "why": "25.47 billion spread over every second of October is about 9,500 a second."
+ },
+ {
+  "q": "October 2026 was the first month UPI moved more than how much a day on average?",
+  "options": [
+   "₹10,000 crore",
+   "₹50,000 crore",
+   "₹1 lakh crore",
+   "₹5 lakh crore"
+  ],
+  "answer": 2,
+  "why": "The daily average was ₹1,01,707 crore."
+ }
+]

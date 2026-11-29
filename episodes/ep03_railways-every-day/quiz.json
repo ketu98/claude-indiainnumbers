@@ -1,0 +1,35 @@
+[
+ {
+  "q": "How many passengers did Indian Railways carry in FY 2025-26?",
+  "options": [
+   "74 crore",
+   "741 crore",
+   "7,410 crore",
+   "1,670 crore"
+  ],
+  "answer": 1,
+  "why": "741 crore, about 2 crore journeys a day."
+ },
+ {
+  "q": "By how much did Vande Bharat ridership grow in FY 2025-26?",
+  "options": [
+   "About 5%",
+   "About 15%",
+   "About 34%",
+   "About 75%"
+  ],
+  "answer": 2,
+  "why": "From 2.97 crore to 3.98 crore passengers, about 34%."
+ },
+ {
+  "q": "How many passengers couldn't travel because their waitlisted tickets never got confirmed in FY 2025-26?",
+  "options": [
+   "39 lakh",
+   "1.65 crore",
+   "3.39 crore",
+   "12 crore"
+  ],
+  "answer": 2,
+  "why": "3.39 crore, according to RTI data: about 92,877 a day."
+ }
+]

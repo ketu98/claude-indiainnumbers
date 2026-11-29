@@ -117,6 +117,14 @@ YouTube refuses to pay channels whose videos look template-made with little vari
      directly in 1–2 sentences** with the main number and its year (Google shows it as the summary). Then 2–4 `## ` sections with the
      other numbers, context and the "so what". Every number must come from the episode's `sources`; a small markdown table is fine.
      Charts, the video link and the sources list are added automatically.
+   - **Quiz and extras** (same folder as `article.md`): `quiz.json` with 3–4 multiple-choice questions on the article's numbers,
+     `[{"q": "...", "options": ["a", "b", "c", "d"], "answer": <index of the right option>, "why": "<one sentence with the number>"}]`
+     (plausible wrong options, the right one not always in the same position). Optional `extras.json`:
+     `{"flow": {"title": "...", "steps": ["3–6 short steps"]}}` for a cause → effect or "how it works" chain (animated flowchart),
+     `"hero": {"big": "<≤ 12 chars>", "label": "..."}` to choose the headline number card, `"videos": [{"id": "<YouTube id>", "title": "..."}]`
+     only for an official video (ministry, ISRO, the company itself), and `"image": {"src", "alt", "credit", "link"}` only for a
+     Wikimedia Commons photo whose licence (CC0, public domain, CC BY, CC BY-SA) you checked on its file page; credit as the page says.
+     Never use images from news sites or Google Images. See `engine/build_site.py` (top) for the format.
 
 6. **Preview and check**: `python3 engine/make_episode.py episodes/<folder> --preview <times>`, using times about 2 s into each line
    (it prints line start times) plus `0` (the very first frame: the `stat` must be big and readable there), one in the hook and one in the Last Word.

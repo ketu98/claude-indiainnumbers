@@ -1,0 +1,35 @@
+[
+ {
+  "q": "What is India's officially re-measured coastline length (2025)?",
+  "options": [
+   "7,516.6 km",
+   "9,200 km",
+   "11,098.81 km",
+   "13,500 km"
+  ],
+  "answer": 2,
+  "why": "11,098.81 km, about 48% longer than the old 7,516.6 km figure."
+ },
+ {
+  "q": "Which state or UT has the longest coastline after the re-measurement?",
+  "options": [
+   "Gujarat",
+   "Andaman & Nicobar Islands",
+   "Tamil Nadu",
+   "Maharashtra"
+  ],
+  "answer": 1,
+  "why": "The Andaman & Nicobar Islands, at 3,083.5 km. Gujarat is second with 2,340.62 km."
+ },
+ {
+  "q": "Why did the coastline get longer?",
+  "options": [
+   "New land was reclaimed",
+   "Sea levels fell",
+   "It was measured in much finer detail",
+   "Islands were added to India"
+  ],
+  "answer": 2,
+  "why": "The new survey traced every creek and inlet. This is called the coastline paradox."
+ }
+]

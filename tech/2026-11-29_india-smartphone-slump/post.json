@@ -127,5 +127,19 @@
    "name": "Digit — Samsung regains top spot as shipments fall 26% (21 Oct 2026)",
    "url": "https://www.digit.in/news/mobile-phones/india-smartphone-shipments-fall-26-pct-in-q3-2026-as-samsung-regains-top-spot-report.html"
   }
- ]
+ ],
+ "hero": {
+  "big": "−23%",
+  "label": "fewer smartphones shipped in India, July–September 2026 vs a year earlier (IDC)"
+ },
+ "flow": {
+  "title": "How expensive memory chips shrank India's phone market",
+  "steps": [
+   "Memory chip (RAM and storage) prices hit record highs in 2026",
+   "Phone makers raise prices and cut festive discounts",
+   "Budget phones are hit hardest: sub-₹20,000 shipments fall 47%",
+   "Many buyers keep their old phone longer",
+   "Shipments fall to a decade low, but the average price hits a record US$371"
+  ]
+ }
 }

@@ -1,0 +1,46 @@
+[
+ {
+  "q": "According to IDC, how many smartphones were shipped in India in July–September 2026?",
+  "options": [
+   "12.4 million",
+   "36.8 million",
+   "48 million",
+   "92 million"
+  ],
+  "answer": 1,
+  "why": "36.8 million, down 23.3% from a year earlier."
+ },
+ {
+  "q": "What is the main reason research firms give for the fall?",
+  "options": [
+   "A ban on imports",
+   "Record-high memory chip prices",
+   "A new phone tax",
+   "A 5G network outage"
+  ],
+  "answer": 1,
+  "why": "Memory chips got much more expensive, so phones cost more and discounts shrank."
+ },
+ {
+  "q": "Which brand became India's #1 smartphone brand again in Q3 2026?",
+  "options": [
+   "vivo",
+   "Apple",
+   "Samsung",
+   "Xiaomi"
+  ],
+  "answer": 2,
+  "why": "Samsung, with 17.7% of shipments in IDC's count."
+ },
+ {
+  "q": "What happened to the average smartphone price in India?",
+  "options": [
+   "It fell 10%",
+   "It stayed flat",
+   "It hit a record US$371",
+   "It halved"
+  ],
+  "answer": 2,
+  "why": "IDC says the average price rose 26.1% to a record US$371."
+ }
+]

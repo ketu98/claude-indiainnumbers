@@ -1,0 +1,35 @@
+[
+ {
+  "q": "What is India's latest official tiger estimate (All India Tiger Estimation 2022)?",
+  "options": [
+   "1,411",
+   "2,967",
+   "3,682",
+   "5,575"
+  ],
+  "answer": 2,
+  "why": "3,682 on average, within a range of 3,167 to 3,925."
+ },
+ {
+  "q": "Which state has the most tigers?",
+  "options": [
+   "Karnataka",
+   "Madhya Pradesh",
+   "Uttarakhand",
+   "Maharashtra"
+  ],
+  "answer": 1,
+  "why": "Madhya Pradesh, with 785 tigers."
+ },
+ {
+  "q": "Roughly what share of the world's wild tigers live in India?",
+  "options": [
+   "About 20%",
+   "About 45%",
+   "Nearly 70%",
+   "Over 95%"
+  ],
+  "answer": 2,
+  "why": "Nearly 70%, according to the government's 2026 figures."
+ }
+]
