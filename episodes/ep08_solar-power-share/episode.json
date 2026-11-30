@@ -152,5 +152,6 @@
   "slot": "Daily",
   "voice": "VEDA",
   "kind": "short"
- }
+ },
+ "upload": {}
 }
