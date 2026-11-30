@@ -1,0 +1,112 @@
+[
+ {
+  "q": "What share of India's electricity came from solar in 2025-26?",
+  "options": [
+   "About 25%",
+   "About 9.5%",
+   "About 2%",
+   "About 31%"
+  ],
+  "answer": 1,
+  "why": "Solar made about 9.5% of India's electricity in FY26."
+ },
+ {
+  "q": "How much electricity did solar generate in India in 2025-26?",
+  "options": [
+   "17.5 billion units",
+   "1,840 billion units",
+   "174.76 billion units",
+   "73.48 billion units"
+  ],
+  "answer": 2,
+  "why": "Solar generated 174.76 billion units."
+ },
+ {
+  "q": "What was India's total electricity generation in 2025-26?",
+  "options": [
+   "560 billion units",
+   "1,840.11 billion units",
+   "1,484 billion units",
+   "3,200 billion units"
+  ],
+  "answer": 1,
+  "why": "Total generation was 1,840.11 billion units."
+ },
+ {
+  "q": "How much solar capacity did India have in 2014?",
+  "options": [
+   "28 GW",
+   "0.5 GW",
+   "12 GW",
+   "2.8 GW"
+  ],
+  "answer": 3,
+  "why": "India had about 2.8 GW of solar in 2014."
+ },
+ {
+  "q": "About how much solar capacity did India have on 31 October 2026?",
+  "options": [
+   "174.5 GW",
+   "75 GW",
+   "560 GW",
+   "300 GW"
+  ],
+  "answer": 0,
+  "why": "About 174.5 GW, per MNRE."
+ },
+ {
+  "q": "Roughly how many times did solar capacity grow from 2014 to October 2026?",
+  "options": [
+   "6 times",
+   "20 times",
+   "62 times",
+   "200 times"
+  ],
+  "answer": 2,
+  "why": "From 2.8 GW to about 174.5 GW is roughly 62 times."
+ },
+ {
+  "q": "About what share of India's installed power capacity is solar?",
+  "options": [
+   "9.5%",
+   "31%",
+   "55%",
+   "75%"
+  ],
+  "answer": 1,
+  "why": "About 175 GW of ~560 GW, around 31%."
+ },
+ {
+  "q": "Why is solar's share of electricity lower than its share of capacity?",
+  "options": [
+   "Panels are switched off on weekends",
+   "Most panels are not connected",
+   "Solar is only counted in summer",
+   "Panels produce only in daylight"
+  ],
+  "answer": 3,
+  "why": "Panels generate only while the sun is up."
+ },
+ {
+  "q": "What was solar's share of generation in 2021-22?",
+  "options": [
+   "4.95%",
+   "9.50%",
+   "1.5%",
+   "15%"
+  ],
+  "answer": 0,
+  "why": "It was 4.95% in FY22, roughly half of FY26's 9.50%."
+ },
+ {
+  "q": "How many households had rooftop solar under PM Surya Ghar by early November 2026?",
+  "options": [
+   "6.5 lakh",
+   "1 crore",
+   "65.26 lakh",
+   "2 crore"
+  ],
+  "answer": 2,
+  "why": "65.26 lakh households, with 19.1 GW commissioned."
+ }
+]

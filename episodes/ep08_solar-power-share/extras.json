@@ -1,0 +1,5 @@
+{
+ "hero": {"big": "9.5%", "label": "of India's electricity came from solar (FY26)"},
+ "flow": {"title": "Why 31% of capacity gives only 9.5% of power", "steps": ["Solar is about 175 GW of India's ~560 GW capacity", "Panels produce only while the sun is up", "Output drops in the morning, evening and on cloudy days", "Coal and other plants keep running at night", "So solar's share of units generated is far lower"]},
+ "photos": ["Bhadla Solar Park", "Pavagada Solar Park", "rooftop solar panels India"]
+}

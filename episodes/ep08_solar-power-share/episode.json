@@ -1,0 +1,146 @@
+{
+ "ep": 8,
+ "slug": "solar-power-share",
+ "topic": "How much of India's power comes from the sun?",
+ "format": "classic",
+ "hook": {
+  "text": "India's solar boom has a catch.",
+  "lines": [
+   "India's solar boom",
+   "has a catch."
+  ],
+  "stat": "9.5% of power",
+  "stat_label": "India's electricity from the sun · FY26"
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "VEDA",
+   "say": "Under ten percent of India's electricity came from the sun last year.",
+   "cap": "Only 9.5% of India's electricity came from the SUN (FY26).",
+   "visual": {
+    "type": "gauge",
+    "title": "Electricity from solar · FY26",
+    "value": 9.5,
+    "max": 100,
+    "unit": "%",
+    "decimals": 1,
+    "unit_label": "of all power generated",
+    "sub": {
+     "text": "175 billion units of 1,840",
+     "at": "SUN"
+    }
+   }
+  },
+  {
+   "spk": "TARA",
+   "say": "But solar capacity grew sixty-two times since twenty fourteen!",
+   "cap": "But solar capacity grew 62x since 2014: 2.8 → 175 GW!",
+   "visual": {
+    "type": "vs",
+    "title": "India's solar capacity",
+    "subtitle": "Source: MNRE / PIB, Oct 2026",
+    "a": [
+     "2014",
+     2.8
+    ],
+    "b": [
+     "Oct 2026",
+     174.5
+    ],
+    "unit": " GW",
+    "decimals": 1,
+    "highlight": "b",
+    "pill": {
+     "text": "about 62x",
+     "at": "62x"
+    }
+   }
+  },
+  {
+   "spk": "REGINALD",
+   "say": "It's thirty one percent of capacity, old chap. But the sun clocks off at night.",
+   "cap": "31% of capacity, old chap. But the sun clocks off at NIGHT.",
+   "visual": {
+    "type": "bars",
+    "title": "Solar's share in India · 2026",
+    "subtitle": "Source: MNRE, PIB",
+    "items": [
+     [
+      "Share of capacity",
+      31.2
+     ],
+     [
+      "Share of electricity",
+      9.5
+     ]
+    ],
+    "unit": "%",
+    "decimals": 1,
+    "highlight": 1,
+    "max": 40,
+    "badges": [
+     {
+      "text": "Sun sets daily",
+      "at": "NIGHT."
+     }
+    ]
+   }
+  },
+  {
+   "spk": "TARA",
+   "say": "Solar on your roof yet? Tell us below, and share this!",
+   "cap": "Solar on your roof yet? Tell us below, and SHARE this!",
+   "visual": {
+    "type": "cta",
+    "title": "Solar at home?",
+    "chips": [
+     "Yes!",
+     "Planning to",
+     "Not yet"
+    ],
+    "button": "COMMENT"
+   }
+  }
+ ],
+ "title": "Only 9.5% of India's electricity comes from the sun ☀️",
+ "description": "Solar made about 9.5% of India's electricity in 2025-26 (175 billion units out of 1,840), even though solar capacity has grown from 2.8 GW in 2014 to about 175 GW in October 2026. Solar is now about 31% of India's power capacity, but panels only produce while the sun is up. Do you have solar on your roof yet?",
+ "hashtags": [
+  "#SolarEnergy",
+  "#SolarPower",
+  "#India",
+  "#RenewableEnergy"
+ ],
+ "youtube": {
+  "tags": [
+   "how much of india's power comes from solar",
+   "india solar energy share",
+   "india solar capacity 2026",
+   "solar power in india",
+   "india electricity generation solar",
+   "india renewable energy facts",
+   "175 gw solar india",
+   "rooftop solar india",
+   "pm surya ghar",
+   "india energy facts"
+  ]
+ },
+ "sources": [
+  {
+   "name": "Energetica India — MNRE data in Parliament: solar generation 174.76 BU of 1,840.11 BU in FY26 (9.50%), up from 4.95% in FY22 (Aug 2026)",
+   "url": "https://energetica-india.net/news/indias-solar-power-generation-surges-138-percent-in-four-years-crosses-1747-billion-units-in-fy26"
+  },
+  {
+   "name": "Saur Energy — CEA data: solar about 9.46% of India's power generation in FY26 (Apr 2026)",
+   "url": "https://www.saurenergy.com/solar-energy-news/indias-renewable-energy-generation-creates-new-record-in-fy26-reveals-cea-data-11760735"
+  },
+  {
+   "name": "PIB — India's Renewable Energy Journey (13 Nov 2026): ~175 GW solar (31 Oct 2026) from 2.8 GW in 2014; ~560 GW total capacity; 65.26 lakh rooftop solar households",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10462_20261113_13064301.pdf"
+  },
+  {
+   "name": "SolarQuarter — MNRE: 174.547 GW solar as of 31 Oct 2026; 38.737 GW added Jan–Oct 2026 (Nov 2026)",
+   "url": "https://solarquarter.com/2026/11/27/indias-solar-pv-capacity-reaches-174-547-gw-with-38-737-gw-added-in-first-ten-months-of-2026/"
+  }
+ ]
+}
