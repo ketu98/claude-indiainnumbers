@@ -1,0 +1,148 @@
+{
+ "slug": "how-much-fish-does-india-produce",
+ "title": "How much fish does India produce?",
+ "date": "2026-11-30",
+ "category": "food",
+ "topic": "fisheries",
+ "charts": [
+  {
+   "type": "vs",
+   "title": "India's fish production",
+   "subtitle": "lakh tonnes · Department of Fisheries (2024-25 provisional)",
+   "a": [
+    "2013-14",
+    95.79
+   ],
+   "b": [
+    "2024-25",
+    197.75
+   ],
+   "unit": " lakh t",
+   "decimals": 2,
+   "highlight": "b",
+   "pill": {
+    "text": "+106% in 11 years"
+   }
+  },
+  {
+   "type": "bars",
+   "title": "Marine fish landings by state · 2024",
+   "subtitle": "lakh tonnes · CMFRI",
+   "unit": " lakh t",
+   "decimals": 2,
+   "items": [
+    [
+     "Gujarat",
+     7.54
+    ],
+    [
+     "Tamil Nadu",
+     6.79
+    ],
+    [
+     "Kerala",
+     6.1
+    ],
+    [
+     "Karnataka",
+     4.0
+    ],
+    [
+     "West Bengal",
+     2.33
+    ],
+    [
+     "Andhra Pradesh",
+     1.75
+    ]
+   ],
+   "highlight": 0
+  },
+  {
+   "type": "fact",
+   "kicker": "Seafood exports, 2024-25 · MPEDA",
+   "big": "₹62,408 cr",
+   "lines": [
+    {
+     "text": "16.98 lakh tonnes, worth US$7.45 billion"
+    },
+    {
+     "text": "Frozen shrimp: 69.46% of dollar earnings"
+    }
+   ]
+  },
+  {
+   "type": "bigstat",
+   "value": 8,
+   "suffix": "%",
+   "label": "India's share of world fish production: 2nd largest producer",
+   "then": {
+    "text": "Department of Fisheries / PIB"
+   }
+  },
+  {
+   "type": "vs",
+   "title": "Seafood exports, April–October",
+   "subtitle": "₹ crore · official figures reported by IANS",
+   "a": [
+    "2024",
+    35107.6
+   ],
+   "b": [
+    "2025",
+    42322.3
+   ],
+   "unit": " cr",
+   "decimals": 0,
+   "highlight": "b",
+   "pill": {
+    "text": "+21% despite US tariffs"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "The Statesman — Fish production increased to 197.75 lakh tonnes in FY 2024-25 (Department of Fisheries)",
+   "url": "https://www.thestatesman.com/business/fish-production-increased-to-197-75-lakh-tonnes-in-fy-2024-25-1503539420.html"
+  },
+  {
+   "name": "PIB — World Fisheries Day backgrounder (20 Nov 2025)",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251120700601.pdf"
+  },
+  {
+   "name": "MPEDA — Seafood exports 2024-25 press note",
+   "url": "https://mpeda.gov.in/wp-content/uploads/2026/04/Approved_Press-Release_Note_2024-25.pdf"
+  },
+  {
+   "name": "CMFRI — Marine Fish Landings in India 2024",
+   "url": "https://eprints.cmfri.org.in/19094/1/Marine%20Fish%20Landings%20in%20India%20-%202024.pdf"
+  },
+  {
+   "name": "Free Press Journal / IANS — Seafood exports hit record ₹62,408 crore, up 21% in Apr–Oct 2025",
+   "url": "https://www.freepressjournal.in/business/indias-seafood-exports-hit-record-62408-crore-in-fy25-surge-21-post-us-tariffs-in-fy26-amid-strong-resilience"
+  },
+  {
+   "name": "Fisheries India — Fisheries Day 2026 (inland production share)",
+   "url": "https://fisheriesindia.com/2026/11/fisheries-day-2026-india-bets-on-youth-women-decent-work.html"
+  }
+ ],
+ "hero": {
+  "big": "197.75 lakh",
+  "label": "tonnes of fish produced in India in 2024-25, a record (Department of Fisheries, provisional)"
+ },
+ "flow": {
+  "title": "How India doubled its fish output",
+  "steps": [
+   "Fish farming spreads in ponds, tanks and reservoirs",
+   "Inland production grows 140% from 2013-14 to 2024-25",
+   "Inland fish becomes about three-quarters of the total",
+   "Total output doubles to 197.75 lakh tonnes",
+   "Frozen shrimp drives record seafood exports of ₹62,408 crore"
+  ]
+ },
+ "photos": [
+  "Indian fishing boats harbour",
+  "fish market Kerala",
+  "shrimp aquaculture pond India"
+ ]
+}

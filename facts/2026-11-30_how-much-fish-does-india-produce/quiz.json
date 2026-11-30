@@ -1,0 +1,112 @@
+[
+ {
+  "q": "How much fish did India produce in 2024-25, according to the Department of Fisheries?",
+  "options": [
+   "147.37 lakh tonnes",
+   "95.79 lakh tonnes",
+   "197.75 lakh tonnes",
+   "34.5 lakh tonnes"
+  ],
+  "answer": 2,
+  "why": "197.75 lakh tonnes (provisional), a record."
+ },
+ {
+  "q": "What is India's rank among the world's fish producers?",
+  "options": [
+   "Second",
+   "First",
+   "Fifth",
+   "Tenth"
+  ],
+  "answer": 0,
+  "why": "India is the 2nd-largest producer, with about 8% of global output."
+ },
+ {
+  "q": "Roughly what share of world fish production comes from India?",
+  "options": [
+   "2%",
+   "15%",
+   "25%",
+   "8%"
+  ],
+  "answer": 3,
+  "why": "About 8% of global output."
+ },
+ {
+  "q": "By how much did India's fish production grow from 2013-14 to 2024-25?",
+  "options": [
+   "About 25%",
+   "About 106%",
+   "About 300%",
+   "About 50%"
+  ],
+  "answer": 1,
+  "why": "From 95.79 to 197.75 lakh tonnes: up 106%."
+ },
+ {
+  "q": "Which state landed the most marine fish in 2024, according to CMFRI?",
+  "options": [
+   "Kerala",
+   "Tamil Nadu",
+   "Gujarat",
+   "West Bengal"
+  ],
+  "answer": 2,
+  "why": "Gujarat, with 7.54 lakh tonnes, about 22% of landings."
+ },
+ {
+  "q": "About what share of India's fish comes from inland fisheries?",
+  "options": [
+   "About 74.5%",
+   "About 25%",
+   "About 50%",
+   "About 90%"
+  ],
+  "answer": 0,
+  "why": "Inland: about 147.37 lakh tonnes, roughly 74.5% of 2024-25 output."
+ },
+ {
+  "q": "What were India's seafood exports worth in 2024-25, according to MPEDA?",
+  "options": [
+   "₹35,107 crore",
+   "₹1 lakh crore",
+   "₹20,312 crore",
+   "₹62,408 crore"
+  ],
+  "answer": 3,
+  "why": "₹62,408.45 crore (US$7.45 billion), a record."
+ },
+ {
+  "q": "Which item earns the most from India's seafood exports?",
+  "options": [
+   "Dried fish",
+   "Frozen shrimp",
+   "Frozen squid",
+   "Fish oil"
+  ],
+  "answer": 1,
+  "why": "Frozen shrimp: 69.46% of the dollar earnings."
+ },
+ {
+  "q": "Which country is the largest buyer of Indian seafood by value?",
+  "options": [
+   "China",
+   "Japan",
+   "United States",
+   "UAE"
+  ],
+  "answer": 2,
+  "why": "The US, about US$2,714.94 million in 2024-25; China is largest by quantity."
+ },
+ {
+  "q": "What is the total investment under the PMMSY scheme for 2020-21 to 2025-26?",
+  "options": [
+   "₹20,312 crore",
+   "₹6,000 crore",
+   "₹2,761 crore",
+   "₹62,408 crore"
+  ],
+  "answer": 0,
+  "why": "₹20,312 crore, launched on 10 September 2020."
+ }
+]
