@@ -1,0 +1,158 @@
+{
+ "slug": "india-data-centre-boom-2026",
+ "title": "How big is India's data centre boom in 2026?",
+ "date": "2026-11-30",
+ "topic": "datacentres",
+ "charts": [
+  {
+   "type": "vs",
+   "title": "India's installed data centre capacity",
+   "subtitle": "MW · MeitY (via Outlook India)",
+   "a": [
+    "2020",
+    375
+   ],
+   "b": [
+    "Aug 2026",
+    1570
+   ],
+   "unit": " MW",
+   "decimals": 0,
+   "highlight": "b",
+   "pill": {
+    "text": "about 4x in six years"
+   }
+  },
+  {
+   "type": "bars",
+   "title": "Operational capacity by city · H1 2026",
+   "subtitle": "% of India's total · CBRE",
+   "unit": "%",
+   "decimals": 0,
+   "items": [
+    [
+     "Mumbai",
+     52
+    ],
+    [
+     "Chennai",
+     18
+    ],
+    [
+     "Delhi-NCR",
+     11
+    ],
+    [
+     "Pune",
+     8
+    ],
+    [
+     "Bengaluru",
+     7
+    ],
+    [
+     "Hyderabad",
+     3
+    ],
+    [
+     "Kolkata",
+     2
+    ]
+   ],
+   "highlight": 0
+  },
+  {
+   "type": "fact",
+   "kicker": "Data centre investment commitments since 2021 · CBRE",
+   "big": "₹15.3 lakh cr",
+   "lines": [
+    {
+     "text": "US$173 billion in total"
+    },
+    {
+     "text": "₹3.34 lakh crore (US$38 bn) in Jan–Jun 2026 alone"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Capacity forecasts for 2030",
+   "subtitle": "GW · Cushman & Wakefield (calculated: 1.79 + 3.86), Crisil, MeitY",
+   "unit": " GW",
+   "decimals": 1,
+   "items": [
+    [
+     "Today (H1 2026)",
+     1.8
+    ],
+    [
+     "C&W pipeline",
+     5.6
+    ],
+    [
+     "Crisil (Mar 2030)",
+     7.5
+    ],
+    [
+     "MeitY (2030)",
+     8.0
+    ]
+   ],
+   "highlight": 3
+  },
+  {
+   "type": "bigstat",
+   "value": 90,
+   "suffix": "%",
+   "label": "utilisation of India's existing data centres",
+   "then": {
+    "text": "Crisil Ratings"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "Outlook India — US tax threat on overseas AI data centres and India's ~$160 billion pipeline (23 Nov 2026)",
+   "url": "https://www.outlookindia.com/international/donald-trump-tremendous-tax-ai-data-centres-overseas-india-160-billion-investment-google-amazon-microsoft"
+  },
+  {
+   "name": "IBEF — CBRE: India likely to add 200+ MW in H2 2026, total near 2 GW (7 Oct 2026)",
+   "url": "https://www.ibef.org/news/india-likely-to-add-more-than-200-mw-of-new-data-centre-capacity-in-h2-2026-pushing-total-capacity-to-2-gw-cbre"
+  },
+  {
+   "name": "InfoTechLead — CBRE city shares and investment by year (Oct 2026)",
+   "url": "https://infotechlead.com/data-center/india-data-centre-market-to-hit-2-gw-as-ai-cloud-drive-173-billion-investment-boom-98649"
+  },
+  {
+   "name": "Construction World — Cushman & Wakefield: capacity reaches 1,789 MW in H1 2026 (18 Sep 2026)",
+   "url": "https://www.constructionworld.in/amp/latest-construction-technology/india---s-data-centre-capacity-reaches-1-789-mw-in-h1-2026/97528"
+  },
+  {
+   "name": "Convergence — Crisil: capacity to rise five-fold to 7.5 GW by 2030 (4 Nov 2026)",
+   "url": "https://www.convergence-now.com/artificial-intelligence/indias-data-centre-capacity-to-rise-five-fold-to-7-5-gw-by-2030-%E2%82%B93-lakh-crore-investment-expected/"
+  },
+  {
+   "name": "Telangana Today — rupee closes at 93.44 per US dollar (18 Nov 2026)",
+   "url": "https://telanganatoday.com/rupee-closes-higher-at-93-44-despite-strong-dollar-and-market-weakness"
+  }
+ ],
+ "hero": {
+  "big": "1.57 GW",
+  "label": "India's installed data centre capacity, August 2026, up from 375 MW in 2020 (MeitY)"
+ },
+ "flow": {
+  "title": "Why India is building data centres so fast",
+  "steps": [
+   "Phones, UPI, banking and government services generate ever more data",
+   "Global cloud and AI companies need capacity close to Indian users",
+   "Google, Amazon and others commit tens of billions of dollars",
+   "Mumbai fills up first; Visakhapatnam and Hyderabad come next",
+   "Capacity could reach 7.5–8 GW by 2030, if power keeps up"
+  ]
+ },
+ "photos": [
+  "data center server racks",
+  "data centre server room",
+  "Navi Mumbai skyline"
+ ]
+}

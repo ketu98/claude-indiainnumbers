@@ -1,0 +1,112 @@
+[
+ {
+  "q": "What was India's installed data centre capacity in August 2026, according to MeitY?",
+  "options": [
+   "375 MW",
+   "1.57 GW",
+   "7.5 GW",
+   "15 GW"
+  ],
+  "answer": 1,
+  "why": "1.57 GW, up from 375 MW in 2020."
+ },
+ {
+  "q": "Roughly how many times did capacity grow between 2020 and August 2026?",
+  "options": [
+   "About 4 times",
+   "About 2 times",
+   "About 10 times",
+   "It fell"
+  ],
+  "answer": 0,
+  "why": "From 375 MW to 1,570 MW is about 4.2 times."
+ },
+ {
+  "q": "Which city holds the largest share of India's operational data centre capacity?",
+  "options": [
+   "Chennai",
+   "Bengaluru",
+   "Delhi-NCR",
+   "Mumbai"
+  ],
+  "answer": 3,
+  "why": "Mumbai has about 52%, according to CBRE."
+ },
+ {
+  "q": "What share of new capacity added in H1 2026 came up in Mumbai?",
+  "options": [
+   "94%",
+   "52%",
+   "18%",
+   "6%"
+  ],
+  "answer": 0,
+  "why": "94% of about 130 MW added, says CBRE."
+ },
+ {
+  "q": "How much has Google announced for its AI hub in Visakhapatnam over 2026–2030?",
+  "options": [
+   "$1.5 billion",
+   "$5 billion",
+   "$15 billion",
+   "$173 billion"
+  ],
+  "answer": 2,
+  "why": "$15 billion, about ₹1.4 lakh crore."
+ },
+ {
+  "q": "What total data centre investment commitments has CBRE counted since 2021?",
+  "options": [
+   "₹3.34 lakh crore",
+   "₹15.29 lakh crore",
+   "₹90,000 crore",
+   "₹50 lakh crore"
+  ],
+  "answer": 1,
+  "why": "₹15.29 lakh crore, or US$173 billion."
+ },
+ {
+  "q": "How much operational capacity did Cushman & Wakefield count in the top seven markets at end-June 2026?",
+  "options": [
+   "1,789 MW",
+   "509 MW",
+   "3,860 MW",
+   "825 MW"
+  ],
+  "answer": 0,
+  "why": "1,789 MW across 147 facilities."
+ },
+ {
+  "q": "What utilisation rate does Crisil give for India's existing data centres?",
+  "options": [
+   "About 50%",
+   "About 65%",
+   "About 90%",
+   "About 15%"
+  ],
+  "answer": 2,
+  "why": "Around 90%, with over 95% of under-construction capacity already contracted."
+ },
+ {
+  "q": "What capacity does Crisil expect India to reach by March 2030?",
+  "options": [
+   "2 GW",
+   "4 GW",
+   "20 GW",
+   "About 7.5 GW"
+  ],
+  "answer": 3,
+  "why": "About 7.5 GW, roughly five times today."
+ },
+ {
+  "q": "What did the Union Budget 2026-27 offer eligible foreign cloud providers?",
+  "options": [
+   "A ban on new data centres",
+   "A tax holiday until 2047",
+   "Free electricity",
+   "A 50% import duty"
+  ],
+  "answer": 1,
+  "why": "A tax holiday until 2047."
+ }
+]
