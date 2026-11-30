@@ -142,5 +142,15 @@
    "name": "SolarQuarter — MNRE: 174.547 GW solar as of 31 Oct 2026; 38.737 GW added Jan–Oct 2026 (Nov 2026)",
    "url": "https://solarquarter.com/2026/11/27/indias-solar-pv-capacity-reaches-174-547-gw-with-38-737-gw-added-in-first-ten-months-of-2026/"
   }
- ]
+ ],
+ "github": {
+  "issue": 9,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-01_04-21_ep08_solar-power-share_veda.mp4",
+  "video_file": "2026-12-01_04-21_ep08_solar-power-share_veda.mp4",
+  "path": "videos/2026-12/2026-12-01_04-21_ep08_solar-power-share_veda.mp4",
+  "made": "2026-12-01 04:21",
+  "slot": "Daily",
+  "voice": "VEDA",
+  "kind": "short"
+ }
 }
