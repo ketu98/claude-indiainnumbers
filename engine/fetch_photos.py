@@ -3,7 +3,7 @@
 
 Runs in GitHub Actions (.github/workflows/photos.yml), which has internet access, and commits the results.
 For every article that lists search queries under "photos" (in extras.json next to an episode's article.md, or in a
-tech post.json) and has fewer than 3 photos (site/photos/<slug>/credits.json), it searches Commons, keeps only files under
+tech or facts post.json) and has fewer than 3 photos (site/photos/<slug>/credits.json), it searches Commons, keeps only files under
 CC0 / public domain / CC BY / CC BY-SA, downloads a 1280px JPEG per new query and writes the credits.
 Titles in site/photos/blocklist.json (photos a human rejected) are never used.
 
@@ -52,7 +52,7 @@ def articles():
         if os.path.exists(os.path.join(folder, 'article.md')) and os.path.exists(ex):
             q = json.load(open(ex)).get('photos')
             if q: yield json.load(open(p))['slug'], q
-    for p in glob.glob(os.path.join(ROOT, 'tech', '*', 'post.json')):
+    for p in glob.glob(os.path.join(ROOT, 'tech', '*', 'post.json')) + glob.glob(os.path.join(ROOT, 'facts', '*', 'post.json')):
         d = json.load(open(p))
         if d.get('photos'): yield d['slug'], d['photos']
 

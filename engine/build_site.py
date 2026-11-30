@@ -6,6 +6,7 @@
 
 Pages
   /facts/<slug>/  every public episode with episodes/<folder>/article.md
+  /facts/<slug>/  also every standalone facts/<date>_<slug>/post.json + article.md whose date has arrived (daily article, no video)
   /tech/<slug>/   every tech/<date>_<slug>/post.json + article.md whose date has arrived
 Per article, optional files next to article.md:
   quiz.json   [{"q": "...", "options": ["a", "b", "c", "d"], "answer": 1, "why": "..."}]   (10 questions, answer = index)
@@ -13,7 +14,7 @@ Per article, optional files next to article.md:
                "image": {"src": "https://upload.wikimedia.org/...", "alt": "...", "credit": "Photo: X / Wikimedia Commons, CC BY-SA 4.0", "link": "https://commons.wikimedia.org/wiki/File:..."},
                "flow": {"title": "...", "steps": ["...", "..."]},                         (animated flowchart)
                "videos": [{"id": "<YouTube id>", "title": "..."}]}                         (extra embeds, official channels only)
-  Tech posts may put the same keys straight into post.json.
+  Tech and standalone facts posts may put the same keys straight into post.json.
 Deployed by .github/workflows/site.yml to Cloudflare Pages. No tracking; one small JS file for animations, quizzes and videos.
 """
 import glob, hashlib, html, json, os, re, shutil, sys, datetime as dt
@@ -102,17 +103,26 @@ def load(include_all=False):
                          long=d.get('kind') == 'long', url=f"/facts/{d['slug']}/", sect='facts', vis=visuals_of(d)))
     return sorted(eps, key=lambda e: (e['date'], e['ep']), reverse=True)
 
-def load_tech():
-    posts, today = [], dt.date.today().isoformat()
-    for p in sorted(glob.glob(os.path.join(ROOT, 'tech', '*', 'post.json'))):
+def load_posts(section):
+    """Standalone posts: tech/<date>_<slug>/ (Tech in Numbers) or facts/<date>_<slug>/ (daily India facts, no video)."""
+    posts, today = [], dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).date().isoformat()
+    for p in sorted(glob.glob(os.path.join(ROOT, section, '*', 'post.json'))):
         folder = os.path.dirname(p); art = os.path.join(folder, 'article.md')
         if not os.path.exists(art): continue
         d = json.load(open(p, encoding='utf-8'))
         if d['date'] > today: continue
+        cat = 'tech' if section == 'tech' else d.get('category', '')
         posts.append(entry(d, folder, open(art, encoding='utf-8').read().strip(), ep=0, slug=d['slug'], q=d['title'],
-                           title=d['title'], date=d['date'], cat='tech', vid=None, long=False, url=f"/tech/{d['slug']}/",
-                           sect='tech', vis=[V for V in d.get('charts', []) if V.get('type')]))
+                           title=d['title'], date=d['date'], cat=cat, vid=None, long=False, url=f"/{section}/{d['slug']}/",
+                           sect=section, vis=[V for V in d.get('charts', []) if V.get('type')]))
     return sorted(posts, key=lambda e: (e['date'], e['slug']), reverse=True)
+
+def load_tech(): return load_posts('tech')
+
+def load_facts(include_all=False):
+    """Fact articles from the videos plus the standalone daily facts posts, newest first (a video article wins a slug clash)."""
+    eps = load(include_all); seen = {e['slug'] for e in eps}
+    return sorted(eps + [f for f in load_posts('facts') if f['slug'] not in seen], key=lambda e: (e['date'], e['ep']), reverse=True)
 
 # ------------------------------------------------------------------ numbers
 def indian(n):
@@ -470,7 +480,7 @@ def saved_page():
     return page('/saved/', 'Saved articles', 'Your saved India in Numbers articles.', body, extra_head='<meta name="robots" content="noindex">')
 
 def build(include_all=False):
-    eps = load(include_all); tech = load_tech(); allp = sorted(eps + tech, key=lambda x: x['date'], reverse=True)
+    eps = load_facts(include_all); tech = load_tech(); allp = sorted(eps + tech, key=lambda x: x['date'], reverse=True)
     if os.path.exists(OUT): shutil.rmtree(OUT)
     os.makedirs(OUT)
     def write(path, text):

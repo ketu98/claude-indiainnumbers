@@ -7,7 +7,7 @@ name: Website
 on:
   push:
     branches: [main]
-    paths: ['site/**', 'tech/**', 'episodes/**/*.md', 'episodes/**/*.json', 'engine/build_site.py', '.github/workflows/site.yml']
+    paths: ['site/**', 'tech/**', 'facts/**', 'episodes/**/*.md', 'episodes/**/*.json', 'engine/build_site.py', '.github/workflows/site.yml']
   schedule:
     - cron: '17 */4 * * *'
   workflow_dispatch:
@@ -34,6 +34,7 @@ jobs:
             episodes
             engine
             tech
+            facts
             site
           sparse-checkout-cone-mode: true
       - uses: actions/setup-python@v5

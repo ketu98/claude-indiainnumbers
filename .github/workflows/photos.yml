@@ -5,7 +5,7 @@ name: Topic photos
 on:
   push:
     branches: [main]
-    paths: ['episodes/**/extras.json', 'tech/**/post.json', 'engine/fetch_photos.py', '.github/workflows/photos.yml']
+    paths: ['episodes/**/extras.json', 'tech/**/post.json', 'facts/**/post.json', 'engine/fetch_photos.py', '.github/workflows/photos.yml']
   workflow_dispatch:
 
 permissions:
@@ -28,6 +28,7 @@ jobs:
             episodes
             engine
             tech
+            facts
             site
           sparse-checkout-cone-mode: true
       - name: Fetch photos
