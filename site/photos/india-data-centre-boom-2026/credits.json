@@ -1,0 +1,35 @@
+[
+ {
+  "title": "File:Racks Amravati Data Center.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Racks_Amravati_Data_Center.jpg/1280px-Racks_Amravati_Data_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Racks_Amravati_Data_Center.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "PiDatacenters",
+  "desc": "Data Storage Racks at Pi Data Centers",
+  "file": "1.jpg",
+  "query": "data center server racks"
+ },
+ {
+  "title": "File:CERN Server 03.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/CERN_Server_03.jpg/1280px-CERN_Server_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:CERN_Server_03.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Florian Hirzinger - www.fh-ap.com",
+  "desc": "Server room in CERN (Switzerland)",
+  "file": "2.jpg",
+  "query": "data centre server room"
+ },
+ {
+  "title": "File:Navi Mumbai Maharashtra.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Navi_Mumbai_Maharashtra.jpg/1280px-Navi_Mumbai_Maharashtra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Navi_Mumbai_Maharashtra.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "This Now",
+  "desc": "Skyline of Vashi, Navi Mumbai",
+  "file": "3.jpg",
+  "query": "Navi Mumbai skyline"
+ }
+]
