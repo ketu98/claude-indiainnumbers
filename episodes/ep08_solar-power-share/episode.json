@@ -153,5 +153,24 @@
   "voice": "VEDA",
   "kind": "short"
  },
- "upload": {}
+ "upload": {
+  "video_id": "4vTthT87Ve8",
+  "url": "https://youtube.com/shorts/4vTthT87Ve8",
+  "video_file": "2026-12-01_04-21_ep08_solar-power-share_veda.mp4",
+  "slot": null,
+  "slot_mode": "now",
+  "uploaded": "2026-12-01 09:18",
+  "publish_at": "2026-12-01T09:18+05:30",
+  "title": "Only 9.5% of India's electricity comes from the sun ☀️",
+  "hashtags": [
+   "#SolarEnergy",
+   "#SolarPower",
+   "#India",
+   "#Shorts",
+   "#RenewableEnergy",
+   "#IndiaInNumbers"
+  ],
+  "error": null,
+  "published": "2026-12-01 09:18"
+ }
 }
