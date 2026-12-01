@@ -1,0 +1,5 @@
+{
+ "hero": {"big": "100 cr cups", "label": "of tea India drinks every day (est., 2024-25)"},
+ "flow": {"title": "From 1,103 million kg to 100 crore cups", "steps": ["India keeps about 1,103 million kg of tea a year (2024-25)", "Divide by 365: about 30 lakh kg a day", "A cup uses about 3 g of tea leaves", "30 lakh kg ÷ 3 g ≈ 100 crore cups a day"]},
+ "photos": ["Darjeeling tea garden", "Munnar tea plantation", "masala chai kulhad"]
+}

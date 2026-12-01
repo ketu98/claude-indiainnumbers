@@ -1,0 +1,12 @@
+[
+ {"q": "Roughly how many cups of tea does India drink a day?", "options": ["About 10 crore", "About 100 crore", "About 1,000 crore", "About 1 crore"], "answer": 1, "why": "About 30 lakh kg of tea a day makes a little over 100 crore cups at 3 g a cup."},
+ {"q": "How much tea did India keep for use at home in 2024-25?", "options": ["About 280 million kg", "About 6,957 million kg", "About 1,395 million kg", "About 1,103 million kg"], "answer": 3, "why": "The Tea Board puts domestic retention at about 1,103 million kg in 2024-25."},
+ {"q": "About how much tea is that per day?", "options": ["30 lakh kg", "3 lakh kg", "3 crore kg", "300 kg"], "answer": 0, "why": "1,103 million kg divided by 365 is about 30 lakh kg a day."},
+ {"q": "What share of the world's tea drinking happens in India?", "options": ["About 5%", "About 53%", "About 18%", "About 40%"], "answer": 2, "why": "India accounted for about 18% of global tea consumption in 2024."},
+ {"q": "Which country grows more tea than India?", "options": ["Kenya", "Sri Lanka", "China", "Turkey"], "answer": 2, "why": "China grew 3,740 million kg in 2024, against India's 1,304 million kg."},
+ {"q": "How much tea did the world drink in 2024?", "options": ["About 1,304 million kg", "About 6,957 million kg", "About 3,740 million kg", "About 15,000 million kg"], "answer": 1, "why": "Global tea consumption was about 6,957 million kg in 2024."},
+ {"q": "How much tea did India produce in 2025?", "options": ["1,395.53 million kg", "598 million kg", "3,740 million kg", "280.40 million kg"], "answer": 0, "why": "Tea Board data put India's 2025 production at 1,395.53 million kg."},
+ {"q": "How much tea did India export in 2025?", "options": ["About 1,103 million kg", "About 62 million kg", "About 598 million kg", "A record 280.40 million kg"], "answer": 3, "why": "India exported a record 280.40 million kg of tea in 2025."},
+ {"q": "What were India's tea exports worth in 2025?", "options": ["About ₹848 crore", "About ₹84,884 crore", "About ₹8,488 crore", "About ₹1,103 crore"], "answer": 2, "why": "Tea exports earned about ₹8,488 crore in 2025."},
+ {"q": "What share of Indian households drink tea, according to a Tea Board study?", "options": ["About 45%", "About 88%", "About 64%", "About 99%"], "answer": 1, "why": "Close to 88% of households reported drinking tea."}
+]

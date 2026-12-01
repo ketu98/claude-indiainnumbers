@@ -10,3 +10,4 @@
 | 06 | 2026-11-29 | nature | then-now | short | q01 | - | How many tigers live in India right now? | India's tigers: from 1,411 to 3,682 in 16 years 🐅 |
 | 07 | 2026-11-30 | space | guess | short | q02 | - | How many satellites has ISRO launched so far? | ISRO has launched 434 foreign satellites for 34 countries 🚀 |
 | 08 | 2026-12-01 | energy | classic | short | - | - | How much of India's power comes from the sun? | Only 9.5% of India's electricity comes from the sun ☀️ |
+| 09 | 2026-12-02 | food | versus | short | - | - | How many cups of tea does India drink a day? | India drinks 100 CRORE cups of tea every day ☕ |
