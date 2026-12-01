@@ -158,5 +158,24 @@
   "slot": "Daily",
   "voice": "VEDA",
   "kind": "short"
+ },
+ "upload": {
+  "video_id": "sj3cWHMNZzY",
+  "url": "https://youtube.com/shorts/sj3cWHMNZzY",
+  "video_file": "2026-12-02_04-21_ep09_chai-cups-a-day_veda.mp4",
+  "slot": "08:30",
+  "slot_mode": "fixed",
+  "uploaded": "2026-12-02 04:22",
+  "publish_at": "2026-12-02T08:30+05:30",
+  "title": "India drinks 100 CRORE cups of tea every day ☕",
+  "hashtags": [
+   "#Chai",
+   "#Tea",
+   "#India",
+   "#Shorts",
+   "#IndiaFacts",
+   "#IndiaInNumbers"
+  ],
+  "error": null
  }
 }
