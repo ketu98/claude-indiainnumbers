@@ -1,0 +1,112 @@
+[
+ {
+  "q": "How many foreign tourist arrivals did India record in 2025?",
+  "options": [
+   "99.52 lakh",
+   "91.49 lakh",
+   "1.09 crore",
+   "2.02 crore"
+  ],
+  "answer": 1,
+  "why": "91.49 lakh (91,48,766), according to India Tourism Statistics 2026."
+ },
+ {
+  "q": "Which country sent the most foreign tourists to India in 2025?",
+  "options": [
+   "United Kingdom",
+   "Bangladesh",
+   "United States",
+   "Australia"
+  ],
+  "answer": 2,
+  "why": "The USA, with 18,41,772 arrivals (20.1%)."
+ },
+ {
+  "q": "By roughly how much did arrivals from Bangladesh fall in 2025?",
+  "options": [
+   "About 73%",
+   "About 10%",
+   "About 25%",
+   "About 50%"
+  ],
+  "answer": 0,
+  "why": "From 17.5 lakh in 2024 to 4.69 lakh in 2025, about 73% (calculated)."
+ },
+ {
+  "q": "What were India's foreign exchange earnings from tourism in 2025?",
+  "options": [
+   "₹1,16,467 crore",
+   "₹2,93,033 crore",
+   "₹3,50,000 crore",
+   "₹2,76,831 crore"
+  ],
+  "answer": 3,
+  "why": "₹2,76,831 crore (US$31.7 billion)."
+ },
+ {
+  "q": "Which port of entry handled the largest share of foreign tourists in 2025?",
+  "options": [
+   "Mumbai",
+   "Delhi",
+   "Chennai",
+   "Bengaluru"
+  ],
+  "answer": 1,
+  "why": "Delhi, with 34.9% of all FTAs."
+ },
+ {
+  "q": "What was India's rank in world international tourist arrivals in 2025?",
+  "options": [
+   "10th",
+   "15th",
+   "22nd",
+   "30th"
+  ],
+  "answer": 2,
+  "why": "22nd, with a 1.31% share of world arrivals."
+ },
+ {
+  "q": "Which state recorded the most foreign tourist visits in 2025?",
+  "options": [
+   "Uttar Pradesh",
+   "Goa",
+   "Kerala",
+   "Rajasthan"
+  ],
+  "answer": 0,
+  "why": "Uttar Pradesh, with 45.08 lakh foreign tourist visits."
+ },
+ {
+  "q": "What share of foreign tourists arrived in India by air in 2025?",
+  "options": [
+   "61%",
+   "75%",
+   "83%",
+   "94%"
+  ],
+  "answer": 3,
+  "why": "94% came by air, 5.4% by land and 0.6% by sea."
+ },
+ {
+  "q": "How many departures by Indian nationals were recorded in 2025?",
+  "options": [
+   "1.2 crore",
+   "3.28 crore",
+   "5.6 crore",
+   "92 lakh"
+  ],
+  "answer": 1,
+  "why": "3.28 crore, up 6.3% from 2024."
+ },
+ {
+  "q": "What was the average stay of a foreign tourist in India in 2025?",
+  "options": [
+   "4.2 days",
+   "9.5 days",
+   "30.2 days",
+   "18.48 days"
+  ],
+  "answer": 3,
+  "why": "18.48 days on average."
+ }
+]

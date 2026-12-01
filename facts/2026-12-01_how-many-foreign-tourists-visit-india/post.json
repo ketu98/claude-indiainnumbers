@@ -1,0 +1,137 @@
+{
+ "slug": "how-many-foreign-tourists-visit-india",
+ "title": "How many foreign tourists visit India in a year?",
+ "date": "2026-12-01",
+ "category": "tourism",
+ "topic": "tourism",
+ "charts": [
+  {
+   "type": "bars",
+   "title": "Foreign tourist arrivals in India",
+   "subtitle": "lakh · Ministry of Tourism, India Tourism Statistics 2026",
+   "unit": " lakh",
+   "decimals": 2,
+   "items": [
+    [
+     "2019",
+     109.3
+    ],
+    [
+     "2024",
+     99.52
+    ],
+    [
+     "2025",
+     91.49
+    ]
+   ],
+   "highlight": 2
+  },
+  {
+   "type": "bars",
+   "title": "Top source countries, 2025",
+   "subtitle": "lakh foreign tourist arrivals · Ministry of Tourism",
+   "unit": " lakh",
+   "decimals": 2,
+   "items": [
+    [
+     "USA",
+     18.42
+    ],
+    [
+     "UK",
+     10.84
+    ],
+    [
+     "Australia",
+     5.45
+    ],
+    [
+     "Canada",
+     5.44
+    ],
+    [
+     "Bangladesh",
+     4.69
+    ],
+    [
+     "Malaysia",
+     3.37
+    ]
+   ],
+   "highlight": 0
+  },
+  {
+   "type": "vs",
+   "title": "Arrivals from Bangladesh",
+   "subtitle": "lakh · Ministry of Tourism (fall of 73% calculated)",
+   "a": [
+    "2024",
+    17.5
+   ],
+   "b": [
+    "2025",
+    4.69
+   ],
+   "unit": " lakh",
+   "decimals": 2,
+   "highlight": "b",
+   "pill": {
+    "text": "-73% in a year"
+   }
+  },
+  {
+   "type": "fact",
+   "kicker": "Forex earnings from tourism, 2025 · Ministry of Tourism",
+   "big": "₹2,76,831 cr",
+   "lines": [
+    {
+     "text": "US$31.7 billion, down 5.5% in rupees from 2024"
+    },
+    {
+     "text": "India ranks 18th in world tourism receipts"
+    }
+   ]
+  },
+  {
+   "type": "bigstat",
+   "value": 34.9,
+   "suffix": "%",
+   "label": "of foreign tourists entered through Delhi in 2025",
+   "then": {
+    "text": "Ministry of Tourism"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "Ministry of Tourism — India Tourism Statistics 2026, Chapter 1 (2026)",
+   "url": "https://www.tourism.gov.in/static/uploads/2026/09/a1ff37713ad3922f69778dca13aa65ab.pdf"
+  },
+  {
+   "name": "The Policy Edge — Domestic tourism surges in 2025, but foreign arrivals and earnings fall (28 Sep 2026)",
+   "url": "https://www.policyedge.in/p/domestic-tourism-surges-in-2025-but-foreign-arrivals-and-earnings-fall"
+  },
+  {
+   "name": "PIB — Ministry of Tourism reply on foreign tourist arrivals and e-visas (11 Dec 2025)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202210&reg=3&lang=1"
+  },
+  {
+   "name": "TravTalk India — India logs 9.02 million FTAs, ₹2.73 lakh crore forex in 2025 (provisional)",
+   "url": "https://travtalkindia.com/india-logs-9-02-million-ftas-inr-2-73-lakh-crore-forex-in-2025/"
+  },
+  {
+   "name": "Ministry of Tourism — Annual Tourism Snapshot 2025",
+   "url": "https://tourism.gov.in/sites/default/files/2026-06/Annual%20Tourism%20Snapshot%202025.pdf"
+  }
+ ],
+ "hero": {
+  "big": "91.49 lakh",
+  "label": "foreign tourist arrivals in India in 2025, 8.1% fewer than in 2024 (Ministry of Tourism)"
+ },
+ "photos": [
+  "Taj Mahal Agra tourists",
+  "Hawa Mahal Jaipur",
+  "Gateway of India Mumbai"
+ ]
+}
