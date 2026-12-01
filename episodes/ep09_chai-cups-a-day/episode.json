@@ -5,7 +5,11 @@
  "format": "versus",
  "hook": {
   "text": "Your chai habit is bigger than you think.",
-  "lines": ["Your chai habit", "is bigger than", "you think."],
+  "lines": [
+   "Your chai habit",
+   "is bigger than",
+   "you think."
+  ],
   "stat": "100 crore cups",
   "stat_label": "of tea India drinks EVERY day · est. FY25"
  },
@@ -22,7 +26,10 @@
     "suffix": " lakh kg",
     "label": "1,103 million kg a year ÷ 365 · Tea Board",
     "count_at": "30",
-    "then": {"text": "≈ 100 crore cups (at 3 g a cup)", "at": "CUPS"}
+    "then": {
+     "text": "≈ 100 crore cups (at 3 g a cup)",
+     "at": "CUPS"
+    }
    }
   },
   {
@@ -37,7 +44,10 @@
     "unit": "%",
     "decimals": 0,
     "unit_label": "of global tea consumption",
-    "sub": {"text": "World drank 6,957 million kg", "at": "ALL"}
+    "sub": {
+     "text": "World drank 6,957 million kg",
+     "at": "ALL"
+    }
    }
   },
   {
@@ -48,12 +58,34 @@
     "type": "bars",
     "title": "Who grows the world's tea · 2024",
     "subtitle": "million kg · Source: Tea Board / ITC",
-    "items": [["China", 3740], ["India", 1304], ["Kenya", 598], ["Sri Lanka", 262]],
+    "items": [
+     [
+      "China",
+      3740
+     ],
+     [
+      "India",
+      1304
+     ],
+     [
+      "Kenya",
+      598
+     ],
+     [
+      "Sri Lanka",
+      262
+     ]
+    ],
     "unit": "",
     "decimals": 0,
     "indian": false,
     "highlight": 1,
-    "badges": [{"text": "#2 in the World", "at": "No."}]
+    "badges": [
+     {
+      "text": "#2 in the World",
+      "at": "No."
+     }
+    ]
    }
   },
   {
@@ -63,14 +95,24 @@
    "visual": {
     "type": "cta",
     "title": "Cups a day?",
-    "chips": ["1", "2-3", "4+", "Coffee!"],
+    "chips": [
+     "1",
+     "2-3",
+     "4+",
+     "Coffee!"
+    ],
     "button": "COMMENT"
    }
   }
  ],
  "title": "India drinks 100 CRORE cups of tea every day ☕",
  "description": "India keeps about 1,103 million kg of tea a year at home (Tea Board, 2024-25): roughly 30 lakh kg a day, or over 100 crore cups at about 3 g of tea per cup. That's about 18% of all the tea the world drinks, and only China grows more tea than India. How many cups of chai do you drink a day?",
- "hashtags": ["#Chai", "#Tea", "#India", "#IndiaFacts"],
+ "hashtags": [
+  "#Chai",
+  "#Tea",
+  "#India",
+  "#IndiaFacts"
+ ],
  "youtube": {
   "tags": [
    "how many cups of tea does india drink a day",
@@ -86,10 +128,35 @@
   ]
  },
  "sources": [
-  {"name": "Tea Board of India — Annual Report 2024-25: net domestic retention about 1,103 million kg (2024-25); India 18% of global consumption; world consumption 6,957 and production 7,074 million kg in 2024; China 3,740, India 1,304, Kenya 598, Sri Lanka 262 million kg (ITC)", "url": "https://teaboard.gov.in/pdf/Tea_Board_Annual_Report_2024_25_pdf287.pdf"},
-  {"name": "Tea Board of India — Tea available for domestic consumption, 2020-2023 and FY21-FY24 (1,154 million kg in 2023-24)", "url": "https://www.teaboard.gov.in/pdf/Consumption_Website.pdf"},
-  {"name": "Tea Board of India — Final tea production 2025: 1,395.53 million kg", "url": "https://teaboard.gov.in/pdf/Annual_Production_2025_and_2025_26_pdf5398.pdf"},
-  {"name": "Business Standard — Record tea exports of 280.40 million kg worth ₹8,488 crore in 2025 (Feb 2026)", "url": "https://www.business-standard.com/industry/news/indias-tea-exports-touch-all-time-high-in-2025-126020900317_1.html"},
-  {"name": "Tea Board of India — Study on domestic consumption of tea: 88% of households drink tea", "url": "https://www.teaboard.gov.in/pdf/Executive_Summary_Tea_Consumption_pdf9753.pdf"}
- ]
+  {
+   "name": "Tea Board of India — Annual Report 2024-25: net domestic retention about 1,103 million kg (2024-25); India 18% of global consumption; world consumption 6,957 and production 7,074 million kg in 2024; China 3,740, India 1,304, Kenya 598, Sri Lanka 262 million kg (ITC)",
+   "url": "https://teaboard.gov.in/pdf/Tea_Board_Annual_Report_2024_25_pdf287.pdf"
+  },
+  {
+   "name": "Tea Board of India — Tea available for domestic consumption, 2020-2023 and FY21-FY24 (1,154 million kg in 2023-24)",
+   "url": "https://www.teaboard.gov.in/pdf/Consumption_Website.pdf"
+  },
+  {
+   "name": "Tea Board of India — Final tea production 2025: 1,395.53 million kg",
+   "url": "https://teaboard.gov.in/pdf/Annual_Production_2025_and_2025_26_pdf5398.pdf"
+  },
+  {
+   "name": "Business Standard — Record tea exports of 280.40 million kg worth ₹8,488 crore in 2025 (Feb 2026)",
+   "url": "https://www.business-standard.com/industry/news/indias-tea-exports-touch-all-time-high-in-2025-126020900317_1.html"
+  },
+  {
+   "name": "Tea Board of India — Study on domestic consumption of tea: 88% of households drink tea",
+   "url": "https://www.teaboard.gov.in/pdf/Executive_Summary_Tea_Consumption_pdf9753.pdf"
+  }
+ ],
+ "github": {
+  "issue": 10,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-02_04-21_ep09_chai-cups-a-day_veda.mp4",
+  "video_file": "2026-12-02_04-21_ep09_chai-cups-a-day_veda.mp4",
+  "path": "videos/2026-12/2026-12-02_04-21_ep09_chai-cups-a-day_veda.mp4",
+  "made": "2026-12-02 04:21",
+  "slot": "Daily",
+  "voice": "VEDA",
+  "kind": "short"
+ }
 }
