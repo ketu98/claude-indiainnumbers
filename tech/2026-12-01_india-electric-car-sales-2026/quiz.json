@@ -1,0 +1,12 @@
+[
+ {"q": "How many electric cars were registered on Vahan in India from 1 January to 9 November 2026?", "options": ["3,04,701", "1,95,571", "2,23,602", "5,07,000"], "answer": 0, "why": "3,04,701, the first time India crossed 3 lakh electric cars in a year."},
+ {"q": "How many electric cars were registered in all of 2025?", "options": ["1,24,914", "1,95,571", "2,94,670", "3,50,000"], "answer": 1, "why": "1,95,571, so 2026 was already 56% ahead by 9 November."},
+ {"q": "Which month of 2026 set the record for electric car registrations on Vahan?", "options": ["June", "August", "September", "October"], "answer": 2, "why": "September, with 38,440 registrations, more than double September 2025."},
+ {"q": "According to FADA, what share of all cars sold at retail in October 2026 were electric?", "options": ["3.5%", "8.5%", "14%", "7.3%"], "answer": 3, "why": "7.3%, up from 3.5% in October 2025."},
+ {"q": "How did FADA's October 2026 electric car count compare with Vahan's?", "options": ["FADA 37,049 vs Vahan 37,516", "FADA 20,995 vs Vahan 37,516", "Both counted exactly 37,516", "FADA 38,440 vs Vahan 37,049"], "answer": 0, "why": "FADA counted 37,049 and Vahan 37,516: a small gap between two trackers."},
+ {"q": "Which brand led India's electric car market in 2026 so far?", "options": ["Mahindra", "Tata Motors", "MG", "VinFast"], "answer": 1, "why": "Tata Motors, with 1,20,895 cars, about 39.7% of the market."},
+ {"q": "Roughly what share of the electric car market do Tata, Mahindra and MG hold together?", "options": ["About 50%", "About 65%", "About 81%", "About 95%"], "answer": 2, "why": "About 81% of the 3,04,701 cars registered from January to 9 November."},
+ {"q": "What happened to total car retail sales (all fuels) in October 2026, according to FADA?", "options": ["Rose 76%", "Stayed flat", "Rose 14%", "Fell 14%"], "answer": 3, "why": "Total car retail fell 14% from October 2025, while electric cars rose 76.5%."},
+ {"q": "By how much did electric two-wheeler registrations rise in November 2026 versus November 2025?", "options": ["About 25%", "About 50%", "About 79%", "About 120%"], "answer": 2, "why": "About 79%, to 2,23,602 units, helped by Diwali falling on 8 November."},
+ {"q": "How many public EV charging stations did the Ministry of Heavy Industries count in July 2026?", "options": ["16,561", "52,718", "1,20,895", "8,771"], "answer": 1, "why": "52,718 stations, of which 16,561 had fast chargers for cars."}
+]

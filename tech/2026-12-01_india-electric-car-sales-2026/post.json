@@ -1,0 +1,41 @@
+{
+ "slug": "india-electric-car-sales-2026",
+ "title": "How many electric cars are Indians buying in 2026?",
+ "date": "2026-12-01",
+ "topic": "EVs",
+ "charts": [
+  {"type": "vs", "title": "Electric cars registered in India, full year vs 2026 so far",
+   "subtitle": "units · Vahan via Autocar India (2026 = 1 Jan–9 Nov)",
+   "a": ["2025 (full year)", 195571], "b": ["2026 (to 9 Nov)", 304701],
+   "unit": "", "decimals": 0, "highlight": "b", "pill": {"text": "+56% with 7 weeks to go"}},
+  {"type": "bars", "title": "Electric cars registered per month, 2026",
+   "subtitle": "units · Vahan via Autocar India",
+   "unit": "", "decimals": 0,
+   "items": [["Jan", 21568], ["Feb", 16300], ["Mar", 25502], ["Apr", 25984], ["May", 28416], ["Jun", 33640], ["Jul", 34717], ["Aug", 32587], ["Sep", 38440], ["Oct", 37516]],
+   "highlight": 8},
+  {"type": "vs", "title": "Share of new cars that are electric, October",
+   "subtitle": "% of car retail sales · FADA",
+   "a": ["Oct 2025", 3.5], "b": ["Oct 2026", 7.3],
+   "unit": "%", "decimals": 1, "highlight": "b", "pill": {"text": "about 1 in 13 new cars"}},
+  {"type": "bars", "title": "Top electric car brands, 2026 so far",
+   "subtitle": "% of units registered, 1 Jan–9 Nov · Vahan via Autocar India",
+   "unit": "%", "decimals": 1,
+   "items": [["Tata", 39.7], ["Mahindra", 22.9], ["MG", 18.7], ["VinFast", 5.2], ["Maruti Suzuki", 4.1], ["Kia", 2.5]],
+   "highlight": 0},
+  {"type": "bigstat", "value": 79, "suffix": "%",
+   "label": "rise in electric two-wheelers registered, November 2026 vs November 2025 (2,23,602 units)",
+   "then": {"text": "Vahan via ElecTree"}}
+ ],
+ "sources": [
+  {"name": "Autocar India — Annual EV sales cross 3 lakh mark for the first time in 2026 (11 Nov 2026)", "url": "https://www.autocarindia.com/car-news/annual-ev-sales-cross-3-lakh-mark-for-the-first-time-in-2026-441297"},
+  {"name": "Autocar India — Electric car retail sales surge 76 percent in October 2026 (FADA data, 9 Nov 2026)", "url": "https://www.autocarindia.com/car-news/ev-retail-sales-surge-76-percent-in-october-2026-441290"},
+  {"name": "Autocar Professional — Electric PV retail surges 76% in October 2026 (6 Nov 2026)", "url": "https://www.autocarpro.in/news/electric-pv-retail-surges-76-percent-in-october-2026-as-tata-and-mahindra-lead-volume-growth-135802"},
+  {"name": "CarToQ — Electric car sales cross 3 lakh units in 2026", "url": "https://www.cartoq.com/car-news/electric-car-sales-3-lakh-units-2026/"},
+  {"name": "ElecTree — Electric two-wheeler sales in November 2026 (1 Dec 2026)", "url": "https://evelectree.com/article/electric-two-wheeler-sales-november-2026-1397"},
+  {"name": "Entrackr — Ola Electric drops out of top five in November EV sales (1 Dec 2026)", "url": "https://entrackr.com/news/ola-electric-drops-out-of-top-five-in-november-ev-sales-12855187"}
+ ],
+ "hero": {"big": "3,04,701", "label": "electric cars registered in India, 1 Jan–9 Nov 2026: the first year above 3 lakh (Vahan)"},
+ "flow": {"title": "How India's electric car boom built up",
+  "steps": ["More models across price bands, from small hatchbacks to big SUVs", "Longer range, lifetime battery warranties and battery rental plans", "Low running cost per km compared with petrol and diesel", "Monthly registrations double: 38,440 in September 2026", "EVs reach 7.3% of new car sales, and 3 lakh in a year"]},
+ "photos": ["electric car charging station India", "Tata Nexon EV", "EV charging point India"]
+}
