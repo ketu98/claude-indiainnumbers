@@ -1,0 +1,112 @@
+[
+ {
+  "q": "How many UPI payments were made in November 2026, according to NPCI?",
+  "options": [
+   "20.47 billion",
+   "24.72 billion",
+   "25.47 billion",
+   "31.13 billion"
+  ],
+  "answer": 1,
+  "why": "24.72 billion payments, down 2.9% from October but up 21% from a year earlier."
+ },
+ {
+  "q": "What was the total value of UPI payments in November 2026?",
+  "options": [
+   "₹26.32 lakh crore",
+   "₹29.37 lakh crore",
+   "₹31.13 lakh crore",
+   "₹7.07 lakh crore"
+  ],
+  "answer": 2,
+  "why": "₹31.13 lakh crore, up 18% from ₹26.32 lakh crore in November 2025."
+ },
+ {
+  "q": "About how many UPI payments were made per day in November 2026?",
+  "options": [
+   "602 million",
+   "700 million",
+   "751 million",
+   "824 million"
+  ],
+  "answer": 3,
+  "why": "About 824 million a day, the highest daily average so far."
+ },
+ {
+  "q": "Why did November's monthly UPI total fall below October's?",
+  "options": [
+   "November has one day fewer than October",
+   "UPI had a long outage",
+   "Fewer banks were live",
+   "A new fee was introduced"
+  ],
+  "answer": 0,
+  "why": "November has 30 days to October's 31; per day, November was higher (about 824 million vs 822 million)."
+ },
+ {
+  "q": "Roughly how many UPI payments happened every second in November 2026?",
+  "options": [
+   "9,500",
+   "950",
+   "95,000",
+   "2,500"
+  ],
+  "answer": 0,
+  "why": "About 9,500 a second, averaged over the whole month."
+ },
+ {
+  "q": "By how much did UPI payment volume grow from November 2025 to November 2026?",
+  "options": [
+   "6%",
+   "21%",
+   "32%",
+   "50%"
+  ],
+  "answer": 1,
+  "why": "Volume grew 21%, from 20.47 billion to 24.72 billion."
+ },
+ {
+  "q": "What was the average UPI payment size in November 2026 (calculated)?",
+  "options": [
+   "₹1,259",
+   "₹459",
+   "₹2,000",
+   "₹3,120"
+  ],
+  "answer": 0,
+  "why": "About ₹1,259, down from about ₹1,286 a year earlier."
+ },
+ {
+  "q": "Which app handled the largest share of UPI transactions in September 2026?",
+  "options": [
+   "Google Pay",
+   "Paytm",
+   "PhonePe",
+   "BHIM"
+  ],
+  "answer": 2,
+  "why": "PhonePe, with 45.6% of transactions, ahead of Google Pay at 32.2%."
+ },
+ {
+  "q": "According to RBI data for the first half of 2026, what share of India's payment transactions by number went through UPI?",
+  "options": [
+   "45.6%",
+   "63%",
+   "9.6%",
+   "86.7%"
+  ],
+  "answer": 3,
+  "why": "86.7% by number, though only 9.6% by value."
+ },
+ {
+  "q": "How many banks were live on UPI in 2025-26?",
+  "options": [
+   "44",
+   "250",
+   "703",
+   "1,500"
+  ],
+  "answer": 2,
+  "why": "703 banks, up from 44 in 2016-17, according to the finance ministry."
+ }
+]

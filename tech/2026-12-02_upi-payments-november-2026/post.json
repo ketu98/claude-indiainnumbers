@@ -1,0 +1,148 @@
+{
+ "slug": "upi-payments-november-2026",
+ "title": "Did UPI payments fall in November 2026?",
+ "date": "2026-12-02",
+ "topic": "payments",
+ "charts": [
+  {
+   "type": "vs",
+   "title": "UPI payments per day, October vs November 2026",
+   "subtitle": "million per day · calculated from NPCI monthly totals",
+   "a": [
+    "Oct 2026",
+    822
+   ],
+   "b": [
+    "Nov 2026",
+    824
+   ],
+   "unit": " M",
+   "decimals": 0,
+   "highlight": "b",
+   "pill": {
+    "text": "record daily average"
+   }
+  },
+  {
+   "type": "vs",
+   "title": "UPI payments in November, a year apart",
+   "subtitle": "billion transactions · NPCI",
+   "a": [
+    "Nov 2025",
+    20.47
+   ],
+   "b": [
+    "Nov 2026",
+    24.72
+   ],
+   "unit": " bn",
+   "decimals": 2,
+   "highlight": "b",
+   "pill": {
+    "text": "+21% in a year"
+   }
+  },
+  {
+   "type": "bars",
+   "title": "UPI value by month, 2026",
+   "subtitle": "₹ lakh crore · NPCI",
+   "unit": "",
+   "decimals": 2,
+   "items": [
+    [
+     "Sep 2026",
+     29.37
+    ],
+    [
+     "Oct 2026",
+     31.53
+    ],
+    [
+     "Nov 2026",
+     31.13
+    ]
+   ],
+   "highlight": 2
+  },
+  {
+   "type": "bars",
+   "title": "Share of UPI transactions by app · September 2026",
+   "subtitle": "% of volume · NPCI, via Business Today",
+   "unit": "%",
+   "decimals": 1,
+   "items": [
+    [
+     "PhonePe",
+     45.6
+    ],
+    [
+     "Google Pay",
+     32.2
+    ],
+    [
+     "Paytm",
+     8.1
+    ]
+   ],
+   "highlight": 0
+  },
+  {
+   "type": "fact",
+   "kicker": "Average UPI payment, November 2026 · calculated from NPCI",
+   "big": "₹1,259",
+   "lines": [
+    {
+     "text": "Down from about ₹1,286 in November 2025"
+    },
+    {
+     "text": "UPI is 86.7% of India's payments by count, 9.6% by value (RBI, H1 2026)"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "NPCI — UPI product statistics",
+   "url": "https://npci.org.in/product/upi/product-statistics"
+  },
+  {
+   "name": "Business Today — UPI in November: about 9,500 payments every second, and a record 824 million a day (1 Dec 2026)",
+   "url": "https://www.businesstoday.in/latest/trends/photo/upi-in-november-about-9500-payments-every-second-and-a-record-824-million-a-day-570538-2026-12-01"
+  },
+  {
+   "name": "Punekar News — UPI transactions rise 21% to 24.72 billion in November 2026 (1 Dec 2026)",
+   "url": "https://www.punekarnews.in/upi-transactions-rise-21-to-24-72-billion-in-november-2026/"
+  },
+  {
+   "name": "Nation Press — UPI hits ₹31.13 lakh crore in November (1 Dec 2026)",
+   "url": "https://www.nationpress.com/national/upi-hits-indian-rupee3113-lakh-crore-in-november"
+  },
+  {
+   "name": "Entrepreneur India — UPI hits record 25.47 bn transactions in October (3 Nov 2026)",
+   "url": "https://india.entrepreneur.com/business-news/upi-hits-record-25-47-bn-transactions-in-october-daily-value-crosses-inr-1-l-cr"
+  },
+  {
+   "name": "Telangana Today — UPI transactions surge 13,000-fold in FY26 (24 Aug 2026)",
+   "url": "https://telanganatoday.com/upi-transactions-surge-13000-fold-to-24162-crore-in-fy26"
+  }
+ ],
+ "hero": {
+  "big": "824 M",
+  "label": "UPI payments a day in November 2026, the highest daily average yet (calculated from NPCI data)"
+ },
+ "flow": {
+  "title": "Why November's UPI total fell, yet daily use rose",
+  "steps": [
+   "October 2026 sets a monthly record: 25.47 billion payments",
+   "November has 30 days, one fewer than October",
+   "Monthly total eases 2.9% to 24.72 billion",
+   "Per day, payments rise to about 824 million, a new high",
+   "Year on year, volume is up 21% and value up 18%"
+  ]
+ },
+ "photos": [
+  "UPI QR code shop India",
+  "Paytm QR code vegetable vendor",
+  "BHIM UPI payment India"
+ ]
+}
