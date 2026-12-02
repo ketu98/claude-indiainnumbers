@@ -1,0 +1,145 @@
+{
+ "slug": "how-long-is-indias-national-highway-network",
+ "title": "How long is India's National Highway network?",
+ "date": "2026-12-02",
+ "category": "transport",
+ "topic": "highways",
+ "charts": [
+  {
+   "type": "vs",
+   "title": "National Highway length",
+   "subtitle": "km · MoRTH (PIB, 14 Jun 2026)",
+   "a": [
+    "2014",
+    91287
+   ],
+   "b": [
+    "2025-26",
+    146572
+   ],
+   "unit": " km",
+   "decimals": 0,
+   "highlight": "b",
+   "pill": {
+    "text": "+61% (calculated)"
+   },
+   "indian": true
+  },
+  {
+   "type": "bars",
+   "title": "National Highways built each year",
+   "subtitle": "km constructed · CareEdge Ratings (via ANI, Aug 2025)",
+   "unit": " km",
+   "decimals": 0,
+   "items": [
+    [
+     "2020-21",
+     13435
+    ],
+    [
+     "2021-22",
+     10457
+    ],
+    [
+     "2022-23",
+     10331
+    ],
+    [
+     "2023-24",
+     12349
+    ],
+    [
+     "2024-25",
+     10660
+    ]
+   ],
+   "highlight": 0,
+   "indian": true
+  },
+  {
+   "type": "vs",
+   "title": "Four-lane-and-above highways",
+   "subtitle": "km · PRS Legislative Research, DFG 2026-27",
+   "a": [
+    "2014",
+    18278
+   ],
+   "b": [
+    "2024",
+    45947
+   ],
+   "unit": " km",
+   "decimals": 0,
+   "highlight": "b",
+   "pill": {
+    "text": "about 2.5×"
+   },
+   "indian": true
+  },
+  {
+   "type": "fact",
+   "kicker": "Share of India's roads · PRS",
+   "big": "2%",
+   "lines": [
+    {
+     "text": "National Highways are about 2% of the road network"
+    },
+    {
+     "text": "but carry about 40% of road traffic"
+    }
+   ]
+  },
+  {
+   "type": "bigstat",
+   "value": 309875,
+   "prefix": "₹",
+   "suffix": " crore",
+   "label": "MoRTH budget for 2026-27 (BE), 8% more than 2025-26 (RE)",
+   "then": {
+    "text": "PRS Legislative Research"
+   },
+   "indian": true
+  }
+ ],
+ "sources": [
+  {
+   "name": "PIB (MoRTH) — Highways transformation powering India's journey towards Viksit Bharat (14 Jun 2026)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2272639"
+  },
+  {
+   "name": "PRS Legislative Research — Demand for Grants 2026-27 analysis: Road Transport and Highways",
+   "url": "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-road-transport-and-highways"
+  },
+  {
+   "name": "All India Radio — NH network grows nearly 61% to over 1.46 lakh km since 2014 (29 Sep 2026)",
+   "url": "https://newsonair.gov.in/indias-national-highway-network-grows-nearly-61-to-over-1-46-lakh-km-since-2014/"
+  },
+  {
+   "name": "All India Radio — NHAI achieves robust growth in NH development during 2025-26 (1 Apr 2026)",
+   "url": "https://www.newsonair.gov.in/nhai-achieves-robust-growth-in-national-highway-development-during-financial-year-2025-26"
+  },
+  {
+   "name": "The Tribune (ANI) — NH construction pace slows to 27 km/day in FY26 from 37 km/day in FY21: CareEdge (Aug 2025)",
+   "url": "https://www.tribuneindia.com/news/business/rate-of-national-highway-construction-slows-to-27-km-day-in-fy26-from-37-km-day-in-fy21-report/amp"
+  }
+ ],
+ "hero": {
+  "big": "1,46,572 km",
+  "label": "length of India's National Highways in 2025-26, up from 91,287 km in 2014 (MoRTH)"
+ },
+ "flow": {
+  "title": "How a National Highway project gets built",
+  "steps": [
+   "MoRTH or NHAI plans a corridor (e.g. under Bharatmala)",
+   "The project is awarded to a builder",
+   "Land is acquired and construction starts",
+   "The finished road opens and tolls are collected through FASTag",
+   "Toll money and asset monetisation help repay NHAI's debt"
+  ]
+ },
+ "photos": [
+  "National Highway India four lane",
+  "Delhi Mumbai Expressway",
+  "Bengaluru Mysuru Expressway"
+ ]
+}
