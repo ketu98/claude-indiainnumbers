@@ -1,0 +1,154 @@
+{
+ "ep": 10,
+ "slug": "foreign-tourists-a-year",
+ "topic": "How many foreign tourists visit India in a year?",
+ "format": "ranking",
+ "hook": {
+  "text": "And the top country isn't a neighbour.",
+  "lines": [
+   "And the top",
+   "country isn't",
+   "a neighbour."
+  ],
+  "stat": "91.5 lakh",
+  "stat_label": "foreign tourists came to India · 2025"
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "TARA",
+   "say": "That's about twenty-five thousand a day. And one in five is American!",
+   "cap": "About 25,000 a DAY. And 1 in 5 is AMERICAN!",
+   "visual": {
+    "type": "bigstat",
+    "title": "Foreign tourists arriving, per day · 2025",
+    "value": 25000,
+    "indian": true,
+    "label": "91,48,766 a year ÷ 365 · Ministry of Tourism",
+    "count_at": "25,000",
+    "then": {
+     "text": "USA: 20.1% of all arrivals",
+     "at": "AMERICAN!"
+    }
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "The top five: America, Britain, Australia, Canada, and then Bangladesh.",
+   "cap": "Top 5: USA, UK, AUSTRALIA, Canada, then Bangladesh.",
+   "visual": {
+    "type": "bars",
+    "title": "Where foreign tourists came from · 2025",
+    "subtitle": "lakh arrivals · Source: Ministry of Tourism",
+    "items": [
+     [
+      "USA",
+      18.4
+     ],
+     [
+      "UK",
+      10.8
+     ],
+     [
+      "Australia",
+      5.5
+     ],
+     [
+      "Canada",
+      5.4
+     ],
+     [
+      "Bangladesh",
+      4.7
+     ]
+    ],
+    "unit": " L",
+    "decimals": 1,
+    "highlight": 0,
+    "badges": [
+     {
+      "text": "#1: 18.4 lakh",
+      "at": "USA,"
+     }
+    ]
+   }
+  },
+  {
+   "spk": "REGINALD",
+   "say": "Yet over three crore Indians flew abroad, old chap. Three of you for every guest.",
+   "cap": "Yet 3.28 CRORE Indians went abroad. 3 of you for every GUEST!",
+   "visual": {
+    "type": "vs",
+    "title": "Coming in vs going out · 2025",
+    "subtitle": "lakh trips",
+    "a": [
+     "Foreigners in",
+     91.5
+    ],
+    "b": [
+     "Indians out",
+     328.3
+    ],
+    "unit": " L",
+    "decimals": 1,
+    "highlight": "b",
+    "pill": {
+     "text": "3.6x more go out",
+     "at": "GUEST!"
+    }
+   }
+  },
+  {
+   "spk": "TARA",
+   "say": "Where would you take a foreign friend first? Tag your travel buddy!",
+   "cap": "Where would you take a FOREIGN friend first? Tag your travel buddy!",
+   "visual": {
+    "type": "cta",
+    "title": "First stop?",
+    "chips": [
+     "Goa",
+     "Jaipur",
+     "Kerala",
+     "Ladakh"
+    ],
+    "button": "COMMENT"
+   }
+  }
+ ],
+ "title": "91.5 LAKH foreign tourists visited India in 2025 ✈️",
+ "description": "India welcomed 91.5 lakh foreign tourists in 2025 (Ministry of Tourism): about 25,000 a day, with the USA, UK, Australia, Canada and Bangladesh the top five sources. Meanwhile 3.28 crore Indians travelled abroad, about 3.6 times as many trips out as foreign tourists in. Where would you take a foreign friend first?",
+ "hashtags": [
+  "#IndiaTourism",
+  "#IncredibleIndia",
+  "#India",
+  "#IndiaFacts"
+ ],
+ "youtube": {
+  "tags": [
+   "how many foreign tourists visit india",
+   "foreign tourist arrivals india 2025",
+   "india tourism statistics",
+   "which country sends most tourists to india",
+   "incredible india",
+   "india tourism 2025",
+   "indians travelling abroad",
+   "foreign tourists in india per day",
+   "india tourism facts",
+   "india facts in numbers"
+  ]
+ },
+ "sources": [
+  {
+   "name": "Ministry of Tourism — Annual Tourism Snapshot 2025 (revised): FTAs 91,48,766 in 2025 vs 99,51,722 in 2024 (−8.1%) and 1,09,30,355 in 2019; excl. Bangladesh 86,80,145 vs 82,01,557 (+5.8%); top sources USA 18,41,772 (20.1%), UK 10,84,310, Australia 5,45,438, Canada 5,44,326, Bangladesh 5.1%; Indian national departures 3,28,29,079; FEEs ₹2,76,831 crore / US$31.69 bn",
+   "url": "https://tourism.gov.in/sites/default/files/2026-06/Annual%20Tourism%20Snapshot%202025.pdf"
+  },
+  {
+   "name": "The Policy Edge — Domestic tourism surges in 2025 but foreign arrivals and earnings fall (Sep 2026), citing the India Tourism Data Compendium 2026: FTAs 91.49 lakh (−8.1%), Bangladesh arrivals down 73.2%",
+   "url": "https://www.policyedge.in/p/domestic-tourism-surges-in-2025-but-foreign-arrivals-and-earnings-fall"
+  },
+  {
+   "name": "CAPA — India records 9m foreign tourist arrivals in 2025 (Feb 2026)",
+   "url": "https://centreforaviation.com/news/india-records-9m-foreign-tourist-arrivals-in-2025-down-9-1348185"
+  }
+ ]
+}

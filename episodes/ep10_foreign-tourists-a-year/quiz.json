@@ -1,0 +1,12 @@
+[
+ {"q": "About how many foreign tourists came to India in 2025?", "options": ["91.5 lakh", "9.15 lakh", "3.28 crore", "1.09 crore"], "answer": 0, "why": "The Ministry of Tourism counted 91,48,766 foreign tourist arrivals in 2025."},
+ {"q": "Roughly how many foreign tourists arrived per day in 2025?", "options": ["About 2,500", "About 25,000", "About 2.5 lakh", "About 90,000"], "answer": 1, "why": "91.5 lakh a year divided by 365 is about 25,000 a day."},
+ {"q": "Which country sent the most foreign tourists to India in 2025?", "options": ["United Kingdom", "Bangladesh", "USA", "Australia"], "answer": 2, "why": "The USA sent about 18.4 lakh visitors, about 20% of all arrivals."},
+ {"q": "What share of foreign tourists came from the USA?", "options": ["About 5%", "About 12%", "About 50%", "About 20%"], "answer": 3, "why": "The USA accounted for 20.1% of foreign tourist arrivals in 2025."},
+ {"q": "Which country was second?", "options": ["United Kingdom", "Canada", "Germany", "Japan"], "answer": 0, "why": "The UK sent about 10.8 lakh visitors, second after the USA."},
+ {"q": "By how much did foreign tourist arrivals change from 2024 to 2025?", "options": ["Up 8.1%", "Down 8.1%", "Up 45%", "No change"], "answer": 1, "why": "Arrivals fell 8.1%, from about 99.5 lakh to 91.5 lakh."},
+ {"q": "Arrivals from which country fell about 73% and drove the decline?", "options": ["Canada", "Sri Lanka", "Bangladesh", "Nepal"], "answer": 2, "why": "Arrivals from Bangladesh fell from about 17.5 lakh to 4.7 lakh."},
+ {"q": "Leaving Bangladesh out, how did foreign arrivals change in 2025?", "options": ["Fell 8.1%", "Fell 73%", "Stayed flat", "Grew 5.8%"], "answer": 3, "why": "Excluding Bangladesh, arrivals rose 5.8%, from about 82 lakh to 86.8 lakh."},
+ {"q": "How many trips abroad did Indians make in 2025?", "options": ["About 3.28 crore", "About 91.5 lakh", "About 1 crore", "About 10 crore"], "answer": 0, "why": "Indian national departures were 3,28,29,079 in 2025, about 3.6 times foreign arrivals."},
+ {"q": "Which was the busiest month for foreign arrivals in 2025?", "options": ["May", "December", "July", "March"], "answer": 1, "why": "December saw about 10.8 lakh arrivals, the most of any month; May was the quietest."}
+]
