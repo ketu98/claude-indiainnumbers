@@ -150,5 +150,15 @@
    "name": "CAPA — India records 9m foreign tourist arrivals in 2025 (Feb 2026)",
    "url": "https://centreforaviation.com/news/india-records-9m-foreign-tourist-arrivals-in-2025-down-9-1348185"
   }
- ]
+ ],
+ "github": {
+  "issue": 11,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-03_04-21_ep10_foreign-tourists-a-year_veda.mp4",
+  "video_file": "2026-12-03_04-21_ep10_foreign-tourists-a-year_veda.mp4",
+  "path": "videos/2026-12/2026-12-03_04-21_ep10_foreign-tourists-a-year_veda.mp4",
+  "made": "2026-12-03 04:21",
+  "slot": "Daily",
+  "voice": "VEDA",
+  "kind": "short"
+ }
 }
