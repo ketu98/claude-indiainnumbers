@@ -1,0 +1,12 @@
+[
+ {"q": "According to ISFR 2023, what share of India's geographical area is under forest and tree cover?", "options": ["25.17%", "33.00%", "21.76%", "18.40%"], "answer": 0, "why": "Forest and tree cover together make up 25.17% (8,27,357 sq km)."},
+ {"q": "Which organisation prepares the India State of Forest Report?", "options": ["ISRO", "Forest Survey of India", "Zoological Survey of India", "Indian Meteorological Department"], "answer": 1, "why": "The Forest Survey of India, Dehradun, prepares it every two years."},
+ {"q": "Which state has the largest area under forest cover?", "options": ["Arunachal Pradesh", "Chhattisgarh", "Madhya Pradesh", "Odisha"], "answer": 2, "why": "Madhya Pradesh leads with 77,073 sq km of forest cover."},
+ {"q": "Which State/UT has the highest forest cover as a share of its area?", "options": ["Mizoram", "Arunachal Pradesh", "Andaman & Nicobar Islands", "Lakshadweep"], "answer": 3, "why": "Lakshadweep has 91.33% of its area under forest cover."},
+ {"q": "By how much did India's forest and tree cover grow between ISFR 2021 and ISFR 2023?", "options": ["1,445 sq km", "156 sq km", "5,227 sq km", "46,707 sq km"], "answer": 0, "why": "It grew by 1,445 sq km, mostly from tree cover outside forests."},
+ {"q": "In FAO's Global Forest Resources Assessment 2025, where does India rank in total forest area?", "options": ["3rd", "9th", "5th", "10th"], "answer": 1, "why": "India moved up to 9th place from 10th."},
+ {"q": "Where does India rank in annual net forest gain in the FAO 2025 assessment?", "options": ["1st", "2nd", "3rd", "9th"], "answer": 2, "why": "India is 3rd, adding about 1,91,000 hectares a year, behind China and Russia."},
+ {"q": "What share of the land does the National Forest Policy, 1988, aim to have under forest or tree cover?", "options": ["One-quarter", "One-half", "One-fifth", "One-third"], "answer": 3, "why": "The goal is one-third (33%) of the geographical area."},
+ {"q": "How many states and UTs have more than 75% of their area under forest cover (ISFR 2023)?", "options": ["Three", "Eight", "Nineteen", "Twelve"], "answer": 1, "why": "Eight, mostly in the north-east; nineteen have more than 33%."},
+ {"q": "What additional carbon sink had India created by ISFR 2023, measured from 2005?", "options": ["0.81 billion tonnes", "3.0 billion tonnes", "2.29 billion tonnes", "7.28 billion tonnes"], "answer": 2, "why": "2.29 billion tonnes of CO2 equivalent, against a 2030 target of 2.5 to 3 billion tonnes."}
+]

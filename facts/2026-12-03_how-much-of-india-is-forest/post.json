@@ -1,0 +1,152 @@
+{
+ "slug": "how-much-of-india-is-forest",
+ "title": "How much of India is covered by forest?",
+ "date": "2026-12-03",
+ "category": "nature",
+ "topic": "forests",
+ "charts": [
+  {
+   "type": "bars",
+   "title": "India's green cover, by type",
+   "subtitle": "sq km · India State of Forest Report 2023 (FSI / MoEFCC)",
+   "unit": " sq km",
+   "decimals": 0,
+   "items": [
+    [
+     "Forest cover",
+     715343
+    ],
+    [
+     "Tree cover",
+     112014
+    ],
+    [
+     "Mangrove cover",
+     4992
+    ]
+   ],
+   "highlight": 0
+  },
+  {
+   "type": "vs",
+   "title": "Forest and tree cover vs the policy goal",
+   "subtitle": "% of geographical area · ISFR 2023; goal from National Forest Policy 1988",
+   "a": [
+    "Now (2023)",
+    25.17
+   ],
+   "b": [
+    "Goal",
+    33.0
+   ],
+   "unit": "%",
+   "decimals": 2,
+   "highlight": "a",
+   "pill": {
+    "text": "2,57,440 sq km short (calculated)"
+   }
+  },
+  {
+   "type": "bars",
+   "title": "Largest forest cover, by state",
+   "subtitle": "sq km · ISFR 2023 (PIB)",
+   "unit": " sq km",
+   "decimals": 0,
+   "items": [
+    [
+     "Madhya Pradesh",
+     77073
+    ],
+    [
+     "Arunachal Pradesh",
+     65882
+    ],
+    [
+     "Chhattisgarh",
+     55812
+    ]
+   ],
+   "highlight": 0
+  },
+  {
+   "type": "bars",
+   "title": "Greenest by share of land",
+   "subtitle": "% of area under forest · ISFR 2023 (PIB)",
+   "unit": "%",
+   "decimals": 2,
+   "items": [
+    [
+     "Lakshadweep",
+     91.33
+    ],
+    [
+     "Mizoram",
+     85.34
+    ],
+    [
+     "Andaman & Nicobar",
+     81.62
+    ]
+   ],
+   "highlight": 1
+  },
+  {
+   "type": "fact",
+   "kicker": "India vs the world · FAO Global Forest Resources Assessment 2025",
+   "big": "9th",
+   "lines": [
+    {
+     "text": "in total forest area (up from 10th): 72.7 million hectares, about 2% of the world"
+    },
+    {
+     "text": "3rd in net forest gain: about 1,91,000 hectares a year, 2015-2025"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "PIB — MoEFCC releases India State of Forest Report 2023 (21 Dec 2024)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2086742"
+  },
+  {
+   "name": "PIB — India's Green Recovery (27 Dec 2024)",
+   "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2088477"
+  },
+  {
+   "name": "Forest Survey of India — India State of Forest Report 2023",
+   "url": "https://fsi.nic.in/forest-report-2023"
+  },
+  {
+   "name": "PIB factsheet — India's Expanding Green Footprint (FAO GFRA 2025, Oct 2025)",
+   "url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=150425"
+  },
+  {
+   "name": "The Tribune (PTI) — India rises to 9th spot globally in forest area (22 Oct 2025)",
+   "url": "https://www.tribuneindia.com/news/india/india-rises-to-9th-spot-globally-in-forest-area-retains-3rd-position-in-forest-gain-un-report"
+  },
+  {
+   "name": "Down To Earth — Forest cover increases but degradation seen inside recorded forests (21 Dec 2024)",
+   "url": "https://www.downtoearth.org.in/forests/forest-cover-increases-but-degradation-decline-in-density-seen-inside-recorded-forests-sofr-2023"
+  }
+ ],
+ "hero": {
+  "big": "25.17%",
+  "label": "of India is under forest and tree cover (ISFR 2023)"
+ },
+ "flow": {
+  "title": "How India measures its forests",
+  "steps": [
+   "Satellites photograph the whole country",
+   "Forest Survey of India maps tree canopy density",
+   "Field teams check the maps on the ground",
+   "Patches over 1 ha with more than 10% canopy count as forest",
+   "Results are published every two years in the ISFR"
+  ]
+ },
+ "photos": [
+  "Western Ghats forest",
+  "Mizoram forest hills",
+  "Sundarbans mangrove forest"
+ ]
+}
