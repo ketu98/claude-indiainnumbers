@@ -1,0 +1,12 @@
+[
+ {"q": "How much did Indian startups raise in November 2026, according to Entrackr?", "options": ["$857 million", "$1.7 billion", "$25 million", "$3.5 billion"], "answer": 0, "why": "Entrackr counted $857 million, about ₹7,970 crore."},
+ {"q": "What do Inc42's four weekly reports for November add up to?", "options": ["$969 million", "$718.2 million", "$2.2 billion", "$130 million"], "answer": 1, "why": "$255M + $25.2M + $291.3M + $146.7M = $718.2 million."},
+ {"q": "How did November 2026 compare with October 2026 in Entrackr's count?", "options": ["Down 50%", "Unchanged", "Up 26%", "Up 300%"], "answer": 2, "why": "Entrackr called it a 26% rebound from October."},
+ {"q": "How much did Entrackr count for November 2025?", "options": ["$500 million", "$718 million", "$1.2 billion", "$969 million"], "answer": 3, "why": "$969 million across 108 deals, so November 2026 was about 12% lower."},
+ {"q": "How much did startups raise in the week of 9–13 November 2026 (Inc42)?", "options": ["$25.2 million", "$255 million", "$146.7 million", "$291.3 million"], "answer": 0, "why": "Just $25.2 million across nine deals, the weakest week of the year."},
+ {"q": "Which company raised the biggest round of November 2026?", "options": ["Finnable", "GIVA", "Dreamteam", "Style Union"], "answer": 1, "why": "Jewellery brand GIVA raised about $103 million."},
+ {"q": "Which company raised $80 million in a Series C round led by NBCUniversal and Hornbill Capital?", "options": ["AidenAI", "Humyn Labs", "EloElo Group", "Bharat Semi"], "answer": 2, "why": "EloElo Group raised $80 million."},
+ {"q": "In the week of 16–20 November, how much went to AI startups (Inc42)?", "options": ["$8 million", "$24 million", "$600 million", "$114 million"], "answer": 3, "why": "Seven AI deals were worth $114 million that week."},
+ {"q": "According to Tracxn, how did the number of funding rounds in Jan–Sep 2026 compare with a year earlier?", "options": ["Up 38%", "Down 38%", "Unchanged", "Down 90%"], "answer": 1, "why": "Rounds fell 38%, even though money raised rose to $10.3 billion."},
+ {"q": "How much did Inc42 count for July–September 2026, compared with Entrackr's $2.9 billion?", "options": ["$0.9 billion", "$4.4 billion", "$2.2 billion", "$10.3 billion"], "answer": 2, "why": "Inc42 counted $2.2 billion across 210 deals; trackers count differently."}
+]

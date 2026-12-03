@@ -1,0 +1,91 @@
+{
+ "slug": "indian-startup-funding-november-2026",
+ "title": "How much money did Indian startups raise in November 2026?",
+ "date": "2026-12-03",
+ "topic": "startups",
+ "charts": [
+  {
+   "type": "vs",
+   "title": "November startup funding: two trackers",
+   "subtitle": "US$ million · Entrackr monthly report; Inc42 total calculated from its four weekly reports",
+   "a": ["Inc42", 718.2],
+   "b": ["Entrackr", 857],
+   "unit": " M",
+   "decimals": 1,
+   "highlight": "b",
+   "pill": {"text": "Gap of about $139 M"}
+  },
+  {
+   "type": "bars",
+   "title": "Funding week by week, November 2026",
+   "subtitle": "US$ million · Inc42 weekly roundups",
+   "unit": " M",
+   "decimals": 1,
+   "items": [
+    ["2–6 Nov", 255],
+    ["9–13 Nov", 25.2],
+    ["16–20 Nov", 291.3],
+    ["23–27 Nov", 146.7]
+   ],
+   "highlight": 1
+  },
+  {
+   "type": "vs",
+   "title": "November funding, a year apart",
+   "subtitle": "US$ million · Entrackr",
+   "a": ["Nov 2025", 969],
+   "b": ["Nov 2026", 857],
+   "unit": " M",
+   "decimals": 0,
+   "highlight": "b",
+   "pill": {"text": "About -12% (calculated)"}
+  },
+  {
+   "type": "bars",
+   "title": "Biggest rounds of November 2026",
+   "subtitle": "US$ million · Inc42",
+   "unit": " M",
+   "decimals": 1,
+   "items": [
+    ["GIVA", 103],
+    ["EloElo Group", 80],
+    ["Dreamteam", 53],
+    ["Style Union", 51.8],
+    ["Humyn Labs", 47],
+    ["Finnable", 43.8]
+   ],
+   "highlight": 0
+  },
+  {
+   "type": "bigstat",
+   "value": 38,
+   "suffix": "%",
+   "label": "fewer startup funding rounds in Jan–Sep 2026 than a year earlier, while money raised rose to $10.3 billion",
+   "then": {"text": "Tracxn"}
+  }
+ ],
+ "sources": [
+  {"name": "Entrackr — Indian startup funding rebounds 26% to $857 Mn in November (1 Dec 2026)", "url": "https://entrackr.com/report/indian-startup-funding-rebounds-26-to-857-mn-in-november-12855566"},
+  {"name": "Entrackr — Indian startup funding slips to $969 Mn in November (1 Dec 2025)", "url": "https://entrackr.com/report/monthly-funding-report/indian-startup-funding-slips-to-969-mn-in-november-despite-ipo-rush-10827424"},
+  {"name": "Inc42 — From GIVA To EloElo Group, Indian startups raised $255 Mn this week (7 Nov 2026)", "url": "https://inc42.com/buzz/from-giva-to-eloelo-group-indian-startups-raised-255-mn-this-week/"},
+  {"name": "Inc42 — From Greenjoules To mistEO, Indian startups raised over $25 Mn this week (14 Nov 2026)", "url": "https://inc42.com/buzz/from-greenjoules-to-misteo-indian-startups-raised-over-25-mn-this-week/"},
+  {"name": "Inc42 — From Dreamteam To Boba Bhai, Indian startups raised over $291 Mn this week (21 Nov 2026)", "url": "https://inc42.com/buzz/from-dreamteam-to-boba-bhai-indian-startups-raised-over-291-mn-this-week/"},
+  {"name": "Inc42 — From Finnable To M, Indian startups raised about $147 Mn this week (28 Nov 2026)", "url": "https://inc42.com/buzz/from-finnable-to-m-indian-startups-raised-about-147-mn-this-week/"},
+  {"name": "YourStory — Weekly funding roundup Nov 14–20 (Nov 2026)", "url": "https://yourstory.com/2026/11/weekly-funding-roundup-nov-14-20-vc-funding-bounces-back-after-record-low-last-week"},
+  {"name": "100xFounder — Indian startups raised $2.2B in Q3 2026 (Inc42, Entrackr and Tracxn figures)", "url": "https://100xfounder.com/indian-startups-raised-2-2b-in-q3-2026-as-deal-count-fell-13/"},
+  {"name": "BW People — India tech startups raise $10.3 Bn in 9M 2026, funding rounds fall 38% (Tracxn)", "url": "https://www.bwpeople.in/article/india-tech-startups-raise-10-3-bn-in-9m-2026-funding-rounds-fall-38-625626"},
+  {"name": "ThePrint (PTI) — Rupee settles at 92.95 against US dollar (2 Dec 2026)", "url": "https://theprint.in/economy/rupee-drops-53-paise-to-settle-at-92-95-against-us-dollar/3115862/"}
+ ],
+ "hero": {"big": "$857 M", "label": "raised by Indian startups in November 2026, up 26% from October (Entrackr)"},
+ "flow": {
+  "title": "How November's funding swung",
+  "steps": [
+   "2–6 Nov: GIVA and EloElo lead a $255 M week",
+   "9–13 Nov: funding drops to $25.2 M, the weakest week of 2026",
+   "16–20 Nov: AI deals lead a rebound to $291.3 M",
+   "23–27 Nov: $146.7 M, led by Finnable",
+   "Month total: $718 M (Inc42 weeks) to $857 M (Entrackr)"
+  ]
+ },
+ "photos": ["Bengaluru tech park", "coworking space India", "Electronic City Bangalore"]
+}
