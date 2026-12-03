@@ -1,0 +1,12 @@
+[
+ {"q": "How many Summer Olympic medals has India won from 1900 to 2024?", "options": ["41", "35", "29", "52"], "answer": 0, "why": "India has won 41 Olympic medals: 10 gold, 10 silver and 21 bronze."},
+ {"q": "How many of India's Olympic medals are gold?", "options": ["8", "10", "12", "6"], "answer": 1, "why": "India has 10 Olympic golds in total."},
+ {"q": "How many medals did India win from 1900 to 2004?", "options": ["11", "24", "17", "21"], "answer": 2, "why": "India won 17 medals in the 104 years from 1900 to 2004."},
+ {"q": "How many medals did India win in the five Games from 2008 to 2024?", "options": ["17", "20", "30", "24"], "answer": 3, "why": "3 + 6 + 2 + 7 + 6 = 24 medals from Beijing 2008 to Paris 2024."},
+ {"q": "Which was India's best Olympic Games by medal count?", "options": ["Tokyo 2020", "London 2012", "Paris 2024", "Beijing 2008"], "answer": 0, "why": "Tokyo 2020 brought seven medals, India's best ever."},
+ {"q": "How many medals did India win at Paris 2024?", "options": ["7", "6", "3", "2"], "answer": 1, "why": "India won six medals at Paris 2024: one silver and five bronze."},
+ {"q": "How many Olympic medals has India's men's hockey team won?", "options": ["8", "11", "13", "10"], "answer": 2, "why": "Men's hockey has 13 medals: 8 gold, 1 silver and 4 bronze."},
+ {"q": "How many of India's 10 Olympic golds came from hockey?", "options": ["5", "6", "10", "8"], "answer": 3, "why": "The hockey team won 8 of India's 10 gold medals."},
+ {"q": "Who won India's gold in javelin at Tokyo 2020?", "options": ["Neeraj Chopra", "Abhinav Bindra", "Leander Paes", "Rajyavardhan Singh Rathore"], "answer": 0, "why": "Neeraj Chopra won javelin gold at Tokyo 2020, one of India's two individual golds."},
+ {"q": "How many medals did India win at Rio 2016?", "options": ["6", "2", "3", "7"], "answer": 1, "why": "India won two medals at Rio 2016."}
+]
