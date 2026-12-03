@@ -133,5 +133,6 @@
   "Taj Mahal Agra tourists",
   "Hawa Mahal Jaipur",
   "Gateway of India Mumbai seafront"
- ]
+ ],
+ "supersedes": "foreign-tourists-a-year"
 }

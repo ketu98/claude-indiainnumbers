@@ -195,7 +195,7 @@ def visual(V):
 def hero_art(e, small=False):
     a, b = CAT_COL.get(e['cat'], ('#5b3fd6', '#ff7a2f')); h = e.get('hero') or {}
     if small and e.get('photos'):
-        return (f'<div class="thumb photo-thumb" style="--a:{a};--b:{b}"><img src="{E(e["photos"][0]["src"])}" alt="" loading="lazy">'
+        return (f'<div class="thumb photo-thumb" style="--a:{a};--b:{b}"><img src="{E(e["photos"][0]["src"])}" alt="{E(e["photos"][0].get("desc") or e["q"])}" loading="lazy">'
                 f'<b>{E(h.get("big", ""))}</b></div>')
     bars = ''.join(f'<rect x="{20 + i * 34}" y="{120 - hgt}" width="22" height="{hgt}" rx="4" style="--i:{i}"/>'
                    for i, hgt in enumerate((30, 52, 40, 70, 58, 88, 76, 104)))
@@ -207,7 +207,7 @@ def hero_art(e, small=False):
 
 def yt_block(vid, title, short):
     return (f'<div class="yt{" short" if short else ""}" data-id="{E(vid)}"><button type="button" aria-label="Play video: {E(title)}">'
-            f'<img src="https://i.ytimg.com/vi/{E(vid)}/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span></button>'
+            f'<img src="https://i.ytimg.com/vi/{E(vid)}/hqdefault.jpg" alt="Video thumbnail: {E(title)}" loading="lazy"><span class="play"></span></button>'
             f'<noscript><a href="https://www.youtube.com/watch?v={E(vid)}">Watch on YouTube</a></noscript>'
             f'<p class="cap">{E(title)}</p></div>')
 
@@ -300,7 +300,7 @@ def splash_html():
     t = letters('India', 0) + ' ' + letters('in', 5) + ' ' + letters('Numbers', 7, 'accent')
     return (f'<div id="splash" role="presentation"><div class="rain">{"".join(cols)}</div><div class="flash"></div>'
             f'<div class="sp"><div class="bars"><i></i><i></i><i></i><i></i><i></i></div>'
-            f'<h1>{t}</h1><p class="by">A vision by <b>{AUTHOR}</b></p><div class="load"><i></i></div></div></div>')
+            f'<div class="sp-title" aria-hidden="true">{t}</div><p class="by">A vision by <b>{AUTHOR}</b></p><div class="load"><i></i></div></div></div>')
 
 TABS = [('/', 'Home', '<path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/>'),
         ('/facts/', 'Facts', '<path d="M5 20V10M10 20V4M15 20v-8M20 20V7"/>'),
@@ -315,12 +315,13 @@ def tabbar(path):
         out.append(f'<a href="{href}"{" class=on" if on else ""}><svg viewBox="0 0 24 24" aria-hidden="true">{icon}</svg><span>{label}</span></a>')
     return ''.join(out)
 
-def page(path, title, desc, body, extra_head='', og_image='', band='', wide=False, splash=False):
+def page(path, title, desc, body, extra_head='', og_image='', band='', wide=False, splash=False, canonical=True):
     url = SITE + path; t = title if title == NAME else f'{title} | {NAME}'
+    if len(t) > 60 and title != NAME: t = title   # Google shows ~60 characters: keep the question visible
     og = f'<meta property="og:image" content="{E(og_image)}">' if og_image else ''
     return f"""<!doctype html>
 <html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{E(t)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{url}">
+<title>{E(t)}</title><meta name="description" content="{E(desc)}">{f'<link rel="canonical" href="{url}">' if canonical else ''}
 <meta property="og:type" content="website"><meta property="og:site_name" content="{NAME}"><meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}">{og}<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#05060f"><link rel="icon" href="/favicon.svg" type="image/svg+xml">{FONTS}<link rel="stylesheet" href="/style.css?v={VER}">
@@ -370,7 +371,8 @@ def article_page(e, others):
     if e['vid']: vids += yt_block(e['vid'], ('Watch: ' if e['long'] else 'Watch the 60-second Short: ') + e['title'], not e['long'])
     for v in e.get('videos', []): vids += yt_block(v['id'], v.get('title', ''), False)
     src = ''.join(f'<li><a href="{E(s["url"])}" rel="noopener nofollow">{E(s["name"])}</a></li>' for s in e['sources'])
-    rel = [o for o in others if o['slug'] != e['slug']][:4]
+    pool = [o for o in others if o['slug'] != e['slug']]
+    rel = ([o for o in pool if o['cat'] and o['cat'] == e['cat']] + [o for o in pool if not (o['cat'] and o['cat'] == e['cat'])])[:6]
     related = (f'<div class="sec"><span class="label">Keep exploring</span><h2>More {"Tech in Numbers" if e["sect"] == "tech" else "India numbers"}</h2></div>'
                f'<div class="grid2">{"".join(tile(o) for o in rel)}</div>') if rel else ''
     cat = CAT_LABEL.get(e['cat'], '')
@@ -380,7 +382,19 @@ def article_page(e, others):
     img = (SITE + e['photos'][0]['src'] if e.get('photos') else '') or (e.get('image') or {}).get('src') or (f'https://i.ytimg.com/vi/{e["vid"]}/hqdefault.jpg' if e['vid'] else '')
     if img: ld['image'] = img
     sect = 'Tech in Numbers' if e['sect'] == 'tech' else 'Facts'
-    body = (f'<article><p class="crumb label"><a href="/{e["sect"]}/">{sect}</a>{E(" · " + cat if cat and e["sect"] != "tech" else "")} · {nice_date(e["date"])}</p>'
+    crumbs = [('Home', SITE + '/'), (sect, f'{SITE}/{e["sect"]}/')]
+    if e['sect'] == 'facts' and e['cat'] in HUBS: crumbs.append((CAT_LABEL.get(e['cat'], e['cat']), SITE + hub_url(e['cat'])))
+    crumbs.append((e['q'], SITE + e['url']))
+    graph = [ld, {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': i, 'name': n, 'item': u} for i, (n, u) in enumerate(crumbs, 1)]}]
+    vlist = ([{'id': e['vid'], 'title': e['title']}] if e['vid'] else []) + [{'id': v['id'], 'title': v.get('title') or e['q']} for v in e.get('videos', [])]
+    for v in vlist:   # lets Google list the page in video results
+        graph.append({'@context': 'https://schema.org', '@type': 'VideoObject', 'name': v['title'] or e['q'],
+                      'description': e['summary'][:300] or e['q'], 'thumbnailUrl': f'https://i.ytimg.com/vi/{v["id"]}/hqdefault.jpg',
+                      'uploadDate': e.get('video_date') or e['date'], 'embedUrl': f'https://www.youtube.com/embed/{v["id"]}',
+                      'contentUrl': f'https://www.youtube.com/watch?v={v["id"]}'})
+    catlink = (f' · <a href="{hub_url(e["cat"])}">{E(cat)}</a>' if e['cat'] in HUBS else E(" · " + cat)) if cat and e["sect"] != "tech" else ''
+    body = (f'<article><p class="crumb label"><a href="/{e["sect"]}/">{sect}</a>{catlink} · {nice_date(e["date"])}</p>'
             f'<h1>{E(e["q"])}</h1><p class="byline">{photo("me.webp", AUTHOR, "av")}<span>By <a href="/about/"><b>{AUTHOR}</b></a> · {NAME}</span>'
             f'<button type="button" class="fav" data-url="{E(e["url"])}" data-title="{E(e["q"])}" data-big="{E((e.get("hero") or {}).get("big", ""))}" '
             f'data-img="{E(e["photos"][0]["src"] if e.get("photos") else "")}" aria-pressed="false"><span class="h">♡</span> <span class="t">Save</span></button></p>'
@@ -388,8 +402,35 @@ def article_page(e, others):
             + (f'<p class="label" style="margin-top:44px">The key numbers</p><div class="grid">{"".join(rest)}</div>' if rest else '')
             + vids + quiz_block(e['quiz']) + share_block(e)
             + f'<h2>Sources</h2><ol class="sources">{src}</ol></article>' + EXAM_BOX + related)
-    head = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
+    head = ''.join(f'<script type="application/ld+json">{json.dumps(g, ensure_ascii=False)}</script>' for g in graph)
     return page(e['url'], e['q'], e['summary'][:155], body, head, img)
+
+
+# ------------------------------------------------------------------ topic hubs, merges, structured data
+HUBS: set = set()   # categories with enough fact articles to get their own landing page (filled in build)
+
+def hub_url(cat): return f'/facts/topic/{cat}/'
+
+def ld_script(obj): return f'<script type="application/ld+json">{json.dumps(obj, ensure_ascii=False)}</script>'
+
+def item_list(items, name):
+    return ld_script({'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': name, 'mainEntity': {
+        '@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': i, 'url': SITE + x['url'], 'name': x['q']}
+                                                 for i, x in enumerate(items, 1)]}})
+
+def apply_merges(eps):
+    """A post.json may say "supersedes": "<old slug>" when it replaces an older article on the same question.
+    The old article is dropped, its YouTube video moves to the new page, and the old URL redirects (301)."""
+    by = {e['slug']: e for e in eps}; redirects = []
+    for e in list(eps):
+        old = e['d'].get('supersedes')
+        if not old or old not in by or old == e['slug']: continue
+        o = by[old]
+        if o.get('vid') and not e.get('vid'):
+            e['videos'] = [{'id': o['vid'], 'title': 'Watch the 60-second Short: ' + o['title']}] + e.get('videos', [])
+            e['video_date'] = o['date']
+        redirects.append((o['url'], e['url'])); eps.remove(o)
+    return eps, redirects
 
 def static_pages():
     P = {}
@@ -480,7 +521,11 @@ def saved_page():
     return page('/saved/', 'Saved articles', 'Your saved India in Numbers articles.', body, extra_head='<meta name="robots" content="noindex">')
 
 def build(include_all=False):
-    eps = load_facts(include_all); tech = load_tech(); allp = sorted(eps + tech, key=lambda x: x['date'], reverse=True)
+    eps = load_facts(include_all); tech = load_tech()
+    eps, redirects = apply_merges(eps)
+    allp = sorted(eps + tech, key=lambda x: x['date'], reverse=True)
+    from collections import Counter
+    HUBS.clear(); HUBS.update(c for c, n in Counter(e['cat'] for e in eps if e['cat']).items() if n >= 2)
     if os.path.exists(OUT): shutil.rmtree(OUT)
     os.makedirs(OUT)
     def write(path, text):
@@ -493,6 +538,13 @@ def build(include_all=False):
     if os.path.isdir(os.path.join(ROOT, 'site', 'photos')):
         shutil.copytree(os.path.join(ROOT, 'site', 'photos'), os.path.join(OUT, 'photos'), ignore=shutil.ignore_patterns('*.json'))
     for e in eps: write(e['url'], article_page(e, eps))
+    for c in sorted(HUBS):
+        items = [e for e in eps if e['cat'] == c]; lab = CAT_LABEL.get(c, c.title())
+        write(hub_url(c), page(hub_url(c), f'{lab} facts about India', f'{len(items)} sourced articles about {lab.lower()} in India: '
+                               + '; '.join(x['q'] for x in items[:3])[:110], f'<div class="grid2" style="margin-top:28px">{"".join(tile(x) for x in items)}</div>',
+                               extra_head=item_list(items, f'{lab} facts about India'),
+                               band=band(f'Facts · {lab}', f'{lab} in numbers', f'{len(items)} questions about {lab.lower()} in India, answered with sourced numbers.'), wide=True))
+    topics_nav = ''.join(f'<a class="btn ghost" href="{hub_url(c)}">{E(CAT_LABEL.get(c, c.title()))}</a>' for c in sorted(HUBS))
     for t in tech: write(t['url'], article_page(t, tech))
     SPLASH_NUMS[:] = [x['hero']['big'] for x in allp if x.get('hero')]
     nums = ''.join(f'<a href="{x["url"]}"><b>{E(x["hero"]["big"])}</b><span>{E(x["q"])}</span></a>' for x in allp if x.get('hero'))
@@ -515,20 +567,31 @@ def build(include_all=False):
             + (sec('02', 'Tech in Numbers', 'Tech, told through Indian data', '<a href="/tech/">All tech →</a>')
                + f'<div class="grid2 home-list">{"".join(tile(t) for t in tech[:6])}</div>' if tech else '')
             + sec('03', 'For aspirants', 'Exam prep, the smart way') + EXAM_BOX + f'<div class="creator-wrap">{creator}</div>')
-    write('/', page('/', NAME, TAGLINE + ' New facts every day: transport, money, nature, space, tech and more.', home, wide=True, splash=True))
+    site_ld = ld_script({'@context': 'https://schema.org', '@graph': [
+        {'@type': 'WebSite', 'name': NAME, 'url': SITE + '/', 'description': TAGLINE, 'inLanguage': 'en-IN'},
+        {'@type': 'Organization', 'name': NAME, 'url': SITE + '/', 'sameAs': [YT], 'founder': {'@type': 'Person', 'name': AUTHOR}}]})
+    write('/', page('/', NAME, TAGLINE + ' New facts every day: transport, money, nature, space, tech and more.', home,
+                    extra_head=site_ld, wide=True, splash=True))
     write('/facts/', page('/facts/', 'All facts', f'Every {NAME} article: sourced answers to questions about India.',
-                          f'<div class="grid2" style="margin-top:28px">{"".join(tile(e) for e in eps)}</div>',
+                          (f'<div class="cta" style="margin-top:22px;flex-wrap:wrap">{topics_nav}</div>' if topics_nav else '')
+                          + f'<div class="grid2" style="margin-top:28px">{"".join(tile(e) for e in eps)}</div>',
+                          extra_head=item_list(eps, 'All facts about India'),
                           band=band('Facts', 'All facts', f'{len(eps)} questions about India, answered with sourced numbers.'), wide=True))
     write('/tech/', page('/tech/', 'Tech in Numbers', 'Research articles on the hottest tech topics, told through Indian data: phones, AI, 5G, startups, chips and more.',
                          f'<div class="grid2" style="margin-top:28px">{"".join(tile(t) for t in tech)}</div>',
+                         extra_head=item_list(tech, 'Tech in Numbers'),
                          band=band('Tech in Numbers', 'Tech, explained with Indian data', 'Research articles on the biggest tech stories, with every number sourced.'), wide=True))
     for path, (t, desc, body) in static_pages().items(): write(path, page(path, t, desc, body))
     write('/exam-pack/', prep_page(allp)); write('/saved/', saved_page())
     write('/404.html', page('/404.html', 'Page not found', 'Page not found.', '<p style="margin:30px 0"><a href="/">Go to the latest facts →</a></p>',
+                            extra_head='<meta name="robots" content="noindex">', canonical=False,
                             band=band('404', 'That page isn\'t here', 'It may have moved.')))
+    if redirects:   # Cloudflare Pages: permanent redirects for merged articles
+        open(os.path.join(OUT, '_redirects'), 'w').write(''.join(f'{a} {b} 301\n{a.rstrip("/")} {b} 301\n' for a, b in redirects))
     today = dt.date.today().isoformat()
     urls = [('/', allp[0]['date'] if allp else today), ('/facts/', eps[0]['date'] if eps else today), ('/tech/', tech[0]['date'] if tech else today)] + \
-           [(x['url'], x['date']) for x in allp] + [(p, today) for p in list(static_pages()) + ['/exam-pack/']]
+           [(x['url'], x['date']) for x in allp] + [(hub_url(c), max(e['date'] for e in eps if e['cat'] == c)) for c in sorted(HUBS)] + \
+           [(p, today) for p in list(static_pages()) + ['/exam-pack/']]
     open(os.path.join(OUT, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         + ''.join(f'<url><loc>{SITE}{u}</loc><lastmod>{m}</lastmod></url>' for u, m in urls) + '</urlset>\n')
     open(os.path.join(OUT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')

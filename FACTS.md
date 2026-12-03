@@ -14,6 +14,11 @@ One research article a day answering a question about **India** with real, sourc
    - Phrase it as a **question people search**: "How much milk does India produce?", "How many airports does India have in 2026?".
    - Never repeat a slug or question already in `facts/`, in `episodes/LOG.md` (the video topics) or in `topics/` plans for this
      week. Use a different category from the last 3 posts in `facts/` and from today's Short in `episodes/LOG.md`.
+   - Check the meaning, not just the wording: run `ls facts episodes` and `grep -ril "<main keyword>" facts episodes` (for
+     example "tourist", "forest", "railway"). If an existing article already answers the same question, pick another topic.
+     Two pages answering one question compete with each other on Google. If a new article deliberately replaces an older one,
+     add `"supersedes": "<old slug>"` to post.json: the site then drops the old page, moves its video to the new one and
+     redirects the old address (301).
    - Off-limits as in RUNBOOK step 2. No investment or health advice.
 3. **Research** as RUNBOOK step 4: cross-check key numbers, use the latest figures and say the year; when sources disagree, say so
    and show both. Compute derived numbers in Python and label them as calculated.
