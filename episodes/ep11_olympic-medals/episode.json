@@ -153,5 +153,15 @@
    "name": "Khel Now — Total medals won by India in each sport at the Olympics (10 gold, 10 silver, 21 bronze; hockey 8-1-4)",
    "url": "https://khelnow.com/olympics/olympics-medals-won-by-india-each-sport-202407"
   }
- ]
+ ],
+ "github": {
+  "issue": 12,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-04_04-20_ep11_olympic-medals_veda.mp4",
+  "video_file": "2026-12-04_04-20_ep11_olympic-medals_veda.mp4",
+  "path": "videos/2026-12/2026-12-04_04-20_ep11_olympic-medals_veda.mp4",
+  "made": "2026-12-04 04:20",
+  "slot": "Daily",
+  "voice": "VEDA",
+  "kind": "short"
+ }
 }
