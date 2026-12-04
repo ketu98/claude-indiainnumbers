@@ -143,5 +143,15 @@
    "name": "Business Today — DGCA: 118.23 lakh domestic passengers in Sept 2026; Jan–Sep down 0.82% (27 Oct 2026)",
    "url": "https://www.businesstoday.in/latest/corporate/story/domestic-air-traffic-drops-6-5-in-september-year-to-date-passenger-numbers-turn-negative-564093-2026-10-27"
   }
- ]
+ ],
+ "github": {
+  "issue": 13,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-05_04-21_ep12_flights-every-day_veda.mp4",
+  "video_file": "2026-12-05_04-21_ep12_flights-every-day_veda.mp4",
+  "path": "videos/2026-12/2026-12-05_04-21_ep12_flights-every-day_veda.mp4",
+  "made": "2026-12-05 04:21",
+  "slot": "Daily",
+  "voice": "VEDA",
+  "kind": "short"
+ }
 }
