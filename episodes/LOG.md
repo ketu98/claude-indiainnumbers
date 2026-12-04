@@ -13,3 +13,4 @@
 | 09 | 2026-12-02 | food | versus | short | - | - | How many cups of tea does India drink a day? | India drinks 100 CRORE cups of tea every day ☕ |
 | 10 | 2026-12-03 | tourism | ranking | short | - | - | How many foreign tourists visit India in a year? | 91.5 LAKH foreign tourists visited India in 2025 ✈️ |
 | 11 | 2026-12-04 | sports | then-now | short | - | - | How many Olympic medals has India ever won? | India's Olympic medals: 41 ever, and 24 came after 2008 🏅 |
+| 12 | 2026-12-05 | transport | classic | short | - | - | How many flights take off in India every day? | India runs 3,300 domestic flights a day, and 10% fewer than before ✈️ |

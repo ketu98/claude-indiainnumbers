@@ -1,0 +1,147 @@
+{
+ "ep": 12,
+ "slug": "flights-every-day",
+ "topic": "How many flights take off in India every day?",
+ "format": "classic",
+ "hook": {
+  "text": "Two take-offs a minute. Yet the skies shrank.",
+  "lines": [
+   "Two take-offs",
+   "a minute.",
+   "Yet the",
+   "skies shrank."
+  ],
+  "stat": "3,300 flights",
+  "stat_label": "domestic flights a day in India · 2026"
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "TARA",
+   "say": "About thirty-three hundred flights a day. Over two take-offs a minute!",
+   "cap": "About 3,300 flights a DAY. 2+ take-offs a MINUTE!",
+   "visual": {
+    "type": "bigstat",
+    "value": 3300,
+    "label": "scheduled domestic flights a day · summer 2026",
+    "count_at": "3,300",
+    "indian": true,
+    "then": {
+     "text": "= 2+ take-offs every minute",
+     "at": "MINUTE!"
+    }
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "But that's ten percent fewer than the summer before.",
+   "cap": "But that's 10% FEWER than summer 2025.",
+   "visual": {
+    "type": "vs",
+    "title": "Weekly domestic flights",
+    "subtitle": "Summer schedule · DGCA via PTI",
+    "a": [
+     "Summer 2025",
+     25610
+    ],
+    "b": [
+     "Summer 2026",
+     23049
+    ],
+    "unit": "",
+    "decimals": 0,
+    "indian": true,
+    "highlight": "b",
+    "pill": {
+     "text": "10% fewer",
+     "at": "FEWER"
+    }
+   }
+  },
+  {
+   "spk": "REGINALD",
+   "say": "Flights carry four point six lakh people a day. Trains? Forty-four times more, old chap.",
+   "cap": "Flights: 4.6 LAKH people a day. Trains? 44x MORE, old chap.",
+   "visual": {
+    "type": "bars",
+    "title": "Passengers a day · FY 2025-26",
+    "subtitle": "Source: ICRA, Railway Ministry",
+    "items": [
+     [
+      "Trains",
+      203
+     ],
+     [
+      "Flights",
+      4.6
+     ]
+    ],
+    "unit": " lakh",
+    "decimals": 1,
+    "highlight": 1,
+    "badges": [
+     {
+      "text": "44x more on trains",
+      "at": "MORE,"
+     }
+    ]
+   }
+  },
+  {
+   "spk": "TARA",
+   "say": "When did you last fly? Tell us, and share with your travel buddy!",
+   "cap": "When did YOU last fly? Tell us, and share with your travel buddy!",
+   "visual": {
+    "type": "cta",
+    "title": "Your last flight?",
+    "chips": [
+     "This month",
+     "This year",
+     "Years ago",
+     "Never yet"
+    ],
+    "button": "COMMENT"
+   }
+  }
+ ],
+ "title": "India runs 3,300 domestic flights a day, and 10% fewer than before ✈️",
+ "description": "India's airlines scheduled about 23,000 domestic flights a week in summer 2026: roughly 3,300 a day, or more than two take-offs every minute. That's 10% fewer than summer 2025's 25,610 a week. Domestic flights carried about 4.6 lakh people a day in FY 2025-26, while Indian Railways carried about 44 times more. When did you last take a flight?",
+ "hashtags": [
+  "#IndianAviation",
+  "#DomesticFlights",
+  "#IndiaFacts",
+  "#IndiGo"
+ ],
+ "youtube": {
+  "tags": [
+   "how many flights take off in india every day",
+   "india domestic flights per day",
+   "dgca summer schedule 2026",
+   "india weekly domestic flights",
+   "india air passengers per day",
+   "india domestic air traffic 2026",
+   "flights vs trains india",
+   "indian aviation facts",
+   "indigo daily flights",
+   "india airports busy"
+  ]
+ },
+ "sources": [
+  {
+   "name": "PTI via Millennium Post — summer schedule 2026: about 23,049 weekly domestic flights vs 25,610 in summer 2025 (26 Mar 2026)",
+   "url": "https://www.millenniumpost.in/business/indian-airlines-to-operate-23k-weekly-domestic-flights-during-summer-schedule-down-10-yoy-653445"
+  },
+  {
+   "name": "PTI via Outlook Business — ICRA: FY26 domestic air passengers 1,677.4 lakh (29 Apr 2026)",
+   "url": "https://www.outlookbusiness.com/industry/indias-domestic-air-passenger-traffic-grows-14-to-16774-lakh-in-fy26-report"
+  },
+  {
+   "name": "Railway Ministry via ThePrint — 741 crore rail passengers in 2025-26 (Apr 2026)",
+   "url": "https://theprint.in/india/record-1670-million-tonnes-cargo-741-cr-passengers-transported-in-2025-26-railway-ministry/2894368"
+  },
+  {
+   "name": "Business Today — DGCA: 118.23 lakh domestic passengers in Sept 2026; Jan–Sep down 0.82% (27 Oct 2026)",
+   "url": "https://www.businesstoday.in/latest/corporate/story/domestic-air-traffic-drops-6-5-in-september-year-to-date-passenger-numbers-turn-negative-564093-2026-10-27"
+  }
+ ]
+}

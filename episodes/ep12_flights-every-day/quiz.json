@@ -1,0 +1,12 @@
+[
+ {"q": "About how many domestic flights a day did India's airlines schedule in summer 2026?", "options": ["3,300", "1,500", "6,000", "9,500"], "answer": 0, "why": "About 23,049 weekly flights works out to roughly 3,300 a day."},
+ {"q": "Roughly how many take-offs a minute does 3,300 flights a day mean?", "options": ["1", "2", "5", "10"], "answer": 1, "why": "3,300 flights across 1,440 minutes is more than two take-offs a minute."},
+ {"q": "How many weekly domestic flights were in the summer 2026 schedule?", "options": ["25,610", "26,495", "23,049", "20,000"], "answer": 2, "why": "PTI's count of the summer 2026 schedule was about 23,049 weekly flights."},
+ {"q": "How many weekly domestic flights were in the summer 2025 schedule?", "options": ["23,049", "18,400", "30,200", "25,610"], "answer": 3, "why": "Summer 2025 had 25,610 weekly domestic flights."},
+ {"q": "By how much did weekly domestic flights fall from summer 2025 to summer 2026?", "options": ["About 10%", "About 2%", "About 25%", "They rose"], "answer": 0, "why": "Weekly flights fell from 25,610 to about 23,049, roughly 10% fewer."},
+ {"q": "How many domestic air passengers did India have in 2025-26?", "options": ["741 crore", "1,677.4 lakh", "500 lakh", "3,000 lakh"], "answer": 1, "why": "ICRA estimated 1,677.4 lakh domestic air passengers in FY26."},
+ {"q": "About how many people take a domestic flight in India each day?", "options": ["50,000", "20 lakh", "4.6 lakh", "2 crore"], "answer": 2, "why": "1,677.4 lakh passengers a year is about 4.6 lakh a day."},
+ {"q": "How many passengers did Indian Railways carry in 2025-26?", "options": ["167 crore", "74 crore", "1,000 crore", "741 crore"], "answer": 3, "why": "Indian Railways carried 741 crore passengers in 2025-26."},
+ {"q": "Roughly how many times more passengers did trains carry than domestic flights in 2025-26?", "options": ["44 times", "4 times", "10 times", "100 times"], "answer": 0, "why": "741 crore rail passengers against 16.77 crore air passengers is about 44 times."},
+ {"q": "How many domestic air passengers were there in September 2026?", "options": ["200 lakh", "118.23 lakh", "75 lakh", "150 lakh"], "answer": 1, "why": "DGCA data showed 118.23 lakh domestic passengers in September 2026."}
+]
