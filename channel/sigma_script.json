@@ -22,6 +22,19 @@
     ["x01", "Grab a chai. This one's the long version.", "long_intro"],
     ["x02", "That's the full story, in numbers. Sigma, out.", "long_outro"]
    ]
+  },
+  "Script_02": {
+   "title": "Week 2 (6 Dec - 12 Dec)",
+   "lines": [
+    ["q08", "How many wild elephants live in India today?", "nature", "2026-12-06"],
+    ["q09", "How many electric vehicles do Indians buy in a year?", "energy", "2026-12-07"],
+    ["q10", "How much milk does India produce every single day?", "food", "2026-12-08"],
+    ["q11", "Which Indian metro city gets the most rain?", "cities", "2026-12-09"],
+    ["q12", "How many films does India make in a year?", "culture", "2026-12-10"],
+    ["q13", "How many children go to school in India?", "education", "2026-12-11"],
+    ["q14", "Which is India's most visited monument?", "tourism", "2026-12-12"],
+    ["L02", "Why is mobile data so cheap in India?", "digital", "2026-12-12"]
+   ]
   }
  }
 }
