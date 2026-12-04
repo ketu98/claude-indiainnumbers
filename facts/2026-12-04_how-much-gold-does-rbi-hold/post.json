@@ -1,0 +1,168 @@
+{
+ "slug": "how-much-gold-does-rbi-hold",
+ "title": "How much gold does India's RBI hold?",
+ "date": "2026-12-04",
+ "category": "prices",
+ "topic": "gold",
+ "charts": [
+  {
+   "type": "vs",
+   "title": "Where the RBI keeps its gold",
+   "subtitle": "tonnes held in India · RBI half-yearly reports",
+   "a": [
+    "Mar 2026",
+    680.05
+   ],
+   "b": [
+    "Sep 2026",
+    740.13
+   ],
+   "unit": " t",
+   "decimals": 2,
+   "highlight": "b",
+   "pill": {
+    "text": "84.05% now at home"
+   }
+  },
+  {
+   "type": "fact",
+   "kicker": "RBI gold, end-September 2026 · RBI",
+   "big": "880.52 t",
+   "lines": [
+    {
+     "text": "Worth US$106.08 billion (about ₹9.8 lakh crore)"
+    },
+    {
+     "text": "14.38% of forex reserves of US$737.78 billion"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Largest official gold holders",
+   "subtitle": "tonnes, December 2025 · World Gold Council via Business Today (Russia not in that table)",
+   "unit": " t",
+   "decimals": 0,
+   "items": [
+    [
+     "USA",
+     8133
+    ],
+    [
+     "Germany",
+     3350
+    ],
+    [
+     "Italy",
+     2452
+    ],
+    [
+     "France",
+     2437
+    ],
+    [
+     "China",
+     2306
+    ],
+    [
+     "Switzerland",
+     1040
+    ],
+    [
+     "India",
+     880
+    ],
+    [
+     "Japan",
+     846
+    ]
+   ],
+   "highlight": 6
+  },
+  {
+   "type": "vs",
+   "title": "Value of the RBI's gold",
+   "subtitle": "US$ billion · RBI (same 880.52 t, lower gold price)",
+   "a": [
+    "Mar 2026",
+    115.4
+   ],
+   "b": [
+    "Sep 2026",
+    106.08
+   ],
+   "unit": " bn",
+   "decimals": 2,
+   "highlight": "b",
+   "pill": {
+    "text": "Share of reserves: 16.70% → 14.38%"
+   }
+  },
+  {
+   "type": "bigstat",
+   "value": 60,
+   "suffix": " t",
+   "label": "of gold moved from vaults abroad to India, April–September 2026",
+   "then": {
+    "text": "RBI half-yearly report, Nov 2026"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "RBI — Half Yearly Report on Management of Foreign Exchange Reserves: April–September 2026 (25 Nov 2026)",
+   "url": "https://rbi.org.in/scripts/PublicationsView.aspx?id=24125"
+  },
+  {
+   "name": "RBI press release — 47th Half-Yearly Report on Management of Foreign Exchange Reserves (25 Nov 2026)",
+   "url": "https://www.rbi.org.in/ScriptS/BS_PressReleaseDisplay.aspx?prid=64042"
+  },
+  {
+   "name": "RBI — Half Yearly Report on Management of Foreign Exchange Reserves: October 2025–March 2026 (30 Apr 2026)",
+   "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23811"
+  },
+  {
+   "name": "investingLive — RBI buys no gold for six months but brings another 60 tonnes home (27 Nov 2026)",
+   "url": "https://investinglive.com/commodities/rbi-buys-no-gold-for-six-months-but-brings-another-60-tonnes-home/"
+  },
+  {
+   "name": "Angel One — RBI moves 60 tonnes of gold from overseas vaults in 6 months (26 Nov 2026)",
+   "url": "https://www.angelone.in/news/economy/rbi-moves-60-tonnes-of-gold-from-overseas-vaults-in-6-months-domestic-reserves-reach-84-05"
+  },
+  {
+   "name": "News On AIR — India's forex reserves decline by 4.4 billion dollars to 700.9 billion dollars (27 Nov 2026)",
+   "url": "https://newsonair.gov.in/indias-forex-reserves-decline-by-4-4-billion-dollars-to-700-9-billion-dollars/"
+  },
+  {
+   "name": "Business Today — India holds 880 tonnes of gold: how does it compare with other major economies (21 Aug 2026)",
+   "url": "https://www.businesstoday.in/latest/economy/story/india-holds-880-tonnes-of-gold-how-does-it-compare-with-other-major-economies-550463-2026-08-21"
+  },
+  {
+   "name": "Business Today — Who owns the world's gold: India secures 8th spot (26 Jun 2026)",
+   "url": "https://www.businesstoday.in/world/story/who-owns-the-worlds-gold-us-europe-dominates-india-secures-8th-spot-in-top-10-list-539323-2026-06-26"
+  },
+  {
+   "name": "Business Today — Rupee reverses sharply after breaking below 92 (1 Dec 2026)",
+   "url": "https://www.businesstoday.in/markets/story/rupee-reverses-sharply-after-breaking-below-92-heres-what-weighed-on-the-currency-570562-2026-12-01"
+  }
+ ],
+ "hero": {
+  "big": "880.52 t",
+  "label": "of gold held by the RBI at end-September 2026 (RBI)"
+ },
+ "flow": {
+  "title": "How the RBI's gold came home",
+  "steps": [
+   "Part of the RBI's gold sits with the Bank of England and the BIS",
+   "In March 2024, less than half was held in India",
+   "About 100 tonnes a year came home in 2023-24 and 2024-25",
+   "About 168 tonnes came home in 2025-26",
+   "Another 60 tonnes came home by September 2026: 84% is now in India"
+  ]
+ },
+ "photos": [
+  "Reserve Bank of India headquarters Mumbai",
+  "gold bars",
+  "gold bullion vault"
+ ]
+}

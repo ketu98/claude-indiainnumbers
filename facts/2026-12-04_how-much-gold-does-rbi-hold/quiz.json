@@ -1,0 +1,112 @@
+[
+ {
+  "q": "How much gold did the RBI hold at the end of September 2026?",
+  "options": [
+   "880.52 tonnes",
+   "740.13 tonnes",
+   "1,040 tonnes",
+   "557.75 tonnes"
+  ],
+  "answer": 0,
+  "why": "The RBI held 880.52 tonnes at end-September 2026."
+ },
+ {
+  "q": "What share of India's forex reserves was gold (by value) at end-September 2026?",
+  "options": [
+   "8.6%",
+   "14.38%",
+   "16.70%",
+   "82.4%"
+  ],
+  "answer": 1,
+  "why": "Gold was 14.38% of reserves, down from 16.70% at end-March 2026."
+ },
+ {
+  "q": "How many tonnes of RBI gold were held in India at end-September 2026?",
+  "options": [
+   "680.05",
+   "140.39",
+   "740.13",
+   "880.52"
+  ],
+  "answer": 2,
+  "why": "740.13 tonnes, or 84.05% of the total, were held in India."
+ },
+ {
+  "q": "Apart from the Bank of England, where does the RBI keep gold abroad?",
+  "options": [
+   "Federal Reserve Bank of New York",
+   "Swiss National Bank",
+   "IMF headquarters",
+   "Bank for International Settlements"
+  ],
+  "answer": 3,
+  "why": "140.39 tonnes were with the Bank of England and the BIS at end-September 2026."
+ },
+ {
+  "q": "About how much RBI gold moved from abroad to India between April and September 2026?",
+  "options": [
+   "60 tonnes",
+   "10 tonnes",
+   "168 tonnes",
+   "200 tonnes"
+  ],
+  "answer": 0,
+  "why": "About 60 tonnes moved home, raising the domestic share to 84.05%."
+ },
+ {
+  "q": "What were India's total foreign exchange reserves at end-September 2026?",
+  "options": [
+   "US$691.11 billion",
+   "US$737.78 billion",
+   "US$700.90 billion",
+   "US$650.00 billion"
+  ],
+  "answer": 1,
+  "why": "Reserves stood at US$737.78 billion, up from US$691.11 billion at end-March."
+ },
+ {
+  "q": "Why did the value of RBI gold fall between March and September 2026?",
+  "options": [
+   "The RBI sold gold",
+   "Gold was lent to banks",
+   "The gold price fell",
+   "The rupee strengthened"
+  ],
+  "answer": 2,
+  "why": "Tonnes were unchanged at 880.52, but gold fell from about US$4,721 to US$4,319 an ounce."
+ },
+ {
+  "q": "Which country has the largest official gold reserves?",
+  "options": [
+   "Germany",
+   "China",
+   "Switzerland",
+   "United States"
+  ],
+  "answer": 3,
+  "why": "The United States holds about 8,133 tonnes (World Gold Council, Dec 2025)."
+ },
+ {
+  "q": "How many months of imports could India's reserves pay for at end-June 2026?",
+  "options": [
+   "9.8 months",
+   "6.2 months",
+   "10.6 months",
+   "12.0 months"
+  ],
+  "answer": 0,
+  "why": "The RBI put import cover at 9.8 months at end-June 2026, down from 10.6 months."
+ },
+ {
+  "q": "Which is NOT a component of India's foreign exchange reserves?",
+  "options": [
+   "Foreign currency assets",
+   "Gold",
+   "Special Drawing Rights",
+   "Government bonds held by banks"
+  ],
+  "answer": 3,
+  "why": "Reserves are foreign currency assets, gold, SDRs and the reserve position in the IMF."
+ }
+]
