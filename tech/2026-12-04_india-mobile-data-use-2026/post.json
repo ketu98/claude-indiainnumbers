@@ -1,0 +1,148 @@
+{
+ "slug": "india-mobile-data-use-2026",
+ "title": "How much mobile data does the average Indian use in 2026?",
+ "date": "2026-12-04",
+ "topic": "telecom",
+ "charts": [
+  {
+   "type": "vs",
+   "title": "Mobile data per user per month",
+   "subtitle": "GB per wireless data subscriber · TRAI",
+   "a": [
+    "Apr–Jun 2026",
+    28.39
+   ],
+   "b": [
+    "Jul–Sep 2026",
+    29.38
+   ],
+   "unit": " GB",
+   "decimals": 2,
+   "highlight": "b",
+   "pill": {
+    "text": "+3.49% in three months"
+   }
+  },
+  {
+   "type": "bars",
+   "title": "Average monthly data use: three trackers",
+   "subtitle": "GB per month · TRAI (per subscriber, Q3 2026), Nokia MBiT (per user, 2025), Ericsson (per smartphone, end-2025)",
+   "unit": " GB",
+   "decimals": 1,
+   "items": [
+    [
+     "TRAI",
+     29.4
+    ],
+    [
+     "Nokia",
+     31.0
+    ],
+    [
+     "Ericsson",
+     37.0
+    ]
+   ],
+   "highlight": 0
+  },
+  {
+   "type": "vs",
+   "title": "Internet subscriptions in India",
+   "subtitle": "million, end of September · TRAI",
+   "a": [
+    "Sep 2025",
+    1017.81
+   ],
+   "b": [
+    "Sep 2026",
+    1133.54
+   ],
+   "unit": " M",
+   "decimals": 0,
+   "highlight": "b",
+   "pill": {
+    "text": "+11.4% in a year"
+   }
+  },
+  {
+   "type": "bars",
+   "title": "Internet subscribers by provider · 30 Sep 2026",
+   "subtitle": "million · TRAI (shares calculated)",
+   "unit": " M",
+   "decimals": 1,
+   "items": [
+    [
+     "Jio",
+     541.2
+    ],
+    [
+     "Airtel",
+     406.7
+    ],
+    [
+     "Vodafone Idea",
+     136.4
+    ],
+    [
+     "BSNL",
+     31.2
+    ]
+   ],
+   "highlight": 0
+  },
+  {
+   "type": "fact",
+   "kicker": "Revenue per GB of data, Jul–Sep 2026 · TRAI",
+   "big": "₹6.95",
+   "lines": [
+    {
+     "text": "Down from ₹7.13 in Apr–Jun 2026"
+    },
+    {
+     "text": "Yet ARPU rose to ₹190.34 a month, +3.94% in a year"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "TRAI — Indian Telecom Services Performance Indicators, July–September 2026 (1 Dec 2026)",
+   "url": "https://www.trai.gov.in/sites/default/files/2026-12/QPIR_01122026.pdf"
+  },
+  {
+   "name": "CXOtoday — Nokia MBiT Index 2026: India's average monthly data use per user crosses 31 GB (31 Mar 2026)",
+   "url": "https://cxotoday.com/media-coverage/indias-average-monthly-data-usage-per-user-crosses-31-gb-as-5g-traffic-surges-over-70-yoy-nokia-mbit-index-2026/"
+  },
+  {
+   "name": "Deccan Herald — India's average monthly mobile data use per user hits 31 GB in 2025: Nokia",
+   "url": "https://www.deccanherald.com/technology/indias-average-monthly-mobile-data-usage-per-user-hits-31gb-in-2025-nokia-3950714"
+  },
+  {
+   "name": "Ericsson — Ericsson Mobility Report: India's 5G subscriptions to reach 1.1 billion by 2031 (16 June 2026)",
+   "url": "https://www.ericsson.com/en/press-releases/2/2026/ericsson-mobility-report-indias-5g-subscriptions-to-reach-1-1-billion-by-2031"
+  },
+  {
+   "name": "TelecomLead — Ericsson Mobility Report 2026: India leads smartphone data consumption (June 2026)",
+   "url": "https://telecomlead.com/5g/ericsson-mobility-report-2026-global-mobile-data-traffic-to-reach-515-eb-by-2031-as-india-leads-smartphone-data-consumption-126290"
+  }
+ ],
+ "hero": {
+  "big": "29.38 GB",
+  "label": "mobile data used per subscriber per month in India, July–September 2026 (TRAI)"
+ },
+ "flow": {
+  "title": "Why Indians use more data every quarter",
+  "steps": [
+   "More people come online: 116 million new internet subscriptions in a year",
+   "5G spreads and carries nearly half of mobile broadband traffic",
+   "Home 5G and 4G Wi-Fi boxes (FWA) reach 19.7 million",
+   "Voice minutes fall as calling shifts to apps",
+   "Average use climbs to 29.38 GB a month, about 1 GB a day"
+  ]
+ },
+ "photos": [
+  "mobile tower India",
+  "cell tower rural India",
+  "smartphone user India street"
+ ]
+}

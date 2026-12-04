@@ -1,0 +1,112 @@
+[
+ {
+  "q": "According to TRAI, how much mobile data did the average Indian wireless data subscriber use per month in July–September 2026?",
+  "options": [
+   "29.38 GB",
+   "12.5 GB",
+   "44.2 GB",
+   "8.6 GB"
+  ],
+  "why": "29.38 GB, up from 28.39 GB the quarter before.",
+  "answer": 0
+ },
+ {
+  "q": "Roughly how much data a day does 29.38 GB a month work out to?",
+  "options": [
+   "About 3 GB",
+   "About 1 GB",
+   "About 100 MB",
+   "About 10 GB"
+  ],
+  "why": "29.38 GB a month is about 0.97 GB a day (calculated).",
+  "answer": 1
+ },
+ {
+  "q": "How many internet subscriptions did TRAI count at the end of September 2026?",
+  "options": [
+   "845 million",
+   "1,367 million",
+   "1,133.54 million",
+   "620 million"
+  ],
+  "why": "1,133.54 million, up 11.37% from a year earlier.",
+  "answer": 2
+ },
+ {
+  "q": "Which tracker gives the highest monthly data figure, because it counts per smartphone?",
+  "options": [
+   "TRAI",
+   "Nokia",
+   "CERT-In",
+   "Ericsson"
+  ],
+  "why": "Ericsson puts it at 37 GB per smartphone a month at the end of 2025.",
+  "answer": 3
+ },
+ {
+  "q": "How much did operators earn, on average, per GB of wireless data in July–September 2026?",
+  "options": [
+   "₹6.95",
+   "₹25",
+   "₹0.50",
+   "₹69.50"
+  ],
+  "why": "₹6.95 per GB, down from ₹7.13 the quarter before (TRAI).",
+  "answer": 0
+ },
+ {
+  "q": "What happened to average voice-call minutes per wireless subscriber over the year to September 2026?",
+  "options": [
+   "They doubled",
+   "They fell 4.11% to 924 minutes",
+   "They rose 20%",
+   "They stayed exactly the same"
+  ],
+  "why": "924 minutes a month, down from 963 a year earlier (TRAI).",
+  "answer": 1
+ },
+ {
+  "q": "Which company has the most internet subscribers in India?",
+  "options": [
+   "Bharti Airtel",
+   "BSNL",
+   "Reliance Jio",
+   "Vodafone Idea"
+  ],
+  "why": "Jio had 541.2 million, about 47.7% of the total.",
+  "answer": 2
+ },
+ {
+  "q": "What share of mobile broadband traffic did 5G carry in 2025, according to Nokia?",
+  "options": [
+   "About 10%",
+   "About 25%",
+   "About 80%",
+   "Nearly 47%"
+  ],
+  "why": "Nokia's MBiT Index says nearly 47%, with 5G traffic up 70% in a year.",
+  "answer": 3
+ },
+ {
+  "q": "What was the average monthly revenue per wireless user (ARPU) in July–September 2026?",
+  "options": [
+   "₹190.34",
+   "₹99",
+   "₹450",
+   "₹1,000"
+  ],
+  "why": "₹190.34, up 3.94% from ₹183.13 a year earlier (TRAI).",
+  "answer": 0
+ },
+ {
+  "q": "How many fixed wireless access (FWA) internet subscriptions did TRAI count at the end of September 2026?",
+  "options": [
+   "1.2 million",
+   "19.70 million",
+   "55 million",
+   "200 million"
+  ],
+  "why": "19.70 million, up from 12.31 million a year earlier.",
+  "answer": 1
+ }
+]
