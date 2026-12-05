@@ -1,0 +1,112 @@
+[
+ {
+  "q": "How much did Indians report losing to online financial fraud in 2025?",
+  "options": [
+   "₹7,465 crore",
+   "₹22,495 crore",
+   "₹55,650 crore",
+   "₹8,189 crore"
+  ],
+  "answer": 1,
+  "why": "The Home Ministry reported ₹22,495 crore lost across NCRP complaints in 2025."
+ },
+ {
+  "q": "How many financial fraud complaints were filed on the NCRP in 2025?",
+  "options": [
+   "13.1 lakh",
+   "19.2 lakh",
+   "24.0 lakh",
+   "65.9 lakh"
+  ],
+  "answer": 2,
+  "why": "There were 24,02,579 complaints in 2025, up from 19,18,835 in 2024."
+ },
+ {
+  "q": "By about how much did complaints grow in 2025?",
+  "options": [
+   "5%",
+   "12%",
+   "40%",
+   "25%"
+  ],
+  "answer": 3,
+  "why": "Complaints rose about 25% from 2024 to 2025 (calculated)."
+ },
+ {
+  "q": "Which type of scam took the biggest share of money lost in 2025?",
+  "options": [
+   "Investment fraud",
+   "Sextortion",
+   "Digital arrest",
+   "Hacked accounts"
+  ],
+  "answer": 0,
+  "why": "Investment fraud accounted for 76% of the money lost."
+ },
+ {
+  "q": "What was the average loss per complaint in 2025?",
+  "options": [
+   "About ₹25,000",
+   "About ₹93,600",
+   "About ₹1.19 lakh",
+   "About ₹3.87 lakh"
+  ],
+  "answer": 1,
+  "why": "₹22,495 crore over 24 lakh complaints is about ₹93,600 each (calculated)."
+ },
+ {
+  "q": "Roughly how much money was reported lost per day in 2025?",
+  "options": [
+   "₹6.2 crore",
+   "₹16 crore",
+   "₹61.6 crore",
+   "₹160 crore"
+  ],
+  "answer": 2,
+  "why": "₹22,495 crore over 365 days is about ₹61.6 crore a day (calculated)."
+ },
+ {
+  "q": "How much did senior citizens report losing in 2025?",
+  "options": [
+   "₹764 crore",
+   "₹2,000 crore",
+   "₹3,764 crore",
+   "₹4,005 crore"
+  ],
+  "answer": 3,
+  "why": "1,03,488 senior citizens reported losses of ₹4,005.12 crore."
+ },
+ {
+  "q": "How much money did digital arrest complaints involve from January to August 2026, per the I4C report?",
+  "options": [
+   "Over ₹647 crore",
+   "Over ₹1,935 crore",
+   "Over ₹1,211 crore",
+   "Over ₹8,600 crore"
+  ],
+  "answer": 0,
+  "why": "Over 21,900 complaints involving over ₹647 crore were registered."
+ },
+ {
+  "q": "What is the helpline number for reporting cyber fraud?",
+  "options": [
+   "100",
+   "1930",
+   "112",
+   "1098"
+  ],
+  "answer": 1,
+  "why": "Calling 1930 quickly lets banks freeze stolen money; over ₹8,189 crore was saved by Feb 2026."
+ },
+ {
+  "q": "Under RBI rules from 1 January 2027, what is the most a small-fraud victim can get back?",
+  "options": [
+   "₹50,000",
+   "₹10,000",
+   "₹25,000",
+   "The full loss"
+  ],
+  "answer": 2,
+  "why": "Victims with losses up to ₹50,000 get 85% of the net loss or ₹25,000, whichever is lower."
+ }
+]

@@ -1,0 +1,155 @@
+{
+ "slug": "india-cyber-fraud-losses-2026",
+ "title": "How much money do Indians lose to cyber fraud?",
+ "date": "2026-12-05",
+ "topic": "cybercrime",
+ "charts": [
+  {
+   "type": "bars",
+   "title": "Money reported lost to online financial fraud",
+   "subtitle": "₹ crore per year · NCRP data, Home Ministry reply to Rajya Sabha (11 Feb 2026)",
+   "unit": "",
+   "decimals": 0,
+   "items": [
+    [
+     "2021",
+     551
+    ],
+    [
+     "2022",
+     2290
+    ],
+    [
+     "2023",
+     7465
+    ],
+    [
+     "2024",
+     22848
+    ],
+    [
+     "2025",
+     22495
+    ]
+   ],
+   "highlight": 4
+  },
+  {
+   "type": "vs",
+   "title": "Financial fraud complaints on the NCRP",
+   "subtitle": "lakh complaints · Home Ministry reply to Rajya Sabha",
+   "a": [
+    "2024",
+    19.19
+   ],
+   "b": [
+    "2025",
+    24.03
+   ],
+   "unit": " lakh",
+   "decimals": 2,
+   "highlight": "b",
+   "pill": {
+    "text": "+25% in a year (calculated)"
+   }
+  },
+  {
+   "type": "fact",
+   "kicker": "Where the money went, 2025 · Home Ministry data via ThePrint",
+   "big": "76%",
+   "lines": [
+    {
+     "text": "of money lost was to investment fraud (about ₹17,100 crore, calculated)"
+    },
+    {
+     "text": "Digital arrest 9%, sextortion 4%"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Digital arrest fraud: money lost",
+   "subtitle": "₹ crore · I4C status report to the Supreme Court (Oct 2026); 2026 = January–August",
+   "unit": "",
+   "decimals": 0,
+   "items": [
+    [
+     "2024",
+     1935
+    ],
+    [
+     "2025",
+     1211
+    ],
+    [
+     "2026 (Jan–Aug)",
+     647
+    ]
+   ],
+   "highlight": 0
+  },
+  {
+   "type": "bigstat",
+   "value": 8189,
+   "prefix": "₹",
+   "suffix": " crore",
+   "label": "frozen before reaching fraudsters, 2021 to early 2026, via the 1930 helpline system",
+   "then": {
+    "text": "Home Ministry, Feb 2026 (over ₹8,600 crore by March)"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "Dynamite News: Cyber frauds mount to ₹22,495 crore in 2025 (MHA Rajya Sabha reply, 11 Feb 2026)",
+   "url": "https://www.dynamitenews.com/national/cyber-frauds-mount-to-rs22495-crore-in-2025-over-rs8000-crore-saved-through-rapid-response-system"
+  },
+  {
+   "name": "Free Press Journal: Over 24 lakh cyber complaints, ₹22,495 crore fraud reported in 2025",
+   "url": "https://www.freepressjournal.in/mumbai/over-24-lakh-cyber-complaints-22495-crore-fraud-reported-in-2025"
+  },
+  {
+   "name": "ThePrint: Cybercrime saw 24% spike in 2025, mainly investment scams (21 Feb 2026)",
+   "url": "https://theprint.in/india/cybercrime-saw-24-spike-in-2025-indians-lost-rs-22495-crore-mainly-in-investment-scams/2859930"
+  },
+  {
+   "name": "Free Press Journal: Digital arrest fraud, I4C/MHA status report to the Supreme Court (Oct 2026)",
+   "url": "https://www.freepressjournal.in/india/digital-arrest-fraud-over-21900-complaints-involving-647-crore-registered-in-2026-centre-tells-supreme-court"
+  },
+  {
+   "name": "The420: Senior citizens and women lost ₹7,769 crore in 2025 (MHA Rajya Sabha reply, Aug 2026)",
+   "url": "https://the420.in/india-women-senior-citizens-cyber-fraud-losses-2025/"
+  },
+  {
+   "name": "All India Radio: Over ₹8,600 crore saved in cyber fraud cases (11 Mar 2026)",
+   "url": "https://www.newsonair.gov.in/govt-saves-over-%e2%82%b98600-crore-in-cyber-fraud-cases-mos-home-affairs-b-sanjay-kumar"
+  },
+  {
+   "name": "RBI press release: Amendment Directions on limiting customer liability in digital transactions (24 Jun 2026)",
+   "url": "https://rbi.org.in/SCRIPTS/BS_PressReleaseDisplay.aspx?prid=63011"
+  },
+  {
+   "name": "Business Today: RBI's new digital fraud compensation rules from January 2027 (26 Jun 2026)",
+   "url": "https://www.businesstoday.in/personal-finance/news/story/rbis-new-digital-fraud-compensation-rules-from-january-2027-how-victims-can-recover-up-to-rs25000-539435-2026-06-26"
+  }
+ ],
+ "hero": {
+  "big": "₹22,495 cr",
+  "label": "reported lost to online financial fraud in India in 2025 (Home Ministry, NCRP)"
+ },
+ "flow": {
+  "title": "How a fraud complaint can get money frozen",
+  "steps": [
+   "Victim calls 1930 or files on cybercrime.gov.in",
+   "Complaint reaches the bank and payment app at once",
+   "Banks trace the money from account to account",
+   "Money still in a mule account is frozen",
+   "Part of the loss is returned via the courts or restoration portal"
+  ]
+ },
+ "photos": [
+  "Indian Cyber Crime Coordination Centre",
+  "UPI payment QR code India",
+  "smartphone banking app India"
+ ]
+}
