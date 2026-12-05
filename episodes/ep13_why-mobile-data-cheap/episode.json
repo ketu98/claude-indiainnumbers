@@ -1074,5 +1074,24 @@
    ]
   ],
   "thumb": "videos/2026-12/2026-12-05_11-09_ep13_why-mobile-data-cheap_thumb.jpg"
+ },
+ "upload": {
+  "video_id": "Si4cJHkd7ec",
+  "url": "https://www.youtube.com/watch?v=Si4cJHkd7ec",
+  "video_file": "2026-12-05_11-09_ep13_why-mobile-data-cheap_veda.mp4",
+  "slot": "17:30",
+  "slot_mode": "learning",
+  "uploaded": "2026-12-05 11:10",
+  "publish_at": "2026-12-05T17:30+05:30",
+  "title": "Why Is Mobile Data So Cheap in India? ₹269 to ₹8 per GB 📱",
+  "hashtags": [
+   "#MobileData",
+   "#Jio",
+   "#Airtel",
+   "#India",
+   "#IndiaInNumbers"
+  ],
+  "error": null,
+  "thumb": true
  }
 }
