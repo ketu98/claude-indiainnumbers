@@ -1,5 +1,21 @@
 {
- "hero": {"big": "22,446", "label": "wild elephants in India · SAIEE 2021-25"},
- "flow": {"title": "How you count elephants from dung", "steps": ["Teams collect 21,056 dung samples", "Lab reads the DNA in each sample", "4,065 individual elephants identified", "A model estimates the whole population", "Result: about 22,446 wild elephants"]},
- "photos": ["Asian elephant Nagarhole", "Asian elephant Kaziranga", "Asian elephant Periyar"]
+ "hero": {
+  "big": "22,446",
+  "label": "wild elephants in India · SAIEE 2021-25"
+ },
+ "flow": {
+  "title": "How you count elephants from dung",
+  "steps": [
+   "Teams collect 21,056 dung samples",
+   "Lab reads the DNA in each sample",
+   "4,065 individual elephants identified",
+   "A model estimates the whole population",
+   "Result: about 22,446 wild elephants"
+  ]
+ },
+ "photos": [
+  "Asian elephant Nagarhole",
+  "Asian elephant Kaziranga",
+  "Asian elephant herd Mudumalai"
+ ]
 }
