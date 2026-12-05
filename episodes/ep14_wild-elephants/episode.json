@@ -147,5 +147,15 @@
    "name": "Mongabay India — DNA-based census sets a new baseline; not directly comparable with the 2017 count (24 Oct 2025)",
    "url": "https://india.mongabay.com/short-article/2025/10/dna-based-elephant-census-sets-new-baseline/"
   }
- ]
+ ],
+ "github": {
+  "issue": 15,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-06_04-20_ep14_wild-elephants_veda.mp4",
+  "video_file": "2026-12-06_04-20_ep14_wild-elephants_veda.mp4",
+  "path": "videos/2026-12/2026-12-06_04-20_ep14_wild-elephants_veda.mp4",
+  "made": "2026-12-06 04:20",
+  "slot": "Daily",
+  "voice": "VEDA",
+  "kind": "short"
+ }
 }
