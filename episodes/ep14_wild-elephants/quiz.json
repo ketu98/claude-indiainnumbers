@@ -1,0 +1,12 @@
+[
+ {"q": "How many wild elephants does India's 2021-25 DNA-based count estimate?", "options": ["22,446", "27,312", "12,000", "35,000"], "answer": 0, "why": "SAIEE 2021-25 puts India's wild elephant population at 22,446."},
+ {"q": "What did scientists collect to count elephants in SAIEE 2021-25?", "options": ["Camera trap photos", "Dung samples", "Footprint casts", "Satellite images"], "answer": 1, "why": "They collected 21,056 dung samples and used the DNA in them."},
+ {"q": "Which state has the most wild elephants?", "options": ["Assam", "Kerala", "Karnataka", "Tamil Nadu"], "answer": 2, "why": "Karnataka leads with 6,013 wild elephants."},
+ {"q": "Where does Kerala rank among states by wild elephants?", "options": ["First", "Second", "Third", "Fourth"], "answer": 3, "why": "Kerala is fourth, with 2,785 elephants."},
+ {"q": "About what share of the world's wild Asian elephants live in India?", "options": ["Nearly 60%", "About 25%", "About 10%", "About 90%"], "answer": 0, "why": "India is home to nearly 60% of the world's wild Asian elephants."},
+ {"q": "How many wild elephants does Assam have?", "options": ["6,013", "4,159", "3,136", "1,792"], "answer": 1, "why": "Assam is second with 4,159 elephants."},
+ {"q": "How many individual elephants were identified from DNA?", "options": ["21,056", "22,446", "4,065", "1,000"], "answer": 2, "why": "DNA from the dung samples identified 4,065 individual elephants."},
+ {"q": "What was the elephant count in 2017?", "options": ["18,255", "22,446", "26,645", "27,312"], "answer": 3, "why": "The 2017 count was 27,312, but it used a different method."},
+ {"q": "How many Elephant Reserves does India have?", "options": ["33", "15", "50", "106"], "answer": 0, "why": "India's elephants are protected across 33 Elephant Reserves."},
+ {"q": "Why are the 2017 and 2021-25 figures not directly comparable?", "options": ["Different states were counted", "The methods were different", "2017 counted only tame elephants", "2021-25 counted only tuskers"], "answer": 1, "why": "2017 relied on direct sightings while 2021-25 used DNA from 21,056 dung samples."}
+]

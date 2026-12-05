@@ -1,0 +1,151 @@
+{
+ "ep": 14,
+ "slug": "wild-elephants",
+ "topic": "How many wild elephants live in India today?",
+ "format": "ranking",
+ "hook": {
+  "text": "Counted from elephant dung. Seriously.",
+  "lines": [
+   "Counted from",
+   "elephant dung.",
+   "Seriously."
+  ],
+  "stat": "22,446 jumbos",
+  "stat_label": "wild elephants in India · DNA count 2025"
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "REGINALD",
+   "say": "Twenty-two thousand, four hundred forty-six, old chap. All from dung DNA.",
+   "cap": "22,446 wild elephants, old chap. All from DUNG DNA.",
+   "visual": {
+    "type": "bigstat",
+    "value": 22446,
+    "label": "wild elephants in India · SAIEE 2021-25",
+    "count_at": "22,446",
+    "indian": true,
+    "then": {
+     "text": "from 21,056 dung samples",
+     "at": "DUNG."
+    }
+   }
+  },
+  {
+   "spk": "TARA",
+   "say": "The jumbo capital? Karnataka, with six thousand! And Kerala's only fourth!",
+   "cap": "Jumbo CAPITAL? Karnataka, with 6,013! Kerala's only FOURTH!",
+   "visual": {
+    "type": "bars",
+    "title": "Most wild elephants · 2025",
+    "subtitle": "Source: SAIEE 2021-25 via Tribune",
+    "items": [
+     [
+      "Karnataka",
+      6013
+     ],
+     [
+      "Assam",
+      4159
+     ],
+     [
+      "Tamil Nadu",
+      3136
+     ],
+     [
+      "Kerala",
+      2785
+     ],
+     [
+      "Uttarakhand",
+      1792
+     ]
+    ],
+    "unit": "",
+    "decimals": 0,
+    "indian": true,
+    "highlight": 0,
+    "badges": [
+     {
+      "text": "#1: 6,013",
+      "at": "Karnataka,"
+     },
+     {
+      "text": "Kerala #4",
+      "at": "FOURTH!"
+     }
+    ]
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "That's nearly sixty percent of all the wild Asian elephants on Earth.",
+   "cap": "That's nearly 60% of ALL wild Asian elephants on EARTH.",
+   "visual": {
+    "type": "gauge",
+    "title": "India's share of wild Asian elephants",
+    "value": 60,
+    "max": 100,
+    "unit": "%",
+    "unit_label": "of the world's",
+    "sub": {
+     "text": "Source: PIB, Aug 2026",
+     "at": "EARTH."
+    }
+   }
+  },
+  {
+   "spk": "REGINALD",
+   "say": "Seen one in the wild? Tell us, and share with a jumbo fan!",
+   "cap": "Seen one in the WILD? Tell us, and share with a jumbo fan!",
+   "visual": {
+    "type": "cta",
+    "title": "Seen a wild elephant?",
+    "chips": [
+     "Yes, on safari",
+     "On a road!",
+     "Only in a zoo",
+     "Not yet"
+    ],
+    "button": "COMMENT"
+   }
+  }
+ ],
+ "title": "India's wild elephants: 22,446, counted from their dung 🐘",
+ "description": "India's first DNA-based elephant count (SAIEE 2021-25) puts the wild population at 22,446, worked out from 21,056 dung samples. Karnataka leads with 6,013, followed by Assam, Tamil Nadu, Kerala and Uttarakhand, and India is home to nearly 60% of the world's wild Asian elephants. Have you ever seen a wild elephant?",
+ "hashtags": [
+  "#Elephants",
+  "#ProjectElephant",
+  "#IndiaFacts",
+  "#Wildlife",
+  "#Karnataka"
+ ],
+ "youtube": {
+  "tags": [
+   "how many wild elephants in india",
+   "india elephant census 2025",
+   "dna based elephant census india",
+   "elephant population india 2025",
+   "which state has most elephants in india",
+   "karnataka elephants",
+   "asian elephants india share",
+   "project elephant",
+   "saiee 2021-25",
+   "indian wildlife facts"
+  ]
+ },
+ "sources": [
+  {
+   "name": "PIB backgrounder, World Elephant Day — 22,446 wild elephants (SAIEE 2021-25), nearly 60% of the world's wild Asian elephants, 33 Elephant Reserves (12 Aug 2026)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298058"
+  },
+  {
+   "name": "The Tribune — first DNA-based count: 22,446 (range 18,255–26,645), 21,056 dung samples, state figures, 2017 count 27,312 (14 Oct 2025)",
+   "url": "https://www.tribuneindia.com/news/india/indias-wild-elephant-numbers-drop-by-18-first-dna-based-count-shows"
+  },
+  {
+   "name": "Mongabay India — DNA-based census sets a new baseline; not directly comparable with the 2017 count (24 Oct 2025)",
+   "url": "https://india.mongabay.com/short-article/2025/10/dna-based-elephant-census-sets-new-baseline/"
+  }
+ ]
+}
