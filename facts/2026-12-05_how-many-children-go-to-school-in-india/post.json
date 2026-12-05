@@ -1,0 +1,37 @@
+{
+ "slug": "how-many-children-go-to-school-in-india",
+ "title": "How many children go to school in India?",
+ "date": "2026-12-05",
+ "category": "education",
+ "topic": "schools",
+ "charts": [
+  {"type": "fact", "kicker": "India's schools, 2025-26 · UDISE+ (Ministry of Education)", "big": "24.72 crore",
+   "lines": [{"text": "students from pre-primary to Class 12"}, {"text": "in 14.67 lakh schools, taught by 1.03 crore teachers"}]},
+  {"type": "bars", "title": "Students in school, all levels", "subtitle": "crore · UDISE+ via ThePrint and Careers360",
+   "unit": " cr", "decimals": 2, "items": [["2022-23", 25.17], ["2023-24", 24.80], ["2024-25", 24.69], ["2025-26", 24.72]], "highlight": 3},
+  {"type": "vs", "title": "Students in government schools", "subtitle": "crore · UDISE+ via Careers360",
+   "a": ["2023-24", 12.75], "b": ["2025-26", 11.89], "unit": " cr", "decimals": 2, "highlight": "b",
+   "pill": {"text": "Private schools gained 88 lakh+"}},
+  {"type": "vs", "title": "Secondary-stage dropout rate", "subtitle": "% · UDISE+ 2025-26, PIB",
+   "a": ["2022-23", 13.8], "b": ["2025-26", 7.0], "unit": "%", "decimals": 1, "highlight": "b",
+   "pill": {"text": "Halved in three years"}},
+  {"type": "bigstat", "value": 67.4, "suffix": "%", "label": "of schools have internet (2025-26), up from 49.7% in 2022-23",
+   "then": {"text": "UDISE+ 2025-26, PIB"}}
+ ],
+ "sources": [
+  {"name": "PIB / Ministry of Education — UDISE+ 2025-26 release (7 Jul 2026), reproduced by educationforallinindia.com", "url": "https://educationforallinindia.com/pib-press-on-udise-2025-26/"},
+  {"name": "Careers360 — UDISE 2025-26: enrolment in govt schools fell nearly 86 lakh (8 Jul 2026)", "url": "https://news.careers360.com/udise-report-2025-26-enrolment-in-govt-schools-fell-nearly-86-lakh-moe"},
+  {"name": "Careers360 — UDISE+ 2025-26: over 8,000 govt schools shut in a year (Jul 2026)", "url": "https://news.careers360.com/udise-plus-2025-26-sc-st-obc-enrolment-lowest-6-yr-8000-govt-schools-closed-26-lakh-student-dropout-rate-kendriya-vidyalaya-kv-jnv"},
+  {"name": "Free Press Journal — UDISE+ 2025-26: 24.72 crore students, 1.03 crore teachers (Aug 2026)", "url": "https://www.freepressjournal.in/education/udise-2025-26-2472-crore-students-103-crore-teachers-1-in-3-schools-still-without-internet"},
+  {"name": "ThePrint — School enrolment fell by 37 lakh in 2023-24 (Jan 2025)", "url": "https://theprint.in/india/school-enrolment-fell-by-37-lakh-in-2023-24-education-ministry-data/2427035"},
+  {"name": "Careers360 — UDISE+ 2024-25 report (Aug 2025)", "url": "https://news.careers360.com/udise-plus-2024-2025-report-sharp-drop-sc-st-obc-enrolment-government-schools-5.9-lakh-education-ministry-data"}
+ ],
+ "hero": {"big": "24.72 crore", "label": "students in India's schools in 2025-26 (UDISE+)"},
+ "flow": {"title": "Where India's school students are moving",
+  "steps": ["Total enrolment slips from 25.17 crore (2022-23) to 24.72 crore (2025-26)",
+            "Government schools lose nearly 86 lakh students in two years",
+            "Private unaided schools gain more than 88 lakh",
+            "8,077 government schools close or merge in 2025-26",
+            "Secondary dropout rate halves to 7.0%"]},
+ "photos": ["school children India classroom", "Indian school students uniform", "government school India building"]
+}

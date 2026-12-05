@@ -1,0 +1,12 @@
+[
+ {"q": "According to UDISE+ 2025-26, how many students are enrolled in India's schools?", "options": ["24.72 crore", "14.67 crore", "30.5 crore", "19.8 crore"], "answer": 0, "why": "24.72 crore students from pre-primary to Class 12."},
+ {"q": "How many schools does India have as per UDISE+ 2025-26?", "options": ["10.05 lakh", "14.67 lakh", "20.1 lakh", "8.2 lakh"], "answer": 1, "why": "14.67 lakh schools; 10.05 lakh of them are government schools."},
+ {"q": "Roughly how many teachers work in India's schools (2025-26)?", "options": ["48 lakh", "75 lakh", "2.1 crore", "1.03 crore"], "answer": 3, "why": "1,02,73,020 teachers, about 1.03 crore."},
+ {"q": "What is the overall pupil-teacher ratio in Indian schools in 2025-26?", "options": ["40:1", "35:1", "24:1", "15:1"], "answer": 2, "why": "24 students per teacher, down from 25 a year earlier."},
+ {"q": "What does UDISE+ stand for?", "options": ["Unified District Information System for Education Plus", "Universal Digital Index of School Education", "United Database of Indian Schools and Enrolment", "Union Directorate of Integrated School Education"], "answer": 0, "why": "It is the Ministry of Education's annual school census."},
+ {"q": "What was the dropout rate at the secondary stage in 2025-26?", "options": ["13.8%", "3.6%", "21.0%", "7.0%"], "answer": 3, "why": "7.0%, down from 13.8% in 2022-23."},
+ {"q": "By how much did enrolment in government schools fall between 2023-24 and 2025-26?", "options": ["About 10 lakh", "Nearly 86 lakh", "About 2 crore", "It rose"], "answer": 1, "why": "From 12.75 crore to 11.89 crore; private unaided schools gained more than 88 lakh."},
+ {"q": "What share of India's school students are girls (2025-26)?", "options": ["42.1%", "51.2%", "48.4%", "45.0%"], "answer": 2, "why": "48.4%, while women make up 54.9% of teachers."},
+ {"q": "What share of Indian schools had internet access in 2025-26?", "options": ["31.2%", "88.5%", "50.0%", "67.4%"], "answer": 3, "why": "67.4%, up from 49.7% in 2022-23."},
+ {"q": "What was the gross enrolment ratio (GER) at the secondary stage in 2025-26?", "options": ["89.6%", "71.7%", "56.2%", "100.0%"], "answer": 1, "why": "71.7%; the middle-stage GER was 89.6%."}
+]
