@@ -328,11 +328,11 @@ def page(path, title, desc, body, extra_head='', og_image='', band='', wide=Fals
 <link rel="alternate" type="application/rss+xml" title="{NAME}" href="/feed.xml">{SPLASH_HEAD if splash else ''}{extra_head}<script src="/site.js?v={VER}" defer></script>
 </head><body class="{'home' if path == '/' else 'inner'}">{splash_html() if splash else ''}<canvas id="stars" aria-hidden="true"></canvas><div id="progress"></div>
 <header class="top"><div class="wrap"><a class="logo" href="/">{LOGO}<span>{NAME}<small>by {AUTHOR}</small></span></a>
-<nav><a href="/facts/">Facts</a><a href="/tech/">Tech</a><a href="/exam-pack/">Free prep</a><a href="/saved/">♡ Saved</a><a href="{YT}" rel="noopener">YouTube</a></nav></div></header>
+<nav><a href="/facts/">Facts</a><a href="/tech/">Tech</a><a href="/exam-pack/">Free prep</a><a href="/saved/">♡ Saved</a><a href="/faceify/">Faceify</a><a href="{YT}" rel="noopener">YouTube</a></nav></div></header>
 {band}<main class="wrap{" wide" if wide else ""}">{body}</main>
 <nav class="tabbar" aria-label="Main">{tabbar(path)}</nav>
 <footer><div class="wrap"><p class="sig">{NAME}</p><p>A vision by <a href="/about/">{AUTHOR}</a></p><p>{E(TAGLINE)} Every number links to its source.</p>
-<p><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/feed.xml">RSS</a></p>
+<p><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/faceify/">Faceify: free ASCII portrait maker</a><a href="/feed.xml">RSS</a></p>
 <p>© {dt.date.today().year} {NAME} · {AUTHOR}</p></div></footer>
 </body></html>"""
 
@@ -591,7 +591,7 @@ def build(include_all=False):
     today = dt.date.today().isoformat()
     urls = [('/', allp[0]['date'] if allp else today), ('/facts/', eps[0]['date'] if eps else today), ('/tech/', tech[0]['date'] if tech else today)] + \
            [(x['url'], x['date']) for x in allp] + [(hub_url(c), max(e['date'] for e in eps if e['cat'] == c)) for c in sorted(HUBS)] + \
-           [(p, today) for p in list(static_pages()) + ['/exam-pack/']]
+           [(p, today) for p in list(static_pages()) + ['/exam-pack/', '/faceify/']]
     open(os.path.join(OUT, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         + ''.join(f'<url><loc>{SITE}{u}</loc><lastmod>{m}</lastmod></url>' for u, m in urls) + '</urlset>\n')
     open(os.path.join(OUT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')

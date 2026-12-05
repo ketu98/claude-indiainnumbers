@@ -2,6 +2,7 @@ name: Website
 
 # Builds indiainnumbers.org from the episodes (engine/build_site.py) and deploys it to Cloudflare Pages.
 # Needs two repository secrets: CLOUDFLARE_API_TOKEN (permission: Account > Cloudflare Pages > Edit) and CLOUDFLARE_ACCOUNT_ID.
+# Also publishes the Faceify tool (ketu98/faceify) at /faceify/; changes there go live on the next scheduled run.
 # Runs on pushes that touch articles or the builder, and every 4 hours (the YouTube uploader's own commits
 # mark episodes as public but can't trigger workflows, so the schedule picks those up).
 on:
@@ -44,6 +45,11 @@ jobs:
         run: |
           pip install -q markdown
           python3 engine/build_site.py
+      - name: Faceify (free tool, source in ketu98/faceify)
+        run: |
+          git clone --depth 1 https://github.com/ketu98/faceify _faceify
+          mkdir -p _site/faceify
+          cp -r _faceify/index.html _faceify/og.png _faceify/favicon.svg _faceify/seg _faceify/fm _site/faceify/
       - name: Creator photos
         run: |
           mkdir -p _site/img
