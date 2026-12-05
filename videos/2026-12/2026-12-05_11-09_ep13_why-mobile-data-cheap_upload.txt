@@ -1,0 +1,35 @@
+TITLE
+Why Is Mobile Data So Cheap in India? ₹269 to ₹8 per GB 📱
+
+DESCRIPTION
+Why is mobile data so cheap in India? The panel breaks it down chapter by chapter with official TRAI and government figures: the Jio price war, the sheer scale of Indian data use, the cost of 5G towers and airwaves, and whether cheap data will last.
+
+The standouts: one GB cost about ₹269 in March 2014 and telcos now earn about ₹8 per GB (FY 2025-26). India's median price is $0.06 per GB, 7th cheapest of 234 countries, while the USA pays ten times more. And the average Indian now uses 25.5 GB a month, over 400 times more than in 2014.
+
+How much mobile data do you use in a month? Tell us in the comments.
+
+Source: TRAI Yearly Performance Indicators 2025-26 via TelecomTalk (Oct 2026) — https://telecomtalk.info/revenue-per-gb-data-drops-fy26-trai/1012551/
+Source: TRAI yearly report via ANI / Times of Oman (Oct 2026) — https://timesofoman.com/article/177687-wireless-data-use-jumps-25-in-fy26-data-revenue-falls-11-per-gb-trai
+Source: Broadband Genie, Global Mobile Data Price League 2026 — https://www.broadband.co.uk/mobile-data-price-league
+Source: Govt reply in Rajya Sabha via News On AIR (Dec 2024): ₹269/GB (2014) to ₹8.31 (2024) — https://www.newsonair.gov.in/cost-of-data-drastically-reduced-from-%e2%82%b9269-gb-in-march-2014-to-%e2%82%b98-31-gb-in-june-2024-govt
+Source: DoT figures via TelecomTalk (Mar 2018): 62 MB per user per month in 2014 — https://telecomtalk.info/data-tariffs-nosedive-93percent-delcline/175247/
+Source: Business Standard / IANS (Feb 2017): Jio 100 million customers in 170 days — https://www.business-standard.com/article/news-ians/reliance-jio-crosses-100-mn-customer-mark-ambani-117022100438_1.html
+Source: S&P Global Market Intelligence (Aug 2024): 13 players in 2014, 3 private today — https://www.spglobal.com/market-intelligence/en/news-insights/research/2024/08/indias-telecom-landscape-jios-rise-airtels-arpu-surge-and-vis-downtrend
+Source: TelecomTalk (Nov 2025): Q2 FY26 data use and ARPU by operator — https://telecomtalk.info/airtel-jio-vodafoneidea-data-usage-arpu-q2fy26/1001388/
+Source: PIB (Aug 2022): 5G spectrum auction grosses ₹1,50,173 crore — https://pib.gov.in/PressReleasePage.aspx?PRID=1847279
+Source: Govt reply in Lok Sabha via TelecomTalk (Dec 2025): 5.08 lakh 5G BTS, 99.9% of districts — https://telecomtalk.info/5g-available-in-999percent-of-indian-districts/1002273/
+Source: Onmanorama / PTI (Jun 2024): July 2024 tariff hikes — https://www.onmanorama.com/news/business/2024/06/28/jio-mobile-tariff-go-up-12-27-per-cent-july-3-airtel-vodafone-idea.amp.html
+Source: TelecomTalk (Oct 2026): Communications Minister at IMC 2026, 55 crore 5G users — https://telecomtalk.info/imc2026-cost-of-1gb-of-data-scindia/1012649/
+Source: Nokia MBiT Index 2026 via CXOToday (Mar 2026) — https://cxotoday.com/media-coverage/indias-average-monthly-data-usage-per-user-crosses-31-gb-as-5g-traffic-surges-over-70-yoy-nokia-mbit-index-2026/
+#MobileData #Jio #Airtel #India
+
+HOOK LINE
+"Why is mobile data so cheap in India?"
+
+CHAPTERS
+0:00 Intro
+0:11 The eight-rupee gigabyte
+1:07 ₹269 to ₹8: the great fall
+2:22 Cheap per GB, gigantic in total
+3:27 Who pays for the towers?
+4:24 Will cheap data last?

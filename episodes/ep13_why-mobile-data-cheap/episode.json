@@ -1037,5 +1037,42 @@
    "name": "Nokia MBiT Index 2026 via CXOToday (Mar 2026)",
    "url": "https://cxotoday.com/media-coverage/indias-average-monthly-data-usage-per-user-crosses-31-gb-as-5g-traffic-surges-over-70-yoy-nokia-mbit-index-2026/"
   }
- ]
+ ],
+ "github": {
+  "issue": 14,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-05_11-09_ep13_why-mobile-data-cheap_veda.mp4",
+  "video_file": "2026-12-05_11-09_ep13_why-mobile-data-cheap_veda.mp4",
+  "path": "videos/2026-12/2026-12-05_11-09_ep13_why-mobile-data-cheap_veda.mp4",
+  "made": "2026-12-05 11:09",
+  "slot": "Weekly",
+  "voice": "VEDA",
+  "kind": "long",
+  "chapters": [
+   [
+    0.0,
+    "Intro"
+   ],
+   [
+    11.7,
+    "The eight-rupee gigabyte"
+   ],
+   [
+    67.8,
+    "₹269 to ₹8: the great fall"
+   ],
+   [
+    142.6,
+    "Cheap per GB, gigantic in total"
+   ],
+   [
+    207.4,
+    "Who pays for the towers?"
+   ],
+   [
+    264.5,
+    "Will cheap data last?"
+   ]
+  ],
+  "thumb": "videos/2026-12/2026-12-05_11-09_ep13_why-mobile-data-cheap_thumb.jpg"
+ }
 }
