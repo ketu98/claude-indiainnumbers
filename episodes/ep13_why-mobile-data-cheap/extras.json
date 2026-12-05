@@ -1,0 +1,21 @@
+{
+ "flow": {
+  "title": "How India's data got cheap",
+  "steps": [
+   "Jio launches with free data (2016)",
+   "Rivals cut prices; 13 players shrink to 3",
+   "Price per GB falls ~97%",
+   "Indians use 400x more data",
+   "Huge volume pays for 5G towers"
+  ]
+ },
+ "hero": {
+  "big": "₹8 / GB",
+  "label": "revenue per GB of mobile data, FY 2025-26 (TRAI)"
+ },
+ "photos": [
+  "mobile phone tower India",
+  "telecom tower rooftop Mumbai",
+  "smartphone user India"
+ ]
+}

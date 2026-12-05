@@ -1,0 +1,1041 @@
+{
+ "ep": 13,
+ "kind": "long",
+ "format": "long",
+ "slug": "why-mobile-data-cheap",
+ "topic": "Why is mobile data so cheap in India?",
+ "hook": {
+  "text": "Why is mobile data so cheap in India?",
+  "lines": [
+   "Why is",
+   "mobile data",
+   "so cheap",
+   "in India?"
+  ]
+ },
+ "welcome": true,
+ "chapters": [
+  {
+   "title": "The eight-rupee gigabyte",
+   "lines": [
+    {
+     "spk": "VEDA",
+     "say": "Here's the answer in one number. In twenty twenty-five, twenty-six, Indian telecom companies earned about eight rupees for every gigabyte of mobile data.",
+     "cap": "Telcos earned about ₹8 per GB of mobile data in FY 2025-26",
+     "visual": {
+      "type": "bigstat",
+      "value": 8.02,
+      "decimals": 2,
+      "prefix": "₹",
+      "label": "revenue per GB of mobile data, FY 2025-26 (TRAI)",
+      "count_at": "₹8"
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "Eight rupees? That's less than a samosa! For a whole gigabyte?",
+     "cap": "₹8? Less than a SAMOSA, for a whole GB?",
+     "visual": {
+      "type": "fact",
+      "kicker": "One gigabyte, FY 2025-26",
+      "big": "~₹8",
+      "lines": [
+       {
+        "text": "And it fell 10.6% in just one year",
+        "at": "SAMOSA,"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "REGINALD",
+     "say": "And it's still falling, I'm afraid. It was eight rupees ninety seven paise the year before.",
+     "cap": "Still FALLING: ₹8.97 the year before",
+     "visual": {
+      "type": "vs",
+      "title": "Revenue per GB",
+      "subtitle": "₹ per GB (TRAI)",
+      "a": [
+       "FY 2024-25",
+       8.97
+      ],
+      "b": [
+       "FY 2025-26",
+       8.02
+      ],
+      "prefix": "₹",
+      "decimals": 2,
+      "highlight": "b",
+      "pill": {
+       "text": "-10.6%",
+       "at": "FALLING:"
+      }
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "Now compare the world. A twenty twenty-six survey of two hundred and thirty four countries put India's median price at six US cents per gigabyte.",
+     "cap": "2026 survey, 234 countries: India's median price is $0.06 per GB",
+     "visual": {
+      "type": "fact",
+      "kicker": "Median price of 1 GB · July 2026",
+      "big": "$0.06",
+      "lines": [
+       {
+        "text": "About ₹5.5 · Broadband Genie, 234 countries",
+        "at": "$0.06"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "That makes India number seven cheapest on the whole planet!",
+     "cap": "India: 7th CHEAPEST in the world!",
+     "visual": {
+      "type": "bars",
+      "title": "Price of 1 GB · 2026",
+      "subtitle": "median, US$ (Broadband Genie)",
+      "items": [
+       [
+        "India",
+        0.06
+       ],
+       [
+        "UK",
+        0.27
+       ],
+       [
+        "Germany",
+        0.46
+       ],
+       [
+        "USA",
+        0.6
+       ],
+       [
+        "Japan",
+        0.84
+       ]
+      ],
+      "prefix": "$",
+      "decimals": 2,
+      "highlight": 0,
+      "badges": [
+       {
+        "text": "#7 of 234",
+        "at": "CHEAPEST"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "REGINALD",
+     "say": "An American pays ten times more for the very same gigabyte. Sixty cents, about fifty five rupees. Do pass the tissues to Ohio.",
+     "cap": "The USA pays 10x more: $0.60, about ₹55 per GB",
+     "visual": {
+      "type": "vs",
+      "title": "Price of 1 GB · 2026",
+      "subtitle": "median, ₹ (at ₹92 per $)",
+      "a": [
+       "India",
+       5.5
+      ],
+      "b": [
+       "USA",
+       55
+      ],
+      "prefix": "₹",
+      "decimals": 1,
+      "highlight": "a",
+      "pill": {
+       "text": "10x",
+       "at": "10x"
+      },
+      "boing": true
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "Ten times! So my cousin in New Jersey pays more for one gigabyte than I pay for a week!",
+     "cap": "10x! My cousin abroad pays more per GB than I do for a WEEK!",
+     "visual": {
+      "type": "bigstat",
+      "value": 10,
+      "suffix": "x",
+      "label": "US price per GB vs India's, 2026 (Broadband Genie)",
+      "count_at": "10x!"
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "So the question isn't whether data is cheap. It's how it got this cheap, and who pays for it.",
+     "cap": "Not IF it's cheap. HOW it got cheap, and WHO pays.",
+     "visual": {
+      "type": "fact",
+      "kicker": "Today's deep dive",
+      "big": "Why so cheap?",
+      "lines": [
+       {
+        "text": "Price war · Scale · Towers · What's next",
+        "at": "HOW"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "₹269 to ₹8: the great fall",
+   "lines": [
+    {
+     "spk": "TARA",
+     "say": "Let's rewind! In March twenty fourteen, one gigabyte cost about two hundred and sixty nine rupees.",
+     "cap": "March 2014: one GB cost about ₹269!",
+     "visual": {
+      "type": "bigstat",
+      "value": 269,
+      "prefix": "₹",
+      "label": "cost of 1 GB of data, March 2014 (Govt, Rajya Sabha)",
+      "count_at": "₹269!"
+     }
+    },
+    {
+     "spk": "REGINALD",
+     "say": "Which is why, old chap, the average Indian used just sixty two megabytes a month. Barely one cat video.",
+     "cap": "2014: just 62 MB a month per user. Barely one CAT video.",
+     "visual": {
+      "type": "gauge",
+      "title": "Data per user, 2014",
+      "value": 62,
+      "max": 1024,
+      "unit_label": "MB a month",
+      "sub": {
+       "text": "Less than 1/16th of a gigabyte",
+       "at": "CAT"
+      }
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "Then, on September fifth, twenty sixteen, Reliance Jio launched with free 4G data for months.",
+     "cap": "5 Sept 2016: Jio launched, with FREE 4G data for months",
+     "visual": {
+      "type": "fact",
+      "kicker": "5 September 2016",
+      "big": "Jio launches",
+      "lines": [
+       {
+        "text": "Free data and calls into 2017",
+        "at": "FREE"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "And people rushed in! Ten crore customers in just one hundred and seventy days.",
+     "cap": "10 CRORE customers in just 170 DAYS!",
+     "visual": {
+      "type": "bigstat",
+      "value": 10,
+      "suffix": " crore",
+      "label": "Jio customers in its first 170 days (Feb 2017)",
+      "count_at": "CRORE",
+      "then": {
+       "text": "≈ 7 new customers every second",
+       "at": "DAYS!"
+      }
+     }
+    },
+    {
+     "spk": "REGINALD",
+     "say": "Seven new customers every second, I'm told. Rival companies had to slash prices or perish.",
+     "cap": "7 NEW customers every SECOND. Rivals had to cut prices.",
+     "visual": {
+      "type": "gauge",
+      "title": "Jio sign-ups",
+      "value": 7,
+      "max": 10,
+      "unit_label": "customers a second",
+      "sub": {
+       "text": "Ambani, Feb 2017",
+       "at": "SECOND."
+      }
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "And in January twenty seventeen, Jio users burned through one hundred crore gigabytes in a single month!",
+     "cap": "Jan 2017: Jio users used 100 CRORE GB in ONE month!",
+     "visual": {
+      "type": "fact",
+      "kicker": "January 2017, Jio network",
+      "big": "100 crore GB",
+      "lines": [
+       {
+        "text": "In a single month, while data was free",
+        "at": "ONE"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "Many did perish. India had thirteen mobile players in twenty fourteen. Today there are just three private ones.",
+     "cap": "13 mobile players in 2014. Today, just 3 PRIVATE ones.",
+     "visual": {
+      "type": "vs",
+      "title": "Mobile operators",
+      "subtitle": "players in the market",
+      "a": [
+       "2014",
+       13
+      ],
+      "b": [
+       "Today",
+       3
+      ],
+      "highlight": "b",
+      "pill": {
+       "text": "Jio · Airtel · Vi",
+       "at": "PRIVATE"
+      }
+     }
+    },
+    {
+     "spk": "REGINALD",
+     "say": "Data use per person leapt from sixty two megabytes to one point six gigabytes by twenty seventeen. Twenty five times, in three years.",
+     "cap": "62 MB → 1.6 GB a month by 2017. 25x in 3 YEARS.",
+     "visual": {
+      "type": "bigstat",
+      "value": 1.6,
+      "decimals": 1,
+      "suffix": " GB",
+      "label": "data per user per month, 2017 (was 62 MB in 2014, DoT)",
+      "count_at": "1.6",
+      "then": {
+       "text": "25x in 3 years",
+       "at": "25x"
+      }
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "And prices crashed. From two hundred sixty nine rupees to about eight. That's ninety seven percent cheaper!",
+     "cap": "₹269 → about ₹8. That's 97% CHEAPER!",
+     "visual": {
+      "type": "bars",
+      "title": "Cost of 1 GB",
+      "subtitle": "₹ (Govt / TRAI)",
+      "items": [
+       [
+        "Mar 2014",
+        269
+       ],
+       [
+        "Jun 2024",
+        8.31
+       ],
+       [
+        "FY 2025-26",
+        8.02
+       ]
+      ],
+      "prefix": "₹",
+      "decimals": 2,
+      "highlight": 2,
+      "badges": [
+       {
+        "text": "-97%",
+        "at": "CHEAPER!"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "REGINALD",
+     "say": "If you're enjoying this, a quick like genuinely helps a small channel like ours. Much obliged!",
+     "cap": "Enjoying it? A quick LIKE really helps. Thank you!",
+     "visual": {
+      "type": "cta",
+      "title": "Enjoying it?",
+      "chips": [
+       "Tap LIKE"
+      ],
+      "button": "LIKE"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Cheap per GB, gigantic in total",
+   "lines": [
+    {
+     "spk": "VEDA",
+     "say": "Here's how it pays. Cheap data made Indians use far more of it. Twenty five and a half gigabytes a month, per user.",
+     "cap": "Cheap data, HUGE use: 25.5 GB a month per user (March 2026)",
+     "visual": {
+      "type": "bigstat",
+      "value": 25.51,
+      "decimals": 1,
+      "suffix": " GB",
+      "label": "mobile data per user per month, March 2026 (TRAI)",
+      "count_at": "25.5"
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "From sixty two megabytes to twenty five gigabytes. That's over four hundred times more!",
+     "cap": "62 MB → 25.5 GB. That's 400x MORE!",
+     "visual": {
+      "type": "vs",
+      "title": "Data per user, per month",
+      "subtitle": "GB",
+      "a": [
+       "2014",
+       0.06
+      ],
+      "b": [
+       "Mar 2026",
+       25.51
+      ],
+      "decimals": 2,
+      "unit": " GB",
+      "highlight": "b",
+      "pill": {
+       "text": "400x+",
+       "at": "400x"
+      }
+     }
+    },
+    {
+     "spk": "REGINALD",
+     "say": "Jio users alone average thirty eight point seven gigabytes. That's a lot of cricket highlights, old chap.",
+     "cap": "Jio users: 38.7 GB a month. That's a lot of CRICKET.",
+     "visual": {
+      "type": "bars",
+      "title": "Data per user, per month",
+      "subtitle": "GB, Jul-Sep 2025 (company results)",
+      "items": [
+       [
+        "Jio",
+        38.7
+       ],
+       [
+        "Airtel",
+        28.3
+       ],
+       [
+        "Vi",
+        19.0
+       ]
+      ],
+      "decimals": 1,
+      "unit": " GB",
+      "highlight": 0
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "And there are a hundred and two crore mobile data users. Together they used two lakh eighty five thousand petabytes in a year.",
+     "cap": "102.7 CRORE data users. 2,85,376 petabytes in FY 2025-26.",
+     "visual": {
+      "type": "fact",
+      "kicker": "Mobile data used, FY 2025-26",
+      "big": "2,85,376 PB",
+      "lines": [
+       {
+        "text": "102.7 crore data users · up 24.7% in a year",
+        "at": "CRORE"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "Wait, that's about seventy eight crore gigabytes every single day?",
+     "cap": "That's about 78 CRORE GB, every DAY?",
+     "visual": {
+      "type": "bigstat",
+      "value": 78,
+      "suffix": " crore GB",
+      "label": "mobile data used per day, FY 2025-26",
+      "count_at": "78"
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "Internet connections tell the same story. Twenty five crore in twenty fourteen. One hundred and nine crore by March twenty twenty-six.",
+     "cap": "Internet connections: 25 CRORE (2014) → 109 CRORE (Mar 2026)",
+     "visual": {
+      "type": "vs",
+      "title": "Internet subscriptions",
+      "subtitle": "crore (Govt / TRAI)",
+      "a": [
+       "Mar 2014",
+       25.15
+      ],
+      "b": [
+       "Mar 2026",
+       109.28
+      ],
+      "unit": " cr",
+      "decimals": 1,
+      "highlight": "b",
+      "pill": {
+       "text": "4x+",
+       "at": "109"
+      }
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "So more people, using more data each. That's why the total just explodes!",
+     "cap": "MORE people × MORE data each = an EXPLOSION",
+     "visual": {
+      "type": "bars",
+      "title": "Growth in one year",
+      "subtitle": "FY 2025-26, % (TRAI)",
+      "items": [
+       [
+        "Data per user",
+        18.49
+       ],
+       [
+        "Data users",
+        9.29
+       ],
+       [
+        "Total data",
+        24.74
+       ]
+      ],
+      "unit": "%",
+      "decimals": 1,
+      "highlight": 2
+     }
+    },
+    {
+     "spk": "REGINALD",
+     "say": "Precisely. Eight rupees, multiplied by an ocean of gigabytes. Data revenue came to two point four lakh crore rupees.",
+     "cap": "₹8 × an OCEAN of GB = ₹2.4 LAKH CRORE data revenue",
+     "visual": {
+      "type": "fact",
+      "kicker": "Data revenue, FY 2025-26 (TRAI)",
+      "big": "₹2.4 lakh cr",
+      "lines": [
+       {
+        "text": "Up 11.5% even as price per GB fell",
+        "at": "OCEAN"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "That's the trick. Low price, enormous volume. The same model that makes a ten rupee shampoo sachet profitable.",
+     "cap": "LOW price × HUGE volume. The shampoo-sachet model.",
+     "visual": {
+      "type": "bars",
+      "title": "FY 2024-25 → FY 2025-26",
+      "subtitle": "% change (TRAI)",
+      "items": [
+       [
+        "Data used",
+        24.74
+       ],
+       [
+        "Data revenue",
+        11.53
+       ],
+       [
+        "Price per GB",
+        -10.59
+       ]
+      ],
+      "unit": "%",
+      "decimals": 1,
+      "highlight": 0
+     }
+    }
+   ]
+  },
+  {
+   "title": "Who pays for the towers?",
+   "lines": [
+    {
+     "spk": "TARA",
+     "say": "But towers aren't cheap, right? Someone has to build all this!",
+     "cap": "But towers aren't CHEAP. Who builds all this?",
+     "visual": {
+      "type": "fact",
+      "kicker": "The hidden bill",
+      "big": "Towers + airwaves",
+      "lines": [
+       {
+        "text": "Paid for by telecom companies",
+        "at": "CHEAP."
+       }
+      ]
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "In August twenty twenty-two, companies bid one lakh fifty thousand crore rupees for 5G airwaves alone.",
+     "cap": "Aug 2022: ₹1,50,173 CRORE bid for 5G airwaves",
+     "visual": {
+      "type": "bigstat",
+      "value": 150173,
+      "prefix": "₹",
+      "suffix": " cr",
+      "indian": true,
+      "label": "5G spectrum auction total, Aug 2022 (PIB)",
+      "count_at": "₹1,50,173"
+     }
+    },
+    {
+     "spk": "REGINALD",
+     "say": "Jio bid eighty eight thousand crore of it. Airtel, forty three thousand. Rather a large shopping trip.",
+     "cap": "Jio: ₹88,078 cr. Airtel: ₹43,084 cr. A large SHOPPING trip.",
+     "visual": {
+      "type": "bars",
+      "title": "5G auction bids · 2022",
+      "subtitle": "₹ crore (PIB)",
+      "items": [
+       [
+        "Jio",
+        88078
+       ],
+       [
+        "Airtel",
+        43084
+       ],
+       [
+        "Vi",
+        18799
+       ],
+       [
+        "Adani",
+        212
+       ]
+      ],
+      "prefix": "₹",
+      "indian": true,
+      "highlight": 0,
+      "badges": [
+       {
+        "text": "59% of the total",
+        "at": "SHOPPING"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "Then they built. By October twenty twenty-five, India had over five lakh 5G base stations.",
+     "cap": "By Oct 2025: 5.08 LAKH 5G base stations",
+     "visual": {
+      "type": "bigstat",
+      "value": 5.08,
+      "decimals": 2,
+      "suffix": " lakh",
+      "label": "5G base stations installed, 31 Oct 2025 (Lok Sabha)",
+      "count_at": "5.08"
+     }
+    },
+    {
+     "spk": "REGINALD",
+     "say": "And they're busy, old chap. 5G already carries nearly half of India's mobile traffic, by Nokia's count.",
+     "cap": "5G already carries nearly HALF of mobile traffic (2025)",
+     "visual": {
+      "type": "fact",
+      "kicker": "5G share of mobile traffic, 2025",
+      "big": "~47%",
+      "lines": [
+       {
+        "text": "12.9 exabytes a month · Nokia MBiT 2026",
+        "at": "HALF"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "Covering ninety nine point nine percent of districts! 5G even in small towns!",
+     "cap": "5G in 99.9% of DISTRICTS!",
+     "visual": {
+      "type": "gauge",
+      "title": "Districts with 5G",
+      "value": 99.9,
+      "max": 100,
+      "unit_label": "% of districts",
+      "sub": {
+       "text": "Govt reply, Dec 2025",
+       "at": "DISTRICTS!"
+      },
+      "decimals": 1
+     }
+    },
+    {
+     "spk": "REGINALD",
+     "say": "And the bill per customer? About one hundred and eighty rupees a month, on average.",
+     "cap": "Average bill: about ₹181 a MONTH (FY 2025-26)",
+     "visual": {
+      "type": "vs",
+      "title": "Average revenue per user",
+      "subtitle": "₹ per month (TRAI)",
+      "a": [
+       "FY 2024-25",
+       174.46
+      ],
+      "b": [
+       "FY 2025-26",
+       180.73
+      ],
+      "prefix": "₹",
+      "decimals": 0,
+      "highlight": "b",
+      "pill": {
+       "text": "+3.6%",
+       "at": "MONTH"
+      }
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "That's roughly six rupees a day, for calls and about eight hundred and fifty megabytes of data, daily.",
+     "cap": "About ₹6 a DAY, for calls and ~850 MB of data daily",
+     "visual": {
+      "type": "fact",
+      "kicker": "Your phone, per day",
+      "big": "~₹6",
+      "lines": [
+       {
+        "text": "₹180.73 ÷ 30 days",
+        "at": "DAY,"
+       },
+       {
+        "text": "~850 MB of data each day",
+        "at": "MB"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "Six rupees a day. Honestly, my auto ride costs more than my whole internet!",
+     "cap": "₹6 a day. My AUTO ride costs more than my internet!",
+     "visual": {
+      "type": "bigstat",
+      "value": 6,
+      "prefix": "₹",
+      "label": "average mobile bill per day, FY 2025-26",
+      "count_at": "₹6"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Will cheap data last?",
+   "lines": [
+    {
+     "spk": "REGINALD",
+     "say": "Now, a word of caution. In July twenty twenty-four, prices went up, I'm afraid.",
+     "cap": "A word of CAUTION: prices went up in July 2024",
+     "visual": {
+      "type": "fact",
+      "kicker": "3 July 2024",
+      "big": "Tariff hike",
+      "lines": [
+       {
+        "text": "Jio and Airtel raised plan prices",
+        "at": "CAUTION:"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "Jio raised plans by twelve to twenty seven percent. Airtel by ten to twenty one percent.",
+     "cap": "Jio: +12% to 27%. Airtel: +10% to 21%.",
+     "visual": {
+      "type": "bars",
+      "title": "Tariff hike, July 2024",
+      "subtitle": "maximum increase, %",
+      "items": [
+       [
+        "Jio",
+        27
+       ],
+       [
+        "Airtel",
+        21
+       ]
+      ],
+      "unit": "%",
+      "highlight": 0,
+      "badges": [
+       {
+        "text": "from 12%",
+        "at": "Jio:"
+       },
+       {
+        "text": "from 10%",
+        "at": "Airtel:"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "My one gigabyte top-up went from fifteen rupees to nineteen. Ouch!",
+     "cap": "Jio's 1 GB top-up: ₹15 → ₹19. OUCH!",
+     "visual": {
+      "type": "vs",
+      "title": "Jio 1 GB add-on pack",
+      "subtitle": "₹",
+      "a": [
+       "Before",
+       15
+      ],
+      "b": [
+       "July 2024",
+       19
+      ],
+      "prefix": "₹",
+      "highlight": "b",
+      "pill": {
+       "text": "+27%",
+       "at": "OUCH!"
+      }
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "Still, people kept using more, so the price per gigabyte fell another ten percent last year.",
+     "cap": "Yet price per GB still FELL 10.6% in FY 2025-26",
+     "visual": {
+      "type": "gauge",
+      "title": "Price per GB",
+      "value": 8.02,
+      "max": 8.97,
+      "unit_label": "₹ per GB, FY 2025-26",
+      "sub": {
+       "text": "down from ₹8.97",
+       "at": "FELL"
+      },
+      "decimals": 2,
+      "prefix": "₹"
+     }
+    },
+    {
+     "spk": "REGINALD",
+     "say": "Bigger plans, fixed price, more streaming. The gigabyte keeps getting cheaper even when the bill doesn't.",
+     "cap": "The GIGABYTE gets cheaper even when the BILL doesn't.",
+     "visual": {
+      "type": "fact",
+      "kicker": "The twist",
+      "big": "Bill ↑ · GB ↓",
+      "lines": [
+       {
+        "text": "ARPU +3.6%, price per GB -10.6%",
+        "at": "BILL"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "And 5G users are already fifty five crore! So the next jump is coming.",
+     "cap": "5G users: already 55 CRORE!",
+     "visual": {
+      "type": "bigstat",
+      "value": 55,
+      "suffix": " crore",
+      "label": "5G users, Oct 2026 (Minister, IMC 2026)",
+      "count_at": "55"
+     }
+    },
+    {
+     "spk": "REGINALD",
+     "say": "And over ninety percent of smartphones shipped in twenty twenty-five could already do 5G. Resistance is futile.",
+     "cap": "90%+ of phones shipped in 2025 were 5G-READY",
+     "visual": {
+      "type": "gauge",
+      "title": "Smartphones shipped, 2025",
+      "value": 90,
+      "max": 100,
+      "unit_label": "% 5G-capable",
+      "sub": {
+       "text": "Nokia MBiT 2026",
+       "at": "5G-READY"
+      }
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "The government's target is one hundred crore 5G users by twenty thirty. More users means the cost gets shared even wider.",
+     "cap": "Target: 100 CRORE 5G users by 2030",
+     "visual": {
+      "type": "vs",
+      "title": "5G users",
+      "subtitle": "crore",
+      "a": [
+       "Oct 2026",
+       55
+      ],
+      "b": [
+       "2030 target",
+       100
+      ],
+      "unit": " cr",
+      "highlight": "b",
+      "pill": {
+       "text": "target",
+       "at": "2030"
+      }
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "So why is Indian data so cheap? A price war, gigantic scale, and three companies racing to fill India's phones.",
+     "cap": "Why so cheap? Price WAR + giant SCALE + 3 racing companies.",
+     "visual": {
+      "type": "fact",
+      "kicker": "The answer",
+      "big": "₹269 → ₹8",
+      "lines": [
+       {
+        "text": "1. A price war (2016)",
+        "at": "WAR"
+       },
+       {
+        "text": "2. Giant scale: 25.5 GB a user",
+        "at": "SCALE"
+       },
+       {
+        "text": "3. Three companies racing",
+        "at": "racing"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "spk": "TARA",
+   "say": "How much mobile data do you use in a month? Tell us in the comments!",
+   "cap": "How much DATA do YOU use a month?",
+   "visual": {
+    "type": "cta",
+    "title": "Your data?",
+    "chips": [
+     "Under 10 GB",
+     "10-50 GB",
+     "50 GB+"
+    ],
+    "button": "COMMENT"
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Thank you for watching all the way. If this made sense of your phone bill, please like it, share it with a friend, and subscribe for next week's deep dive.",
+   "cap": "Thank you! LIKE, SHARE with a friend, and SUBSCRIBE for next week",
+   "visual": {
+    "type": "cta",
+    "title": "Thank you!",
+    "chips": [
+     "LIKE",
+     "SHARE",
+     "SUBSCRIBE"
+    ],
+    "button": "SUBSCRIBE"
+   }
+  }
+ ],
+ "thumb_number": "₹8 / GB",
+ "thumb_text": "WHY SO CHEAP?",
+ "title": "Why Is Mobile Data So Cheap in India? ₹269 to ₹8 per GB 📱",
+ "description": "Why is mobile data so cheap in India? The panel breaks it down chapter by chapter with official TRAI and government figures: the Jio price war, the sheer scale of Indian data use, the cost of 5G towers and airwaves, and whether cheap data will last.\n\nThe standouts: one GB cost about ₹269 in March 2014 and telcos now earn about ₹8 per GB (FY 2025-26). India's median price is $0.06 per GB, 7th cheapest of 234 countries, while the USA pays ten times more. And the average Indian now uses 25.5 GB a month, over 400 times more than in 2014.\n\nHow much mobile data do you use in a month? Tell us in the comments.",
+ "hashtags": [
+  "#MobileData",
+  "#Jio",
+  "#Airtel",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "why is mobile data so cheap in india",
+   "why is internet so cheap in india",
+   "india cheapest mobile data in the world",
+   "cost of 1gb data in india",
+   "jio price war explained",
+   "mobile data price per gb india",
+   "india data usage per month",
+   "jio effect on telecom",
+   "india telecom explained",
+   "5g in india numbers",
+   "jio airtel tariff hike 2024",
+   "trai data revenue per gb",
+   "india vs usa mobile data price",
+   "indian telecom industry explained"
+  ]
+ },
+ "sources": [
+  {
+   "name": "TRAI Yearly Performance Indicators 2025-26 via TelecomTalk (Oct 2026)",
+   "url": "https://telecomtalk.info/revenue-per-gb-data-drops-fy26-trai/1012551/"
+  },
+  {
+   "name": "TRAI yearly report via ANI / Times of Oman (Oct 2026)",
+   "url": "https://timesofoman.com/article/177687-wireless-data-use-jumps-25-in-fy26-data-revenue-falls-11-per-gb-trai"
+  },
+  {
+   "name": "Broadband Genie, Global Mobile Data Price League 2026",
+   "url": "https://www.broadband.co.uk/mobile-data-price-league"
+  },
+  {
+   "name": "Govt reply in Rajya Sabha via News On AIR (Dec 2024): ₹269/GB (2014) to ₹8.31 (2024)",
+   "url": "https://www.newsonair.gov.in/cost-of-data-drastically-reduced-from-%e2%82%b9269-gb-in-march-2014-to-%e2%82%b98-31-gb-in-june-2024-govt"
+  },
+  {
+   "name": "DoT figures via TelecomTalk (Mar 2018): 62 MB per user per month in 2014",
+   "url": "https://telecomtalk.info/data-tariffs-nosedive-93percent-delcline/175247/"
+  },
+  {
+   "name": "Business Standard / IANS (Feb 2017): Jio 100 million customers in 170 days",
+   "url": "https://www.business-standard.com/article/news-ians/reliance-jio-crosses-100-mn-customer-mark-ambani-117022100438_1.html"
+  },
+  {
+   "name": "S&P Global Market Intelligence (Aug 2024): 13 players in 2014, 3 private today",
+   "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2024/08/indias-telecom-landscape-jios-rise-airtels-arpu-surge-and-vis-downtrend"
+  },
+  {
+   "name": "TelecomTalk (Nov 2025): Q2 FY26 data use and ARPU by operator",
+   "url": "https://telecomtalk.info/airtel-jio-vodafoneidea-data-usage-arpu-q2fy26/1001388/"
+  },
+  {
+   "name": "PIB (Aug 2022): 5G spectrum auction grosses ₹1,50,173 crore",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1847279"
+  },
+  {
+   "name": "Govt reply in Lok Sabha via TelecomTalk (Dec 2025): 5.08 lakh 5G BTS, 99.9% of districts",
+   "url": "https://telecomtalk.info/5g-available-in-999percent-of-indian-districts/1002273/"
+  },
+  {
+   "name": "Onmanorama / PTI (Jun 2024): July 2024 tariff hikes",
+   "url": "https://www.onmanorama.com/news/business/2024/06/28/jio-mobile-tariff-go-up-12-27-per-cent-july-3-airtel-vodafone-idea.amp.html"
+  },
+  {
+   "name": "TelecomTalk (Oct 2026): Communications Minister at IMC 2026, 55 crore 5G users",
+   "url": "https://telecomtalk.info/imc2026-cost-of-1gb-of-data-scindia/1012649/"
+  },
+  {
+   "name": "Nokia MBiT Index 2026 via CXOToday (Mar 2026)",
+   "url": "https://cxotoday.com/media-coverage/indias-average-monthly-data-usage-per-user-crosses-31-gb-as-5g-traffic-surges-over-70-yoy-nokia-mbit-index-2026/"
+  }
+ ]
+}
