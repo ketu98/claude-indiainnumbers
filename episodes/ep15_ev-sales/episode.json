@@ -153,5 +153,24 @@
   "slot": "Daily",
   "voice": "VEDA",
   "kind": "short"
+ },
+ "upload": {
+  "video_id": "0PWfDh4Pkis",
+  "url": "https://youtube.com/shorts/0PWfDh4Pkis",
+  "video_file": "2026-12-07_04-20_ep15_ev-sales_veda.mp4",
+  "slot": "08:30",
+  "slot_mode": "fixed",
+  "uploaded": "2026-12-07 04:21",
+  "publish_at": "2026-12-07T08:30+05:30",
+  "title": "How Many Electric Vehicles Do Indians Buy in a Year? ⚡",
+  "hashtags": [
+   "#ElectricVehicles",
+   "#EVIndia",
+   "#India",
+   "#Shorts",
+   "#ElectricScooter",
+   "#IndiaInNumbers"
+  ],
+  "error": null
  }
 }
