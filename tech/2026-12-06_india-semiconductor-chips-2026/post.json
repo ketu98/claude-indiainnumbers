@@ -1,0 +1,164 @@
+{
+ "slug": "india-semiconductor-chips-2026",
+ "title": "Is India making its own computer chips yet?",
+ "date": "2026-12-06",
+ "topic": "semiconductors",
+ "charts": [
+  {
+   "type": "bars",
+   "title": "India's semiconductor imports",
+   "subtitle": "US$ billion · NITI Aayog, via Communications Today",
+   "unit": "",
+   "decimals": 1,
+   "items": [
+    [
+     "2018-19",
+     11.9
+    ],
+    [
+     "2022-23",
+     19.3
+    ],
+    [
+     "2024-25",
+     30.3
+    ]
+   ],
+   "highlight": 2
+  },
+  {
+   "type": "bars",
+   "title": "Biggest approved chip projects",
+   "subtitle": "₹ crore investment · MeitY Lok Sabha reply, PIB (1 Apr 2026)",
+   "unit": "",
+   "decimals": 0,
+   "items": [
+    [
+     "Tata fab, Dholera",
+     91526
+    ],
+    [
+     "Tata packaging, Assam",
+     27120
+    ],
+    [
+     "Micron, Sanand",
+     22516
+    ],
+    [
+     "CG Power–Renesas, Sanand",
+     7584
+    ],
+    [
+     "Foxconn–HCL JV, UP",
+     3706
+    ],
+    [
+     "Kaynes, Sanand",
+     3307
+    ]
+   ],
+   "highlight": 0
+  },
+  {
+   "type": "vs",
+   "title": "Government support for chip-making",
+   "subtitle": "₹ crore outlay · PIB, Cabinet (15 Jul 2026)",
+   "a": [
+    "Semicon 1.0",
+    76000
+   ],
+   "b": [
+    "Semicon 2.0",
+    127500
+   ],
+   "unit": "",
+   "decimals": 0,
+   "highlight": "b",
+   "pill": {
+    "text": "+68% (calculated)"
+   }
+  },
+  {
+   "type": "vs",
+   "title": "India's chip demand",
+   "subtitle": "US$ billion · NITI Aayog estimate and projection",
+   "a": [
+    "2025-26",
+    44
+   ],
+   "b": [
+    "2035",
+    206
+   ],
+   "unit": "",
+   "decimals": 0,
+   "highlight": "b",
+   "pill": {
+    "text": "about 19% a year (calculated)"
+   }
+  },
+  {
+   "type": "fact",
+   "kicker": "India's first chip fab · Tata, Dholera",
+   "big": "Mid-2028",
+   "lines": [
+    {
+     "text": "First promised for December 2026 at 28 nm"
+    },
+    {
+     "text": "Now starts at 90 nm · ₹91,526 crore project"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "PIB — Semicon India Programme, Lok Sabha reply (1 Apr 2026)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247814&reg=48&lang=2"
+  },
+  {
+   "name": "PIB — Digital India nears 11 years (27 Jun 2026)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278453&reg=48&lang=2"
+  },
+  {
+   "name": "Communications Today — Semicon 2.0 broadens India's chip push to equipment and materials (24 Nov 2026)",
+   "url": "https://www.communicationstoday.co.in/semicon-2-0-broadens-indias-chip-push-to-equipment-and-materials/"
+  },
+  {
+   "name": "TechTimes — India's first chip fab opens at 90nm (17 Jul 2026)",
+   "url": "https://www.techtimes.com/articles/320824/20260717/indias-first-chip-fab-opens-90nm-two-process-nodes-below-what-tata-promised.htm"
+  },
+  {
+   "name": "TechTimes — India's 12 chip sites show assembly works (2 Aug 2026)",
+   "url": "https://www.techtimes.com/articles/322695/20260802/indias-12-chip-sites-show-assembly-works-semicon-20-bets-materials-machines.htm"
+  },
+  {
+   "name": "NITI Aayog — Future of India Semiconductor Industry (May 2026)",
+   "url": "https://niti.gov.in/sites/default/files/2026-05/Future-of-India-Semiconductor-Industry.pdf"
+  },
+  {
+   "name": "The Week (PTI) — Rupee closes at 92.97 against US dollar (3 Dec 2026)",
+   "url": "https://www.theweek.in/wire-updates/business/2026/12/03/rupee-falls-2-paise-to-close-at-92-97-against-us-dollar.html"
+  }
+ ],
+ "hero": {
+  "big": "~90%",
+  "label": "of the semiconductors India uses are imported (NITI Aayog)"
+ },
+ "flow": {
+  "title": "How India is trying to make its own chips",
+  "steps": [
+   "Government pays up to half the cost of approved plants",
+   "Packaging plants (Micron, Kaynes, CG Power) start first",
+   "Tata's Dholera fab prints chips at 90 nm from mid-2028",
+   "Semicon 2.0 adds machines, chemicals and gases",
+   "Target: half of India's chip demand made at home by 2035"
+  ]
+ },
+ "photos": [
+  "semiconductor wafer",
+  "integrated circuit chip macro",
+  "clean room semiconductor fabrication"
+ ]
+}

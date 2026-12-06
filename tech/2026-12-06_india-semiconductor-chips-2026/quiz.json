@@ -1,0 +1,112 @@
+[
+ {
+  "q": "About what share of the semiconductors India uses are imported, according to NITI Aayog figures?",
+  "options": [
+   "About 25%",
+   "About 50%",
+   "About 90%",
+   "About 70%"
+  ],
+  "answer": 2,
+  "why": "India imports about 90% of the semiconductors it uses."
+ },
+ {
+  "q": "How much did India spend on semiconductor imports in 2024-25?",
+  "options": [
+   "US$30.3 billion",
+   "US$11.9 billion",
+   "US$19.3 billion",
+   "US$44 billion"
+  ],
+  "answer": 0,
+  "why": "Imports reached US$30.3 billion (about ₹2.8 lakh crore) in 2024-25."
+ },
+ {
+  "q": "How many chip projects had been approved under the India Semiconductor Mission by June 2026?",
+  "options": [
+   "6",
+   "9",
+   "20",
+   "12"
+  ],
+  "answer": 3,
+  "why": "Twelve projects worth about ₹1.64 lakh crore (PIB, June 2026)."
+ },
+ {
+  "q": "Which is the biggest approved chip project by investment?",
+  "options": [
+   "Micron, Sanand",
+   "Tata's fab at Dholera",
+   "Kaynes, Sanand",
+   "Tata's Assam packaging plant"
+  ],
+  "answer": 1,
+  "why": "Tata's Dholera fab, at ₹91,526 crore, is about 57% of the ten-project total."
+ },
+ {
+  "q": "When is Tata's Dholera fab now expected to start commercial production?",
+  "options": [
+   "December 2026",
+   "Mid-2027",
+   "Mid-2028",
+   "2030"
+  ],
+  "answer": 2,
+  "why": "It slipped from December 2026 to mid-2028."
+ },
+ {
+  "q": "At what technology level will the Dholera fab start?",
+  "options": [
+   "3 nanometres",
+   "90 nanometres",
+   "28 nanometres",
+   "7 nanometres"
+  ],
+  "answer": 1,
+  "why": "It will start at 90 nm, not the 28 nm first promised."
+ },
+ {
+  "q": "What is the outlay of Semicon 2.0, approved in July 2026?",
+  "options": [
+   "₹76,000 crore",
+   "₹50,000 crore",
+   "₹2 lakh crore",
+   "₹1,27,500 crore"
+  ],
+  "answer": 3,
+  "why": "₹1,27,500 crore, about 68% more than the first phase."
+ },
+ {
+  "q": "What kind of chip work do India's operating plants do so far?",
+  "options": [
+   "Assembling and testing (packaging) chips",
+   "Printing chips on wafers at 3 nm",
+   "Designing only, no factories",
+   "Mining silicon"
+  ],
+  "answer": 0,
+  "why": "The plants producing so far, like Micron and Kaynes, assemble and test chips."
+ },
+ {
+  "q": "NITI Aayog projects India's chip demand will reach how much by 2035?",
+  "options": [
+   "US$44 billion",
+   "US$90 billion",
+   "US$155 billion",
+   "US$206 billion"
+  ],
+  "answer": 3,
+  "why": "From US$44 billion in 2025-26 to US$206 billion by 2035."
+ },
+ {
+  "q": "About what share of the world's chip designers work in India?",
+  "options": [
+   "One in five",
+   "One in fifty",
+   "One in two",
+   "One in ten"
+  ],
+  "answer": 0,
+  "why": "About 20% of the world's chip designers work in India."
+ }
+]
