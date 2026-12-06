@@ -51,7 +51,7 @@ YouTube refuses to pay channels whose videos look template-made with little vari
      episode Issue link and close it.
    - Then `topics/requests.md`: if the owner left a request, do the top one and delete it from the list.
    - Otherwise **today's planned question**: the `q` line in `channel/sigma_script.json` whose date is today (IST). That question is the
-     hook, word for word, with its clip id (`"clip": "qNN"`) if it's in the voice bank; if not recorded yet (or SIGMA is paused), it is the topic, but VEDA opens with a tension statement (step 5), not the question.
+     hook, word for word, with its clip id (`"clip": "qNN"`) if it's in the voice bank; if not recorded yet (or SIGMA is paused), VEDA asks it (India version, step 5).
      If the research can't find 3 solid numbers for it, pick another topic and say so in your message.
    - No plan for today? An older planned `q` question not yet in the LOG `Q` column (recorded ones first).
    - Else pick from `topics/backlog.md`, or a timely angle (fresh official data this week).
@@ -68,7 +68,7 @@ YouTube refuses to pay channels whose videos look template-made with little vari
    | `versus` | INDIA VS THE WORLD | India against other countries (`bars` or `vs`) |
    | `then-now` | THEN VS NOW | 10–25 years ago vs today (`vs`), and what changed |
    | `ranking` | THE RANKING | a top-5 of cities/states/things, never a "worst" ranking of people |
-   | `guess` | GUESS THE NUMBER | the hook itself invites the guess ("Guess before it lands."), the next line reveals it. Never spend a whole line asking for a guess |
+   | `guess` | GUESS THE NUMBER | the hook dares a guess ("Guess before it lands."); line 1 gives a hint, line 2 reveals. Never spend a whole line only asking for a guess |
    | `viewer` | YOU ASKED | answers a viewer question from `topics/requests.md` (say "a viewer asked", never their name) |
    | `tracker` | THE TRACKER | this month's official figure vs last month/last year (UPI, car sales, flights…) |
 
@@ -83,28 +83,33 @@ YouTube refuses to pay channels whose videos look template-made with little vari
 
 5. **Write `episodes/epNN_<slug>/episode.json`** following `SCHEMA.md` (copy the newest episode as a template).
    - NN = highest existing episode number + 1 (pull main first).
-   - **The first 2 seconds decide everything.** On Shorts, YouTube only pushes a video to more people when most viewers
-     "stay to watch" instead of swiping (aim for 60–70%+; our first 7 Shorts sat at ~40%: a first frame that didn't say what the
-     number was, a hook that just repeated it, and 30+ s length). So:
-     - **`hook.stat` (required)**: the episode's most surprising number, ≤ 14 characters (`"1,411 → 3,682"`, `"9,500/sec"`,
-       `"₹1 lakh cr/day"`), plus `hook.stat_label` (≤ 40 chars). It is on screen, full size, from the
-       very first frame. **The frame must make sense with the sound off in 1 second**: the stat carries its unit
-       (`"104 satellites"`, not `"104 at once"`) and the label says plainly what it is, in viewer words, with the year
-       (`"on ONE Indian rocket · 2017"`). A stranger must know what the number counts without hearing anything.
-     - **Hook line**: with a SIGMA question: `"hook": {"text": "<the clip's exact text>", "clip": "qNN", "stat": ..., "stat_label": ...}`.
-       No `intro` clip on Shorts (it delays the question by ~2 s). Without a SIGMA clip, VEDA says a **tension statement**
-       of 8 words or fewer, not a plain question: a surprise, a contradiction or an open loop
-       ("India's tigers almost tripled. Here's the catch.", "This number beats every country on Earth.").
-       **The hook must not just read out the stat on screen**: it adds tension the screen doesn't (a contradiction, a
-       "but", a dare to guess), and it is spoken in under 2.5 s.
-     - **No intro beat**: set `"welcome": false` (the engine skips it on Shorts anyway). The first host line comes straight after
-       the hook and pays it off at once.
+   - **The first 2 seconds decide everything — QUESTION FIRST, ANSWER LATER.** On Shorts, YouTube only pushes a video to more
+     people when most viewers "stay to watch" instead of swiping (aim for 50%+, then 60–70%). What the channel's own data says
+     (Dec 2026): Shorts that showed the answer in the title and on the first frame (ep04–ep14) kept only **~20%** of viewers;
+     the one Short that opened on a plain question ("Is Bangalore traffic REALLY the worst in India?") kept **50%**. Once the
+     number is on screen there is nothing left to wait for. Also ~80% of feed views came from the US: the first frame must say
+     **India** so the right people stop and YouTube learns who the channel is for. So:
+     - **`hook.text`**: a short question (≤ 10 words, spoken in under 2.5 s) that names **India / Indians / an Indian city** and
+       that a viewer can guess at: "How many cups of chai does India drink a day?", "Which Indian city has the worst traffic?",
+       "Has India won more Olympic medals than Jamaica?". With a SIGMA clip, use the clip's exact text as usual
+       (`"clip": "qNN"`; no `intro` on Shorts); if the planned `q` text doesn't name India, VEDA asks your India version instead.
+     - **`hook.tease` (required)**: the mystery number shown full size from the very first frame, ≤ 14 chars, with `?` in
+       place of the digits and the unit kept: `"?? crore cups"`, `"?,??? tigers"`, `"₹?? per GB"`. Never the real digits.
+     - **`hook.stat` (required, never shown in the video's hook)**: the real number, ≤ 14 chars (`"1,411 → 3,682"`); the website
+       uses it. **`hook.stat_label`** (≤ 40 chars): what the number counts, in viewer words, with India and the year
+       (`"cups of chai India drinks · per day"`). Tease + label + question must make sense with the sound off in 1 second.
+     - **No intro beat**: set `"welcome": false`.
    - Then **3 host lines + the `cta`** (4 lines total). Each `say` about 14 words max (the `cta` about 12), each `cap` about 12 words max.
-     The first host line lands the answer within 4 s of the start.
-     Every line adds something new: a twist ("but…"), a comparison, a "so what". Cut any line that only repeats.
-   - **The `cta` line asks for support in one quick, warm beat**: the comment question, then 3–7 words of nudge, different every day
-     and matching the topic, e.g. "…Tell us below, and follow for tomorrow's number!", "…Like it if that surprised you!",
-     "…Share this with your chai buddy!". Never pushy, never more than one sentence of it. (LIKE · SHARE · SUBSCRIBE pills appear on
+     - **Line 1 (build-up, no answer yet)**: a clue or a dare that makes the viewer commit to a guess: "Most people guess under
+       ten crore. Not even close.", "Hint: it's more than all of Europe combined." Visual: a `fact` or `bars` with the
+       comparison, never the answer number.
+     - **Line 2 (THE REVEAL, about 7–10 s in)**: the answer, with a `bigstat` counting up to it (`count_at` = the number word).
+       Big, loud, a pop.
+     - **Line 3 (twist / so what)**: the surprise behind the number: a comparison, a "but…", what it means in daily life.
+     - Every line adds something new. Cut any line that only repeats.
+   - **The `cta` line is a guessing prompt** that gets comments: "Did you guess right? Drop your guess below!",
+     "Be honest, what did you guess? Comment it!", "Tag the friend who'd guess too low!". Change the wording every day,
+     one sentence, never pushy. (LIKE · SHARE · SUBSCRIBE pills appear on
      screen automatically on the closing card and the Last Word.) Optional `"follow_line"` changes the small text under SIGMA's Last Word
      (default "A new question every day. Follow along!").
    - **The Last Word**: `"last_word": {"react": "rNN", "close": "sNN"}`, using clips that exist in the bank (`voice_bank.py status`;
@@ -113,8 +118,12 @@ YouTube refuses to pay channels whose videos look template-made with little vari
      used in the last 2 episodes when there's a choice (see LOG). Total length target: 18–24 s including the Last Word, never over 26 s (shorter Shorts are watched to the end and replayed more).
    - Use a different visual type on consecutive lines. Give every number a visual.
    - Spell out years and big numbers in `say` ("twenty twenty-six", "seven hundred and forty one crore"); use digits in `cap`.
-   - Title: ≤ 70 chars, punchy, at most 1 emoji, with the main search words (e.g. "UPI", "Indian Railways", "tigers") in the first 40 chars.
-     Description: 2–3 sentences with the key numbers, ending with a question for comments. Fill `sources` with every source used.
+   - **Title = the question, never the answer.** ≤ 70 chars, at most 1 emoji, India and the main search words (e.g. "UPI",
+     "Indian Railways", "tigers") in the first 40 chars. Questions and open loops, no answer digits:
+     ✅ "How Many Cups of Chai Does India Drink Every Day? ☕", "India Has More Tigers Than You Think 🐅",
+     "Is Bangalore Traffic REALLY the Worst in India? 🚗" · ❌ "India drinks 100 CRORE cups of tea every day ☕".
+     Description: start with a tease sentence that doesn't give the answer ("Most people guess way too low."), then
+     2–3 sentences with the key numbers (search needs them), ending with a question for comments. Fill `sources` with every source used.
    - **YouTube discoverability** (goes straight to YouTube, so it must be accurate and on-topic):
      - `hashtags`: 3–5, most important first. The first 3 show above the title: 2 specific topic tags people actually search
        (`#IndianRailways`, `#ISRO`, `#Bengaluru`), then a broad one (`#India`, `#IndiaFacts`). `#Shorts` and `#IndiaInNumbers` are added
@@ -142,7 +151,7 @@ YouTube refuses to pay channels whose videos look template-made with little vari
      Never use images from news sites or Google Images. See `engine/build_site.py` (top) for the format.
 
 6. **Preview and check**: `python3 engine/make_episode.py episodes/<folder> --preview <times>`, using times about 2 s into each line
-   (it prints line start times) plus `0` (the very first frame: the `stat` must be big and readable there), one in the hook and one in the Last Word.
+   (it prints line start times) plus `0` (the very first frame: the question and the `tease` must be big and readable there, and the real number must NOT appear before line 2), one in the hook and one in the Last Word.
    Open `work/preview.jpg`: text fits, nothing overlaps, the total (`T_END`) is 18–24 s (trim words if not),
    numbers are right, the header shows the format. If it printed "note: ... not in the voice bank", fix the clip id or drop it.
 

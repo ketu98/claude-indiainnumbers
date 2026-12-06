@@ -402,7 +402,7 @@ def draw_robots(img, t, speaker, mouth):
         blink = ((t + ph) % 3.3) < 0.13
         look = 0.0 if (active or speaker is None) else clamp((CAST[speaker]['x'] - CAST[spk]['x']) / 330, -1, 1)
         L = robot_layer(spk, m, blink, t, active, look)
-        sc = (0.63 if active else 0.55) * appear
+        sc = (0.56 if active else 0.44) * appear   # smaller hosts: the numbers, not the avatars, fill the screen
         if not active: L = ImageEnhance.Brightness(L).enhance(0.62 if speaker else 0.9)
         L = L.resize((max(1, int(420 * sc)), max(1, int(520 * sc))), Image.BICUBIC)
         bob = math.sin(t * (3.2 if active else 1.6) + ph) * (9 if active else 4) - m * 8
@@ -474,8 +474,12 @@ def hook_times():
 def hook_panel(img, d, t):
     end = HOOK_AT + len(HOOK) / SR
     out = eo(prog(t, end + 0.05, end + 0.33)); a0 = eo(prog(t, 0, 0.3)) * (1 - out)
-    hk = EP['hook']; stat = hk.get('stat')
-    verb = 'ASKS' if hk['text'].rstrip().endswith('?') else 'SAYS'
+    hk = EP['hook']; tease = hk.get('tease')
+    # Question-first Shorts (Dec 2026): the first frame shows the question and a MYSTERY number ("?? crore cups"),
+    # never the answer. The real number is revealed by a host line a few seconds later. Old episodes without
+    # "tease" still show "stat" here.
+    stat = tease or hk.get('stat')
+    verb ='ASKS' if hk['text'].rstrip().endswith('?') else 'SAYS'
     tag = f'VEDA {verb}' if HOOK_MODE == 'veda' else f'{SGLYPH}  {SNAME} {verb}'
     tc = CAST['VEDA']['col'] if HOOK_MODE == 'veda' else SCOL
     tw = F('Inter-Bold.otf', 22).getlength(tag) + 70
@@ -493,7 +497,7 @@ def hook_panel(img, d, t):
     hl = hook_lines(); n = len(hl)
     if not stat and n > 4: lh = 110
     for k, (s, at) in enumerate(zip(hl, hook_times())):
-        p = prog(t, at, at + 0.25)
+        p = 1.0 if tease else prog(t, at, at + 0.25)   # tease: whole question readable from frame 0 (sound off)
         if p <= 0: continue
         c = (255, 255, 255) if stat else ((255, 160, 90) if k == 0 else ((255, 214, 120) if k == n - 1 else (255, 255, 255)))
         f = fit_font('InterDisplay-Black.otf', fs, s, 940)

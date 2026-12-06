@@ -12,12 +12,13 @@ One folder per episode: `episodes/epNN_<slug>/episode.json`. See ep01–ep03 for
     "lines": ["Is Bangalore", "traffic really", "the worst", "in India?"],  // optional manual line breaks (≤ 5 lines)
     "clip": "q25",                 // optional: SIGMA asks it with this voice-bank clip (text must match the clip exactly)
     "intro": "i01",                // optional: SIGMA's opener before the question (long-form only; not on Shorts)
-    "stat": "1,411 → 3,682",       // Shorts (required): the surprise number, ≤ 14 chars, shown full size from the first frame
-    "stat_label": "wild tigers in India · 2006 → 2022"   // Shorts: ≤ 40 chars under the stat
+    "tease": "?,??? tigers",       // Shorts (required): the MYSTERY number shown full size from the first frame (? for digits, unit kept)
+    "stat": "1,411 → 3,682",       // Shorts (required): the real number, ≤ 14 chars. NOT shown in the hook when "tease" is set (website uses it); revealed by line 2
+    "stat_label": "wild tigers in India · 2006 → 2022"   // Shorts: ≤ 40 chars under the tease
   },
   "format": "myth",                // classic | myth | versus | then-now | ranking | guess | viewer | tracker (RUNBOOK step 3); "long" for long-form
   "welcome": false,                // Shorts: false (no intro beat; the engine skips it on Shorts unless "beat"). Long-form: true = full VEDA / REGINALD / TARA intros.
-  "lines": [ LINE, LINE, ... ],    // Shorts: 3 lines + the cta (25–35 s total); long-form: see LONGFORM.md
+  "lines": [ LINE, LINE, ... ],    // Shorts: 3 lines + the cta (18–24 s total): clue → REVEAL (bigstat) → twist → guess-prompt cta; long-form: see LONGFORM.md
   "last_word": {"react": "r08", "close": "s03"},   // SIGMA's closing card "THE LAST WORD" (voice-bank clips; skipped if missing)
   "title": "YouTube title, ≤ 70 chars, 1 emoji max",
   "description": "2–3 sentences + a question for comments",
