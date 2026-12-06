@@ -16,3 +16,4 @@
 | 12 | 2026-12-05 | transport | classic | short | - | - | How many flights take off in India every day? | India runs 3,300 domestic flights a day, and 10% fewer than before ✈️ |
 | 13 | 2026-12-05 | digital | long | long | - | - | Why is mobile data so cheap in India? | Why Is Mobile Data So Cheap in India? ₹269 to ₹8 per GB 📱 |
 | 14 | 2026-12-06 | nature | ranking | short | - | - | How many wild elephants live in India today? | India's wild elephants: 22,446, counted from their dung 🐘 |
+| 15 | 2026-12-07 | energy | guess | short | - | - | How many electric vehicles do Indians buy in a year? | How Many Electric Vehicles Do Indians Buy in a Year? ⚡ |

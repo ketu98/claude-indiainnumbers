@@ -1,0 +1,12 @@
+[
+ {"q": "About how many electric vehicles did India buy in 2025?", "options": ["5 lakh", "23 lakh", "1 crore", "75 lakh"], "answer": 1, "why": "Vahan data shows about 23 lakh EVs were sold in India in 2025."},
+ {"q": "What share of new vehicle registrations in India were electric in 2025?", "options": ["About 2%", "About 15%", "About 25%", "About 8%"], "answer": 3, "why": "EVs were about 8% of all new vehicle registrations in 2025."},
+ {"q": "Roughly how many EVs were sold in India per day in 2025?", "options": ["About 6,300", "About 600", "About 63,000", "About 1,000"], "answer": 0, "why": "23 lakh EVs over 365 days is about 6,300 a day."},
+ {"q": "Which type of EV sold the most in India in 2025?", "options": ["Cars", "Buses", "Two-wheelers", "Three-wheelers"], "answer": 2, "why": "Electric two-wheelers sold about 12.8 lakh units, around 57% of EVs."},
+ {"q": "About how many electric three-wheelers were sold in India in 2025?", "options": ["1 lakh", "20 lakh", "50,000", "8 lakh"], "answer": 3, "why": "About 8 lakh electric three-wheelers were sold, about 35% of EVs."},
+ {"q": "About how many electric cars were sold in India in 2025?", "options": ["1.75 lakh", "12 lakh", "25,000", "8 lakh"], "answer": 0, "why": "Electric car sales were about 1.75 lakh in 2025 (1,76,817 passenger EVs)."},
+ {"q": "By how much did electric passenger vehicle sales grow in 2025 compared with 2024?", "options": ["7%", "25%", "77%", "200%"], "answer": 2, "why": "They rose 77%, from 99,875 in 2024 to 1,76,817 in 2025."},
+ {"q": "How many EVs did India sell in FY2025-26?", "options": ["12,80,000", "25,50,865", "99,875", "50,00,000"], "answer": 1, "why": "India sold 25,50,865 EVs in FY2025-26, 25% more than the year before."},
+ {"q": "Which state bought the most EVs in 2025?", "options": ["Karnataka", "Maharashtra", "Uttar Pradesh", "Delhi"], "answer": 2, "why": "Uttar Pradesh bought over 4 lakh EVs, about 18% of the national total."},
+ {"q": "What share of all vehicle sales were EVs in FY2025-26?", "options": ["3.2%", "8.64%", "18.8%", "57%"], "answer": 1, "why": "EVs were 8.64% of all vehicle sales in FY2025-26."}
+]
