@@ -1,0 +1,12 @@
+[
+ {"q": "How many UNESCO World Heritage Sites does India have as of December 2026?", "options": ["45", "42", "40", "48"], "answer": 0, "why": "India has 45 World Heritage Sites, per UNESCO."},
+ {"q": "Which site became India's 45th World Heritage Site in 2026?", "options": ["Moidams of Assam", "Ancient Buddhist Site of Sarnath", "Santiniketan", "Sirpur"], "answer": 1, "why": "Sarnath in Uttar Pradesh was inscribed in July 2026."},
+ {"q": "Where was the 48th session of the World Heritage Committee held in 2026?", "options": ["Paris, France", "New Delhi, India", "Busan, South Korea", "Riyadh, Saudi Arabia"], "answer": 2, "why": "The 48th session that inscribed Sarnath was held in Busan, South Korea."},
+ {"q": "How many of India's 45 World Heritage Sites are natural sites?", "options": ["1", "12", "37", "7"], "answer": 3, "why": "India has 37 cultural, 7 natural and 1 mixed site."},
+ {"q": "Which is India's only 'mixed' World Heritage Site?", "options": ["Khangchendzonga National Park", "Western Ghats", "Sundarbans", "Kaziranga"], "answer": 0, "why": "Khangchendzonga National Park in Sikkim is India's 1 mixed site."},
+ {"q": "Where does India rank in the world by number of World Heritage Sites (2026)?", "options": ["Third", "Sixth", "Fourth", "Tenth"], "answer": 1, "why": "With 45 sites, India is sixth after Italy, China, France, Germany and Spain."},
+ {"q": "Which country has the most World Heritage Sites (Sep 2026)?", "options": ["China", "France", "Italy", "Germany"], "answer": 2, "why": "Italy leads with 62 sites, ahead of China with 61."},
+ {"q": "How many forts make up the Maratha Military Landscapes, India's 44th site?", "options": ["8", "15", "6", "12"], "answer": 3, "why": "12 forts: 11 in Maharashtra and Gingee in Tamil Nadu."},
+ {"q": "How many sites were on India's UNESCO Tentative List by October 2026?", "options": ["81", "62", "69", "45"], "answer": 0, "why": "The Tentative List grew from 62 in July 2025 to 81 by October 2026."},
+ {"q": "In which year were India's first World Heritage Sites inscribed?", "options": ["1977", "1983", "1991", "1972"], "answer": 1, "why": "Agra Fort, Ajanta, Ellora and the Taj Mahal were inscribed in 1983; India ratified the convention in 1977."}
+]

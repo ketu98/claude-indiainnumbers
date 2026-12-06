@@ -1,0 +1,37 @@
+{
+ "slug": "how-many-unesco-world-heritage-sites-does-india-have",
+ "title": "How many UNESCO World Heritage Sites does India have?",
+ "date": "2026-12-06",
+ "category": "culture",
+ "topic": "heritage",
+ "charts": [
+  {"type": "fact", "kicker": "India's World Heritage Sites, Dec 2026 · UNESCO World Heritage Centre", "big": "45 sites",
+   "lines": [{"text": "37 cultural, 7 natural, 1 mixed"}, {"text": "Newest: Sarnath, inscribed July 2026 in Busan"}]},
+  {"type": "bars", "title": "Countries with the most World Heritage Sites", "subtitle": "sites, Sep 2026 · compiled by Streamline Feed from UNESCO data",
+   "unit": "", "decimals": 0, "items": [["Italy", 62], ["China", 61], ["France", 56], ["Germany", 55], ["Spain", 50], ["India", 45]], "highlight": 5},
+  {"type": "bars", "title": "India's World Heritage Sites over time", "subtitle": "total sites · UNESCO, ThePrint, The Pioneer",
+   "unit": "", "decimals": 0, "items": [["1983", 4], ["2021", 40], ["2023", 42], ["2024", 43], ["2025", 44], ["2026", 45]], "highlight": 5},
+  {"type": "bars", "title": "India's UNESCO Tentative List", "subtitle": "sites waiting · ThePrint, All India Radio, Drishti IAS",
+   "unit": "", "decimals": 0, "items": [["Jul 2025", 62], ["Sep 2025", 69], ["Sep 2026", 78], ["Oct 2026", 81]], "highlight": 3},
+  {"type": "bigstat", "value": 3.5, "suffix": "%", "label": "of the world's 1,273 World Heritage Sites are in India (calculated)",
+   "then": {"text": "UNESCO via Streamline Feed, Sep 2026"}}
+ ],
+ "sources": [
+  {"name": "UNESCO World Heritage Centre — India country page", "url": "https://whc.unesco.org/en/statesparties/IN"},
+  {"name": "The Pioneer — Sarnath joins UNESCO's World Heritage List (26 Jul 2026)", "url": "https://dailypioneer.com/news/slug-lite/indias-sacred-buddhist-jewel-sarnath-joins-unescos-world-heritage-list?year=2026"},
+  {"name": "IndiaVerve — Sarnath inscribed as India's 45th World Heritage Site (25 Jul 2026)", "url": "https://indiaverve.com/nation/sarnath-inscribed-as-indias-45th-unesco-world-heritage-site/"},
+  {"name": "Streamline Feed — World Heritage List reaches 1,273 sites; Italy leads (Sep 2026)", "url": "https://streamlinefeed.co.ke/news/unesco-world-heritage-list-reaches-1273-sites-italy-leads"},
+  {"name": "ThePrint (PTI) — Maratha Military Landscapes gets UNESCO tag, India now has 44 (Jul 2025)", "url": "https://theprint.in/india/maratha-military-landscapes-gets-unesco-tag-india-now-has-44-properties-on-world-heritage-list/2687843"},
+  {"name": "All India Radio — Tentative List grows to 69 with seven natural sites (18 Sep 2025)", "url": "https://www.newsonair.gov.in/indias-unesco-tentative-list-grows-to-69-with-seven-new-natural-sites"},
+  {"name": "All India Radio — Five new sites added to India's Tentative List (29 Sep 2026)", "url": "https://newsonair.gov.in/five-new-heritage-sites-and-proposals-added-to-indias-unesco-tentative-list/"},
+  {"name": "Drishti IAS — UNESCO adds 3 Indian sites to Tentative List (30 Oct 2026)", "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/unesco-adds-3-indian-sites-to-world-heritage-tentative-list/print_manually"}
+ ],
+ "hero": {"big": "45", "label": "UNESCO World Heritage Sites in India (Dec 2026), sixth in the world"},
+ "flow": {"title": "How a site becomes World Heritage",
+  "steps": ["Country adds the site to its Tentative List (India: 81)",
+            "Government sends one full nomination a year",
+            "ICOMOS or IUCN experts evaluate it",
+            "World Heritage Committee votes at its annual session",
+            "Site is inscribed: Sarnath became India's 45th in 2026"]},
+ "photos": ["Dhamek Stupa Sarnath", "Taj Mahal Agra", "Ellora Kailasa temple"]
+}
