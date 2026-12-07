@@ -5,7 +5,11 @@
  "format": "versus",
  "hook": {
   "text": "How much milk does India produce every single day?",
-  "lines": ["How much milk", "does India produce", "every single day?"],
+  "lines": [
+   "How much milk",
+   "does India produce",
+   "every single day?"
+  ],
   "tease": "?? crore kg",
   "stat": "69.5 crore kg",
   "stat_label": "milk India produces · per day, 2025-26"
@@ -21,8 +25,14 @@
     "kicker": "India's share of the world's milk · 2024",
     "big": "1 in 4",
     "lines": [
-     {"text": "25.2% of 984.76 million tonnes worldwide", "at": "INDIAN."},
-     {"text": "World's No. 1 milk producer", "at": "INDIAN."}
+     {
+      "text": "25.2% of 984.76 million tonnes worldwide",
+      "at": "INDIAN."
+     },
+     {
+      "text": "World's No. 1 milk producer",
+      "at": "INDIAN."
+     }
     ]
    }
   },
@@ -37,7 +47,10 @@
     "suffix": " crore kg",
     "label": "milk India produces per day · 2025-26",
     "count_at": "70",
-    "then": {"text": "= 253.81 million tonnes a year", "at": "day."}
+    "then": {
+     "text": "= 253.81 million tonnes a year",
+     "at": "day."
+    }
    }
   },
   {
@@ -48,12 +61,21 @@
     "type": "vs",
     "title": "Milk produced in a year",
     "subtitle": "million tonnes · Sources: BAHS 2026, USDA",
-    "a": ["USA 2025", 105.1],
-    "b": ["India 2025-26", 253.8],
+    "a": [
+     "USA 2025",
+     105.1
+    ],
+    "b": [
+     "India 2025-26",
+     253.8
+    ],
     "unit": " MT",
     "decimals": 1,
     "highlight": "b",
-    "pill": {"text": "492 g per Indian a day", "at": "kilo"}
+    "pill": {
+     "text": "492 g per Indian a day",
+     "at": "kilo"
+    }
    }
   },
   {
@@ -63,14 +85,24 @@
    "visual": {
     "type": "cta",
     "title": "What was your guess?",
-    "chips": ["Under 10 crore kg", "10-40 crore kg", "40-80 crore kg", "Over 80 crore kg"],
+    "chips": [
+     "Under 10 crore kg",
+     "10-40 crore kg",
+     "40-80 crore kg",
+     "Over 80 crore kg"
+    ],
     "button": "COMMENT"
    }
   }
  ],
  "title": "How Much Milk Does India Produce Every Single Day? 🥛",
  "description": "Most people guess way too low. India produced an estimated 253.81 million tonnes of milk in 2025-26 (Basic Animal Husbandry Statistics 2026), about 69.5 crore kilos every single day. That is roughly 2.4 times the United States' 2025 output, and India makes about a quarter of the world's milk. Availability reached about 492 grams per person per day. What was your guess?",
- "hashtags": ["#Milk", "#DairyIndia", "#India", "#WhiteRevolution"],
+ "hashtags": [
+  "#Milk",
+  "#DairyIndia",
+  "#India",
+  "#WhiteRevolution"
+ ],
  "youtube": {
   "tags": [
    "how much milk does india produce",
@@ -86,10 +118,35 @@
   ]
  },
  "sources": [
-  {"name": "PIB, Ministry of Fisheries, Animal Husbandry & Dairying: National Milk Day 2026, BAHS 2026 estimates milk production at 253.81 million tonnes; ~84% up since 2013-14; about one-fourth of world output (26 Nov 2026)", "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2341975"},
-  {"name": "DD India: India produces 253.81 million tonnes of milk in 2025-26, BAHS report (26 Nov 2026)", "url": "https://ddindia.co.in/2026/11/india-produces-253-81-million-tonnes-of-milk-in-2025-26-bahs-report/"},
-  {"name": "Odisha Bytes: BAHS 2026, per capita availability 492 g/day in 2025-26; India 25.2% of world's 984.76 million tonnes in 2024; Uttar Pradesh 15.56% (3 Dec 2026)", "url": "https://odishabytes.com/indias-milk-output-hits-record-253-81-million-tonnes-but-growth-slows-to-five-year-low/"},
-  {"name": "Telangana Today (IANS): 247.87 million tonnes and 485 g per person per day in 2024-25 (25 Nov 2026)", "url": "https://telanganatoday.com/india-remains-world-s-largest-milk-producer-output-up-69-pc"},
-  {"name": "USDA NASS: Milk Production, Disposition, and Income 2025 Summary, US milk 231,658 million lb in 2025 (about 105.1 million tonnes) (Apr 2026)", "url": "https://esmis.nal.usda.gov/sites/default/release-files/795884/mlkpdi26.txt"}
- ]
+  {
+   "name": "PIB, Ministry of Fisheries, Animal Husbandry & Dairying: National Milk Day 2026, BAHS 2026 estimates milk production at 253.81 million tonnes; ~84% up since 2013-14; about one-fourth of world output (26 Nov 2026)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2341975"
+  },
+  {
+   "name": "DD India: India produces 253.81 million tonnes of milk in 2025-26, BAHS report (26 Nov 2026)",
+   "url": "https://ddindia.co.in/2026/11/india-produces-253-81-million-tonnes-of-milk-in-2025-26-bahs-report/"
+  },
+  {
+   "name": "Odisha Bytes: BAHS 2026, per capita availability 492 g/day in 2025-26; India 25.2% of world's 984.76 million tonnes in 2024; Uttar Pradesh 15.56% (3 Dec 2026)",
+   "url": "https://odishabytes.com/indias-milk-output-hits-record-253-81-million-tonnes-but-growth-slows-to-five-year-low/"
+  },
+  {
+   "name": "Telangana Today (IANS): 247.87 million tonnes and 485 g per person per day in 2024-25 (25 Nov 2026)",
+   "url": "https://telanganatoday.com/india-remains-world-s-largest-milk-producer-output-up-69-pc"
+  },
+  {
+   "name": "USDA NASS: Milk Production, Disposition, and Income 2025 Summary, US milk 231,658 million lb in 2025 (about 105.1 million tonnes) (Apr 2026)",
+   "url": "https://esmis.nal.usda.gov/sites/default/release-files/795884/mlkpdi26.txt"
+  }
+ ],
+ "github": {
+  "issue": 17,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-08_04-21_ep16_milk-every-day_veda.mp4",
+  "video_file": "2026-12-08_04-21_ep16_milk-every-day_veda.mp4",
+  "path": "videos/2026-12/2026-12-08_04-21_ep16_milk-every-day_veda.mp4",
+  "made": "2026-12-08 04:21",
+  "slot": "Daily",
+  "voice": "VEDA",
+  "kind": "short"
+ }
 }
