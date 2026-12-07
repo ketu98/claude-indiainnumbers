@@ -1,0 +1,24 @@
+[
+ {
+  "title": "File:Dairy Cow.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Dairy_Cow.jpg/1280px-Dairy_Cow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Dairy_Cow.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Smartshiva",
+  "desc": "Holstein Friesian cross bred cow in India",
+  "file": "1.jpg",
+  "query": "dairy cattle India"
+ },
+ {
+  "title": "File:Milk Container.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Milk_Container.jpg/1280px-Milk_Container.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Milk_Container.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Komal Sambhudas",
+  "desc": "Milk Container",
+  "file": "2.jpg",
+  "query": "milk cans India"
+ }
+]
