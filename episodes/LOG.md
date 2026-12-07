@@ -17,3 +17,4 @@
 | 13 | 2026-12-05 | digital | long | long | - | - | Why is mobile data so cheap in India? | Why Is Mobile Data So Cheap in India? ₹269 to ₹8 per GB 📱 |
 | 14 | 2026-12-06 | nature | ranking | short | - | - | How many wild elephants live in India today? | India's wild elephants: 22,446, counted from their dung 🐘 |
 | 15 | 2026-12-07 | energy | guess | short | - | - | How many electric vehicles do Indians buy in a year? | How Many Electric Vehicles Do Indians Buy in a Year? ⚡ |
+| 16 | 2026-12-08 | food | versus | short | - | - | How much milk does India produce every single day? | How Much Milk Does India Produce Every Single Day? 🥛 |

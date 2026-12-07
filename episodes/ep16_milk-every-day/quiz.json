@@ -1,0 +1,12 @@
+[
+ {"q": "How much milk did India produce in 2025-26, according to BAHS 2026?", "options": ["253.81 million tonnes", "105.1 million tonnes", "984.76 million tonnes", "146.3 million tonnes"], "answer": 0, "why": "BAHS 2026 estimates India's milk production at 253.81 million tonnes in 2025-26."},
+ {"q": "About how much milk does India produce per day?", "options": ["7 crore kg", "69.5 crore kg", "25 crore kg", "250 crore kg"], "answer": 1, "why": "253.81 million tonnes a year works out to about 69.5 crore kg a day."},
+ {"q": "What share of the world's milk did India produce in 2024?", "options": ["About 5%", "About 10%", "About 25%", "About 50%"], "answer": 2, "why": "India produced about 25.2% of the world's 984.76 million tonnes in 2024."},
+ {"q": "How much milk did the United States produce in 2025?", "options": ["About 253 million tonnes", "About 50 million tonnes", "About 300 million tonnes", "About 105 million tonnes"], "answer": 3, "why": "USDA reports 231,658 million pounds, about 105.1 million tonnes."},
+ {"q": "India's milk output is roughly how many times the US output?", "options": ["2.4 times", "1.1 times", "5 times", "10 times"], "answer": 0, "why": "253.81 divided by about 105.1 million tonnes is about 2.4."},
+ {"q": "What was per capita milk availability in India in 2025-26?", "options": ["About 250 g a day", "About 492 g a day", "About 1 kg a day", "About 124 g a day"], "answer": 1, "why": "Availability reached about 492 grams per person per day in 2025-26."},
+ {"q": "What was per capita milk availability in 2024-25?", "options": ["319 g a day", "400 g a day", "485 g a day", "520 g a day"], "answer": 2, "why": "It was 485 grams per person per day in 2024-25."},
+ {"q": "By roughly how much has milk production grown since 2013-14?", "options": ["About 10%", "About 30%", "About 200%", "About 84%"], "answer": 3, "why": "The ministry says production rose about 84% compared with 2013-14."},
+ {"q": "Which state produces the most milk in India?", "options": ["Uttar Pradesh", "Gujarat", "Punjab", "Kerala"], "answer": 0, "why": "Uttar Pradesh produces about 15.56% of India's milk."},
+ {"q": "How much did milk output grow in 2025-26 over 2024-25?", "options": ["About 10%", "About 2.4%", "About 6%", "It fell"], "answer": 1, "why": "Output rose from 247.87 to 253.81 million tonnes, about 2.4%."}
+]
