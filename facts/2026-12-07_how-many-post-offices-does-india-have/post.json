@@ -1,0 +1,160 @@
+{
+ "slug": "how-many-post-offices-does-india-have",
+ "title": "How many post offices does India have?",
+ "date": "2026-12-07",
+ "category": "everyday",
+ "topic": "post",
+ "charts": [
+  {
+   "type": "fact",
+   "kicker": "India's post offices, 31 Mar 2025 · India Post",
+   "big": "1,64,999",
+   "lines": [
+    {
+     "text": "1,49,385 rural and 15,614 urban"
+    },
+    {
+     "text": "The largest postal network of any country"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Post offices in India over time",
+   "subtitle": "number of post offices · India Post, Guinness World Records",
+   "unit": "",
+   "decimals": 0,
+   "items": [
+    [
+     "1947",
+     23344
+    ],
+    [
+     "2011",
+     154866
+    ],
+    [
+     "2017",
+     154965
+    ],
+    [
+     "2025",
+     164999
+    ]
+   ],
+   "highlight": 3
+  },
+  {
+   "type": "vs",
+   "title": "Who runs the counters",
+   "subtitle": "staff, 31 Mar 2025 · India Post",
+   "a": [
+    "Departmental staff",
+    195754
+   ],
+   "b": [
+    "Gramin Dak Sevaks",
+    278633
+   ],
+   "unit": "",
+   "decimals": 0,
+   "highlight": "b",
+   "pill": {
+    "text": "59% are village sevaks",
+    "at": "59%"
+   }
+  },
+  {
+   "type": "bars",
+   "title": "India Post revenue",
+   "subtitle": "₹ crore · PTI, All India Radio (FY26 actual), PIB (FY27 target)",
+   "unit": "",
+   "decimals": 0,
+   "items": [
+    [
+     "2024-25",
+     13218
+    ],
+    [
+     "2025-26",
+     15296
+    ],
+    [
+     "2026-27 target",
+     19803
+    ]
+   ],
+   "highlight": 1
+  },
+  {
+   "type": "bigstat",
+   "value": 7339,
+   "suffix": "",
+   "label": "people served by one post office on average, across 19.92 sq km",
+   "then": {
+    "text": "India Post"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "India Post — Postal Network (data as on 31.03.2025)",
+   "url": "https://www.indiapost.gov.in/po-network"
+  },
+  {
+   "name": "India Post — Post Office Network (1947 figure)",
+   "url": "https://indiapost.gov.in/VAS/Pages/AboutUs/PostOfficeNetwork.aspx"
+  },
+  {
+   "name": "PIB — Ministry of Communications, Rajya Sabha reply (4 Dec 2025)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2198721"
+  },
+  {
+   "name": "PIB — Ministry of Communications, post office modernisation (26 Nov 2026)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2342219"
+  },
+  {
+   "name": "All India Radio — India Post achieves ₹15,296 crore revenue in FY 2025-26 (20 Apr 2026)",
+   "url": "https://newsonair.gov.in/india-post-achieves-rs-15296-crore-revenue-in-fy-2025-26-union-minister-scindia/"
+  },
+  {
+   "name": "Outlook Business (PTI) — Postal department posts revenue of ₹15,296 crore for FY26 (20 Apr 2026)",
+   "url": "https://www.outlookbusiness.com/news/postal-department-posts-revenue-of-15296-crore-for-fy26-up-16-from-a-year-ago"
+  },
+  {
+   "name": "Storyboard18 — Speed Post and registered letter traffic, Lok Sabha reply (Jul 2025)",
+   "url": "https://storyboard18.com/how-it-works/indias-postal-network-defies-gobal-decline-posts-rs-2353-cr-in-letter-delivery-revenue-in-2024-25-77852.htm"
+  },
+  {
+   "name": "Guinness World Records — Largest postal service (by nation)",
+   "url": "https://www.guinnessworldrecords.com/world-records/106712-largest-postal-service-by-nation"
+  },
+  {
+   "name": "Onmanorama — India's postal power: 1.65 lakh post offices (15 Oct 2026)",
+   "url": "https://www.onmanorama.com/news/india/2026/10/15/india-largest-postal-network-statistics-2025.html"
+  },
+  {
+   "name": "Wikipedia — India Post (PIN code zones, PIN count)",
+   "url": "https://en.wikipedia.org/wiki/India_Post"
+  }
+ ],
+ "hero": {
+  "big": "1,64,999",
+  "label": "post offices in India (Mar 2025), 90% of them in villages"
+ },
+ "flow": {
+  "title": "How a letter finds its way: the 6-digit PIN",
+  "steps": [
+   "1st digit: one of 9 zones (9 = Army Postal Service)",
+   "First 2 digits: sub-zone or postal circle",
+   "First 3 digits: sorting district",
+   "Last 3 digits: the delivery post office",
+   "Introduced 15 August 1972; India has 19,101 PIN codes"
+  ]
+ },
+ "photos": [
+  "India Post office building",
+  "India Post red letter box",
+  "General Post Office Mumbai"
+ ]
+}

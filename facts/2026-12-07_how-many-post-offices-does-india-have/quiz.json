@@ -1,0 +1,12 @@
+[
+ {"q": "How many post offices did India have as on 31 March 2025?", "options": ["1,64,999", "1,25,000", "2,10,500", "1,54,866"], "answer": 0, "why": "India Post counted 1,64,999 post offices on 31 March 2025."},
+ {"q": "Roughly what share of India's post offices are in rural areas?", "options": ["50%", "90%", "70%", "35%"], "answer": 1, "why": "1,49,385 of 1,64,999 post offices (about 90%) are rural."},
+ {"q": "How many post offices did India have at independence in 1947?", "options": ["5,120", "64,000", "23,344", "1,04,000"], "answer": 2, "why": "India had 23,344 post offices in 1947, mostly in towns."},
+ {"q": "On average, how many people does one Indian post office serve?", "options": ["1,250", "25,000", "15,600", "7,339"], "answer": 3, "why": "India Post says one post office serves 7,339 people on average."},
+ {"q": "When was the six-digit PIN code introduced in India?", "options": ["15 August 1972", "26 January 1950", "1 April 1882", "2 October 1969"], "answer": 0, "why": "The PIN code was introduced on 15 August 1972."},
+ {"q": "Into how many zones is the PIN code system divided?", "options": ["6", "9", "23", "12"], "answer": 1, "why": "There are 9 PIN zones: 8 geographical and 1 for the Army Postal Service."},
+ {"q": "How many postal circles does India Post have?", "options": ["9", "36", "23", "28"], "answer": 2, "why": "India Post is organised into 23 postal circles."},
+ {"q": "What revenue did the Department of Posts earn in 2025-26?", "options": ["₹8,450 crore", "₹25,378 crore", "₹13,218 crore", "₹15,296 crore"], "answer": 3, "why": "Revenue was a record ₹15,296 crore in 2025-26, up about 16% from ₹13,218 crore."},
+ {"q": "Which type of post office makes up most of India's network?", "options": ["Branch Post Offices", "Head Post Offices", "Sub Post Offices", "Mobile Post Offices"], "answer": 0, "why": "1,39,908 of the 1,64,999 post offices are Branch Post Offices."},
+ {"q": "How many Speed Post and registered letters were handled in 2024-25?", "options": ["12.5 crore", "87.64 crore", "250 crore", "45.2 crore"], "answer": 1, "why": "Speed Post and registered letter traffic rose to 87.64 crore items in 2024-25."}
+]
