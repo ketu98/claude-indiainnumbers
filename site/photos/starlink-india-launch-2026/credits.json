@@ -9,5 +9,16 @@
   "desc": "Starlink Dish UTA-222 on a cruise ship",
   "file": "1.jpg",
   "query": "Starlink user terminal dish"
+ },
+ {
+  "title": "File:Salzburg ground satellite antenna.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Salzburg_ground_satellite_antenna.jpg/1280px-Salzburg_ground_satellite_antenna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Salzburg_ground_satellite_antenna.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Geertivp",
+  "desc": "Salzburg ground satellite antenna",
+  "file": "2.jpg",
+  "query": "satellite ground station antenna"
  }
 ]
