@@ -1,0 +1,147 @@
+{
+ "slug": "starlink-india-launch-2026",
+ "title": "When will Starlink launch in India?",
+ "date": "2026-12-07",
+ "topic": "satellite",
+ "charts": [
+  {
+   "type": "vs",
+   "title": "Phone connections per 100 people, October 2026",
+   "subtitle": "tele-density · TRAI",
+   "a": [
+    "Rural",
+    61.35
+   ],
+   "b": [
+    "Urban",
+    156.83
+   ],
+   "unit": "",
+   "decimals": 1,
+   "highlight": "a",
+   "pill": {
+    "text": "Cities: 2.6x villages (calculated)"
+   }
+  },
+  {
+   "type": "vs",
+   "title": "New phone connections added in October 2026",
+   "subtitle": "lakh · TRAI",
+   "a": [
+    "Rural",
+    6.0
+   ],
+   "b": [
+    "Urban",
+    61.6
+   ],
+   "unit": " lakh",
+   "decimals": 1,
+   "highlight": "a",
+   "pill": {
+    "text": "Only 9% were rural (calculated)"
+   }
+  },
+  {
+   "type": "fact",
+   "kicker": "Satellite spectrum charge · DCC, Sept 2026",
+   "big": "5%",
+   "lines": [
+    {
+     "text": "of revenue; 4% in rural, remote, hill and island areas"
+    },
+    {
+     "text": "₹500 per urban user fee dropped; Cabinet nod pending"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "kicker": "Starlink India price · not announced",
+   "big": "₹8,600?",
+   "lines": [
+    {
+     "text": "Briefly shown in Dec 2025, then called a glitch"
+    },
+    {
+     "text": "Unofficial estimates since: ₹2,500–3,500 a month"
+    }
+   ]
+  },
+  {
+   "type": "bigstat",
+   "value": 13.6,
+   "decimals": 1,
+   "suffix": " M",
+   "label": "Starlink subscribers worldwide, end of September 2026, in 174 markets",
+   "then": {
+    "text": "Broadband Breakfast"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "Arab Times — Starlink clears India's security checks, awaits launch approval (5 Dec 2026)",
+   "url": "https://www.arabtimesonline.com/news/starlink-clears-indias-security-checks-awaits-launch-approval/"
+  },
+  {
+   "name": "The420 — Starlink says it meets Indian security norms, awaits final approval and spectrum (4 Dec 2026)",
+   "url": "https://the420.in/starlink-says-it-meets-indian-security-norms-awaits-final-approval-and-spectrum/"
+  },
+  {
+   "name": "Communications Today — Starlink claims full security compliance as India's satcom queue stalls (Dec 2026)",
+   "url": "https://www.communicationstoday.co.in/starlink-claims-full-security-compliance-as-indias-satcom-queue-stalls/"
+  },
+  {
+   "name": "People of Internet — India prices satellite spectrum at 5% of revenue (Sep 2026)",
+   "url": "https://peopleofinternet.com/articles/india-prices-satellite-spectrum-at-5-of-revenue-scraps-the.html"
+  },
+  {
+   "name": "TelecomByte — DCC clears 5% satcom spectrum charge, Cabinet approval pending (Sep 2026)",
+   "url": "https://telecombyte.com/satcom-spectrum-charge-dcc-5-percent/"
+  },
+  {
+   "name": "Organiser — TRAI: telecom subscriber base 137.47 crore in October 2026 (4 Dec 2026)",
+   "url": "https://organiser.org/2026/12/04/430607/bharat/telecom-subscriber-base-of-india-crosses-137-crore-in-october-2026-adds-67-6-lakh-connections-trai/"
+  },
+  {
+   "name": "tele.net — TRAI telecom subscription report for October 2026 (3 Dec 2026)",
+   "url": "https://tele.net.in/national-news/trai-releases-telecom-subscription-report-for-october-2026-12861778"
+  },
+  {
+   "name": "Beebom — Starlink has built over 20 gateway sites in India (8 Oct 2026)",
+   "url": "https://gadgets.beebom.com/news/starlink-has-already-built-over-20-gateway-sites-in-india-report"
+  },
+  {
+   "name": "Lokmat Times (IANS) — Starlink shows Rs 8,600 monthly tariff (8 Dec 2025)",
+   "url": "https://www.lokmattimes.com/national/starlink-fixes-rs-8600-monthly-tariff-in-india-promises-999-pc-service-uptime"
+  },
+  {
+   "name": "Broadband Breakfast — Starlink reaches 13.6 million subscribers globally (20 Oct 2026)",
+   "url": "https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/"
+  },
+  {
+   "name": "Washington Times — SpaceX crosses 10,000 satellite threshold (17 Mar 2026)",
+   "url": "https://m.washingtontimes.com/news/2026/mar/17/spacex-crosses-10000-satellite-threshold-owning-two-thirds-active/"
+  }
+ ],
+ "hero": {
+  "big": "61 vs 157",
+  "label": "phone connections per 100 people in rural vs urban India, October 2026 (TRAI): the gap satellite internet is meant to fill"
+ },
+ "flow": {
+  "title": "What Starlink still needs before it can sell in India",
+  "steps": [
+   "Unified Licence: done (2025)",
+   "Security demos and compliance: done, says Starlink",
+   "Spectrum pricing: DCC approved 5% of revenue, Sept 2026",
+   "Union Cabinet approval of the pricing: pending",
+   "Final spectrum assignment and launch price: pending"
+  ]
+ },
+ "photos": [
+  "Starlink user terminal dish",
+  "satellite dish rooftop India village",
+  "Starlink satellites night sky"
+ ]
+}

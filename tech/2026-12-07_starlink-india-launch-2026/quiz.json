@@ -1,0 +1,112 @@
+[
+ {
+  "q": "As of early December 2026, what is Starlink's status in India?",
+  "options": [
+   "Launched in all states",
+   "Security requirements met, awaiting final spectrum",
+   "Licence rejected",
+   "Only available on ships"
+  ],
+  "answer": 1,
+  "why": "Starlink says it has met all security requirements but still has no final spectrum or launch date."
+ },
+ {
+  "q": "What spectrum charge did the DCC approve for satellite operators?",
+  "options": [
+   "2% of revenue",
+   "10% of revenue",
+   "5% of revenue",
+   "A flat ₹500 crore"
+  ],
+  "answer": 2,
+  "why": "Operators will pay 5% of adjusted gross revenue."
+ },
+ {
+  "q": "What is the reduced charge for rural, remote, hill and island areas?",
+  "options": [
+   "4%",
+   "1%",
+   "3%",
+   "0%"
+  ],
+  "answer": 0,
+  "why": "The charge is cut to 4% in government-notified rural and remote areas."
+ },
+ {
+  "q": "Which TRAI proposal was dropped from the satellite pricing?",
+  "options": [
+   "A 10-year licence",
+   "An auction",
+   "A ban on foreign operators",
+   "A ₹500 fee per urban subscriber per year"
+  ],
+  "answer": 3,
+  "why": "The ₹500 per urban subscriber yearly fee proposed by TRAI was dropped."
+ },
+ {
+  "q": "What was rural tele-density in October 2026, per TRAI?",
+  "options": [
+   "61.35",
+   "95.93",
+   "156.83",
+   "40.79"
+  ],
+  "answer": 0,
+  "why": "Rural tele-density was 61.35 connections per 100 people."
+ },
+ {
+  "q": "About how many times more connections per person do cities have than villages?",
+  "options": [
+   "1.2 times",
+   "2.6 times",
+   "5 times",
+   "10 times"
+  ],
+  "answer": 1,
+  "why": "156.83 urban vs 61.35 rural is about 2.6 times (calculated)."
+ },
+ {
+  "q": "Of the 67.6 lakh connections added in October 2026, how many were rural?",
+  "options": [
+   "About 30 lakh",
+   "About 61.6 lakh",
+   "About 6 lakh",
+   "None"
+  ],
+  "answer": 2,
+  "why": "Only about 6 lakh, roughly 9%, were rural."
+ },
+ {
+  "q": "What monthly price briefly appeared on Starlink's Indian website in December 2025?",
+  "options": [
+   "₹840",
+   "₹3,000",
+   "₹15,000",
+   "₹8,600"
+  ],
+  "answer": 3,
+  "why": "₹8,600 a month appeared briefly and was later called a glitch or test figure."
+ },
+ {
+  "q": "How many consumer subscribers did Starlink have worldwide at the end of September 2026?",
+  "options": [
+   "2.1 million",
+   "13.6 million",
+   "50 million",
+   "5 million"
+  ],
+  "answer": 1,
+  "why": "Starlink had 13.6 million consumer subscribers in 174 markets."
+ },
+ {
+  "q": "How many gateway sites did Starlink say it had built in India by October 2026?",
+  "options": [
+   "Over 20",
+   "Only 2",
+   "Over 500",
+   "None"
+  ],
+  "answer": 0,
+  "why": "Starlink said at IMC 2026 that it had over 20 gateway sites and hundreds of antennas."
+ }
+]
