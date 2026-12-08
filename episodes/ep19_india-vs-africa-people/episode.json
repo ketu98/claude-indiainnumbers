@@ -1,0 +1,169 @@
+{
+ "ep": 19,
+ "slug": "india-vs-africa-people",
+ "topic": "Does India have more people than all of Africa?",
+ "format": "versus",
+ "research": {
+  "refs": [
+   "Inspector Monkey (6,990 subs): 'Africa and North America vs Every Country in Asia and Europe: Which Is Bigger?' 3.48M views, 17 s, 0.41% likes; two sides pile up, a race with an unclear winner until the end",
+   "Inspector Monkey: 'North America and South America vs Asia: Which Is Bigger?' 2.04M views, 17 s; same 'which is bigger' bet between whole continents, 12-17 s every time",
+   "VOICEKABI: '6 Rare Space Events in December 2026' 1.28M views, 2.85% likes, 0.13% comments; a list people check against themselves"
+  ],
+  "comment_bait": "top comments argue about who wins and who was left out ('Why doesn't Indonesia count?', 'Did you put Singapore?'). End on a two-way bet: India or Africa?",
+  "ours": "Ep 17 (map, Europe inside India): 1,102 views, 10 likes, 0 comments, 51% stayed; Ep 16 milk (versus): 106 views; Ep 15 EVs (guess): 33 views. Two maps in a row, so not map today: keep the 'which is bigger' bet, a question with India in it, a near-miss twist, under 22 s."
+ },
+ "hook": {
+  "text": "Does India have more people than all of Africa?",
+  "lines": [
+   "Does India have",
+   "more people than",
+   "all of Africa?"
+  ],
+  "tease": "??? crore",
+  "stat": "146 vs 155 cr",
+  "stat_label": "people: India vs all of Africa · 2025"
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "TARA",
+   "say": "Hint: Africa has fifty-four countries. India is just one.",
+   "cap": "Hint: Africa has 54 COUNTRIES. India is just ONE.",
+   "visual": {
+    "type": "fact",
+    "kicker": "Africa vs India · countries",
+    "big": "54 vs 1",
+    "lines": [
+     {
+      "text": "54 countries vs one India",
+      "at": "COUNTRIES."
+     },
+     {
+      "text": "Who has more people?",
+      "at": "ONE."
+     }
+    ]
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Africa wins, just. A hundred fifty-five crore, versus India's hundred forty-six.",
+   "cap": "Africa WINS, just: 155 CRORE vs India's 146 crore.",
+   "visual": {
+    "type": "bigstat",
+    "value": 155,
+    "suffix": " crore",
+    "label": "people in all of Africa · 2025 (UN)",
+    "count_at": "155",
+    "then": {
+     "text": "India: 146 crore · just 9 crore short",
+     "at": "146"
+    }
+   }
+  },
+  {
+   "spk": "REGINALD",
+   "say": "Yet India beats both Americas combined, old chap. And nearly twice Europe.",
+   "cap": "Yet India beats BOTH Americas combined, old chap. And nearly TWICE Europe.",
+   "visual": {
+    "type": "bars",
+    "title": "People in 2025 · crore",
+    "subtitle": "Source: UN World Population Prospects 2024",
+    "items": [
+     [
+      "Africa",
+      155.0
+     ],
+     [
+      "India",
+      146.4
+     ],
+     [
+      "Both Americas",
+      105.5
+     ],
+     [
+      "Europe",
+      74.4
+     ]
+    ],
+    "unit": " cr",
+    "decimals": 1,
+    "highlight": 1,
+    "badges": [
+     {
+      "text": "More than both Americas",
+      "at": "BOTH"
+     },
+     {
+      "text": "~2x Europe",
+      "at": "TWICE"
+     }
+    ]
+   }
+  },
+  {
+   "spk": "TARA",
+   "say": "India or Africa: which did you bet on? Comment!",
+   "cap": "INDIA or AFRICA: which did you bet on? Comment!",
+   "visual": {
+    "type": "cta",
+    "title": "Your bet?",
+    "chips": [
+     "India",
+     "Africa",
+     "Too close to call"
+    ],
+    "button": "COMMENT"
+   }
+  }
+ ],
+ "title": "Does India Have More People Than All of Africa? 🌍",
+ "description": "Most people bet the wrong way. In 2025 Africa's 54 countries together have about 155 crore people, and India alone has about 146 crore (UN World Population Prospects 2024), just 9 crore short. India still has more people than North and South America combined (about 106 crore) and almost twice as many as Europe (about 74 crore). Did you bet on India or Africa?",
+ "hashtags": [
+  "#Population",
+  "#Africa",
+  "#India",
+  "#WorldPopulation"
+ ],
+ "youtube": {
+  "tags": [
+   "india vs africa population",
+   "does india have more people than africa",
+   "india population 2025",
+   "africa population 2025",
+   "population of continents",
+   "india vs europe population",
+   "most populous country in the world",
+   "world population prospects 2024",
+   "india population vs americas",
+   "india facts"
+  ]
+ },
+ "sources": [
+  {
+   "name": "UNFPA World Population Dashboard, India: total population 2025 = 1,463.9 million (World Population Prospects 2024 revision)",
+   "url": "https://www.unfpa.org/data/world-population/IN"
+  },
+  {
+   "name": "ThePrint (PTI): India's population touches 1.46 billion, 1,463.9 million per UNFPA State of World Population 2025 (10 Jun 2025)",
+   "url": "https://theprint.in/india/indias-population-touches-1-46-billion-fertility-drops-below-replacement-rate-un-report/2652737/"
+  },
+  {
+   "name": "StatisticsTimes: continents by population, 1 July 2025 (UN World Population Prospects 2024): Africa 1,549.9 million, Europe 744.4 million, North America 617.3 million, South America 438.1 million",
+   "url": "https://www.statisticstimes.com/m/demographics/continents-by-population.php"
+  },
+  {
+   "name": "Worldometer: Africa population 2025 = 1,549,867,579, 18.8% of the world (UN World Population Prospects 2024)",
+   "url": "https://worldometers.info/world-population/africa-population"
+  },
+  {
+   "name": "Pew Research Center: India has about 1.5 billion people in 2025 and is projected to peak at 1.7 billion in 2061 (UN WPP 2024) (9 Jul 2025)",
+   "url": "https://www.pewresearch.org/short-reads/2025/07/09/5-facts-about-how-the-worlds-population-is-expected-to-change-by-2100/"
+  },
+  {
+   "name": "Pew Research Center: 5 facts about Africa's population growth; Africa expected to reach 3.8 billion people by 2100 (UN WPP 2024 medium variant) (19 May 2026)",
+   "url": "https://www.pewresearch.org/short-reads/2026/05/19/5-facts-about-africas-population-growth/"
+  }
+ ]
+}

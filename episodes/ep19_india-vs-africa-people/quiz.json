@@ -1,0 +1,12 @@
+[
+ {"q": "About how many people lived in India in 2025, according to the UN?", "options": ["146 crore", "155 crore", "106 crore", "74 crore"], "answer": 0, "why": "The UN's World Population Prospects 2024 puts India at 1,463.9 million, about 146 crore, in 2025."},
+ {"q": "About how many people lived in all of Africa in mid-2025?", "options": ["106 crore", "155 crore", "146 crore", "200 crore"], "answer": 1, "why": "Africa's 54 countries had about 1,549.9 million people, about 155 crore, in mid-2025."},
+ {"q": "Which has more people in 2025: India or all of Africa?", "options": ["India", "They are exactly equal", "Africa", "Neither, Europe has more"], "answer": 2, "why": "Africa has about 155 crore people, India about 146 crore."},
+ {"q": "By roughly how much is India short of Africa's population?", "options": ["About 50 crore", "About 1 crore", "About 30 crore", "About 9 crore"], "answer": 3, "why": "155 crore minus 146 crore leaves a gap of about 9 crore."},
+ {"q": "How many countries are in Africa?", "options": ["54", "45", "64", "28"], "answer": 0, "why": "Africa has 54 countries, and together they only just outnumber India."},
+ {"q": "India has about what share of Africa's population?", "options": ["About 50%", "About 94%", "About 75%", "About 120%"], "answer": 1, "why": "1,463.9 million is about 94% of Africa's 1,549.9 million."},
+ {"q": "How many people live in North and South America combined (2025)?", "options": ["About 74 crore", "About 155 crore", "About 106 crore", "About 146 crore"], "answer": 2, "why": "North America (617.3 million) plus South America (438.1 million) is about 1,055 million, or 106 crore."},
+ {"q": "How does India's population compare with Europe's?", "options": ["About the same", "Half of Europe's", "Three times Europe's", "Almost twice Europe's"], "answer": 3, "why": "India's 146 crore is almost twice Europe's 74 crore."},
+ {"q": "About what share of the world's people lived in Africa in 2025?", "options": ["18.8%", "8.9%", "30%", "58%"], "answer": 0, "why": "Africa held about 18.8% of the world's population in 2025."},
+ {"q": "When is India's population projected to peak, and at about what size?", "options": ["2030, at 1.5 billion", "2061, at 1.7 billion", "2100, at 2 billion", "2045, at 1.9 billion"], "answer": 1, "why": "The UN projects India's population will peak at about 1.7 billion in 2061."}
+]

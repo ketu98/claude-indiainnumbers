@@ -20,3 +20,4 @@
 | 16 | 2026-12-08 | food | versus | short | - | - | How much milk does India produce every single day? | How Much Milk Does India Produce Every Single Day? 🥛 |
 | 17 | 2026-12-08 | geography | map | short | - | - | How many big European countries fit inside India? | How Many European Countries Fit Inside India? 🗺️ |
 | 18 | 2026-12-08 | geography | map | short | - | - | How many European countries does it take to beat India? | How Many European Countries Does It Take to Beat India? 🇮🇳🗺️ |
+| 19 | 2026-12-08 | world | versus | short | - | - | Does India have more people than all of Africa? | Does India Have More People Than All of Africa? 🌍 |
