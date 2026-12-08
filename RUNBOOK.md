@@ -60,7 +60,29 @@ YouTube refuses to pay channels whose videos look template-made with little vari
      personal finance or investment advice, disasters or death tolls, anything that ranks people or states as "worse" in a demeaning way.
      Factual brand and company mentions are fine.
 
-3. **Pick the format**: not the same as either of the last 2 episodes (`Format` column in `episodes/LOG.md`). Set `"format"` in episode.json.
+3. **Pick the format**. **`map` is the main format: at least 4 Shorts in every 7 are `map`** (count the last 6 in `episodes/LOG.md`;
+   if fewer than 4 are `map`, today is `map`). Never 3 `map` in a row: after 2 in a row, pick another format. Other formats: not the same
+   as either of the last 2 episodes. Set `"format"` in episode.json.
+
+   **Why maps (research, 8 Dec 2026):** the channel's own Shorts lost ~71% of viewers in the first seconds (dark text cards, no picture of
+   the subject). The breakout facts channels in this niche are map-first: Geoventra (434 subscribers, 29 Shorts) gets 24K–150K views
+   a Short with "How Many Countries Can Fit Inside India?", "Can You Walk from India to Vietnam?"; Loud Atlas, Map Mover, Geo Space and
+   BorderByte do the same. Size and distance on a map need no sound and no context, so people stop scrolling.
+   Copy the **formula**, never their videos, titles word for word or their angles in a row: every map episode is our own data question.
+
+   **`map` episode shapes** (each line's visual is `"type": "map"`, see SCHEMA.md; the map fills the whole screen from frame 0):
+   | shape | example question | visual |
+   |---|---|---|
+   | fit inside | "How many European countries fit inside India?", "How many Keralas fit inside Rajasthan?" | `fit` (true-size shapes drop in, with a count) |
+   | true size | "Is Rajasthan bigger than Germany?", "Which country is the size of Uttar Pradesh?" | `overlay` (one shape slides onto another at true size) |
+   | people vs places | "Which Indian state has more people than Brazil?" | `highlight` + `card` with the population numbers |
+   | distance | "How far is Kanyakumari from Leh?", "Could you drive from Delhi to London?" | `route` with a km counter |
+   | where in India | "Where does India grow its tea?", "Where are India's 58 tiger reserves?" | `highlight` states / `pins` |
+   | map ranking | "India's 5 biggest states, ranked" | `highlight` one by one with value labels |
+   Every map episode still needs **real sourced numbers** (areas, populations, distances, production) and one surprise. Areas in the
+   map data (`engine/geo/*.json`, `"area"` km²) are for drawing; say official figures from a source (Census, Survey of India, World Bank).
+   Never show or describe India's borders differently from the official map (the engine's data already uses India's official boundary),
+   never make claims about disputed areas, and never do "what if India swapped places / annexed / merged with" style episodes.
    | format | header label | shape |
    |---|---|---|
    | `classic` | THE PANEL | question → 3 numbers → verdict |
@@ -71,6 +93,7 @@ YouTube refuses to pay channels whose videos look template-made with little vari
    | `guess` | GUESS THE NUMBER | the hook dares a guess ("Guess before it lands."); line 1 gives a hint, line 2 reveals. Never spend a whole line only asking for a guess |
    | `viewer` | YOU ASKED | answers a viewer question from `topics/requests.md` (say "a viewer asked", never their name) |
    | `tracker` | THE TRACKER | this month's official figure vs last month/last year (UPI, car sales, flights…) |
+   | `map` | INDIA ON THE MAP | the shapes above: fit inside, true size, people vs places, distance, where in India, map ranking |
 
 4. **Research** (WebSearch / WebFetch)
    - Need **at least 3 solid numbers**, each from a named, linkable source: official first (PIB, ministries, NPCI, RBI, IMD, MoSPI, ISRO,
@@ -99,6 +122,14 @@ YouTube refuses to pay channels whose videos look template-made with little vari
        uses it. **`hook.stat_label`** (≤ 40 chars): what the number counts, in viewer words, with India and the year
        (`"cups of chai India drinks · per day"`). Tease + label + question must make sense with the sound off in 1 second.
      - **No intro beat**: set `"welcome": false`.
+   - **Map episodes (`"format": "map"`)**: add `"map"` to the hook (e.g. `{"view": "india"}` or a view showing both places in the
+     question) so the first frame is the map with the question on top; `tease` is optional there (leave it out when the map itself is
+     the mystery, e.g. "how many fit"). Then 3 host lines with `"type": "map"` visuals that build one story: line 1 starts the action
+     (first shapes drop in / the route starts), line 2 is the reveal (the count lands, `card` with the number), line 3 the twist (often
+     an `overlay` or a second view). The camera flies between views by itself. Check the preview: shapes must sit inside the frame and
+     above the speech bubble; if the fit looks messy, use fewer, more different-sized items.
+     **Titles for map episodes** are plain curiosity questions with the place names first: "How Many European Countries Fit Inside India? 🗺️",
+     "Is Rajasthan Bigger Than Germany? 🇮🇳", "How Far Is Leh From Kanyakumari? 🛣️". Hashtags: a place tag, then `#Geography` / `#Maps`, then `#India`.
    - Then **3 host lines + the `cta`** (4 lines total). Each `say` about 14 words max (the `cta` about 12), each `cap` about 12 words max.
      - **Line 1 (build-up, no answer yet)**: a clue or a dare that makes the viewer commit to a guess: "Most people guess under
        ten crore. Not even close.", "Hint: it's more than all of Europe combined." Visual: a `fact` or `bars` with the
@@ -115,7 +146,7 @@ YouTube refuses to pay channels whose videos look template-made with little vari
    - **The Last Word**: `"last_word": {"react": "rNN", "close": "sNN"}`, using clips that exist in the bank (`voice_bank.py status`;
      each clip's tone is in `bank.json`). Pick the reaction whose tone fits the result (`wow` surprising · `ouch` a bad number ·
      `proud` India does well · `fun` only if it truly matches what happened in this script · `calm` neutral). Avoid the react/close
-     used in the last 2 episodes when there's a choice (see LOG). Total length target: 18–24 s including the Last Word, never over 26 s (shorter Shorts are watched to the end and replayed more).
+     used in the last 2 episodes when there's a choice (see LOG). Total length target: 18–24 s including the Last Word (map episodes: 15–22 s), never over 26 s (shorter Shorts are watched to the end and replayed more).
    - Use a different visual type on consecutive lines. Give every number a visual.
    - Spell out years and big numbers in `say` ("twenty twenty-six", "seven hundred and forty one crore"); use digits in `cap`.
    - **Title = the question, never the answer.** ≤ 70 chars, at most 1 emoji, India and the main search words (e.g. "UPI",

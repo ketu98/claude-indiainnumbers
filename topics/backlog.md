@@ -90,3 +90,17 @@ Source hints are starting points; always verify the latest figures.
 ## Weather [weather]
 - Which place in India gets the most rain? (IMD normals)
 - How much rain did this monsoon bring vs normal? (IMD end-of-season statement)
+
+## On the map [map]  (format `map`, see RUNBOOK step 3; verify every area / population / distance with a source)
+- How many European countries fit inside India? (World Bank land area; Survey of India)
+- Is Rajasthan bigger than Germany? (state area: Survey of India / Census; Germany: Destatis)
+- Which Indian state has more people than Brazil? (UP: Census projections / MoHFW; Brazil: IBGE)
+- How many Keralas fit inside Rajasthan? (state areas, Census of India)
+- How far is Kanyakumari from Leh by road? (NH distances, MoRTH / BRO)
+- How many Indias fit inside Russia? (World Bank land area)
+- Which country is the same size as Maharashtra? (state area vs World Bank)
+- Where does India grow its tea / coffee / apples? (Tea Board, Coffee Board, NHB state shares)
+- Where are India's tiger reserves? (NTCA list)
+- How many Sri Lankas fit inside Tamil Nadu? (areas)
+- Is Uttar Pradesh more crowded than Japan? (population and area; Census, World Bank)
+- India's 5 biggest states by area, ranked on the map (Census of India)

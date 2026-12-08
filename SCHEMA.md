@@ -16,7 +16,7 @@ One folder per episode: `episodes/epNN_<slug>/episode.json`. See ep01–ep03 for
     "stat": "1,411 → 3,682",       // Shorts (required): the real number, ≤ 14 chars. NOT shown in the hook when "tease" is set (website uses it); revealed by line 2
     "stat_label": "wild tigers in India · 2006 → 2022"   // Shorts: ≤ 40 chars under the tease
   },
-  "format": "myth",                // classic | myth | versus | then-now | ranking | guess | viewer | tracker (RUNBOOK step 3); "long" for long-form
+  "format": "myth",                // map | classic | myth | versus | then-now | ranking | guess | viewer | tracker (RUNBOOK step 3); "long" for long-form
   "welcome": false,                // Shorts: false (no intro beat; the engine skips it on Shorts unless "beat"). Long-form: true = full VEDA / REGINALD / TARA intros.
   "lines": [ LINE, LINE, ... ],    // Shorts: 3 lines + the cta (18–24 s total): clue → REVEAL (bigstat) → twist → guess-prompt cta; long-form: see LONGFORM.md
   "last_word": {"react": "r08", "close": "s03"},   // SIGMA's closing card "THE LAST WORD" (voice-bank clips; skipped if missing)
@@ -107,6 +107,24 @@ Optional `prefix`, `suffix` (" crore"), `decimals`, `indian`, `title`. `tiles` (
 ```json
 {"type": "cta", "title": "Your city?", "chips": ["Pune", "Mumbai", "Delhi"], "button": "COMMENT"}
 ```
+
+**map** — full-screen map (the globe flies from the previous map view to this one). Places: country code `"DEU"`, `"state:Rajasthan"`, or `[lon, lat]`.
+```jsonc
+{"type": "map",
+ "view": "india",            // india | north-india | south-india | northeast | south-asia | asia | europe | africa | india-europe | world,
+                             // or a place / list of places to frame (["DEU", "state:Rajasthan"]), or {"lon": 50, "lat": 35, "km": 9000}
+ "zoom": 1.0,                // optional: >1 zooms out, <1 in
+ "states": false,            // optional: draw Indian state borders
+ "fit": {"into": "IND", "items": ["FRA", "ESP", "DEU"], "at": "FRANCE", "gap": 0.42, "counter": "countries"},   // true-size shapes drop in one by one
+ "overlay": {"shape": "state:Rajasthan", "onto": "DEU", "at": "RAJASTHAN", "label": "Rajasthan 3.4 lakh km² · Germany 3.6"},  // slides onto it at true size
+ "route": {"from": "state:Ladakh", "to": [77.54, 8.08], "at": "Leh", "km": 3800, "label": "3,800 km by road", "from_label": "Leh", "to_label": "Kanyakumari"},
+ "highlight": [{"id": "state:Uttar Pradesh", "label": "24 crore people", "at": "UTTAR"}, {"id": "BRA", "label": "21 crore"}],
+ "pins": [{"ll": [77.59, 12.97], "text": "Bengaluru", "at": "Bengaluru"}],
+ "card": {"kicker": "Uttar Pradesh vs Brazil", "big": "24 cr vs 21 cr", "sub": "UP has more people", "at": "MORE"}}
+```
+All parts are optional; use 1–2 per line. `fit` places the items itself (biggest first); keep it to 2–8 items. `route` without `km` uses the
+straight-line (great-circle) distance; give `km` and `label` when you mean road/rail distance from a source. Map data:
+Natural Earth (India's official boundary) and DataMeet (CC BY 4.0), credited on screen. In the hook: `"hook": {"text": ..., "map": {<map visual>}}`.
 
 Any visual can add `"boing": true` on a REGINALD line for a comedy sound.
 

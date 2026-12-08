@@ -10,6 +10,8 @@ Writes <folder>/out/<YYYY-MM-DD_HH-MM>_<epNN_slug>_<veda|sigma>.mp4, ..._upload.
 import json, math, os, subprocess, sys, glob, hashlib
 import numpy as np, soundfile as sf
 from PIL import Image, ImageDraw, ImageFont, ImageEnhance, ImageFilter, ImageChops
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import mapviz
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 W, H, FPS, SR = 1080, 1920, 30, 24000
@@ -23,7 +25,7 @@ LONG = False; OUT_W, OUT_H = W, H; BUB_Y, ROB_Y, NAME_Y = 1270, 1615, 1640
 FORMATS = {  # episode "format" -> header label, accent colour
     'classic': ('THE PANEL', (255, 138, 61)), 'myth': ('MYTH OR FACT?', (255, 96, 96)), 'versus': ('INDIA VS THE WORLD', (80, 200, 255)),
     'then-now': ('THEN VS NOW', (255, 214, 120)), 'ranking': ('THE RANKING', (140, 240, 140)), 'viewer': ('YOU ASKED', (255, 105, 200)),
-    'tracker': ('THE TRACKER', (190, 160, 255)), 'guess': ('GUESS THE NUMBER', (110, 240, 215)), 'long': ('THE LONG VERSION', (255, 186, 70))}
+    'tracker': ('THE TRACKER', (190, 160, 255)), 'guess': ('GUESS THE NUMBER', (110, 240, 215)), 'map': ('INDIA ON THE MAP', (255, 153, 51)), 'long': ('THE LONG VERSION', (255, 186, 70))}
 NUMW = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve']
 
 # ---------------------------------------------------------------- cast
@@ -217,6 +219,10 @@ def build_lines():
         if L.get('chapter'): CHAPTERS.append((t - 0.3, L['chapter']))
         LINES.append(L); t += L['dur'] + (0.5 if L['vis'] == 'chapter' else 0.25)
     T_END = t + 1.2
+    prev = (*mapviz.view_cam(hk['map']), hk['map'].get('cy', mapviz.HOOK_CY)) if hk.get('map') else None
+    for L in LINES:
+        L['prev_view'] = prev if L['vis'] == 'map' else None
+        prev = (*mapviz.view_cam(L['visual']), L['visual'].get('cy', mapviz.MAP_CY)) if L['vis'] == 'map' else None
 
 def wt(L, key, default=0.0):
     """time (s, from line start) at which caption word containing `key` is spoken"""
@@ -483,6 +489,7 @@ def hook_panel(img, d, t):
     tag = f'VEDA {verb}' if HOOK_MODE == 'veda' else f'{SGLYPH}  {SNAME} {verb}'
     tc = CAST['VEDA']['col'] if HOOK_MODE == 'veda' else SCOL
     tw = F('Inter-Bold.otf', 22).getlength(tag) + 70
+    if hk.get('map'): return hook_map_text(img, d, t, a0, out, tag, tc, tw)
     ty = 280 if stat else 340
     d.rounded_rectangle((540 - tw / 2, ty - 22, 540 + tw / 2, ty + 22), 22, outline=tc + (int(200 * a0),), width=2)
     put_text(img, (540, ty), tag, F('Inter-Bold.otf', 22), (230, 230, 245), a0)
@@ -508,6 +515,20 @@ def hook_panel(img, d, t):
         h = 8 + 120 * e * (0.55 + 0.45 * math.sin(b * 1.7 + t * 9) ** 2)
         x = 540 + (b - 12) * 28
         d.rounded_rectangle((x - 9, 1040 - h / 2, x + 9, 1040 + h / 2), 9, fill=tc + (int(220 * a0),))
+
+def hook_map_text(img, d, t, a0, out, tag, tc, tw):
+    """map hook: the map fills the frame from frame 0; the question sits at the top, readable with the sound off."""
+    hk = EP['hook']
+    d.rounded_rectangle((540 - tw / 2, 236, 540 + tw / 2, 280), 22, fill=(10, 10, 30, int(150 * a0)), outline=tc + (int(200 * a0),), width=2)
+    put_text(img, (540, 258), tag, F('Inter-Bold.otf', 22), (230, 230, 245), a0)
+    hl = hook_lines(); y0, lh = 350, 92
+    for k, s in enumerate(hl):
+        f = fit_font('InterDisplay-Black.otf', 86, s, 960); c = (255, 214, 120) if k == len(hl) - 1 else (255, 255, 255)
+        put_text(img, (543, y0 + k * lh + 4), s, f, (0, 0, 0), 0.6 * (1 - out)); put_text(img, (540, y0 + k * lh), s, f, c, 1 - out)
+    if hk.get('tease'):
+        y = y0 + len(hl) * lh + 40; s = hk['tease']; f = fit_font('InterDisplay-Black.otf', 120, s, 900)
+        pulse = 1 + 0.05 * math.sin(t * 6)
+        put_text(img, (543, y + 4), s, f, (0, 0, 0), 0.6 * (1 - out), 'mm', pulse); put_text(img, (540, y), s, f, (255, 160, 90), 1 - out, 'mm', pulse)
 
 # ---------------------------------------------------------------- visual panels
 def panel_welcome(img, d, u, a, L):
@@ -710,7 +731,7 @@ def support_pills(img, d, u, a, y=262):
         x += w + 16
 
 PANELS = {'welcome': panel_welcome, 'sigma': panel_sigma, 'chapter': panel_chapter, 'bars': panel_bars, 'bigstat': panel_bigstat, 'vs': panel_vs,
-          'gauge': panel_gauge, 'fact': panel_fact, 'cta': panel_cta, 'none': lambda *a: None}
+          'gauge': panel_gauge, 'fact': panel_fact, 'cta': panel_cta, 'map': lambda *a: None, 'none': lambda *a: None}
 
 def wrap(words, f, maxw):
     lines, cur = [], []
@@ -747,10 +768,16 @@ def bubble(img, d, L, u):
 
 BG = None
 def frame(i):
-    t = i / FPS; img = BG.copy(); d = ImageDraw.Draw(img, 'RGBA'); ambient(d, t); header(img, d, t)
-    cur = None
+    t = i / FPS; cur = None
     for L in LINES:
         if t >= L['start'] - 0.05: cur = L
+    mp = None
+    if cur is None and EP['hook'].get('map'): mp = mapviz.render(EP['hook']['map'], t, 1.0, hook=True)
+    elif cur is not None and cur['vis'] == 'map':
+        mp = mapviz.render(cur['visual'], t - cur['start'], 1.0, cur, cur.get('prev_view'))
+    if mp is not None: img = mp.convert('RGB'); d = ImageDraw.Draw(img, 'RGBA')
+    else: img = BG.copy(); d = ImageDraw.Draw(img, 'RGBA'); ambient(d, t)
+    header(img, d, t)
     speaker, mouth = None, 0.0
     if cur is None:
         hook_panel(img, d, t)
@@ -865,7 +892,7 @@ HOOK LINE
 
 def main():
     global BG
-    ep_dir = sys.argv[1]; load(ep_dir); build_lines(); BG = make_bg()
+    ep_dir = sys.argv[1]; mapviz.init(sys.modules[__name__]); load(ep_dir); build_lines(); BG = make_bg()
     if LONG: land_assets()
     if '--preview' in sys.argv:
         ts = [float(x) for x in sys.argv[sys.argv.index('--preview') + 1].split(',')]

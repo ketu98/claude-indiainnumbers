@@ -5,8 +5,8 @@ CACHE="${IIN_MODELS:-$HOME/.cache/iin}"
 mkdir -p "$CACHE"
 
 command -v ffmpeg >/dev/null || { echo "ffmpeg missing — install it (apt-get install -y ffmpeg)"; exit 1; }
-python3 -c "import kokoro_onnx, soundfile, noisereduce" 2>/dev/null || \
-  pip install -q --break-system-packages kokoro-onnx soundfile noisereduce numpy pillow
+python3 -c "import kokoro_onnx, soundfile, noisereduce, shapely" 2>/dev/null || \
+  pip install -q --break-system-packages kokoro-onnx soundfile noisereduce numpy pillow shapely
 
 # Voice model (free, open source: Kokoro 82M via kokoro-onnx GitHub releases)
 REL=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
