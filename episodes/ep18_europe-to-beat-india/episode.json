@@ -222,5 +222,15 @@
    "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
    "url": "https://github.com/datameet/maps"
   }
- ]
+ ],
+ "github": {
+  "issue": 19,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-08_15-24_ep18_europe-to-beat-india_veda.mp4",
+  "video_file": "2026-12-08_15-24_ep18_europe-to-beat-india_veda.mp4",
+  "path": "videos/2026-12/2026-12-08_15-24_ep18_europe-to-beat-india_veda.mp4",
+  "made": "2026-12-08 15:24",
+  "slot": "Manual",
+  "voice": "VEDA",
+  "kind": "short"
+ }
 }
