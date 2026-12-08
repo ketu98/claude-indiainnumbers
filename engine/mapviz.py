@@ -300,8 +300,9 @@ def render(Lv, u, a, L=None, prev_view=None, cam=None, hook=False):
         if '_plan' not in fit: fit['_plan'] = _plan_fit(V)
         tx, ty, _ = cam.pt(lonlat(fit['into'])); off = -shift(fit['into'])      # plan coords are around the target's bbox centre
         t0 = at(fit.get('at'), 0.5); gap = fit.get('gap', min(0.45, 3.2 / max(1, len(fit['items'])))); shown = 0
+        k0 = fit.get('from', 0)      # items before `from` are already in place (shown in the hook or an earlier line)
         for i, code in enumerate(fit['items']):
-            ti = t0 + gap * i; p = M.prog(u, ti, ti + 0.4)
+            ti = t0 + gap * (i - k0); p = 1.0 if i < k0 else M.prog(u, ti, ti + 0.4)
             if p <= 0: continue
             shown += 1; px, py = fit['_plan'][i]; col = PALETTE[i % len(PALETTE)]
             drop = (1 - M.eo(p)) * 160
@@ -309,12 +310,12 @@ def render(Lv, u, a, L=None, prev_view=None, cam=None, hook=False):
             draw_true(img, true_shape(code), sx, sy, cam.s, col, a * min(1, p * 2), 0.9 + 0.1 * M.back(p))
             if fit.get('names', True) and math.sqrt(area_km2(code)) * cam.s > 70:
                 M.put_text(img, (sx, sy), fit.get('labels', {}).get(code, name_of(code)), M.fit_font('Inter-Bold.otf', 24, name_of(code), 220), (18, 14, 30), a * M.eo(p))
-        if shown and not V.get('card'):
+        if shown and not V.get('card') and fit.get('count', True):
             word = fit.get('counter', 'countries')
             if shown == 1: word = fit.get('counter_one', word[:-3] + 'y' if word.endswith('ies') else word.rstrip('s'))
             s = f"{shown} {word}"
             M.put_text(img, (M.W / 2 + 3, 304), s, M.fit_font('InterDisplay-Black.otf', 96, s, 980), (0, 0, 0), a * 0.5)
-            M.put_text(img, (M.W / 2, 300), s, M.fit_font('InterDisplay-Black.otf', 96, s, 980), (255, 214, 120), a, 'mm', 1 + 0.08 * (1 - M.prog(u, t0 + gap * (shown - 1), t0 + gap * (shown - 1) + 0.25)))
+            M.put_text(img, (M.W / 2, 300), s, M.fit_font('InterDisplay-Black.otf', 96, s, 980), (255, 214, 120), a, 'mm', 1 + 0.08 * (1 - M.prog(u, t0 + gap * (shown - 1 - k0), t0 + gap * (shown - 1 - k0) + 0.25)))
 
     # overlay: a shape slides from its real place onto another at true size ("Rajasthan on top of Germany")
     ov = V.get('overlay')

@@ -40,6 +40,19 @@ YouTube refuses to pay channels whose videos look template-made with little vari
      - If the bank repo can't be attached or is empty, carry on without SIGMA (VEDA asks the hook, no Last Word) and mention it in your message.
      - Clips are private: never copy them into this repo, never send them anywhere.
 
+1b. **Study what's working right now (every video, before picking the topic).**
+   - Read `research/scout/latest.md` (the niche scout: the top Shorts in our niche from the last 10 days with views per day, like and
+     comment rates, length, channel size, their top comments, and our own latest uploads' numbers). If it is missing or more than 2 days
+     old, say so in your message and carry on with WebSearch only.
+   - Write down, in `episode.json` under `"research"`: `"refs"`, 2–3 of today's top Shorts you learn from (title, link, views, likes %,
+     comments %, length, what made it work: the first-second visual, the question, the twist, the ending), `"comment_bait"` (what
+     people argue about in their top comments, e.g. "which state is bigger", "you forgot X") and `"ours"` (how our last 3 Shorts did:
+     views, likes, comments; what to repeat or avoid). Keep it short: one line each.
+   - Use it: pick a topic/angle in the same family as what's pulling views (but our own, with our own data), match the length of the
+     winners, copy the hook mechanics (motion in the first second, a question people want answered), and write the last line so
+     people want to comment (a choice between two named things, or "which one did I miss?"). Never copy a video, its title word for
+     word, or its script. Never make a topic just because it's viral if it breaks the off-limits list.
+
 2. **Pick the topic** (go wide: space, nature, sports, food, energy, money facts, culture, cities, transport, digital, tourism, education, geography, records…)
    - **Pick what people feel in daily life.** Prefer topics a viewer touches themselves (prices, chai, trains, traffic, phones, cricket,
      cities, food, weather, jobs) over institutional counts (how many X an agency has done). If the topic is institutional, find the
@@ -128,6 +141,13 @@ YouTube refuses to pay channels whose videos look template-made with little vari
      (first shapes drop in / the route starts), line 2 is the reveal (the count lands, `card` with the number), line 3 the twist (often
      an `overlay` or a second view). The camera flies between views by itself. Check the preview: shapes must sit inside the frame and
      above the speech bubble; if the fit looks messy, use fewer, more different-sized items.
+     **Retention rules for map episodes (learned from Ep 17, 8 Dec: 51% stayed, ~1,160 views, then the feed stopped testing it):**
+     - **Something moves in the first second**: put the first 1–2 `fit` items (or the route start / first highlight) in the hook's
+       map with numeric `at` in seconds (e.g. `"at": 1.0, "gap": 0.7`, and `"count": false` so the counter doesn't cover the question);
+       then line 1 continues with `"from": 2`. Never 3 seconds of a still map.
+     - **15–18 s total. No `cta` card**: the last host line stays on the map and ends with the comment question (a choice between two
+       named things: "Which state is next: UP or Maharashtra?"). A dark card at the end makes people swipe before the end.
+     - The reveal (`card`) and the twist both land before ~12 s.
      **Titles for map episodes** are plain curiosity questions with the place names first: "How Many European Countries Fit Inside India? 🗺️",
      "Is Rajasthan Bigger Than Germany? 🇮🇳", "How Far Is Leh From Kanyakumari? 🛣️". Hashtags: a place tag, then `#Geography` / `#Maps`, then `#India`.
    - Then **3 host lines + the `cta`** (4 lines total). Each `say` about 14 words max (the `cta` about 12), each `cap` about 12 words max.
@@ -146,7 +166,7 @@ YouTube refuses to pay channels whose videos look template-made with little vari
    - **The Last Word**: `"last_word": {"react": "rNN", "close": "sNN"}`, using clips that exist in the bank (`voice_bank.py status`;
      each clip's tone is in `bank.json`). Pick the reaction whose tone fits the result (`wow` surprising · `ouch` a bad number ·
      `proud` India does well · `fun` only if it truly matches what happened in this script · `calm` neutral). Avoid the react/close
-     used in the last 2 episodes when there's a choice (see LOG). Total length target: 18–24 s including the Last Word (map episodes: 15–22 s), never over 26 s (shorter Shorts are watched to the end and replayed more).
+     used in the last 2 episodes when there's a choice (see LOG). Total length target: 18–24 s including the Last Word (map episodes: 15–18 s, no `cta` card), never over 26 s (shorter Shorts are watched to the end and replayed more).
    - Use a different visual type on consecutive lines. Give every number a visual.
    - Spell out years and big numbers in `say` ("twenty twenty-six", "seven hundred and forty one crore"); use digits in `cap`.
    - **Title = the question, never the answer.** ≤ 70 chars, at most 1 emoji, India and the main search words (e.g. "UPI",

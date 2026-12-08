@@ -16,7 +16,8 @@ One folder per episode: `episodes/epNN_<slug>/episode.json`. See ep01–ep03 for
     "stat": "1,411 → 3,682",       // Shorts (required): the real number, ≤ 14 chars. NOT shown in the hook when "tease" is set (website uses it); revealed by line 2
     "stat_label": "wild tigers in India · 2006 → 2022"   // Shorts: ≤ 40 chars under the tease
   },
-  "format": "myth",                // map | classic | myth | versus | then-now | ranking | guess | viewer | tracker (RUNBOOK step 3); "long" for long-form
+  "research": {"refs": ["…"], "comment_bait": "…", "ours": "…"},   // RUNBOOK step 1b (not shown in the video)
+ "format": "myth",                // map | classic | myth | versus | then-now | ranking | guess | viewer | tracker (RUNBOOK step 3); "long" for long-form
   "welcome": false,                // Shorts: false (no intro beat; the engine skips it on Shorts unless "beat"). Long-form: true = full VEDA / REGINALD / TARA intros.
   "lines": [ LINE, LINE, ... ],    // Shorts: 3 lines + the cta (18–24 s total): clue → REVEAL (bigstat) → twist → guess-prompt cta; long-form: see LONGFORM.md
   "last_word": {"react": "r08", "close": "s03"},   // SIGMA's closing card "THE LAST WORD" (voice-bank clips; skipped if missing)
@@ -115,7 +116,8 @@ Optional `prefix`, `suffix` (" crore"), `decimals`, `indian`, `title`. `tiles` (
                              // or a place / list of places to frame (["DEU", "state:Rajasthan"]), or {"lon": 50, "lat": 35, "km": 9000}
  "zoom": 1.0,                // optional: >1 zooms out, <1 in
  "states": false,            // optional: draw Indian state borders
- "fit": {"into": "IND", "items": ["FRA", "ESP", "DEU"], "at": "FRANCE", "gap": 0.42, "counter": "countries"},   // true-size shapes drop in one by one
+ "fit": {"into": "IND", "items": ["FRA", "ESP", "DEU"], "at": "FRANCE", "gap": 0.42, "counter": "countries",   // true-size shapes drop in one by one
+         "from": 0, "count": true},  // from: items already shown (in the hook / last line) appear instantly; count: false hides the counter
  "overlay": {"shape": "state:Rajasthan", "onto": "DEU", "at": "RAJASTHAN", "label": "Rajasthan 3.4 lakh km² · Germany 3.6"},  // slides onto it at true size
  "route": {"from": "state:Ladakh", "to": [77.54, 8.08], "at": "Leh", "km": 3800, "label": "3,800 km by road", "from_label": "Leh", "to_label": "Kanyakumari"},
  "highlight": [{"id": "state:Uttar Pradesh", "label": "24 crore people", "at": "UTTAR"}, {"id": "BRA", "label": "21 crore"}],
