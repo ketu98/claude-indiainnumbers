@@ -1,0 +1,142 @@
+{
+ "slug": "how-much-coal-does-india-produce",
+ "title": "How much coal does India produce?",
+ "date": "2026-12-08",
+ "category": "energy",
+ "topic": "coal",
+ "charts": [
+  {
+   "type": "fact",
+   "kicker": "India's coal production, 2024-25 · Ministry of Coal",
+   "big": "1,047.52 MT",
+   "lines": [
+    {
+     "text": "First financial year above 1 billion tonnes"
+    },
+    {
+     "text": "About 2.87 MT a day (calculated)"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "India's coal production over time",
+   "subtitle": "million tonnes · Ministry of Coal (2025-26 via MarketExpress, citing ministry statistics)",
+   "unit": " MT",
+   "decimals": 0,
+   "items": [
+    [
+     "2013-14",
+     565.77
+    ],
+    [
+     "2023-24",
+     997.83
+    ],
+    [
+     "2024-25",
+     1047.52
+    ],
+    [
+     "2025-26",
+     1040.08
+    ]
+   ],
+   "highlight": 2
+  },
+  {
+   "type": "vs",
+   "title": "Coal mined in November",
+   "subtitle": "million tonnes · PIB, Ministry of Coal (2 Dec 2026)",
+   "a": [
+    "Nov 2025",
+    92.71
+   ],
+   "b": [
+    "Nov 2026",
+    96.59
+   ],
+   "unit": " MT",
+   "decimals": 2,
+   "highlight": "b",
+   "pill": {
+    "text": "+4.2% in a year"
+   }
+  },
+  {
+   "type": "bars",
+   "title": "Who mined India's coal · November 2026",
+   "subtitle": "million tonnes · PIB, Ministry of Coal",
+   "unit": " MT",
+   "decimals": 2,
+   "items": [
+    [
+     "Coal India",
+     71.2
+    ],
+    [
+     "Captive & commercial",
+     19.94
+    ],
+    [
+     "SCCL (Singareni)",
+     5.48
+    ]
+   ],
+   "highlight": 0
+  },
+  {
+   "type": "bigstat",
+   "value": 72,
+   "suffix": "%",
+   "label": "of India's electricity comes from coal-fired plants",
+   "then": {
+    "text": "Ministry of Coal, Year End Review 2025"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "PIB, Ministry of Coal — coal production and offtake, November 2026 (2 Dec 2026)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344736"
+  },
+  {
+   "name": "Ministry of Coal — Year End Review 2025 (PIB, 12 Jan 2026)",
+   "url": "https://coal.gov.in/sites/default/files/2026-01/Pib-120126.pdf"
+  },
+  {
+   "name": "PIB, Ministry of Coal — record production of 1047.57 MT in FY 2024-25 (1 Apr 2025)",
+   "url": "https://www.coal.nic.in/sites/default/files/2025-04/PIB2117280.pdf"
+  },
+  {
+   "name": "PIB — coal minister's article on a decade of coal (26 May 2025)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2131373"
+  },
+  {
+   "name": "MarketExpress — India's coal supply challenge: production, transport and demand (20 Oct 2026)",
+   "url": "https://www.marketexpress.in/2026/10/india-coal-supply-challenge-production-transport-and-demand.html"
+  },
+  {
+   "name": "Asianet Newsable — India is world's 2nd-largest coal producer, consumer: Coal Minister",
+   "url": "https://newsable.asianetnews.com/amp/business/india-is-worlds-2ndlargest-coal-producer-consumer-kishan-reddy-articleshow-ce56wxa"
+  }
+ ],
+ "hero": {
+  "big": "1,047 MT",
+  "label": "coal produced in India in 2024-25, a record (Ministry of Coal)"
+ },
+ "flow": {
+  "title": "From the mine to your switch",
+  "steps": [
+   "Coal is mined, mostly in Jharkhand, Odisha and Chhattisgarh",
+   "Rail carries it to power plants (about 80% of dispatch)",
+   "Plants burn it to make about 72% of India's electricity",
+   "The rest goes to steel, cement and other industries"
+  ]
+ },
+ "photos": [
+  "coal mine Jharia",
+  "open cast coal mine India",
+  "coal train India railway wagons"
+ ]
+}

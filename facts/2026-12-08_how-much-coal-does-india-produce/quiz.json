@@ -1,0 +1,112 @@
+[
+ {
+  "q": "How much coal did India produce in 2024-25?",
+  "options": [
+   "997.83 MT",
+   "1,047.52 MT",
+   "565.77 MT",
+   "1,500 MT"
+  ],
+  "answer": 1,
+  "why": "1,047.52 million tonnes, the first year above 1 billion tonnes."
+ },
+ {
+  "q": "How much coal did India produce in November 2026?",
+  "options": [
+   "71.2 MT",
+   "75.57 MT",
+   "96.59 MT",
+   "92.71 MT"
+  ],
+  "answer": 2,
+  "why": "96.59 MT, up 4.2% from 92.71 MT in November 2025."
+ },
+ {
+  "q": "Which company mines about three-fourths of India's coal?",
+  "options": [
+   "SCCL",
+   "NTPC",
+   "Tata Steel",
+   "Coal India Ltd"
+  ],
+  "answer": 3,
+  "why": "Coal India mined 71.2 MT of the 96.59 MT in November 2026."
+ },
+ {
+  "q": "About what share of India's electricity comes from coal-fired plants?",
+  "options": [
+   "72%",
+   "47%",
+   "25%",
+   "90%"
+  ],
+  "answer": 0,
+  "why": "About 72%, per the Ministry of Coal's Year End Review 2025."
+ },
+ {
+  "q": "How much coal did India import in 2024-25?",
+  "options": [
+   "149.80 MT",
+   "243.62 MT",
+   "264.58 MT",
+   "96.59 MT"
+  ],
+  "answer": 1,
+  "why": "243.62 MT, down 7.9% from 264.58 MT."
+ },
+ {
+  "q": "India's estimated coal resource as of April 2025 is about:",
+  "options": [
+   "40 billion tonnes",
+   "1,047 million tonnes",
+   "401 billion tonnes",
+   "4,010 billion tonnes"
+  ],
+  "answer": 2,
+  "why": "About 401 billion tonnes, the fifth-largest reserves in the world."
+ },
+ {
+  "q": "How much coal did India produce in 2013-14?",
+  "options": [
+   "997.83 MT",
+   "610 MT",
+   "401 MT",
+   "565.77 MT"
+  ],
+  "answer": 3,
+  "why": "565.77 MT; 2024-25 output was about 85% higher."
+ },
+ {
+  "q": "How much coal was produced in April–November 2026?",
+  "options": [
+   "636.47 MT",
+   "713.25 MT",
+   "1,040.08 MT",
+   "96.59 MT"
+  ],
+  "answer": 0,
+  "why": "636.47 MT, 2.7% more than a year earlier."
+ },
+ {
+  "q": "How much foreign exchange did lower coal imports save in 2024-25, per the ministry?",
+  "options": [
+   "₹6,068 crore",
+   "About ₹60,682 crore",
+   "₹6 lakh crore",
+   "₹243 crore"
+  ],
+  "answer": 1,
+  "why": "About ₹60,681.67 crore."
+ },
+ {
+  "q": "What coal demand does the ministry expect by 2030?",
+  "options": [
+   "1 billion tonnes",
+   "800 million tonnes",
+   "About 1.5 billion tonnes",
+   "3 billion tonnes"
+  ],
+  "answer": 2,
+  "why": "About 1.5 billion tonnes by 2030."
+ }
+]
