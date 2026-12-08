@@ -65,6 +65,14 @@ def lonlat(ref):
 
 def area_km2(ref): return feature(ref)['area']
 
+def main_center(ref):
+    """[lon, lat] of the middle of a place's biggest piece (its label point can sit on an island, e.g. Norway)"""
+    f = feature(ref)
+    if 'mc' not in f:
+        def ar(r): r = np.array(r); return abs(np.dot(r[:, 0], np.roll(r[:, 1], 1)) - np.dot(r[:, 1], np.roll(r[:, 0], 1)))
+        big = np.array(max(f['p'], key=ar)); f['mc'] = [float((big[:, 0].min() + big[:, 0].max()) / 2), float((big[:, 1].min() + big[:, 1].max()) / 2)]
+    return f['mc']
+
 # ---------------------------------------------------------------- projection
 class Cam:
     def __init__(self, lon, lat, km, cy=None):
@@ -204,10 +212,16 @@ def base_map(cam, states=False):
     _BASE[key] = out
     return out
 
-def fill_feature(img, cam, ref, col, a, outline=True):
+def fill_feature(img, cam, ref, col, a, outline=True, near_km=None):
+    """near_km: only parts within this distance of the place's label point (drops overseas regions, Svalbard…)"""
     if a <= 0: return
     lay = Image.new('RGBA', (M.W * SS, M.H * SS), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-    for rad in feature(ref)['np']:
+    f = feature(ref); cl, cp = map(math.radians, main_center(ref) if near_km else f['c'])
+    for rad in f['np']:
+        if near_km:
+            ml, mp = rad[:, 0].mean(), rad[:, 1].mean()
+            dd = math.acos(max(-1, min(1, math.sin(cp) * math.sin(mp) + math.cos(cp) * math.cos(mp) * math.cos(ml - cl)))) * R
+            if dd > near_km: continue
         pts = _poly_pts(cam, rad)
         if pts and len(pts) > 2: d.polygon(pts, fill=tuple(col) + (int(235 * a),), outline=(255, 255, 255, int(255 * a)) if outline else None, width=2 * SS)
     img.alpha_composite(lay.resize((M.W, M.H), Image.LANCZOS))
@@ -316,6 +330,37 @@ def render(Lv, u, a, L=None, prev_view=None, cam=None, hook=False):
             s = f"{shown} {word}"
             M.put_text(img, (M.W / 2 + 3, 304), s, M.fit_font('InterDisplay-Black.otf', 96, s, 980), (0, 0, 0), a * 0.5)
             M.put_text(img, (M.W / 2, 300), s, M.fit_font('InterDisplay-Black.otf', 96, s, 980), (255, 214, 120), a, 'mm', 1 + 0.08 * (1 - M.prog(u, t0 + gap * (shown - 1 - k0), t0 + gap * (shown - 1 - k0) + 0.25)))
+
+    # tally: places light up one by one while a running total races a target ("how many countries to beat India?")
+    ta = V.get('tally')
+    if ta:
+        t0 = at(ta.get('at'), 0.5); gap = ta.get('gap', 0.5); k0 = ta.get('from', 0); total = 0.0; shown = 0; passed_at = None
+        target = float(ta['target']); full = sum(float(ta['areas'][c]) for c in ta['items'])
+        run = 0.0
+        upto = ta.get('to', len(ta['items']))      # items from `to` on are kept for a later line
+        for i, code in enumerate(ta['items']):
+            ti = t0 + gap * (i - k0); p = 1.0 if i < k0 else M.prog(u, ti, ti + 0.35)
+            run += float(ta['areas'][code])
+            if passed_at is None and run >= target: passed_at = i
+            if p <= 0 or i >= upto: continue
+            shown += 1; total += float(ta['areas'][code]) * M.eo(p)
+            col = (120, 230, 140) if (passed_at is not None and i >= passed_at) else PALETTE[i % len(PALETTE)]
+            fill_feature(img, cam, code, col, a * M.eo(p), near_km=ta.get('near_km', 1500))
+            if ta.get('names', True):
+                x, y, v = cam.pt(main_center(code) if not isinstance(code, list) else code)
+                if v: pill(img, (x, y), ta.get('labels', {}).get(code, name_of(code)), (255, 255, 255), a * M.eo(p), 22, M.back(p) if p < 1 else 1)
+        if ta.get('bars', True):   # two labelled bars in a compact box under the header
+            d = ImageDraw.Draw(img, 'RGBA'); x0, x1 = 80, M.W - 80; scale = (x1 - x0) / (max(target, full) * 1.03)
+            y = ta.get('y', 250); h = 44; f = M.F('Inter-Bold.otf', 29)
+            d.rounded_rectangle((x0 - 16, y - 16, x1 + 16, y + 2 * h + 28), 26, fill=(10, 12, 34, int(215 * a)))
+            def bar(yy, w, col, text):
+                d.rounded_rectangle((x0, yy, x0 + max(h, w), yy + h), h // 2, fill=col + (int(255 * a),))
+                tw = f.getlength(text)
+                if tw + 40 < w: M.put_text(img, (x0 + 22, yy + h / 2), text, f, (18, 14, 30), a, 'lm')
+                else: M.put_text(img, (x0 + max(h, w) + 16, yy + h / 2), text, f, col, a, 'lm')
+            bar(y, target * scale, INDIA, f"{ta.get('target_label', 'India')} {target / 1e5:.1f} lakh km²")
+            col = (120, 230, 140) if total >= target else (120, 180, 255)
+            bar(y + h + 12, total * scale, col, f"{ta.get('label', 'Them')} ({shown}) {total / 1e5:.1f} lakh km²")
 
     # overlay: a shape slides from its real place onto another at true size ("Rajasthan on top of Germany")
     ov = V.get('overlay')

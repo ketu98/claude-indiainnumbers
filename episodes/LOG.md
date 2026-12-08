@@ -19,3 +19,4 @@
 | 15 | 2026-12-07 | energy | guess | short | - | - | How many electric vehicles do Indians buy in a year? | How Many Electric Vehicles Do Indians Buy in a Year? ⚡ |
 | 16 | 2026-12-08 | food | versus | short | - | - | How much milk does India produce every single day? | How Much Milk Does India Produce Every Single Day? 🥛 |
 | 17 | 2026-12-08 | geography | map | short | - | - | How many big European countries fit inside India? | How Many European Countries Fit Inside India? 🗺️ |
+| 18 | 2026-12-08 | geography | map | short | - | - | How many European countries does it take to beat India? | How Many European Countries Does It Take to Beat India? 🇮🇳🗺️ |

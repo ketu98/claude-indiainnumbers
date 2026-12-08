@@ -1,0 +1,112 @@
+[
+ {
+  "q": "What is India's total area (CIA World Factbook)?",
+  "options": [
+   "32.87 lakh km²",
+   "24.6 lakh km²",
+   "51.0 lakh km²",
+   "17.1 lakh km²"
+  ],
+  "answer": 0,
+  "why": "India covers 3,287,263 km²."
+ },
+ {
+  "q": "Which country is first, the largest after Russia in this race?",
+  "options": [
+   "France",
+   "Ukraine",
+   "Spain",
+   "Sweden"
+  ],
+  "answer": 1,
+  "why": "Ukraine covers 603,550 km²."
+ },
+ {
+  "q": "How many countries did it take to pass India?",
+  "options": [
+   "5",
+   "6",
+   "8",
+   "11"
+  ],
+  "answer": 2,
+  "why": "The total passes India only at the 8th country, Poland."
+ },
+ {
+  "q": "Which country finally tipped the total past India?",
+  "options": [
+   "Norway",
+   "Italy",
+   "Finland",
+   "Poland"
+  ],
+  "answer": 3,
+  "why": "Adding Poland (312,685 km²) brings the total to 34.4 lakh km²."
+ },
+ {
+  "q": "After seven countries, how far short of India was Europe?",
+  "options": [
+   "About 1.6 lakh km²",
+   "About 5 lakh km²",
+   "About 10 lakh km²",
+   "Already ahead"
+  ],
+  "answer": 0,
+  "why": "3,287,263 − 3,129,684 = 157,579 km²."
+ },
+ {
+  "q": "Which big country was left out of the race?",
+  "options": [
+   "Germany",
+   "Russia",
+   "Spain",
+   "Ukraine"
+  ],
+  "answer": 1,
+  "why": "Russia was left out; most of it lies in Asia."
+ },
+ {
+  "q": "Russia is roughly how many times India's area?",
+  "options": [
+   "2 times",
+   "10 times",
+   "5 times",
+   "Half"
+  ],
+  "answer": 2,
+  "why": "About 1.71 crore km² vs 32.87 lakh km²."
+ },
+ {
+  "q": "What is Germany's area in the Factbook?",
+  "options": [
+   "2,57,022 km²",
+   "4,57,022 km²",
+   "5,57,022 km²",
+   "3,57,022 km²"
+  ],
+  "answer": 3,
+  "why": "Germany covers 357,022 km²."
+ },
+ {
+  "q": "Which map projection makes Europe look bigger than it is?",
+  "options": [
+   "Mercator",
+   "Equal Earth",
+   "Mollweide",
+   "Robinson"
+  ],
+  "answer": 0,
+  "why": "Mercator stretches land far from the equator."
+ },
+ {
+  "q": "What was the eight-country total?",
+  "options": [
+   "31.3 lakh km²",
+   "34.4 lakh km²",
+   "28.1 lakh km²",
+   "40.0 lakh km²"
+  ],
+  "answer": 1,
+  "why": "Eight countries add up to 3,442,369 km²."
+ }
+]
