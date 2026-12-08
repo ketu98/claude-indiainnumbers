@@ -232,5 +232,25 @@
   "slot": "Manual",
   "voice": "VEDA",
   "kind": "short"
+ },
+ "upload": {
+  "video_id": "28wGXj-uotg",
+  "url": "https://youtube.com/shorts/28wGXj-uotg",
+  "video_file": "2026-12-08_15-24_ep18_europe-to-beat-india_veda.mp4",
+  "slot": null,
+  "slot_mode": "now",
+  "uploaded": "2026-12-08 15:25",
+  "publish_at": "2026-12-08T15:25+05:30",
+  "title": "How Many European Countries Does It Take to Beat India? 🇮🇳🗺️",
+  "hashtags": [
+   "#Geography",
+   "#Maps",
+   "#India",
+   "#Shorts",
+   "#Europe",
+   "#IndiaInNumbers"
+  ],
+  "error": null,
+  "published": "2026-12-08 15:25"
  }
 }
