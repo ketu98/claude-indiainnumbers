@@ -1,0 +1,14 @@
+TITLE
+How Many European Countries Fit Inside India? 🗺️
+
+DESCRIPTION
+Most people guess two or three. India covers 3,287,263 km² (CIA World Factbook). France (551,500 km², metropolitan), Spain, Germany, Poland, Italy and the United Kingdom add up to about 22.7 lakh km², only 69% of India, so all six fit with about 31% of India to spare. Rajasthan alone (3,42,239 km²) is about 96% the size of Germany. Which Indian state should we drop on Europe next?
+
+Source: CIA World Factbook: Area field (India 3,287,263 km²; metropolitan France 551,500; Spain 505,370; Germany 357,022; Poland 312,685; Italy 301,340; United Kingdom 243,610) — https://www.cia.gov/the-world-factbook/field/area/country-comparison
+Source: Destatis (Federal Statistical Office of Germany): area of Germany 357,683 km² (Oct 2024) — https://www.destatis.de/EN/Themes/Economic-Sectors-Enterprises/Agriculture-Forestry-Fisheries/Land-Use/Tables/areas-laender.html
+Source: Encyclopaedia Britannica: Rajasthan, area 342,239 km² (Census of India) — https://www.britannica.com/place/Rajasthan
+Source: Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0) — https://github.com/datameet/maps
+#Geography #Maps #India #Europe
+
+HOOK LINE
+"How many European countries fit inside India?"
