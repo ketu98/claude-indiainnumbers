@@ -1,0 +1,13 @@
+TITLE
+Which Indian Metro City Gets the Most Rain? 🌧️
+
+DESCRIPTION
+Most people guess the wrong city. In an average year (IMD/WMO normals, 1961–1990) Mumbai gets about 2,168 mm of rain, ahead of Kolkata (1,800 mm) and Chennai (1,541 mm), while Delhi (790 mm), Hyderabad (803 mm) and Bengaluru (905 mm) stay under one metre. Mumbai gets nearly three times Delhi's rain. But Mawsynram in Meghalaya holds the WMO record for Asia: 11,872 mm a year, about five and a half Mumbais. Which monsoon could you live with: Mumbai or Mawsynram?
+
+Source: Current Results, Average annual precipitation for India (India Meteorological Department / WMO normals 1961–1990: Mumbai 2,168 mm, Kolkata 1,800, Chennai 1,541, Bengaluru 905, Hyderabad 803, New Delhi 790) — https://currentresults.com/Weather/India/average-yearly-precipitation.php
+Source: WMO Weather & Climate Extremes Archive, Asia: greatest average annual rainfall, Mawsynram 11,872 mm (1941–1979) — https://wmo.int/asu-map?map=Rain_041
+Source: Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0) — https://github.com/datameet/maps
+#MumbaiRains #Monsoon #Maps #India
+
+HOOK LINE
+"Which Indian metro city gets the most rain?"
