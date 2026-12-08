@@ -9,5 +9,27 @@
   "desc": "Rickshaws in Mumbai, India.",
   "file": "1.jpg",
   "query": "Mumbai crowd street"
+ },
+ {
+  "title": "File:Aerial view of a busy tomato market in Lagos Nigeria.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Aerial_view_of_a_busy_tomato_market_in_Lagos_Nigeria.jpg/1280px-Aerial_view_of_a_busy_tomato_market_in_Lagos_Nigeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_a_busy_tomato_market_in_Lagos_Nigeria.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ayorinde Ogundele",
+  "desc": "This is an image with the theme \"Farm to Plate\" from:",
+  "file": "2.jpg",
+  "query": "Lagos Nigeria street market"
+ },
+ {
+  "title": "File:Skyline of Nairobi city as seen from Uhuru Park.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Skyline_of_Nairobi_city_as_seen_from_Uhuru_Park.jpg/1280px-Skyline_of_Nairobi_city_as_seen_from_Uhuru_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Nairobi_city_as_seen_from_Uhuru_Park.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "DesiBoy101",
+  "desc": "Skyline of Nairobi city as seen from Uhuru Park",
+  "file": "3.jpg",
+  "query": "Nairobi city skyline"
  }
 ]
