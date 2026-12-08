@@ -1,0 +1,35 @@
+[
+ {
+  "title": "File:Gangotri Glacier terminus detail in 2018 satellite image, India ESA415382 (cropped).jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/44/Gangotri_Glacier_terminus_detail_in_2018_satellite_image%2C_India_ESA415382_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Gangotri_Glacier_terminus_detail_in_2018_satellite_image,_India_ESA415382_(cropped).jpg",
+  "license": "CC BY-SA 3.0 igo",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+  "artist": "European Space Agency",
+  "desc": "The Copernicus Sentinel-2 mission takes us over Gangotri, one of the largest glaciers in the Himalayas and one of the main sources of water for the Ganges River",
+  "file": "1.jpg",
+  "query": "India satellite image"
+ },
+ {
+  "title": "File:Dunes, Désert du Thar.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Dunes%2C_D%C3%A9sert_du_Thar.jpg/1280px-Dunes%2C_D%C3%A9sert_du_Thar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Dunes,_D%C3%A9sert_du_Thar.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Clément Bardot",
+  "desc": "Dunes in the Thar Desert (Great Indian Desert)",
+  "file": "2.jpg",
+  "query": "Thar Desert Rajasthan"
+ },
+ {
+  "title": "File:Image of Europe at night, a composite assembled from data acquired by the Suomi NPP satellite in April and October 2012.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Image_of_Europe_at_night%2C_a_composite_assembled_from_data_acquired_by_the_Suomi_NPP_satellite_in_April_and_October_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Image_of_Europe_at_night,_a_composite_assembled_from_data_acquired_by_the_Suomi_NPP_satellite_in_April_and_October_2012.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+  "desc": "This image of Europe, and the Middle East at night is a composite assembled from data acquired by the Suomi NPP satellite in April and October 2012. The new dat",
+  "file": "3.jpg",
+  "query": "Europe satellite image night"
+ }
+]
