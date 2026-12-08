@@ -1,0 +1,44 @@
+name: Niche scout
+
+# Read-only research before every new video: what's pulling views, likes and comments in our niche right now
+# (engine/scout.py, YouTube Data API key in the repo secret YT_API_KEY, added by the owner). Writes research/scout/latest.md
+# before the daily Short is made (04:17 IST) and on demand. It never uploads, edits or comments.
+on:
+  schedule:
+    - cron: '41 21 * * *'     # 03:11 IST
+    - cron: '41 3 * * 6'      # 09:11 IST Saturday, before the weekly long-form
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: niche-scout
+  cancel-in-progress: false
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            /*
+            !/videos/
+          sparse-checkout-cone-mode: false
+      - name: Install tools
+        run: pip install -q google-api-python-client
+      - name: Scout the niche
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+        run: python3 engine/scout.py
+      - name: Save the report
+        run: |
+          git config user.name "India in Numbers scout"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/scout
+          git diff --cached --quiet && exit 0
+          git commit -m "Niche scout $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1
