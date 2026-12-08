@@ -1,0 +1,425 @@
+{
+ "ep": 20,
+ "slug": "metro-city-most-rain",
+ "format": "map",
+ "topic": "Which Indian metro city gets the most rain?",
+ "research": {
+  "refs": [
+   "Inspector Monkey (6,990 subs): 'Africa and North America vs Every Country in Asia and Europe: Which Is Bigger?' 3.48M views, 17 s, 0.41% likes; shapes light up from second 1, one question, no talking head",
+   "Mapistic (30,900 subs): 'Indian army me sabse jyada jawan kaha se aate hai?' 2.95M views, 64 s, 1.25% likes, 0.038% comments; 'where in India' question answered state by state on the map",
+   "Map Master (8,480 subs): one-place curiosity map Short, 591K views, 21 s; a single surprising place reveal at the end"
+  ],
+  "comment_bait": "top comments argue about who was missing or wrong ('Did you put Brunei?', 'Why not Indonesia?'); end on a choice between two named places: Mumbai or Mawsynram",
+  "ours": "Ep 17 (map, fit inside India): 1.1K views, 51% stayed, 10 likes, 0 comments; non-map Shorts 6-147 views (milk 106, EVs 33). Keep the map, 15-17 s, pins moving from second 1, end on the map with a two-name question."
+ },
+ "hook": {
+  "text": "Which Indian metro city gets the most rain?",
+  "lines": [
+   "Which Indian metro",
+   "gets the most rain?"
+  ],
+  "stat": "2,168 mm",
+  "stat_label": "Mumbai's average rain a year · IMD",
+  "map": {
+   "type": "map",
+   "view": "india",
+   "pins": [
+    {
+     "ll": [
+      77.21,
+      28.61
+     ],
+     "text": "Delhi",
+     "size": 26,
+     "at": 0.6
+    },
+    {
+     "ll": [
+      72.88,
+      19.08
+     ],
+     "text": "Mumbai",
+     "size": 26,
+     "at": 0.85
+    },
+    {
+     "ll": [
+      88.36,
+      22.57
+     ],
+     "text": "Kolkata",
+     "size": 26,
+     "at": 1.1
+    },
+    {
+     "ll": [
+      78.47,
+      17.39
+     ],
+     "text": "Hyderabad",
+     "size": 26,
+     "at": 1.35
+    },
+    {
+     "ll": [
+      80.27,
+      13.08
+     ],
+     "text": "Chennai",
+     "size": 26,
+     "at": 1.6,
+     "dx": 40
+    },
+    {
+     "ll": [
+      77.59,
+      12.97
+     ],
+     "text": "Bengaluru",
+     "size": 26,
+     "at": 1.85,
+     "dy": 46,
+     "dx": -40
+    }
+   ]
+  }
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "TARA",
+   "say": "Delhi, Hyderabad, Bengaluru? Not even one metre a year.",
+   "cap": "Delhi, Hyderabad, Bengaluru? Not even ONE metre a year.",
+   "visual": {
+    "type": "map",
+    "view": "india",
+    "pins": [
+     {
+      "ll": [
+       77.21,
+       28.61
+      ],
+      "text": "Delhi 790 mm",
+      "size": 26,
+      "at": "Delhi",
+      "color": [
+       90,
+       200,
+       255
+      ]
+     },
+     {
+      "ll": [
+       72.88,
+       19.08
+      ],
+      "text": "Mumbai",
+      "size": 26,
+      "at": 0
+     },
+     {
+      "ll": [
+       88.36,
+       22.57
+      ],
+      "text": "Kolkata",
+      "size": 26,
+      "at": 0
+     },
+     {
+      "ll": [
+       78.47,
+       17.39
+      ],
+      "text": "Hyderabad 803 mm",
+      "size": 26,
+      "at": "Hyderabad",
+      "color": [
+       90,
+       200,
+       255
+      ]
+     },
+     {
+      "ll": [
+       80.27,
+       13.08
+      ],
+      "text": "Chennai",
+      "size": 26,
+      "at": 0,
+      "dx": 40
+     },
+     {
+      "ll": [
+       77.59,
+       12.97
+      ],
+      "text": "Bengaluru 905 mm",
+      "size": 26,
+      "at": "Bengaluru",
+      "color": [
+       90,
+       200,
+       255
+      ],
+      "dy": 46,
+      "dx": -40
+     }
+    ]
+   }
+  },
+  {
+   "spk": "REGINALD",
+   "say": "Mumbai wins, old chap. Two point two metres. Nearly three Delhis!",
+   "cap": "MUMBAI wins, old chap. 2.2 metres. Nearly THREE Delhis!",
+   "visual": {
+    "type": "map",
+    "view": "india",
+    "pins": [
+     {
+      "ll": [
+       77.21,
+       28.61
+      ],
+      "text": "Delhi 790 mm",
+      "size": 26,
+      "at": 0,
+      "color": [
+       90,
+       200,
+       255
+      ]
+     },
+     {
+      "ll": [
+       72.88,
+       19.08
+      ],
+      "text": "Mumbai 2,168 mm",
+      "size": 26,
+      "at": 0,
+      "color": [
+       90,
+       200,
+       255
+      ]
+     },
+     {
+      "ll": [
+       88.36,
+       22.57
+      ],
+      "text": "Kolkata 1,800 mm",
+      "size": 26,
+      "at": 0,
+      "color": [
+       90,
+       200,
+       255
+      ]
+     },
+     {
+      "ll": [
+       78.47,
+       17.39
+      ],
+      "text": "Hyderabad 803 mm",
+      "size": 26,
+      "at": 0,
+      "color": [
+       90,
+       200,
+       255
+      ]
+     },
+     {
+      "ll": [
+       80.27,
+       13.08
+      ],
+      "text": "Chennai 1,541 mm",
+      "size": 26,
+      "at": 0,
+      "color": [
+       90,
+       200,
+       255
+      ],
+      "dx": 40
+     },
+     {
+      "ll": [
+       77.59,
+       12.97
+      ],
+      "text": "Bengaluru 905 mm",
+      "size": 26,
+      "at": 0,
+      "color": [
+       90,
+       200,
+       255
+      ],
+      "dy": 46,
+      "dx": -40
+     }
+    ],
+    "card": {
+     "kicker": "Mumbai · rain in an average year",
+     "big": "2,168 mm",
+     "sub": "Kolkata 1,800 · Chennai 1,541",
+     "at": "Mumbai"
+    }
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "But Mawsynram gets five and a half Mumbais! Mumbai or Mawsynram?",
+   "cap": "But Meghalaya's MAWSYNRAM gets 5.5 Mumbais! Mumbai or Mawsynram?",
+   "visual": {
+    "type": "map",
+    "view": "india",
+    "pins": [
+     {
+      "ll": [
+       77.21,
+       28.61
+      ],
+      "text": "Delhi 790 mm",
+      "size": 26,
+      "at": 0,
+      "color": [
+       90,
+       200,
+       255
+      ]
+     },
+     {
+      "ll": [
+       72.88,
+       19.08
+      ],
+      "text": "Mumbai 2,168 mm",
+      "size": 26,
+      "at": 0,
+      "color": [
+       90,
+       200,
+       255
+      ]
+     },
+     {
+      "ll": [
+       88.36,
+       22.57
+      ],
+      "text": "Kolkata 1,800 mm",
+      "size": 26,
+      "at": 0,
+      "color": [
+       90,
+       200,
+       255
+      ]
+     },
+     {
+      "ll": [
+       78.47,
+       17.39
+      ],
+      "text": "Hyderabad 803 mm",
+      "size": 26,
+      "at": 0,
+      "color": [
+       90,
+       200,
+       255
+      ]
+     },
+     {
+      "ll": [
+       80.27,
+       13.08
+      ],
+      "text": "Chennai 1,541 mm",
+      "size": 26,
+      "at": 0,
+      "color": [
+       90,
+       200,
+       255
+      ],
+      "dx": 40
+     },
+     {
+      "ll": [
+       77.59,
+       12.97
+      ],
+      "text": "Bengaluru 905 mm",
+      "size": 26,
+      "at": 0,
+      "color": [
+       90,
+       200,
+       255
+      ],
+      "dy": 46,
+      "dx": -40
+     },
+     {
+      "ll": [
+       91.58,
+       25.3
+      ],
+      "text": "Mawsynram 11,872 mm",
+      "color": [
+       120,
+       230,
+       140
+      ],
+      "size": 30,
+      "at": "Mawsynram"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Which Indian Metro City Gets the Most Rain? 🌧️",
+ "description": "Most people guess the wrong city. In an average year (IMD/WMO normals, 1961–1990) Mumbai gets about 2,168 mm of rain, ahead of Kolkata (1,800 mm) and Chennai (1,541 mm), while Delhi (790 mm), Hyderabad (803 mm) and Bengaluru (905 mm) stay under one metre. Mumbai gets nearly three times Delhi's rain. But Mawsynram in Meghalaya holds the WMO record for Asia: 11,872 mm a year, about five and a half Mumbais. Which monsoon could you live with: Mumbai or Mawsynram?",
+ "hashtags": [
+  "#MumbaiRains",
+  "#Monsoon",
+  "#Maps",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "which city gets most rain in india",
+   "mumbai rainfall",
+   "rainiest city in india",
+   "indian metro cities rainfall",
+   "mawsynram wettest place",
+   "mumbai vs chennai rain",
+   "india monsoon map",
+   "annual rainfall india cities",
+   "cherrapunji mawsynram",
+   "india map facts"
+  ]
+ },
+ "sources": [
+  {
+   "name": "Current Results, Average annual precipitation for India (India Meteorological Department / WMO normals 1961–1990: Mumbai 2,168 mm, Kolkata 1,800, Chennai 1,541, Bengaluru 905, Hyderabad 803, New Delhi 790)",
+   "url": "https://currentresults.com/Weather/India/average-yearly-precipitation.php"
+  },
+  {
+   "name": "WMO Weather & Climate Extremes Archive, Asia: greatest average annual rainfall, Mawsynram 11,872 mm (1941–1979)",
+   "url": "https://wmo.int/asu-map?map=Rain_041"
+  },
+  {
+   "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
+   "url": "https://github.com/datameet/maps"
+  }
+ ]
+}

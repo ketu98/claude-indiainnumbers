@@ -121,7 +121,7 @@ Optional `prefix`, `suffix` (" crore"), `decimals`, `indian`, `title`. `tiles` (
  "overlay": {"shape": "state:Rajasthan", "onto": "DEU", "at": "RAJASTHAN", "label": "Rajasthan 3.4 lakh km² · Germany 3.6"},  // slides onto it at true size
  "route": {"from": "state:Ladakh", "to": [77.54, 8.08], "at": "Leh", "km": 3800, "label": "3,800 km by road", "from_label": "Leh", "to_label": "Kanyakumari"},
  "highlight": [{"id": "state:Uttar Pradesh", "label": "24 crore people", "at": "UTTAR"}, {"id": "BRA", "label": "21 crore"}],
- "pins": [{"ll": [77.59, 12.97], "text": "Bengaluru", "at": "Bengaluru"}],
+ "pins": [{"ll": [77.59, 12.97], "text": "Bengaluru", "at": "Bengaluru", "dy": 46}],   // dx/dy: optional label offset (default dy -46, above)
  "card": {"kicker": "Uttar Pradesh vs Brazil", "big": "24 cr vs 21 cr", "sub": "UP has more people", "at": "MORE"}}
 ```
 All parts are optional; use 1–2 per line. `fit` places the items itself (biggest first); keep it to 2–8 items. `route` without `km` uses the

@@ -380,7 +380,7 @@ def render(Lv, u, a, L=None, prev_view=None, cam=None, hook=False):
         if not v: continue
         d = ImageDraw.Draw(img, 'RGBA'); col = tuple(pn.get('color', (255, 70, 90))); sc = M.back(p)
         d.ellipse((x - 13 * sc, y - 13 * sc, x + 13 * sc, y + 13 * sc), fill=col + (int(255 * a),), outline=(255, 255, 255, int(255 * a)), width=4)
-        if pn.get('text'): pill(img, (x, y - 46), pn['text'], (255, 255, 255), a * M.eo(p), pn.get('size', 28), sc)
+        if pn.get('text'): pill(img, (x + pn.get('dx', 0), y + pn.get('dy', -46)), pn['text'], (255, 255, 255), a * M.eo(p), pn.get('size', 28), sc)   # dx/dy: label offset (default above the pin)
 
     # card: a big number / headline on top of the map
     cd = V.get('card')

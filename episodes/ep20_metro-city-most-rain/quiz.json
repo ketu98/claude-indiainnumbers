@@ -1,0 +1,12 @@
+[
+ {"q": "Which of India's six big metro cities gets the most rain in an average year?", "options": ["Mumbai", "Kolkata", "Chennai", "Delhi"], "answer": 0, "why": "Mumbai gets about 2,168 mm in an average year, the most of the six metros."},
+ {"q": "About how much rain does Mumbai get in an average year?", "options": ["790 mm", "1,541 mm", "2,168 mm", "11,872 mm"], "answer": 2, "why": "IMD/WMO normals for 1961–1990 put Mumbai at about 2,168 mm a year."},
+ {"q": "Which metro comes second for rain?", "options": ["Chennai", "Kolkata", "Bengaluru", "Hyderabad"], "answer": 1, "why": "Kolkata gets about 1,800 mm a year, second to Mumbai."},
+ {"q": "About how much rain does Delhi get in an average year?", "options": ["790 mm", "905 mm", "1,541 mm", "2,168 mm"], "answer": 0, "why": "Delhi gets about 790 mm a year, the least of the six metros."},
+ {"q": "Roughly how many times Delhi's rain does Mumbai get?", "options": ["Half as much", "About the same", "About 1.5 times", "Nearly three times"], "answer": 3, "why": "2,168 mm against 790 mm is about 2.7 times, nearly three times."},
+ {"q": "Which of these metros gets less than one metre of rain a year?", "options": ["Kolkata", "Chennai", "Bengaluru", "Mumbai"], "answer": 2, "why": "Bengaluru gets about 905 mm, just under one metre."},
+ {"q": "About how much rain does Chennai get in an average year?", "options": ["803 mm", "1,541 mm", "1,800 mm", "905 mm"], "answer": 1, "why": "Chennai gets about 1,541 mm a year."},
+ {"q": "Which place holds the WMO record for Asia's greatest average annual rainfall?", "options": ["Mumbai", "Kolkata", "Mawsynram", "Chennai"], "answer": 2, "why": "Mawsynram in Meghalaya averaged 11,872 mm a year over 1941–1979."},
+ {"q": "In which state is Mawsynram?", "options": ["Assam", "Kerala", "Sikkim", "Meghalaya"], "answer": 3, "why": "Mawsynram is a village in Meghalaya, with an average of 11,872 mm of rain a year."},
+ {"q": "About how many Mumbais of rain does Mawsynram get?", "options": ["Five and a half", "Two", "Ten", "One and a half"], "answer": 0, "why": "11,872 mm divided by Mumbai's 2,168 mm is about 5.5."}
+]
