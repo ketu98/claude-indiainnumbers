@@ -1,0 +1,155 @@
+{
+ "slug": "india-tech-hiring-2026",
+ "title": "Is tech hiring in India coming back in 2026?",
+ "date": "2026-12-08",
+ "topic": "jobs",
+ "charts": [
+  {
+   "type": "bigstat",
+   "value": 1.3,
+   "decimals": 2,
+   "suffix": " lakh",
+   "label": "active tech job openings in India, November 2026, up 27% in a year",
+   "then": {
+    "text": "Xpheno"
+   }
+  },
+  {
+   "type": "vs",
+   "title": "Active openings at IT services firms, November",
+   "subtitle": "thousand · Xpheno (Nov 2025 calculated from the 88% rise)",
+   "a": [
+    "Nov 2025",
+    41.0
+   ],
+   "b": [
+    "Nov 2026",
+    77.0
+   ],
+   "unit": "K",
+   "decimals": 0,
+   "highlight": "b",
+   "pill": {
+    "text": "+88% in a year"
+   }
+  },
+  {
+   "type": "bars",
+   "title": "Net employees added, July–September 2026",
+   "subtitle": "Q2 FY27 · company results via Free Press Journal (Wipro: -6,716)",
+   "unit": "",
+   "decimals": 0,
+   "items": [
+    [
+     "HCLTech",
+     6450
+    ],
+    [
+     "Tech Mahindra",
+     5446
+    ],
+    [
+     "Infosys",
+     4480
+    ],
+    [
+     "TCS",
+     4258
+    ]
+   ],
+   "highlight": 0
+  },
+  {
+   "type": "bars",
+   "title": "Hiring growth by segment, October 2026",
+   "subtitle": "% change in a year · Naukri JobSpeak",
+   "unit": "%",
+   "decimals": 0,
+   "items": [
+    [
+     "AI/ML roles",
+     32
+    ],
+    [
+     "GCCs",
+     18
+    ],
+    [
+     "Freshers (0–3 yrs)",
+     15
+    ],
+    [
+     "All white-collar",
+     14
+    ],
+    [
+     "IT/software services",
+     5
+    ]
+   ],
+   "highlight": 0
+  },
+  {
+   "type": "fact",
+   "kicker": "Trackers disagree · Oct–Nov 2026",
+   "big": "+88% vs +5%",
+   "lines": [
+    {
+     "text": "Xpheno: active IT services openings, Nov 2026"
+    },
+    {
+     "text": "Naukri: new IT/software services listings, Oct 2026"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Trak.in (Xpheno data) — IT services hiring demand jumps 88%, tech jobs up 29% (2 Dec 2026)",
+   "url": "https://trak.in/stories/it-services-hiring-demand-jumps-88-in-india-tech-jobs-increase-29/"
+  },
+  {
+   "name": "Naukri JobSpeak — White-collar hiring grows 14% in October 2026 (5 Nov 2026)",
+   "url": "https://www.naukri.com/blog/naukri-jobspeak-white-collar-hiring-grows-14-in-october-manufacturing-roles-lead/"
+  },
+  {
+   "name": "Free Press Journal — Indian IT giants add 14,000 employees in Q2 (Oct 2026)",
+   "url": "https://www.freepressjournal.in/business/indian-it-giants-add-14000-employees-in-q2"
+  },
+  {
+   "name": "GoodReturns — TCS adds 4,258 jobs in Q2 FY27, headcount 598,056 (8 Oct 2026)",
+   "url": "https://www.goodreturns.in/news/tcs-hiring-amid-ai-fears-tech-layoffs-tcs-hires-for-third-quarter-straight-4-258-jobs-added-q2fy27-1540129.html"
+  },
+  {
+   "name": "People Matters (Xpheno, Indeed India) — IT services hiring hits 18-month high in September 2026",
+   "url": "https://www.peoplematters.in/news/business/india-it-services-hiring-hits-18-month-high-with-57000-open-roles-in-september-51838"
+  },
+  {
+   "name": "Careers360 (PrepNPlaced) — Entry-level tech roles slip to 4.3% (27 Oct 2026)",
+   "url": "https://news.careers360.com/tech-hiring-india-2026-entry-senior-level-jobs-data-engineering-share-doubles-freshers-experienced-linkedin-naukri-job-posting"
+  },
+  {
+   "name": "Entrepreneur India — Q1 FY27 headcount changes at TCS, Infosys, Wipro, HCLTech, Tech Mahindra (4 Aug 2026)",
+   "url": "https://india.entrepreneur.com/business-news/from-tcs-to-techm-headcount-declines-echo-vembus-it-hiring-concerns"
+  }
+ ],
+ "hero": {
+  "big": "1.30 lakh",
+  "label": "active tech job openings in India in November 2026, up 27% in a year (Xpheno)"
+ },
+ "flow": {
+  "title": "Why tech hiring turned around in 2026",
+  "steps": [
+   "2025: big IT firms cut staff",
+   "Sept 2026: IT services openings hit an 18-month high (57,000)",
+   "Firms refill roles left by attrition (12–16%)",
+   "Nov 2026: tech openings up 27% to 1.30 lakh",
+   "Experienced hires gain most; freshers still squeezed"
+  ]
+ },
+ "photos": [
+  "Electronic City Bangalore",
+  "HITEC City Hyderabad",
+  "Infosys Mysore campus"
+ ]
+}

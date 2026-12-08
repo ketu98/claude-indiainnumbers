@@ -1,0 +1,112 @@
+[
+ {
+  "q": "How many active tech job openings did Xpheno count in India in November 2026?",
+  "options": [
+   "1.30 lakh",
+   "13 lakh",
+   "57,000",
+   "4.5 lakh"
+  ],
+  "answer": 0,
+  "why": "About 1.30 lakh, up 27% in a year."
+ },
+ {
+  "q": "By how much did active openings at IT services firms rise in a year, per Xpheno?",
+  "options": [
+   "5%",
+   "27%",
+   "88%",
+   "138%"
+  ],
+  "answer": 2,
+  "why": "Up 88% to about 77,000 in November 2026."
+ },
+ {
+  "q": "How many employees did India's five largest IT firms add together in July–September 2026?",
+  "options": [
+   "1,606",
+   "5,480",
+   "24,000",
+   "13,918"
+  ],
+  "answer": 3,
+  "why": "13,918, after a net cut of 1,606 a year earlier."
+ },
+ {
+  "q": "Which big IT company added the most people in July–September 2026?",
+  "options": [
+   "TCS",
+   "HCLTech",
+   "Infosys",
+   "Wipro"
+  ],
+  "answer": 1,
+  "why": "HCLTech added 6,450 employees."
+ },
+ {
+  "q": "Which of the five largest IT firms shrank in July–September 2026?",
+  "options": [
+   "Tech Mahindra",
+   "Infosys",
+   "Wipro",
+   "TCS"
+  ],
+  "answer": 2,
+  "why": "Wipro had 6,716 fewer employees."
+ },
+ {
+  "q": "How much did hiring by IT and software services companies grow in October 2026, per Naukri JobSpeak?",
+  "options": [
+   "5%",
+   "14%",
+   "32%",
+   "88%"
+  ],
+  "answer": 0,
+  "why": "Only 5%, one of the slowest sectors, while overall hiring grew 14%."
+ },
+ {
+  "q": "By how much did AI and machine learning roles grow in October 2026, per Naukri?",
+  "options": [
+   "15%",
+   "32%",
+   "18%",
+   "52%"
+  ],
+  "answer": 1,
+  "why": "AI/ML roles grew 32% year on year."
+ },
+ {
+  "q": "In a sample of 18,752 live tech postings (Sept–Oct 2026), what share was entry-level?",
+  "options": [
+   "25%",
+   "15%",
+   "11.5%",
+   "4.3%"
+  ],
+  "answer": 3,
+  "why": "Only 4.3%: twelve senior openings for every junior one."
+ },
+ {
+  "q": "About how many tech openings did Xpheno count in Bengaluru in November 2026?",
+  "options": [
+   "17,000",
+   "37,000",
+   "77,000",
+   "99,000"
+  ],
+  "answer": 1,
+  "why": "About 37,000, against 17,000 in Hyderabad."
+ },
+ {
+  "q": "Roughly what share of tech openings require full-time office attendance, per Xpheno?",
+  "options": [
+   "About a third",
+   "About half",
+   "About 82%",
+   "Almost none"
+  ],
+  "answer": 2,
+  "why": "About 82% of openings are full-time in office."
+ }
+]
