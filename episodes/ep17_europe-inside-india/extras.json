@@ -1,0 +1,21 @@
+{
+ "hero": {
+  "big": "6 fit",
+  "label": "big European countries inside India, by area"
+ },
+ "flow": {
+  "title": "Why Europe looks bigger on maps",
+  "steps": [
+   "Most wall maps use the Mercator projection",
+   "It stretches land far from the equator",
+   "Europe sits far north, so it is stretched",
+   "India is near the equator, so it is not",
+   "True areas show India is bigger than six big European countries combined"
+  ]
+ },
+ "photos": [
+  "India satellite image",
+  "Thar Desert Rajasthan",
+  "Europe satellite image night"
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "ep": 17,
+ "slug": "europe-inside-india",
+ "format": "map",
+ "topic": "How many big European countries fit inside India?",
+ "hook": {
+  "text": "How many European countries fit inside India?",
+  "lines": [
+   "How many European",
+   "countries fit",
+   "inside India?"
+  ],
+  "map": {
+   "view": {
+    "lon": 50,
+    "lat": 35,
+    "km": 9000
+   }
+  },
+  "stat": "6 fit",
+  "stat_label": "big European countries inside India by area"
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "REGINALD",
+   "say": "Let's find out, old chap. France goes in first.",
+   "cap": "Let's find out, old chap. FRANCE goes in first.",
+   "visual": {
+    "type": "map",
+    "view": "india",
+    "fit": {
+     "into": "IND",
+     "items": [
+      "FRA",
+      "ESP",
+      "DEU",
+      "POL",
+      "ITA",
+      "GBR"
+     ],
+     "at": "FRANCE",
+     "counter": "countries",
+     "gap": 0.42
+    }
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "France, Spain, Germany, Poland, Italy and Britain. All six fit, and almost a third of India is still empty.",
+   "cap": "France, Spain, Germany, Poland, Italy and Britain. All SIX fit, and almost a THIRD of India is still empty.",
+   "visual": {
+    "type": "map",
+    "view": "india",
+    "fit": {
+     "into": "IND",
+     "items": [
+      "FRA",
+      "ESP",
+      "DEU",
+      "POL",
+      "ITA",
+      "GBR"
+     ],
+     "at": 0.0,
+     "gap": 0.0,
+     "counter": "countries"
+    },
+    "card": {
+     "big": "All 6 fit",
+     "sub": "and 31% of India is still empty",
+     "at": "SIX",
+     "sub_at": "THIRD",
+     "y": 300
+    },
+    "cy": 745,
+    "zoom": 1.12
+   }
+  },
+  {
+   "spk": "TARA",
+   "say": "And Rajasthan alone is almost as big as Germany!",
+   "cap": "And RAJASTHAN alone is almost as big as Germany!",
+   "visual": {
+    "type": "map",
+    "view": "DEU",
+    "zoom": 2.6,
+    "overlay": {
+     "shape": "state:Rajasthan",
+     "onto": "DEU",
+     "at": "RAJASTHAN",
+     "label": "Rajasthan 3.42 lakh km²  ·  Germany 3.57"
+    }
+   }
+  },
+  {
+   "spk": "TARA",
+   "say": "Which Indian state should we drop on Europe next? Tell us below!",
+   "cap": "Which Indian state should we drop on Europe next? Tell us below!",
+   "visual": {
+    "type": "cta",
+    "title": "Next one?",
+    "chips": [
+     "Uttar Pradesh",
+     "Maharashtra",
+     "Madhya Pradesh"
+    ],
+    "button": "COMMENT"
+   }
+  }
+ ],
+ "title": "How Many European Countries Fit Inside India? 🗺️",
+ "description": "Most people guess two or three. India covers 3,287,263 km² (CIA World Factbook). France (551,500 km², metropolitan), Spain, Germany, Poland, Italy and the United Kingdom add up to about 22.7 lakh km², only 69% of India, so all six fit with about 31% of India to spare. Rajasthan alone (3,42,239 km²) is about 96% the size of Germany. Which Indian state should we drop on Europe next?",
+ "hashtags": [
+  "#Geography",
+  "#Maps",
+  "#India",
+  "#Europe"
+ ],
+ "youtube": {
+  "tags": [
+   "how many countries fit inside india",
+   "india size comparison",
+   "india vs europe size",
+   "true size of india",
+   "rajasthan vs germany",
+   "how big is india",
+   "india map facts",
+   "india area",
+   "europe inside india",
+   "geography shorts"
+  ]
+ },
+ "sources": [
+  {
+   "name": "CIA World Factbook: Area field (India 3,287,263 km²; metropolitan France 551,500; Spain 505,370; Germany 357,022; Poland 312,685; Italy 301,340; United Kingdom 243,610)",
+   "url": "https://www.cia.gov/the-world-factbook/field/area/country-comparison"
+  },
+  {
+   "name": "Destatis (Federal Statistical Office of Germany): area of Germany 357,683 km² (Oct 2024)",
+   "url": "https://www.destatis.de/EN/Themes/Economic-Sectors-Enterprises/Agriculture-Forestry-Fisheries/Land-Use/Tables/areas-laender.html"
+  },
+  {
+   "name": "Encyclopaedia Britannica: Rajasthan, area 342,239 km² (Census of India)",
+   "url": "https://www.britannica.com/place/Rajasthan"
+  },
+  {
+   "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
+   "url": "https://github.com/datameet/maps"
+  }
+ ]
+}

@@ -342,6 +342,8 @@ def render(Lv, u, a, L=None, prev_view=None, cam=None, hook=False):
         t0 = at(cd.get('at'), 0.2); p = M.prog(u, t0, t0 + 0.35)
         if p > 0:
             y = cd.get('y', 345)
+            top = y - (115 if cd.get('kicker') else 80); bot = y + (130 if cd.get('sub') else 75)
+            ImageDraw.Draw(img, 'RGBA').rounded_rectangle((70, top, M.W - 70, bot), 36, fill=(10, 12, 34, int(200 * a * M.eo(p))))
             if cd.get('kicker'): shadow_text(img, (540, y - 80), cd['kicker'], M.fit_font('Inter-Bold.otf', 38, cd['kicker'], 960), (230, 232, 250), a * M.eo(p))
             if cd.get('big'): shadow_text(img, (540, y), cd['big'], M.fit_font('InterDisplay-Black.otf', 120, cd['big'], 980), tuple(cd.get('color', (255, 214, 120))), a * M.eo(p), M.back(p) if p < 1 else 1)
             if cd.get('sub'):

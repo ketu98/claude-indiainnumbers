@@ -1,0 +1,112 @@
+[
+ {
+  "q": "What is India's total area according to the CIA World Factbook?",
+  "options": [
+   "32.87 lakh km²",
+   "22.7 lakh km²",
+   "55.2 lakh km²",
+   "17.5 lakh km²"
+  ],
+  "answer": 0,
+  "why": "India covers 3,287,263 km², about 32.87 lakh km²."
+ },
+ {
+  "q": "Which of these European countries is the largest by area (metropolitan only)?",
+  "options": [
+   "Germany",
+   "France",
+   "Spain",
+   "Italy"
+  ],
+  "answer": 1,
+  "why": "Metropolitan France covers 551,500 km², the largest of the six."
+ },
+ {
+  "q": "Together, the six countries cover about what share of India's area?",
+  "options": [
+   "45%",
+   "92%",
+   "69%",
+   "110%"
+  ],
+  "answer": 2,
+  "why": "2,271,527 km² is about 69% of India's 3,287,263 km²."
+ },
+ {
+  "q": "How much of India is left over after placing all six countries?",
+  "options": [
+   "About 10%",
+   "About 20%",
+   "Nothing",
+   "About 31%"
+  ],
+  "answer": 3,
+  "why": "About 10.2 lakh km², close to 31% of India, is left over."
+ },
+ {
+  "q": "What is the area of Rajasthan?",
+  "options": [
+   "3,42,239 km²",
+   "2,42,239 km²",
+   "4,42,239 km²",
+   "1,42,239 km²"
+  ],
+  "answer": 0,
+  "why": "Rajasthan covers 342,239 km²."
+ },
+ {
+  "q": "Rajasthan is roughly what percentage of Germany's area?",
+  "options": [
+   "60%",
+   "96%",
+   "75%",
+   "130%"
+  ],
+  "answer": 1,
+  "why": "342,239 ÷ 357,022 is about 96%."
+ },
+ {
+  "q": "What share of India's area does Rajasthan cover?",
+  "options": [
+   "About 5%",
+   "About 20%",
+   "About 10.4%",
+   "About 25%"
+  ],
+  "answer": 2,
+  "why": "Rajasthan is about 10.4% of India's area."
+ },
+ {
+  "q": "Which is the smallest of the six countries by area?",
+  "options": [
+   "Poland",
+   "Italy",
+   "Germany",
+   "United Kingdom"
+  ],
+  "answer": 3,
+  "why": "The United Kingdom covers 243,610 km²."
+ },
+ {
+  "q": "Which map projection makes Europe look bigger than it really is?",
+  "options": [
+   "Mercator",
+   "Robinson",
+   "Equal Earth",
+   "Mollweide"
+  ],
+  "answer": 0,
+  "why": "Mercator stretches land far from the equator."
+ },
+ {
+  "q": "Spain's area is closest to which number?",
+  "options": [
+   "3,01,340 km²",
+   "2,43,610 km²",
+   "6,43,801 km²",
+   "5,05,370 km²"
+  ],
+  "answer": 3,
+  "why": "Spain covers 505,370 km²."
+ }
+]
