@@ -1,0 +1,35 @@
+[
+ {
+  "title": "File:Siberian plain.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Siberian_plain.jpg/1280px-Siberian_plain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Siberian_plain.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "User:InvictaHOG",
+  "desc": "Image of the Western Siberian plain. Taken from the moving Trans-Siberian railway (hence the blur, unfortunately) outside Tatarskaya in 7/06 by me, released int",
+  "file": "1.jpg",
+  "query": "Trans-Siberian Railway Siberia landscape"
+ },
+ {
+  "title": "File:Lake Baikal in winter.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Lake_Baikal_in_winter.jpg/1280px-Lake_Baikal_in_winter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Lake_Baikal_in_winter.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Sergey Pesterev",
+  "desc": "Frozen lake Baikal near Olkhon island.",
+  "file": "2.jpg",
+  "query": "Lake Baikal winter"
+ },
+ {
+  "title": "File:Ergaki, Siberian pine forest, Spruce forest, Taiga wilderness, Sayan Mountains, Siberia, Russia.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Ergaki%2C_Siberian_pine_forest%2C_Spruce_forest%2C_Taiga_wilderness%2C_Sayan_Mountains%2C_Siberia%2C_Russia.jpg/1280px-Ergaki%2C_Siberian_pine_forest%2C_Spruce_forest%2C_Taiga_wilderness%2C_Sayan_Mountains%2C_Siberia%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Ergaki,_Siberian_pine_forest,_Spruce_forest,_Taiga_wilderness,_Sayan_Mountains,_Siberia,_Russia.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Vyacheslav Argenberg",
+  "desc": "Siberian pine and spruce forest. Taiga wilderness in Ergaki Range, Western Sayan Mountains, Siberia, Russia.",
+  "file": "3.jpg",
+  "query": "Siberian taiga forest"
+ }
+]
