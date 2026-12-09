@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Which language had the most film releases in Indian cinemas in 2025?",
+  "options": [
+   "Hindi",
+   "Telugu",
+   "Tamil",
+   "Kannada"
+  ],
+  "answer": 2,
+  "why": "Tamil led with 315 releases, just ahead of Telugu's 313."
+ },
+ {
+  "q": "How many films were released in Indian cinemas in 2025?",
+  "options": [
+   "1,972",
+   "972",
+   "3,150",
+   "12,000"
+  ],
+  "answer": 0,
+  "why": "The FICCI-EY 2026 report counts 1,972 releases in 2025, including dubbed films."
+ },
+ {
+  "q": "Where did Hindi rank by number of releases in 2025?",
+  "options": [
+   "First",
+   "Second",
+   "Third",
+   "Fourth"
+  ],
+  "answer": 3,
+  "why": "Hindi came fourth with 226 releases."
+ },
+ {
+  "q": "How many Telugu films were released in 2025?",
+  "options": [
+   "226",
+   "313",
+   "267",
+   "203"
+  ],
+  "answer": 1,
+  "why": "Telugu released 313 films, two fewer than Tamil."
+ },
+ {
+  "q": "How many more films did Tamil release than Telugu in 2025?",
+  "options": [
+   "50",
+   "20",
+   "2",
+   "100"
+  ],
+  "answer": 2,
+  "why": "Tamil had 315 releases and Telugu 313, a gap of just 2."
+ },
+ {
+  "q": "How many dubbed films were among India's 2025 releases?",
+  "options": [
+   "270",
+   "120",
+   "50",
+   "500"
+  ],
+  "answer": 0,
+  "why": "270 of the 1,972 releases were dubbed films."
+ },
+ {
+  "q": "Which language released 267 films in 2025?",
+  "options": [
+   "Malayalam",
+   "Kannada",
+   "Marathi",
+   "Bengali"
+  ],
+  "answer": 1,
+  "why": "Kannada released 267 films, beating Hindi's 226."
+ },
+ {
+  "q": "What was India's gross box office in 2025, according to Ormax?",
+  "options": [
+   "₹5,504 crore",
+   "₹1,805 crore",
+   "₹2,377 crore",
+   "₹13,395 crore"
+  ],
+  "answer": 3,
+  "why": "Indian cinemas grossed a record ₹13,395 crore in 2025."
+ },
+ {
+  "q": "About what share of India's 2025 box office did Hindi films earn?",
+  "options": [
+   "41%",
+   "13%",
+   "18%",
+   "4%"
+  ],
+  "answer": 0,
+  "why": "Hindi films grossed ₹5,504 crore, about 41% of ₹13,395 crore."
+ },
+ {
+  "q": "How many films did the four southern languages release together in 2025?",
+  "options": [
+   "626",
+   "1,972",
+   "1,098",
+   "315"
+  ],
+  "answer": 2,
+  "why": "Tamil 315 + Telugu 313 + Kannada 267 + Malayalam 203 = 1,098."
+ }
+]
