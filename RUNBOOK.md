@@ -42,8 +42,9 @@ YouTube refuses to pay channels whose videos look template-made with little vari
 
 1b. **Study what's working right now (every video, before picking the topic).**
    - Read `research/scout/latest.md` (the niche scout: the top Shorts in our niche from the last 10 days with views per day, like and
-     comment rates, length, channel size, their top comments, and our own latest uploads' numbers). If it is missing or more than 2 days
-     old, say so in your message and carry on with WebSearch only.
+     comment rates, length, channel size, their top comments, and our own latest uploads' numbers). Its first line has the date. If it
+     isn't today's (GitHub sometimes skips scheduled runs), start it yourself: `gh workflow run scout.yml -R ketu98/claude-indiainnumbers --ref main`,
+     wait ~2 minutes, `git pull`, and read it again; only if that fails, say so in your message and carry on with WebSearch only.
    - Write down, in `episode.json` under `"research"`: `"refs"`, 2–3 of today's top Shorts you learn from (title, link, views, likes %,
      comments %, length, what made it work: the first-second visual, the question, the twist, the ending), `"comment_bait"` (what
      people argue about in their top comments, e.g. "which state is bigger", "you forgot X") and `"ours"` (how our last 3 Shorts did:
