@@ -58,6 +58,17 @@ YouTube refuses to pay channels whose videos look template-made with little vari
    - **Pick what people feel in daily life.** Prefer topics a viewer touches themselves (prices, chai, trains, traffic, phones, cricket,
      cities, food, weather, jobs) over institutional counts (how many X an agency has done). If the topic is institutional, find the
      everyday angle ("your phone's maps run on these satellites") and lead with that.
+   - **The wrong-guess test (required, every Short; learned 9 Dec 2026).** Ep 20 "Which metro gets the most rain?" (answer: Mumbai,
+     what everyone guesses) and Ep 21 "Where does India grow its coffee?" (Karnataka, what most people know) both kept **under 40%**
+     of viewers, against 51% for Ep 17. If a viewer guesses right in the first second, there is nothing to wait for, so they swipe.
+     Before writing anything, write in `episode.json` → `"research"` → `"guess_test"`:
+     `{"most_people_guess": "...", "real_answer": "...", "why_they_are_wrong": "..."}`. Pass only if the common guess is clearly
+     wrong or way off (wrong place, wrong order, off by 2x+), or if nobody can confidently guess at all (a true-size "which is bigger?" race).
+     If it fails: **turn the surprise into the question** (rain → "One Indian village gets 5x Mumbai's rain. Which one?";
+     coffee → "Where does most of India's coffee end up?") or pick another topic. An owner idea or a planned `q` question also has to pass;
+     if it doesn't, keep its subject and re-angle the question onto its most surprising number, and say so in your message.
+   - **The best fact is the question, never the last line.** Find the single most surprising number in the research. If it would
+     have been the "twist" in line 3, the episode is built the wrong way round: make it the hook.
    - **Owner's ideas first**: open Issues labelled `idea` (`gh api "repos/ketu98/claude-indiainnumbers/issues?labels=idea&state=open"`).
      Skip ones marked "Long-form" (those are for LONGFORM.md) and ones whose "Make it on" date is in the future; if one is dated today, do that one,
      else the oldest. Follow its question, format and angle: the owner's angle and lines are the heart of the episode (keep the facts sourced;
@@ -139,8 +150,8 @@ YouTube refuses to pay channels whose videos look template-made with little vari
    - **Map episodes (`"format": "map"`)**: add `"map"` to the hook (e.g. `{"view": "india"}` or a view showing both places in the
      question) so the first frame is the map with the question on top; `tease` is optional there (leave it out when the map itself is
      the mystery, e.g. "how many fit"). Then 3 host lines with `"type": "map"` visuals that build one story: line 1 starts the action
-     (first shapes drop in / the route starts), line 2 is the reveal (the count lands, `card` with the number), line 3 the twist (often
-     an `overlay` or a second view). The camera flies between views by itself. Check the preview: shapes must sit inside the frame and
+     and knocks out the obvious guess (first shapes drop in / the route starts), line 2 keeps building, line 3 is the reveal (the count
+     lands, `card` with the number) and ends with the comment question. The camera flies between views by itself. Check the preview: shapes must sit inside the frame and
      above the speech bubble; if the fit looks messy, use fewer, more different-sized items.
      **Retention rules for map episodes (learned from Ep 17, 8 Dec: 51% stayed, ~1,160 views, then the feed stopped testing it):**
      - **Something moves in the first second**: put the first 1–2 `fit` items (or the route start / first highlight) in the hook's
@@ -148,10 +159,21 @@ YouTube refuses to pay channels whose videos look template-made with little vari
        then line 1 continues with `"from": 2`. Never 3 seconds of a still map.
      - **15–18 s total. No `cta` card**: the last host line stays on the map and ends with the comment question (a choice between two
        named things: "Which state is next: UP or Maharashtra?"). A dark card at the end makes people swipe before the end.
-     - The reveal (`card`) and the twist both land before ~12 s.
+     - **Watch it happen, not labels appearing.** The visual must build up over time towards the answer: shapes dropping in with a
+       count (`fit`), one shape sliding onto another (`overlay`), a route with a km counter (`route`), or places lighting up **one at a
+       time, smallest first, biggest last**. Never show all the labels/values in one go: once every number is on screen, people swipe.
+       A `highlight`/`pins` "where in India" map that only labels states is the weakest shape: use it only with a count-up or one-by-one order.
+     - **Hold the answer.** Line 1 rules out the wrong guess on screen (the obvious answer lights up, then gets beaten / crossed out),
+       line 2 builds towards the answer, and the answer itself lands at about 9–12 s, close to the end, followed only by the comment question.
+       No separate "twist" fact after the reveal: the surprise *is* the reveal.
+     - The reveal (`card`) lands before ~12 s.
      **What has worked so far (update as results come in):** Ep 17, true-size countries dropping INTO India (`fit`): 1,163 views,
      51% stayed, viewers watched ~77% of it on average, 9 likes. Ep 18, a Europe-only map with an area race in bars (`tally`): 1,083 views
      but 47.5% stayed and only ~7 s of 17 s watched on average. Ep 19, India vs Africa population (non-map): 1,037 views, 37% stayed.
+     Ep 20 (metro rain, `pins`) and Ep 21 (coffee states, `highlight`), 9 Dec: **under 40% stayed**: the answers were easy to guess and
+     the map just showed labels, with the best fact (Mawsynram, coffee exports) saved for the last line.
+     The scout's biggest winners (Inspector Monkey 3.5M, "X vs every country in Y: which is bigger?") are races nobody can call in
+     advance, with shapes piling up until the end.
      So: keep India big on screen and move real shapes onto or into it (`fit`, `overlay`); use `tally` bars only as a small extra, never
      as the main visual. ~30% of viewers are in the US and only ~17% in India: keep English, and explain any Indian unit on screen
      (lakh km² → also say "million km²" in the caption or card).
