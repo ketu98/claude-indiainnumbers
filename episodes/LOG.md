@@ -23,3 +23,4 @@
 | 19 | 2026-12-08 | world | versus | short | - | - | Does India have more people than all of Africa? | Does India Have More People Than All of Africa? 🌍 |
 | 20 | 2026-12-09 | cities | map | short | - | - | Which Indian metro city gets the most rain? | Which Indian Metro City Gets the Most Rain? 🌧️ |
 | 21 | 2026-12-09 | food | map | short | - | - | Where does India grow its coffee? | Where Does India Grow Its Coffee? ☕ |
+| 22 | 2026-12-09 | prices | then-now | short | - | - | What did a litre of petrol cost in India in 2005 vs now? | What Did Petrol Cost in India in 2005? ⛽ |

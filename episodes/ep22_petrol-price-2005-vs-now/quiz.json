@@ -1,0 +1,12 @@
+[
+ {"q": "What did a litre of petrol cost in Delhi on 1 April 2005?", "options": ["₹37.99", "₹55.87", "₹61.33", "₹27.50"], "answer": 0, "why": "PPAC records show Delhi petrol at ₹37.99 a litre on 1 April 2005."},
+ {"q": "What does a litre of petrol cost in Delhi in December 2026?", "options": ["₹94.72", "₹102.12", "₹111.21", "₹107.74"], "answer": 1, "why": "Delhi petrol costs ₹102.12 a litre in December 2026."},
+ {"q": "About how many times more does Delhi petrol cost in 2026 than in April 2005?", "options": ["1.5 times", "2 times", "2.7 times", "4 times"], "answer": 2, "why": "₹102.12 is about 2.7 times ₹37.99."},
+ {"q": "What does a litre of petrol cost in Mumbai in December 2026?", "options": ["₹102.12", "₹98.40", "₹120.05", "₹111.21"], "answer": 3, "why": "Mumbai pays ₹111.21 a litre in December 2026."},
+ {"q": "About how many litres did ₹1,000 buy in Delhi in 2005?", "options": ["26.3 litres", "9.8 litres", "15 litres", "40 litres"], "answer": 0, "why": "₹1,000 divided by ₹37.99 is about 26.3 litres."},
+ {"q": "About how many litres does ₹1,000 buy in Delhi in December 2026?", "options": ["26.3 litres", "9.8 litres", "12.5 litres", "7 litres"], "answer": 1, "why": "₹1,000 divided by ₹102.12 is about 9.8 litres."},
+ {"q": "By about how much did a litre of Delhi petrol rise between April 2005 and December 2026?", "options": ["₹24", "₹45", "₹64", "₹90"], "answer": 2, "why": "₹102.12 minus ₹37.99 is about ₹64."},
+ {"q": "What did Delhi petrol cost at the end of 2010?", "options": ["₹37.99", "₹43.49", "₹73.60", "₹55.87"], "answer": 3, "why": "PPAC lists ₹55.87 a litre from 16 December 2010."},
+ {"q": "Which body publishes the historical petrol price records used here?", "options": ["PPAC", "RBI", "NITI Aayog", "SEBI"], "answer": 0, "why": "The Petroleum Planning & Analysis Cell (PPAC) of the petroleum ministry keeps the Delhi price records."},
+ {"q": "Why do petrol prices differ between Indian cities?", "options": ["Different oil companies", "Mainly different state taxes", "Distance from the sea", "Different petrol quality"], "answer": 1, "why": "States charge different taxes on fuel, so Mumbai pays ₹111.21 while Delhi pays ₹102.12."}
+]
