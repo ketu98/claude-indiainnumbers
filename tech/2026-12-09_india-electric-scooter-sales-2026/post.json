@@ -1,0 +1,39 @@
+{
+ "slug": "india-electric-scooter-sales-2026",
+ "title": "Are Indians buying more electric scooters in 2026?",
+ "date": "2026-12-09",
+ "topic": "EVs",
+ "charts": [
+  {"type": "bigstat", "value": 2.24, "decimals": 2, "suffix": " lakh",
+   "label": "electric two-wheelers registered in India in November 2026, up 79% in a year",
+   "then": {"text": "Vahan via EVreporter"}},
+  {"type": "vs", "title": "Electric two-wheeler registrations, November",
+   "subtitle": "lakh · Vahan via Autopunditz and EVreporter",
+   "a": ["Nov 2025", 1.25], "b": ["Nov 2026", 2.24], "unit": " lakh", "decimals": 2,
+   "highlight": "b", "pill": {"text": "+79% in a year"}},
+  {"type": "bars", "title": "Electric two-wheeler registrations by brand, November 2026",
+   "subtitle": "units · Vahan via YourStory",
+   "unit": "", "decimals": 0,
+   "items": [["TVS", 58656], ["Bajaj", 52342], ["Ather", 32758], ["Hero Vida", 28019], ["Greaves (Ampere)", 12674], ["Ola Electric", 8771]],
+   "highlight": 0},
+  {"type": "bars", "title": "Electric share of new two-wheelers",
+   "subtitle": "% · EVreporter (Oct, Nov 2026); Nov 2025 calculated from Vahan and FADA",
+   "unit": "%", "decimals": 1,
+   "items": [["Nov 2025", 4.7], ["Oct 2026", 9.7], ["Nov 2026", 6.6]],
+   "highlight": 2},
+  {"type": "fact", "kicker": "Year so far · Jan–Nov 2026", "big": "20.2 lakh",
+   "lines": [{"text": "electric two-wheelers registered, 51% more than all of 2025 (13.4 lakh)"}, {"text": "Vahan via EVFY"}]}
+ ],
+ "sources": [
+  {"name": "EVreporter — India's electric vehicle sales trend, November 2026 (Vahan, 3 Dec 2026)", "url": "https://evreporter.com/indias-electric-vehicle-sales-trend-november-2026/"},
+  {"name": "Autopunditz — Electric two-wheeler sales, November 2026 (2 Dec 2026)", "url": "https://www.autopunditz.com/post/electric-two-wheeler-sales-november-2026"},
+  {"name": "EVFY — Electric scooter sales India, November 2026 (1 Dec 2026)", "url": "https://www.evfy.in/news/electric-scooter-sales-india-november-2026"},
+  {"name": "YourStory — Ola Electric slips out of top 5 in November EV sales (Dec 2026)", "url": "https://yourstory.com/2026/12/ola-electric-slips-out-of-top-5-in-ev-sales-in-november"},
+  {"name": "Inc42 — Ola Electric slips below Greaves Electric in November e2W registrations (30 Nov 2026)", "url": "https://inc42.com/buzz/ola-electric-slips-below-greaves-electric-in-november-e2w-registrations/"},
+  {"name": "Moneylife (FADA data) — Auto retail sales hit record 41.72 lakh in November 2026 (7 Dec 2026)", "url": "https://www.moneylife.in/article/indias-auto-retail-sales-hit-record-4172-lakh-in-november-2026-sales-cross-3-crore-mark/82372.html"}
+ ],
+ "hero": {"big": "2.24 lakh", "label": "electric two-wheelers registered in November 2026, up 79% in a year (Vahan)"},
+ "flow": {"title": "Why the electric share dipped in November",
+  "steps": ["Diwali moves from October to 8 November", "Lower GST brings in first-time buyers", "Two-wheeler sales hit a record 33.8 lakh", "Electric sales stay flat at 2.24 lakh", "Electric share falls from 9.7% to 6.6%"]},
+ "photos": ["Ather Rizta scooter", "TVS iQube electric scooter", "Bajaj Chetak electric scooter"]
+}
