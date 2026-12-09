@@ -239,5 +239,15 @@
    "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
    "url": "https://github.com/datameet/maps"
   }
- ]
+ ],
+ "github": {
+  "issue": 22,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-09_10-03_ep21_where-india-grows-coffee_veda.mp4",
+  "video_file": "2026-12-09_10-03_ep21_where-india-grows-coffee_veda.mp4",
+  "path": "videos/2026-12/2026-12-09_10-03_ep21_where-india-grows-coffee_veda.mp4",
+  "made": "2026-12-09 10:03",
+  "slot": "Daily",
+  "voice": "VEDA",
+  "kind": "short"
+ }
 }
