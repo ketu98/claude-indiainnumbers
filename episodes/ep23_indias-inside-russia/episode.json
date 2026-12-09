@@ -1,0 +1,239 @@
+{
+ "ep": 23,
+ "slug": "indias-inside-russia",
+ "format": "map",
+ "topic": "How many Indias fit inside Russia?",
+ "research": {
+  "refs": [
+   "Inspector Monkey (7,540 subs): 'Africa and North America vs Every Country in Asia and Europe: Which Is Bigger?' 3.5M views, 0.41% likes, 17 s; shapes pile up from second 1 in a race nobody can call",
+   "Inspector Monkey: 'Can All of Europe + Oceania Fit Inside Russia?' 236K views in under a day, 13 s; Russia as the giant box, true-size shapes dropping in",
+   "Mapsnap 2.0 (3,300 subs): 'Does Russia + USA + India Fit Inside Africa?! (True Size Map)' 132K views, 14 s; India in the title + true-size fit"
+  ],
+  "comment_bait": "top comments argue about what was left out or what to try next ('Did you put Brunei?', 'Try Asia + South America'); end on a two-name 'which next' choice",
+  "ours": "Ep 19 India vs Africa (non-map) 1,037 views, 3 likes, 1 comment; Ep 20 metro rain map 42 views and Ep 21 coffee map 143 views (<1 day, easy-to-guess answers, labels only). Repeat Ep 17's true-size fit with shapes dropping from second 1; avoid guessable answers",
+  "guess_test": {
+   "most_people_guess": "10 or more Indias: on the flat (Mercator) world map Russia looks gigantic next to India",
+   "real_answer": "About 5 (Russia 17.1 million km² ÷ India 3.29 million km² = 5.2)",
+   "why_they_are_wrong": "Flat maps stretch land near the poles, so far-north Russia is drawn many times too big while India near the equator is drawn close to true size"
+  }
+ },
+ "hook": {
+  "text": "How many Indias fit inside Russia?",
+  "lines": [
+   "How many Indias",
+   "fit inside Russia?"
+  ],
+  "stat": "about 5.2",
+  "stat_label": "Indias that fit inside Russia by area",
+  "map": {
+   "type": "map",
+   "view": {
+    "lon": 96,
+    "lat": 63,
+    "km": 9000
+   },
+   "fit": {
+    "into": "RUS",
+    "items": [
+     "IND",
+     "IND"
+    ],
+    "from": 0,
+    "at": 1.0,
+    "gap": 0.8,
+    "counter": "Indias",
+    "counter_one": "India",
+    "count": false
+   },
+   "highlight": [
+    {
+     "id": "RUS",
+     "label": "",
+     "color": [
+      150,
+      140,
+      190
+     ],
+     "at": 0
+    }
+   ]
+  }
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "REGINALD",
+   "say": "Flat maps make Russia look like ten Indias. I'm afraid that's a stretch.",
+   "cap": "Flat maps make Russia look like TEN Indias. I'm afraid that's a STRETCH.",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 96,
+     "lat": 63,
+     "km": 9000
+    },
+    "fit": {
+     "into": "RUS",
+     "items": [
+      "IND",
+      "IND",
+      "IND"
+     ],
+     "from": 2,
+     "at": "STRETCH",
+     "gap": 0.6,
+     "counter": "Indias",
+     "counter_one": "India",
+     "count": true
+    },
+    "highlight": [
+     {
+      "id": "RUS",
+      "label": "",
+      "color": [
+       150,
+       140,
+       190
+      ],
+      "at": 0
+     }
+    ],
+    "cy": 700
+   }
+  },
+  {
+   "spk": "TARA",
+   "say": "Four Indias in, and there's barely any room left!",
+   "cap": "FOUR Indias in, and there's barely any room left!",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 96,
+     "lat": 63,
+     "km": 9000
+    },
+    "fit": {
+     "into": "RUS",
+     "items": [
+      "IND",
+      "IND",
+      "IND",
+      "IND"
+     ],
+     "from": 3,
+     "at": "FOUR",
+     "gap": 0.6,
+     "counter": "Indias",
+     "counter_one": "India",
+     "count": true
+    },
+    "highlight": [
+     {
+      "id": "RUS",
+      "label": "",
+      "color": [
+       150,
+       140,
+       190
+      ],
+      "at": 0
+     }
+    ],
+    "cy": 700
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Just five Indias fill Russia. Yet India has ten times the people. Canada or the USA next?",
+   "cap": "Just FIVE Indias fill Russia. Yet India has 10x the people. Canada or the USA next?",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 96,
+     "lat": 63,
+     "km": 9000
+    },
+    "fit": {
+     "into": "RUS",
+     "items": [
+      "IND",
+      "IND",
+      "IND",
+      "IND",
+      "IND"
+     ],
+     "from": 4,
+     "at": "FIVE",
+     "gap": 0.6,
+     "counter": "Indias",
+     "counter_one": "India",
+     "count": true
+    },
+    "card": {
+     "big": "Just 5 Indias",
+     "sub": "but India has 10x the people",
+     "at": "FIVE",
+     "sub_at": "TEN",
+     "y": 280
+    },
+    "highlight": [
+     {
+      "id": "RUS",
+      "label": "",
+      "color": [
+       150,
+       140,
+       190
+      ],
+      "at": 0
+     }
+    ],
+    "cy": 700
+   }
+  }
+ ],
+ "title": "How Many Indias Fit Inside Russia? 🗺️",
+ "description": "Most people guess ten or more. Russia covers about 17.1 million km² and India 32,87,263 km² (about 3.29 million km²), so Russia is only about 5.2 Indias of land: five India-shapes and a little more. Flat world maps stretch land near the poles, which is why Russia looks far bigger. And India has about 146 crore people (1,464 million, UN 2025) against Russia's 14.4 crore (144 million): roughly ten times as many. Which country should we fill with Indias next: Canada or the USA?",
+ "hashtags": [
+  "#Russia",
+  "#Geography",
+  "#Maps",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "how many indias fit inside russia",
+   "india vs russia size",
+   "true size of russia",
+   "true size of india",
+   "russia size comparison",
+   "how big is russia",
+   "mercator map distortion",
+   "india map facts",
+   "russia vs india area",
+   "geography shorts"
+  ]
+ },
+ "sources": [
+  {
+   "name": "Know India (Government of India): India covers an area of 32,87,263 sq km",
+   "url": "https://knowindia.india.gov.in/profile/india-at-a-glance.php"
+  },
+  {
+   "name": "Encyclopaedia Britannica: Russia facts, total area 17,075,400 sq km",
+   "url": "https://www.britannica.com/facts/Russia"
+  },
+  {
+   "name": "INED, from UN World Population Prospects 2024 (medium variant): 2025 population India 1,464 million, Russia 144 million",
+   "url": "https://www.ined.fr/en/everything_about_population/data/world-projections/projections-by-countries"
+  },
+  {
+   "name": "DataReportal, Digital 2026: global population trends (UN WPP): India 1.47 billion, Russia 143.8 million",
+   "url": "https://datareportal.com/reports/digital-2026-global-population-trends"
+  },
+  {
+   "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
+   "url": "https://github.com/datameet/maps"
+  }
+ ]
+}

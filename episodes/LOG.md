@@ -24,3 +24,4 @@
 | 20 | 2026-12-09 | cities | map | short | - | - | Which Indian metro city gets the most rain? | Which Indian Metro City Gets the Most Rain? 🌧️ |
 | 21 | 2026-12-09 | food | map | short | - | - | Where does India grow its coffee? | Where Does India Grow Its Coffee? ☕ |
 | 22 | 2026-12-09 | prices | then-now | short | - | - | What did a litre of petrol cost in India in 2005 vs now? | What Did Petrol Cost in India in 2005? ⛽ |
+| 23 | 2026-12-09 | geography | map | short | - | - | How many Indias fit inside Russia? | How Many Indias Fit Inside Russia? 🗺️ |

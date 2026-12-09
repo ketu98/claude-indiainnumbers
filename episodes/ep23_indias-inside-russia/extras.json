@@ -1,0 +1,20 @@
+{
+ "hero": {
+  "big": "about 5.2",
+  "label": "Indias that fit inside Russia by area"
+ },
+ "flow": {
+  "title": "Why Russia looks so big",
+  "steps": [
+   "Flat (Mercator) maps stretch land near the poles",
+   "Much of Russia lies far north, near the Arctic",
+   "So Russia is drawn many times too big",
+   "At true size, Russia is about 5.2 Indias"
+  ]
+ },
+ "photos": [
+  "Trans-Siberian Railway Siberia landscape",
+  "Lake Baikal winter",
+  "Siberian taiga forest"
+ ]
+}

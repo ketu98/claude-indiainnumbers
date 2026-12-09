@@ -1,0 +1,112 @@
+[
+ {
+  "q": "About how many Indias fit inside Russia by area?",
+  "options": [
+   "About 2",
+   "About 5",
+   "About 10",
+   "About 20"
+  ],
+  "answer": 1,
+  "why": "Russia is about 17.1 million km² and India 3.29 million km², a ratio of about 5.2."
+ },
+ {
+  "q": "What is India's area according to the Government of India?",
+  "options": [
+   "32,87,263 km²",
+   "17,075,400 km²",
+   "24,00,000 km²",
+   "45,00,000 km²"
+  ],
+  "answer": 0,
+  "why": "The Government of India gives India's area as 32,87,263 km², about 3.29 million km²."
+ },
+ {
+  "q": "Roughly how big is Russia?",
+  "options": [
+   "About 3.3 million km²",
+   "About 9.8 million km²",
+   "About 17.1 million km²",
+   "About 30 million km²"
+  ],
+  "answer": 2,
+  "why": "Russia covers roughly 17.1 million km²."
+ },
+ {
+  "q": "Why does Russia look bigger than it is on most world maps?",
+  "options": [
+   "The Mercator projection stretches land near the poles",
+   "Its borders are drawn wrong",
+   "Russia includes the ocean",
+   "Maps are drawn by hand"
+  ],
+  "answer": 0,
+  "why": "Mercator maps stretch land more the closer it is to the poles, and much of Russia is far north."
+ },
+ {
+  "q": "About how many people did the UN estimate India had in 2025?",
+  "options": [
+   "144 million",
+   "464 million",
+   "1,000 million",
+   "1,464 million"
+  ],
+  "answer": 3,
+  "why": "UN World Population Prospects 2024 gives India about 1,464 million (146 crore) people in 2025."
+ },
+ {
+  "q": "About how many people did the UN estimate Russia had in 2025?",
+  "options": [
+   "14 million",
+   "444 million",
+   "1,440 million",
+   "144 million"
+  ],
+  "answer": 3,
+  "why": "The UN estimate for Russia in 2025 is about 144 million."
+ },
+ {
+  "q": "India has about how many times Russia's population?",
+  "options": [
+   "2 times",
+   "10 times",
+   "5 times",
+   "50 times"
+  ],
+  "answer": 1,
+  "why": "1,464 million against 144 million is about ten times as many people."
+ },
+ {
+  "q": "India has roughly how many times as many people per km² as Russia?",
+  "options": [
+   "About 5",
+   "About 10",
+   "About 25",
+   "About 50"
+  ],
+  "answer": 3,
+  "why": "India has about 445 people per km² against about 8 in Russia, roughly 50 times as many."
+ },
+ {
+  "q": "Which kind of map shows countries at their true relative size?",
+  "options": [
+   "A Mercator map",
+   "A road map",
+   "An equal-area map",
+   "A satellite photo cropped to a square"
+  ],
+  "answer": 2,
+  "why": "An equal-area map keeps every country's area in true proportion."
+ },
+ {
+  "q": "India's 3.29 million km² is about the same as how many lakh km²?",
+  "options": [
+   "32.9 lakh",
+   "3.29 lakh",
+   "329 lakh",
+   "0.33 lakh"
+  ],
+  "answer": 0,
+  "why": "3.29 million km² equals about 32.9 lakh km²."
+ }
+]
