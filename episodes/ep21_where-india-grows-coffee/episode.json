@@ -249,5 +249,25 @@
   "slot": "Daily",
   "voice": "VEDA",
   "kind": "short"
+ },
+ "upload": {
+  "video_id": "rbsDba8x8xk",
+  "url": "https://youtube.com/shorts/rbsDba8x8xk",
+  "video_file": "2026-12-09_10-03_ep21_where-india-grows-coffee_veda.mp4",
+  "slot": null,
+  "slot_mode": "now",
+  "uploaded": "2026-12-09 10:04",
+  "publish_at": "2026-12-09T10:04+05:30",
+  "title": "Where Does India Grow Its Coffee? ☕",
+  "hashtags": [
+   "#Karnataka",
+   "#Coffee",
+   "#Maps",
+   "#Shorts",
+   "#India",
+   "#IndiaInNumbers"
+  ],
+  "error": null,
+  "published": "2026-12-09 10:04"
  }
 }
