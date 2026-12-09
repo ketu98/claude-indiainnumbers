@@ -148,6 +148,12 @@ YouTube refuses to pay channels whose videos look template-made with little vari
      - **15–18 s total. No `cta` card**: the last host line stays on the map and ends with the comment question (a choice between two
        named things: "Which state is next: UP or Maharashtra?"). A dark card at the end makes people swipe before the end.
      - The reveal (`card`) and the twist both land before ~12 s.
+     **What has worked so far (update as results come in):** Ep 17, true-size countries dropping INTO India (`fit`): 1,163 views,
+     51% stayed, viewers watched ~77% of it on average, 9 likes. Ep 18, a Europe-only map with an area race in bars (`tally`): 1,083 views
+     but 47.5% stayed and only ~7 s of 17 s watched on average. Ep 19, India vs Africa population (non-map): 1,037 views, 37% stayed.
+     So: keep India big on screen and move real shapes onto or into it (`fit`, `overlay`); use `tally` bars only as a small extra, never
+     as the main visual. ~30% of viewers are in the US and only ~17% in India: keep English, and explain any Indian unit on screen
+     (lakh km² → also say "million km²" in the caption or card).
      **Titles for map episodes** are plain curiosity questions with the place names first: "How Many European Countries Fit Inside India? 🗺️",
      "Is Rajasthan Bigger Than Germany? 🇮🇳", "How Far Is Leh From Kanyakumari? 🛣️". Hashtags: a place tag, then `#Geography` / `#Maps`, then `#India`.
    - Then **3 host lines + the `cta`** (4 lines total). Each `say` about 14 words max (the `cta` about 12), each `cap` about 12 words max.
