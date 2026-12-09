@@ -1,5 +1,8 @@
 {
- "hero": {"big": "₹37.99 → ₹102", "label": "Delhi petrol per litre · 2005 vs 2026"},
+ "hero": {
+  "big": "₹37.99 → ₹102",
+  "label": "Delhi petrol per litre · 2005 vs 2026"
+ },
  "flow": {
   "title": "A litre of petrol in Delhi",
   "steps": [
@@ -10,5 +13,9 @@
    "₹1,000 now buys 9.8 litres, not 26.3"
   ]
  },
- "photos": ["petrol pump India", "Indian Oil petrol station", "fuel dispenser India"]
+ "photos": [
+  "Indian Oil petrol station",
+  "Bharat Petroleum petrol station",
+  "Hindustan Petroleum petrol pump"
+ ]
 }
