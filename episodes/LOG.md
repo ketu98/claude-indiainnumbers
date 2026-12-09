@@ -22,3 +22,4 @@
 | 18 | 2026-12-08 | geography | map | short | - | - | How many European countries does it take to beat India? | How Many European Countries Does It Take to Beat India? 🇮🇳🗺️ |
 | 19 | 2026-12-08 | world | versus | short | - | - | Does India have more people than all of Africa? | Does India Have More People Than All of Africa? 🌍 |
 | 20 | 2026-12-09 | cities | map | short | - | - | Which Indian metro city gets the most rain? | Which Indian Metro City Gets the Most Rain? 🌧️ |
+| 21 | 2026-12-09 | food | map | short | - | - | Where does India grow its coffee? | Where Does India Grow Its Coffee? ☕ |

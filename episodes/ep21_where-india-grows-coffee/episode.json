@@ -1,0 +1,243 @@
+{
+ "ep": 21,
+ "slug": "where-india-grows-coffee",
+ "format": "map",
+ "topic": "Where does India grow its coffee?",
+ "research": {
+  "refs": [
+   "Inspector Monkey (7,490 subs): 'Africa and North America vs Every Country in Asia and Europe: Which Is Bigger?' 3.5M views, 17 s, 0.41% likes; shapes light up from second 1, one plain question, no talking",
+   "Mapistic-style 'where in India' Shorts: one everyday question answered state by state on the map; viewers comment to defend their own state",
+   "Fact Kawsar (255K subs): '5 Most Expensive & Rare Fruits in India' 1.43M views, 2.47% likes, 0.035% comments; everyday food + India in the title pulls likes"
+  ],
+  "comment_bait": "top comments argue about who was left out ('Did you put Brunei?', 'you forgot X'); end on a two-name choice people defend: filter coffee or chai",
+  "ours": "Ep 17 (map, fit inside India): 1,152 views, 9 likes; Ep 18 (map, Europe tally) 1,082; Ep 19 (non-map) 1,034; older non-map Shorts 6-148 views. Repeat: India big on the map, motion from second 1, ~16 s, end on the map with a two-name question; zero comments so far, so make the question personal."
+ },
+ "hook": {
+  "text": "Where does India grow its coffee?",
+  "lines": [
+   "Where does India",
+   "grow its coffee?"
+  ],
+  "stat": "69%",
+  "stat_label": "India's coffee grown in Karnataka · 2025-26",
+  "map": {
+   "type": "map",
+   "view": "india",
+   "highlight": [
+    {
+     "id": "state:Assam",
+     "label": "Tea?",
+     "color": [
+      255,
+      120,
+      170
+     ],
+     "at": 0.8
+    }
+   ]
+  }
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "TARA",
+   "say": "Not Assam, that's tea! Coffee grows way down south.",
+   "cap": "Not Assam, that's TEA! Coffee grows way down SOUTH.",
+   "visual": {
+    "type": "map",
+    "view": "south-india",
+    "highlight": [
+     {
+      "id": "state:Tamil Nadu",
+      "label": "Tamil Nadu 5%",
+      "color": [
+       255,
+       120,
+       170
+      ],
+      "label_at": [
+       78.6,
+       11.0
+      ],
+      "at": "grows"
+     },
+     {
+      "id": "state:Andhra Pradesh",
+      "label": "Andhra 4%",
+      "color": [
+       120,
+       230,
+       140
+      ],
+      "label_at": [
+       79.6,
+       15.6
+      ],
+      "at": "SOUTH."
+     },
+     {
+      "id": "state:Kerala",
+      "label": "Kerala 22%",
+      "color": [
+       90,
+       200,
+       255
+      ],
+      "label_at": [
+       74.9,
+       10.6
+      ],
+      "at": "Coffee"
+     }
+    ]
+   }
+  },
+  {
+   "spk": "REGINALD",
+   "say": "Karnataka, old chap. Nearly seven in every ten Indian coffee beans.",
+   "cap": "KARNATAKA, old chap. Nearly 7 in every 10 Indian coffee beans.",
+   "visual": {
+    "type": "map",
+    "view": "south-india",
+    "highlight": [
+     {
+      "id": "state:Tamil Nadu",
+      "label": "Tamil Nadu 5%",
+      "color": [
+       255,
+       120,
+       170
+      ],
+      "label_at": [
+       78.6,
+       11.0
+      ],
+      "at": 0
+     },
+     {
+      "id": "state:Andhra Pradesh",
+      "label": "Andhra 4%",
+      "color": [
+       120,
+       230,
+       140
+      ],
+      "label_at": [
+       79.6,
+       15.6
+      ],
+      "at": 0
+     },
+     {
+      "id": "state:Kerala",
+      "label": "Kerala 22%",
+      "color": [
+       90,
+       200,
+       255
+      ],
+      "label_at": [
+       74.9,
+       10.6
+      ],
+      "at": 0
+     },
+     {
+      "id": "state:Karnataka",
+      "label": "Karnataka 69%",
+      "color": [
+       255,
+       214,
+       120
+      ],
+      "size": 34,
+      "at": "KARNATAKA,",
+      "label_at": [
+       75.8,
+       13.4
+      ]
+     }
+    ],
+    "card": {
+     "kicker": "Karnataka · share of India's coffee",
+     "big": "69%",
+     "sub": "2.57 lakh of 3.73 lakh tonnes · 2025-26",
+     "at": "7"
+    }
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "And about seventy percent sails abroad, Italy first. Filter coffee or chai?",
+   "cap": "And about 70% sails ABROAD, Italy first. Filter coffee or CHAI?",
+   "visual": {
+    "type": "map",
+    "view": "india-europe",
+    "highlight": [
+     {
+      "id": "state:Karnataka",
+      "color": [
+       255,
+       214,
+       120
+      ],
+      "size": 34,
+      "at": 0
+     }
+    ],
+    "route": {
+     "from": "state:Karnataka",
+     "to": [
+      12.5,
+      41.9
+     ],
+     "at": "ABROAD,",
+     "dur": 1.6,
+     "label": "~70% exported",
+     "from_label": "Karnataka",
+     "to_label": "Italy, #1 buyer"
+    }
+   }
+  }
+ ],
+ "title": "Where Does India Grow Its Coffee? ☕",
+ "description": "It's not where most people guess. Karnataka grew about 2.57 lakh of India's 3.73 lakh tonnes of coffee in 2025-26 (Coffee Board final estimate), nearly 7 in every 10 beans, ahead of Kerala (22%) and Tamil Nadu (5%). And about 70% of India's coffee is exported, with Italy the biggest buyer; exports hit a record US$1.8 billion (about ₹15,292 crore) in 2024-25. Team filter coffee or team chai?",
+ "hashtags": [
+  "#Karnataka",
+  "#Coffee",
+  "#Maps",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "where is coffee grown in india",
+   "karnataka coffee",
+   "coorg coffee",
+   "chikmagalur coffee",
+   "india coffee production",
+   "indian coffee states",
+   "filter coffee",
+   "india coffee exports",
+   "coffee map india",
+   "india map facts"
+  ]
+ },
+ "sources": [
+  {
+   "name": "Coffee Board of India, Coffee statistics: production in major states, Final Estimate 2025-26 (India 3,73,000 t; Karnataka 2,56,695; Kerala 80,350; Tamil Nadu 19,975; Andhra Pradesh 15,290)",
+   "url": "https://coffeeboard.gov.in/coffee-statistics.html"
+  },
+  {
+   "name": "PIB Backgrounder 'Brewing Prosperity' (29 Nov 2025): about 70% of production exported to 128 countries; Italy top destination (18%); record US$1.8 billion exports in FY 2024-25",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2196210"
+  },
+  {
+   "name": "The Tribune / ANI, Coffee Board data (20 Jun 2025): FY 2024-25 exports US$1,803 million (₹15,292 crore), up 40%",
+   "url": "https://www.tribuneindia.com/news/business/indian-coffee-exports-continue-to-grow-in-fy25-26-with-25-pc-growth-coffee-board"
+  },
+  {
+   "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
+   "url": "https://github.com/datameet/maps"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+[
+ {"q": "Which state grows the most coffee in India?", "options": ["Karnataka", "Kerala", "Assam", "Tamil Nadu"], "answer": 0, "why": "Karnataka grew about 2.57 lakh tonnes in 2025-26, roughly 69% of India's coffee."},
+ {"q": "About how much coffee did India produce in 2025-26?", "options": ["37,300 tonnes", "3.73 lakh tonnes", "37.3 lakh tonnes", "3.73 crore tonnes"], "answer": 1, "why": "The Coffee Board's final estimate for 2025-26 is 3,73,000 tonnes."},
+ {"q": "Which state is second for coffee?", "options": ["Tamil Nadu", "Andhra Pradesh", "Kerala", "Odisha"], "answer": 2, "why": "Kerala grew about 80,350 tonnes, about 22% of India's coffee."},
+ {"q": "Roughly what share of India's coffee is exported?", "options": ["10%", "30%", "50%", "70%"], "answer": 3, "why": "About 70% of India's coffee is sold abroad, to 128 countries."},
+ {"q": "Which country buys the most Indian coffee?", "options": ["Italy", "USA", "China", "Japan"], "answer": 0, "why": "Italy takes about 18% of India's coffee exports."},
+ {"q": "What were India's coffee exports worth in 2024-25?", "options": ["US$0.5 billion", "US$1.8 billion", "US$5 billion", "US$10 billion"], "answer": 1, "why": "Exports hit a record US$1.8 billion, about ₹15,292 crore."},
+ {"q": "Together, Karnataka, Kerala and Tamil Nadu grow about what share of India's coffee?", "options": ["50%", "75%", "96%", "100%"], "answer": 2, "why": "The three traditional coffee states grow about 96% of India's coffee."},
+ {"q": "Araku Valley coffee comes from which state?", "options": ["Kerala", "Odisha", "Karnataka", "Andhra Pradesh"], "answer": 3, "why": "Araku Valley is in Andhra Pradesh, which grew about 15,290 tonnes (4%)."},
+ {"q": "Where does India rank among the world's coffee producers?", "options": ["1st", "3rd", "7th", "15th"], "answer": 2, "why": "India is the seventh-largest coffee producer in the world."},
+ {"q": "Assam is famous for which crop rather than coffee?", "options": ["Rubber", "Cardamom", "Cocoa", "Tea"], "answer": 3, "why": "Assam is known for tea; India's coffee grows mainly in the south."}
+]
