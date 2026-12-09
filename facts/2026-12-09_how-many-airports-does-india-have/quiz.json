@@ -1,0 +1,112 @@
+[
+ {
+  "q": "How many operational airports did India have in 2026, as per the Ministry of Civil Aviation's August reply?",
+  "options": [
+   "74",
+   "140",
+   "166",
+   "210"
+  ],
+  "answer": 2,
+  "why": "166 operational airports, up from 74 in 2014."
+ },
+ {
+  "q": "How many operational airports did India have in 2014?",
+  "options": [
+   "74",
+   "52",
+   "98",
+   "120"
+  ],
+  "answer": 0,
+  "why": "74 airports in 2014, which more than doubled to 166 by 2026."
+ },
+ {
+  "q": "When was the UDAN regional connectivity scheme launched?",
+  "options": [
+   "15 August 2014",
+   "26 January 2015",
+   "1 April 2018",
+   "21 October 2016"
+  ],
+  "answer": 3,
+  "why": "UDAN was launched on 21 October 2016 and turned 10 in October 2026."
+ },
+ {
+  "q": "How many aerodromes had UDAN operationalised by October 2026?",
+  "options": [
+   "50",
+   "95",
+   "166",
+   "441"
+  ],
+  "answer": 1,
+  "why": "95 aerodromes, including 17 heliports and 2 water aerodromes."
+ },
+ {
+  "q": "What is the outlay of the Modified UDAN scheme approved in July 2026?",
+  "options": [
+   "₹5,091 crore",
+   "₹12,159 crore",
+   "₹28,840 crore",
+   "₹58,000 crore"
+  ],
+  "answer": 2,
+  "why": "₹28,840 crore for 2026-27 to 2035-36."
+ },
+ {
+  "q": "How many new airports does Modified UDAN plan to develop from unused airstrips?",
+  "options": [
+   "100",
+   "25",
+   "200",
+   "441"
+  ],
+  "answer": 0,
+  "why": "100 airports, at a cost of ₹12,159 crore."
+ },
+ {
+  "q": "How many domestic air passengers did India have in 2025-26 (DGCA)?",
+  "options": [
+   "7.87 crore",
+   "24.61 crore",
+   "42 crore",
+   "16.74 crore"
+  ],
+  "answer": 3,
+  "why": "16.74 crore (167.4 million), up 1.1%."
+ },
+ {
+  "q": "How many international air passengers did India have in 2025-26?",
+  "options": [
+   "4.2 crore",
+   "7.87 crore",
+   "12.5 crore",
+   "16.74 crore"
+  ],
+  "answer": 1,
+  "why": "78.7 million, or 7.87 crore, up 6.1%."
+ },
+ {
+  "q": "What is India's annual airport passenger handling capacity in 2026?",
+  "options": [
+   "Over 24 crore",
+   "Over 100 crore",
+   "Over 58 crore",
+   "Over 16 crore"
+  ],
+  "answer": 2,
+  "why": "Over 580 million, or 58 crore, passengers a year."
+ },
+ {
+  "q": "How many aircraft did Indian airlines have on order in August 2026?",
+  "options": [
+   "860",
+   "2,218",
+   "427",
+   "2,056"
+  ],
+  "answer": 3,
+  "why": "2,056 aircraft on order, of which 427 had been delivered."
+ }
+]

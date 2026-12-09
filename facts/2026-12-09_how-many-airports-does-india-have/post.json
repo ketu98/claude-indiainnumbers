@@ -1,0 +1,145 @@
+{
+ "slug": "how-many-airports-does-india-have",
+ "title": "How many airports does India have?",
+ "date": "2026-12-09",
+ "category": "transport",
+ "topic": "airports",
+ "charts": [
+  {
+   "type": "fact",
+   "kicker": "Operational airports in India, 2026 · Ministry of Civil Aviation",
+   "big": "166",
+   "lines": [
+    {
+     "text": "Up from 74 in 2014"
+    },
+    {
+     "text": "About 7.7 added a year on average (calculated)"
+    }
+   ]
+  },
+  {
+   "type": "vs",
+   "title": "Operational airports",
+   "subtitle": "count · Ministry of Civil Aviation, Rajya Sabha reply (Aug 2026)",
+   "a": [
+    "2014",
+    74
+   ],
+   "b": [
+    "2026",
+    166
+   ],
+   "unit": "",
+   "decimals": 0,
+   "highlight": "b",
+   "pill": {
+    "text": "More than doubled"
+   }
+  },
+  {
+   "type": "bars",
+   "title": "Air passengers in 2025-26",
+   "subtitle": "crore · DGCA Handbook on Civil Aviation Statistics via PSU Watch",
+   "unit": " cr",
+   "decimals": 2,
+   "items": [
+    [
+     "Domestic",
+     16.74
+    ],
+    [
+     "International",
+     7.87
+    ],
+    [
+     "Total",
+     24.61
+    ]
+   ],
+   "highlight": 2
+  },
+  {
+   "type": "bars",
+   "title": "What UDAN opened in 10 years",
+   "subtitle": "aerodromes, Oct 2026 · Drishti IAS citing Ministry of Civil Aviation",
+   "unit": "",
+   "decimals": 0,
+   "items": [
+    [
+     "Airports",
+     76
+    ],
+    [
+     "Heliports",
+     17
+    ],
+    [
+     "Water aerodromes",
+     2
+    ]
+   ],
+   "highlight": 0
+  },
+  {
+   "type": "bigstat",
+   "value": 28840,
+   "prefix": "₹",
+   "suffix": " crore",
+   "label": "Modified UDAN outlay for 100 new airports and 200 helipads, 2026-27 to 2035-36",
+   "then": {
+    "text": "PIB, 17 July 2026"
+   },
+   "indian": true
+  }
+ ],
+ "sources": [
+  {
+   "name": "Telangana Today (IANS) — airport passenger handling capacity crosses 580 million: government (3 Aug 2026)",
+   "url": "https://telanganatoday.com/indias-airport-passenger-handling-capacity-crosses-580-million-annually-government"
+  },
+  {
+   "name": "Ministry of Civil Aviation — 74 operational airports in 2014, 164 today",
+   "url": "https://www.civilaviation.gov.in/index.php/node/7357"
+  },
+  {
+   "name": "PIB Backgrounder — Modified UDAN: strengthening India's regional aviation network (17 Jul 2026)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2285671"
+  },
+  {
+   "name": "ThePrint (PTI) — number of airports surges to 166 (1 Aug 2026)",
+   "url": "https://theprint.in/india/indias-aviation-sector-sees-extraordinary-progress-number-of-airports-surge-to-166-pm-modi/3002872/"
+  },
+  {
+   "name": "Drishti IAS — 10 years of UDAN scheme (21 Oct 2026)",
+   "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-udan-scheme"
+  },
+  {
+   "name": "PSU Watch — international air passenger traffic rose to 78.7 mn in 2025-26, DGCA data (10 Nov 2026)",
+   "url": "https://psuwatch.com/newsupdates/indias-international-air-passenger-traffic-rose-to-787-mn-in-2025-26-official-data"
+  },
+  {
+   "name": "Outlook Business (PTI) — domestic air passenger traffic grows 1.4% to 1,677.4 lakh in FY26 (29 Apr 2026)",
+   "url": "https://www.outlookbusiness.com/industry/indias-domestic-air-passenger-traffic-grows-14-to-16774-lakh-in-fy26-report"
+  }
+ ],
+ "hero": {
+  "big": "166",
+  "label": "operational airports in India in 2026, up from 74 in 2014 (Ministry of Civil Aviation)"
+ },
+ "flow": {
+  "title": "How UDAN brings flights to small towns",
+  "steps": [
+   "An airline bids for an unserved regional route",
+   "Part of the seats are sold at a capped fare",
+   "The Centre and state pay viability gap funding",
+   "The unused airstrip is upgraded and opens",
+   "Small-town flyers get a short, affordable flight"
+  ]
+ },
+ "photos": [
+  "Indira Gandhi International Airport terminal",
+  "Navi Mumbai International Airport",
+  "Indian airport runway aircraft"
+ ]
+}
