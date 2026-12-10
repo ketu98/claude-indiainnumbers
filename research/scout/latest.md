@@ -6,131 +6,135 @@ title, hook and length; copy the formula, never the video. Full data: the dated 
 
 | # | Views/day | Views | Likes % | Comm. % | Len | Channel (subs) | Title |
 |---|---|---|---|---|---|---|---|
-| 1 | 842,546 | 862,691 | 0.4 | 0.008 | 13s | ClownZ (104,000) 🔥 | [CountryPastPencil Brazil+Türkiye  #countryballs  #map](https://youtube.com/shorts/_PIYEATsIac) |
-| 2 | 834,313 | 3,889,451 | 1.67 | 0.007 | 94s | Map Kahani (4,840) 🔥 | [Journey from Kanyakumari, India's Southern Tip, to Antarctica | What L](https://youtube.com/shorts/Tew9UsNvIjM) |
-| 3 | 753,888 | 2,115,598 | 0.45 | 0.011 | 13s | ClownZ (104,000) 🔥 | [CountryPastPencil Brazil  #countryballs  #map](https://youtube.com/shorts/ddOUfDfTuYE) |
-| 4 | 617,860 | 3,509,446 | 0.41 | 0.008 | 17s | Inspector Monkey (8,040) 🔥 | [Africa and North America vs Every Country in Asia and Europe: Which Is](https://youtube.com/shorts/z02LbFe1yEo) |
-| 5 | 543,734 | 3,215,552 | 0.0 | 0.003 | 28s | Ms facts tamil (80,600) 🔥 | [இந்தியாவின் இந்த ₹1000 ரூபாய் நாணயத்தை நீங்கள் பார்த்து உள்ளீர்களா #fa](https://youtube.com/shorts/8bBoNBmoVuY) |
-| 6 | 491,238 | 1,586,922 | 0.0 | 0.001 | 25s | Fact By Prithvi (93,000) 🔥 | [This is South Indian sweet|| #shorts](https://youtube.com/shorts/LGlKA3SX4ZQ) |
-| 7 | 423,595 | 3,324,354 | 1.06 | 0.019 | 37s | Shubham Prakash (3,090) 🔥 | [Villagers Worshipped Them as Gods, But They Were 65 Million-Year-Old D](https://youtube.com/shorts/2fHp5Hr1lFg) |
-| 8 | 421,804 | 751,240 | 0.4 | 0.0 | 15s | Sukhwinder singh Nandha (13,400) 🔥 | [#funny #trending #viral #usa #facts #shortvideo #india #animals #short](https://youtube.com/shorts/7993PyTG8eE) |
-| 9 | 412,199 | 324,849 | 0.87 | 0.338 | 32s | FactFleet (27,000) 🔥 | [Which Indian State Drinks the Most Tea? ☕🇮🇳 | #shorts](https://youtube.com/shorts/T8tL9-VodBc) |
-| 10 | 379,104 | 396,707 | 0.0 | 0.011 | 33s | AH GRID (76,700) 🔥 | [Top 10 Largest Countries in the World 🌎 | Where Is Pakistan? #facts #m](https://youtube.com/shorts/_lB2bo-E8EI) |
-| 11 | 378,072 | 361,124 | 0.26 | 0.002 | 8s | ClownZ (104,000) | [Country lost territories 3 #countryballs #map](https://youtube.com/shorts/Xtamy5zJeSU) |
-| 12 | 343,267 | 221,172 | 0.0 | 0.013 | 13s | Inspector Monkey (8,040) 🔥 | [Can the USA and All of Europe Fit Inside South America? #countryballs](https://youtube.com/shorts/u6PuO54O9-I) |
-| 13 | 323,210 | 248,168 | 2.75 | 0.088 | 60s | JuzKun (696,000) | [Why Is China SO Far Ahead of India? 😳](https://youtube.com/shorts/Exk0poABy_8) |
-| 14 | 322,296 | 2,564,001 | 0.92 | 0.013 | 25s | StateHuman (7,520,000) | [THEY SHOULD’VE LET GERMANY SLEEP… 🇩🇪⚠️ #countryballs #countryhumans](https://youtube.com/shorts/wPJ9ZfoD-vY) |
-| 15 | 317,591 | 318,249 | 0.0 | 0.012 | 15s | BE KIND PAK (56,000) 🔥 | [Countries That Grew Bigger Overtime #history #geographythroughmaps #ed](https://youtube.com/shorts/uDx2aYTz8kk) |
-| 16 | 317,315 | 1,248,443 | 0.68 | 0.009 | 12s | GeoTurkAnimation (1,110,000) | [COUNTRIES REAL SIZE MAP.. 💀 #countryballs](https://youtube.com/shorts/wd9BnD4vmLI) |
-| 17 | 313,212 | 1,539,067 | 0.55 | 0.008 | 12s | GeoTurkAnimation (1,110,000) | [COUNTRIES REAL SIZE MAP.. 💀 #countryballs](https://youtube.com/shorts/JcyNC7rJ1_Q) |
-| 18 | 311,606 | 869,042 | 1.65 | 0.02 | 43s | SoyTierraBoy (1,000,000) | [Países Que Caben Dentro de Argentina 🤯#countryballs](https://youtube.com/shorts/YJWloVjF51M) |
-| 19 | 301,984 | 319,921 | 0.27 | 0.001 | 20s | Mapsnap 2.0 (3,530) 🔥 | [Do Russia + China + USA + Australia + UK Fit Inside Asia?! 🌏🇷🇺🇨🇳🇺🇸🇦🇺🇬🇧](https://youtube.com/shorts/G-Z6dc8GP54) |
-| 20 | 299,028 | 2,315,833 | 0.71 | 0.015 | 24s | 8BitTales (21,700) 🔥 | [Asia vs the Americas: FIGHT! Who's bigger?](https://youtube.com/shorts/9qsVTLGYd4M) |
-| 21 | 295,010 | 386,336 | 0.51 | 0.015 | 27s | SuperSpy (39,200) 🔥 | [Countries That Used to Be WAY Bigger](https://youtube.com/shorts/pfW5n5HFvHU) |
-| 22 | 293,439 | 476,906 | 0.44 | 0.013 | 13s | Inspector Monkey (8,040) 🔥 | [Can All of Europe + Oceania Fit Inside Russia? #countryballs #mapanima](https://youtube.com/shorts/MbxFqYNJplM) |
-| 23 | 292,644 | 1,157,461 | 0.39 | 0.006 | 13s | ClownZ (104,000) 🔥 | [CountryPastPencil Mexico  #countryballs  #map](https://youtube.com/shorts/x8swvss0bZs) |
-| 24 | 275,310 | 2,390,969 | 0.32 | 0.0 | 27s | Factz 27 (1,610) 🔥 | [TYRE KILLER FAIL #01](https://youtube.com/shorts/mnP7Mh-4cp4) |
-| 25 | 272,953 | 2,131,697 | 1.29 | 0.002 | 138s | Info Spirit (374,000) 🔥 | [भारत की 10 ऐसी जगहें, जिन्हें देखकर आंखों पर यकीन नहीं होगा! 😱🇮🇳](https://youtube.com/shorts/12dI6K2AR8w) |
-| 26 | 262,972 | 493,171 | 0.0 | 0.06 | 79s | motivational kerala (14,200) 🔥 | [ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ ഹിന്ദുക്കളുള്ള 5 സംസ്ഥാനങ്ങൾ ഏതൊക്കെയാണ്? | #](https://youtube.com/shorts/oNAzy6hGGIY) |
-| 27 | 257,387 | 224,391 | 0.49 | 0.008 | 13s | ClownZ (104,000) | [CountryPastPencil Germany  #countryballs  #map](https://youtube.com/shorts/i34T2rZW90g) |
-| 28 | 253,191 | 1,513,129 | 1.69 | 0.045 | 56s | Mappies Motion Tamil (9,590) 🔥 | [🇮🇳 INDIA vs CHINA 🇨🇳 கடைசியில ஜெயிச்சது யாரு?! 💀🔥 #shorts #tamil #tami](https://youtube.com/shorts/LB1DBS3izaY) |
-| 29 | 248,147 | 441,449 | 0.84 | 0.091 | 9s | Mapper_from.greece (167,000) | [🥶🌨️ #map #geography #europe #geo #shorts #mapper #maps #mapping #count](https://youtube.com/shorts/Y4dcGgnRG6A) |
-| 30 | 247,652 | 1,702,009 | 2.51 | 0.038 | 90s | Fact Kawsar  (259,000) 🔥 | [5 Most Expensive & Rare Fruits in India! 😱🍇 #Shorts #RareFruits #Amazi](https://youtube.com/shorts/d59CpRpO1C0) |
-| 31 | 247,497 | 2,206,066 | 0.58 | 0.023 | 21s | Replay Mapping (4,240) 🔥 | [Indonesia vs 5 GIANTS: who has more land? 😳 #countryballs](https://youtube.com/shorts/OFpWrsypxmk) |
-| 32 | 247,488 | 1,473,928 | 1.01 | 0.006 | 17s | Gosudarst (1,340,000) | [WHICH COUNTRIES GOT BIGGER? 📏 #countryballs](https://youtube.com/shorts/eXUund_dv4U) |
-| 33 | 245,988 | 1,026,345 | 0.99 | 0.056 | 59s | NoTCountryballTF  (12,000) 🔥 | [Building the Ultimate Alliance: NATO Edition 🛡️✨ #countryballs #simula](https://youtube.com/shorts/EhXjRGyrOZg) |
-| 34 | 241,475 | 1,196,655 | 0.35 | 0.02 | 13s | ClownZ (104,000) 🔥 | [CountryPastPencil  #countryballs  #map](https://youtube.com/shorts/15GMDRvPN1s) |
-| 35 | 228,578 | 237,435 | 0.63 | 0.008 | 21s | áíš!aispoaporu (146,000) | [Countries that Grew Bigger v2 #mapping #edit || #shorts #fyp #history](https://youtube.com/shorts/UG0niyc9L1g) |
-| 36 | 221,280 | 881,775 | 0.0 | 0.01 | 21s | HistoMax (63,300) 🔥 | [Countries that Grew Bigger Overtime🗿Part-2 #shorts #geography #educati](https://youtube.com/shorts/alB0VmeAHi0) |
-| 37 | 220,075 | 409,166 | 0.23 | 0.002 | 14s | Mapsnap 2.0 (3,530) 🔥 | [Does Russia + USA + India Fit Inside Africa?! 🇷🇺🇺🇸🇮🇳🤯 (True Size Map)](https://youtube.com/shorts/eOJ6bwpM5KQ) |
-| 38 | 218,587 | 386,432 | 1.01 | 0.005 | 40s | Fact Side (4,650,000) | [India का Flag पहेले कुछ अलग ही दिखता था | History of Indian Flag #shor](https://youtube.com/shorts/eciMgb2QgjQ) |
-| 39 | 215,546 | 1,089,942 | 3.38 | 0.043 | 110s | Mapa Ball (783,000) | [🇲🇽 RUSSIA FORGOT MEXICO'S SECRET POWER! 😱🔥 #Countryballs #shorts](https://youtube.com/shorts/iDF4_1N7BpY) |
-| 40 | 213,759 | 364,042 | 0.36 | 0.016 | 13s | ClownZ (104,000) | [CountryPastPencil Türkiye  #countryballs  #map](https://youtube.com/shorts/e9lDXFK3kts) |
+| 1 | 1,319,698 | 539,019 | 0.55 | 0.019 | 11s | GeoTurkAnimation (1,110,000) | [Countries Biggest EXTENT! 🔥 #countryballs](https://youtube.com/shorts/jyNthiJVjQQ) |
+| 2 | 1,184,638 | 7,456,152 | 2.21 | 0.025 | 93s | Satishh GO VIRAL (97,300) 🔥 | [Fastest Growing YouTube Creators in India 🚀🔥](https://youtube.com/shorts/dzucjHGeeWc) |
+| 3 | 1,064,561 | 711,572 | 0.0 | 0.001 | 36s | Crazy Facts Hindi (198,000) | [Who Is the Richest Person in Your State? 🇮🇳](https://youtube.com/shorts/eQrXa4YICWE) |
+| 4 | 946,325 | 6,423,352 | 3.34 | 0.019 | 42s | Kuldeep Singhania Shorts (17,700,000) | [Indian Kids are SuperHumans 😮❤️ | Kuldeep Singhaniaa #shorts](https://youtube.com/shorts/gq7WB-g1nSc) |
+| 5 | 641,481 | 2,130,872 | 0.45 | 0.011 | 13s | ClownZ (104,000) 🔥 | [CountryPastPencil Brazil  #countryballs  #map](https://youtube.com/shorts/ddOUfDfTuYE) |
+| 6 | 587,986 | 905,181 | 0.4 | 0.009 | 13s | ClownZ (104,000) 🔥 | [CountryPastPencil Brazil+Türkiye  #countryballs  #map](https://youtube.com/shorts/_PIYEATsIac) |
+| 7 | 572,997 | 746,981 | 0.63 | 0.275 | 32s | FactFleet (27,300) 🔥 | [Which Indian State Drinks the Most Tea? ☕🇮🇳 | #shorts](https://youtube.com/shorts/T8tL9-VodBc) |
+| 8 | 566,915 | 3,512,349 | 0.41 | 0.008 | 17s | Inspector Monkey (8,160) 🔥 | [Africa and North America vs Every Country in Asia and Europe: Which Is](https://youtube.com/shorts/z02LbFe1yEo) |
+| 9 | 542,839 | 489,399 | 1.68 | 0.132 | 25s | ACE Mappings (7,200) 🔥 | [Countries that were Invaded by the UK #countryballs #geography](https://youtube.com/shorts/qYvKwf_7LIY) |
+| 10 | 537,016 | 3,452,685 | 0.0 | 0.003 | 28s | Ms facts tamil (81,000) 🔥 | [இந்தியாவின் இந்த ₹1000 ரூபாய் நாணயத்தை நீங்கள் பார்த்து உள்ளீர்களா #fa](https://youtube.com/shorts/8bBoNBmoVuY) |
+| 11 | 427,506 | 1,601,439 | 0.0 | 0.001 | 25s | Fact By Prithvi (93,500) 🔥 | [This is South Indian sweet|| #shorts](https://youtube.com/shorts/LGlKA3SX4ZQ) |
+| 12 | 402,300 | 3,364,635 | 1.06 | 0.018 | 37s | Shubham Prakash (3,160) 🔥 | [Villagers Worshipped Them as Gods, But They Were 65 Million-Year-Old D](https://youtube.com/shorts/2fHp5Hr1lFg) |
+| 13 | 387,576 | 190,672 | 0.0 | 0.01 | 48s | Mahesh Malle (147,000) | [Real Story of India's Famous Man! #facts #factshorts #shorts](https://youtube.com/shorts/bM6TiVf5Kmo) |
+| 14 | 348,924 | 135,355 | 0.52 | 0.003 | 25s | prince maps 1k (32,400) | [हमारा भारत इतना छोटा? आख़िरी वाला देश चौंका देगा 🤯shorts #india #world](https://youtube.com/shorts/havGZtGsJBI) |
+| 15 | 330,400 | 758,787 | 0.4 | 0.0 | 15s | Sukhwinder singh Nandha (14,200) 🔥 | [#funny #trending #viral #usa #facts #shortvideo #india #animals #short](https://youtube.com/shorts/7993PyTG8eE) |
+| 16 | 309,714 | 1,700,877 | 1.54 | 0.116 | 55s | Mappies Motion Tamil (10,300) 🔥 | [🇮🇳 India vs Pakistan 2026: யார் பக்கம் யார்? 😱🔥 Who Supports Each Side](https://youtube.com/shorts/Y2yK3m9Wkfw) |
+| 17 | 308,255 | 2,611,220 | 0.92 | 0.013 | 25s | StateHuman (7,520,000) | [THEY SHOULD’VE LET GERMANY SLEEP… 🇩🇪⚠️ #countryballs #countryhumans](https://youtube.com/shorts/wPJ9ZfoD-vY) |
+| 18 | 298,976 | 134,243 | 0.42 | 0.007 | 16s | Map Contest (501) 🔥 | [How Many Countries Fit on the Moon? (True Size) #shorts](https://youtube.com/shorts/aX250wBxYP0) |
+| 19 | 298,865 | 987,589 | 1.62 | 0.019 | 43s | SoyTierraBoy (1,000,000) | [Países Que Caben Dentro de Argentina 🤯#countryballs](https://youtube.com/shorts/YJWloVjF51M) |
+| 20 | 290,452 | 1,576,974 | 0.55 | 0.008 | 12s | GeoTurkAnimation (1,110,000) | [COUNTRIES REAL SIZE MAP.. 💀 #countryballs](https://youtube.com/shorts/JcyNC7rJ1_Q) |
+| 21 | 284,913 | 1,267,848 | 0.69 | 0.009 | 12s | GeoTurkAnimation (1,110,000) | [COUNTRIES REAL SIZE MAP.. 💀 #countryballs](https://youtube.com/shorts/wd9BnD4vmLI) |
+| 22 | 283,803 | 2,344,244 | 0.7 | 0.015 | 24s | 8BitTales (22,000) 🔥 | [Asia vs the Americas: FIGHT! Who's bigger?](https://youtube.com/shorts/9qsVTLGYd4M) |
+| 23 | 275,449 | 430,248 | 0.0 | 0.01 | 33s | AH GRID (76,800) 🔥 | [Top 10 Largest Countries in the World 🌎 | Where Is Pakistan? #facts #m](https://youtube.com/shorts/_lB2bo-E8EI) |
+| 24 | 263,192 | 1,176,663 | 0.39 | 0.007 | 13s | ClownZ (104,000) 🔥 | [CountryPastPencil Mexico  #countryballs  #map](https://youtube.com/shorts/x8swvss0bZs) |
+| 25 | 260,701 | 2,170,413 | 1.29 | 0.002 | 138s | Info Spirit (375,000) 🔥 | [भारत की 10 ऐसी जगहें, जिन्हें देखकर आंखों पर यकीन नहीं होगा! 😱🇮🇳](https://youtube.com/shorts/12dI6K2AR8w) |
+| 26 | 259,140 | 1,914,563 | 2.46 | 0.037 | 90s | Fact Kawsar  (261,000) 🔥 | [5 Most Expensive & Rare Fruits in India! 😱🍇 #Shorts #RareFruits #Amazi](https://youtube.com/shorts/d59CpRpO1C0) |
+| 27 | 258,173 | 1,210,286 | 0.96 | 0.057 | 59s | NoTCountryballTF  (12,500) 🔥 | [Building the Ultimate Alliance: NATO Edition 🛡️✨ #countryballs #simula](https://youtube.com/shorts/EhXjRGyrOZg) |
+| 28 | 255,611 | 375,933 | 0.26 | 0.002 | 8s | ClownZ (104,000) | [Country lost territories 3 #countryballs #map](https://youtube.com/shorts/Xtamy5zJeSU) |
+| 29 | 254,827 | 323,069 | 0.94 | 0.125 | 11s | Mapper_from.greece (167,000) | [🧒🎬❄️#map #geography #christmas #mapper #maps #mapping #geography #geo ](https://youtube.com/shorts/fcgPGRVtJb0) |
+| 30 | 249,535 | 1,619,931 | 1.68 | 0.043 | 56s | Mappies Motion Tamil (10,300) 🔥 | [🇮🇳 INDIA vs CHINA 🇨🇳 கடைசியில ஜெயிச்சது யாரு?! 💀🔥 #shorts #tamil #tami](https://youtube.com/shorts/LB1DBS3izaY) |
+| 31 | 246,373 | 1,684,275 | 3.53 | 0.038 | 41s | Vicky Rajput (100,000) 🔥 | [भारत की सबसे खतरनाक टीचर 🤯 | #education #science #shorts](https://youtube.com/shorts/oudO_fOAW2w) |
+| 32 | 242,952 | 1,572,165 | 0.99 | 0.006 | 17s | Gosudarst (1,340,000) | [WHICH COUNTRIES GOT BIGGER? 📏 #countryballs](https://youtube.com/shorts/eXUund_dv4U) |
+| 33 | 242,602 | 442,779 | 0.48 | 0.015 | 27s | SuperSpy (39,300) 🔥 | [Countries That Used to Be WAY Bigger](https://youtube.com/shorts/pfW5n5HFvHU) |
+| 34 | 232,695 | 1,012,792 | 0.48 | 0.066 | 34s | Pale Blue Pixel (5,800) 🔥 | [🇧🇩 BANGLADESH DOESN'T NEED INDIA… 🇮🇳💀](https://youtube.com/shorts/BxY75my6KRM) |
+| 35 | 232,289 | 555,384 | 0.0 | 0.059 | 79s | motivational kerala (14,400) 🔥 | [ഇന്ത്യയിൽ ഏറ്റവും കൂടുതൽ ഹിന്ദുക്കളുള്ള 5 സംസ്ഥാനങ്ങൾ ഏതൊക്കെയാണ്? | #](https://youtube.com/shorts/oNAzy6hGGIY) |
+| 36 | 229,792 | 348,737 | 0.0 | 0.011 | 15s | BE KIND PAK (56,100) 🔥 | [Countries That Grew Bigger Overtime #history #geographythroughmaps #ed](https://youtube.com/shorts/uDx2aYTz8kk) |
+| 37 | 224,281 | 480,137 | 0.44 | 0.013 | 13s | Inspector Monkey (8,160) 🔥 | [Can All of Europe + Oceania Fit Inside Russia? #countryballs #mapanima](https://youtube.com/shorts/MbxFqYNJplM) |
+| 38 | 220,724 | 1,207,615 | 0.35 | 0.02 | 13s | ClownZ (104,000) 🔥 | [CountryPastPencil  #countryballs  #map](https://youtube.com/shorts/15GMDRvPN1s) |
+| 39 | 216,166 | 2,078,163 | 0.0 | 0.034 | 60s | Beyond.headlinesq  (10,500) 🔥 | [Most Richest Teacher of india 😱 #shorts #facts](https://youtube.com/shorts/HjQaSmLrteI) |
+| 40 | 212,974 | 1,182,971 | 0.51 | 0.039 | 21s | q_404_p (7,950) 🔥 | [Countries And Their National Animals🔥 #mapping #shorts #geography](https://youtube.com/shorts/gXQ0ekqPJXQ) |
 
 ## What people comment on the top Shorts
 
-**CountryPastPencil Brazil+Türkiye  #countryballs  #map** (73 comments)
+**Countries Biggest EXTENT! 🔥 #countryballs** (105 comments)
+- Which countries next? Comment down here 👇😄 Also disclaimer : there's animation error, I'm sorry.. I should've put Peru and not Poland there 🙏
+- 
+- W Edits 🔥
+- The song is great! What's it called?😅
+- Do somphing with Poland pls
+
+**Fastest Growing YouTube Creators in India 🚀🔥** (1,895 comments)
+- YouTube walo se kya kehna chahoge????
+- Legend notice shinchan on bottom 😂
+- Where is Zack the stranger
+- My favourite the roamer Amit and Harsh Pushptode❤❤
+- This legend
+
+**Who Is the Richest Person in Your State? 🇮🇳** (7 comments)
+- Aap bhi bahut amir hai bhai
+- Kerala ka galat hain. Amir aadmi yusufali hain. Lulu group
+- ❤❤❤
+- Madhya Pradesh ka sabse Amir aadami kaun hai
+- Rajasthan ka
+
+**Indian Kids are SuperHumans 😮❤️ | Kuldeep Singhaniaa #shorts** (1,246 comments)
+- Creativity on peak level
+- Ham khud Ghar walon ke liye taklif hai😂😂😂😂
+- Salute h is bande ko
+- Engineering isko kehte hai bhai. Equations ratna ya exams ki taiyaari karne ke bajaye nature aur necessity ko dhyan rakhte hue invention karna zaroori hai.
+- Bacha ❌❌❌❌ Engineer ✅✅✅✅
+
+**CountryPastPencil Brazil  #countryballs  #map** (238 comments)
+- 
+- 
+- Es bien bonito
+- Guiana From France:😂😂😂😂😂😂😂Do you really think Q is yours?!
+- O cara se existisse 1 bilhão de reais para cada um
+
+**CountryPastPencil Brazil+Türkiye  #countryballs  #map** (78 comments)
 - 
 - 
 - They are strong
-- Brazil noob TÜRKİYE Pro ve kral diyenler
 - Türkiye or Brazil?
+- Brazil noob TÜRKİYE Pro ve kral diyenler
 
-**Journey from Kanyakumari, India's Southern Tip, to Antarctica | What L** (267 comments)
-- India Ka map wrong kindly correct it
-- Ye baat somnath (gujarat) se try kro😊
-- श्री सोमनाथ जी मंदिर पर लगे बाण स्तंभ की दिशा में चलो सत्य है ! ऋषि मुनियों ने हजारों साल पहले ही बता दिया था !
-- अपना घर है सबसे प्यारा 👌
-- अगर आप हमारे प्रिय भारत से हो तो मेरे प्यारे भारतवासी आपको अपने देश के मैप को अच्छे से दिखाना चाहिए।
-
-**CountryPastPencil Brazil  #countryballs  #map** (234 comments)
-- 
-- 
-- O cara se existisse 1 bilhão de reais para cada um
-- "Não sabia que a Guiana Francesa faz parte do Brasil"
-- Es bien bonito
+**Which Indian State Drinks the Most Tea? ☕🇮🇳 | #shorts** (2,054 comments)
+- Punja on top 📝
+- Bihar mein kyun hamare tension mein bhi chai Pi jaati Hai😂
+- Up on top
+- 👇 Karnataka India 🫡😊❤🎉
+- Odisha ke log 24 hours gharme chai piete he
 
 **Africa and North America vs Every Country in Asia and Europe: Which Is** (287 comments)
 - Bro, why doesn't Indonesia participate even though Indonesia is Asia and its area is around 1 million
-- Did you put Brunei?
+- Asia and Europe are connected, while Africa is a very large island surrounded by the sea, as are the Americas.
 - Did you put Singapore??
 - Try Asia + south America and Africa plus North
-- Asia and Europe are connected, while Africa is a very large island surrounded by the sea, as are the Americas.
+- Did you put Brunei?
 
-**இந்தியாவின் இந்த ₹1000 ரூபாய் நாணயத்தை நீங்கள் பார்த்து உள்ளீர்களா #fa** (84 comments)
+**Countries that were Invaded by the UK #countryballs #geography** (645 comments)
+- Yo Churchill was js saying shi 😭✌️
+- "Underidoderidoderiododeridoo" Inspiring, truly.
+- "Underdoderidoderiododederidoo" Inspiring words from UK.
+- "underidoderiidoderiododeridoo" Yes uk, you are correct with that.
+- Its interesting how many places got invaded by the uk
+
+**இந்தியாவின் இந்த ₹1000 ரூபாய் நாணயத்தை நீங்கள் பார்த்து உள்ளீர்களா #fa** (87 comments)
 - இது ஒரு AI நாணயம் அதுனால யாருக்குமே கிடைக்காது ஏன் என்றால் 550 நாணயம் 500 ஆக மாறியது 😅
 - அது 1 ஞாபகம அச்சடிச்சி அவர்களை பெருமை படுத்துற வகைல மட்டும் அச்சடிச்சது எனக்கு 2024 லயே எனக்கு தெரியும்
 - மக்கள் பயன்பாட்டில் வராத ஒன்று நாணயமே இல்லை...
-- Bro oru coin 7k kita varum ...enkita Iruku.idha neegnga india mint website la vaangikalam
-- 550 coin la irukah 😂 adhu epdi thimingalam😅
-
-**This is South Indian sweet|| #shorts** (9 comments)
-- 
-- Yes it is too much tasty
-- Esithai ka name kya hai
-- Mara jaise garibon ke pass hi kyon aise video atta hai 💔
-- Vai plastic ka polithin to nhi kha liya na 😂
-
-**Villagers Worshipped Them as Gods, But They Were 65 Million-Year-Old D** (616 comments)
-- ❤️ आपका एक Like और Subscribe मुझे ऐसी ही मज़ेदार और जानकारी से भरी Videos बनाने के लिए प्रेरित करता है। अपना प्यार और सपोर्ट बनाए रखें! 🙏❤️
-- Jo bhi dik jaye sab bhagawan hai 😅😅😅😅😅😅😅😅
-- Dinosaur 🦕❎ Dineswar ✅
-- They literally proved “ Karn -karn me bagwann 😂
-- Bhai wo adiwasi log h unke liye nature ki har chiz me bhagwan h 😅😅
-
-**#funny #trending #viral #usa #facts #shortvideo #india #animals #short** (1 comments)
-- In
-
-**Which Indian State Drinks the Most Tea? ☕🇮🇳 | #shorts** (1,099 comments)
-- Up on top
-- Assam ❤
-- Madhya Pradesh
-- PUNJAB❤
-- Up on top ❤😊
-
-**Top 10 Largest Countries in the World 🌎 | Where Is Pakistan? #facts #m** (43 comments)
-- Country badi hona sa kuch nahi hota kyunkay refeal girana sa bhot kuch hoa ha😂
-- Size dose not matter bro BRVE army and brve people matter ❤
-- ❤❤❤
-- 
-- 1
+- ராஜ ராஜன் நாணயம் ராஜ கஜானா வசம் 🎉
+- வாங்க முடியுமா. எப்படி வாங்குவது.நன்றி
 
 ## Our latest uploads
 
 | Published | Age (days) | Len | Views | Likes | Comments | Title |
 |---|---|---|---|---|---|---|
-| 2026-12-10 | 0.2 | 24s | 32 | 2 | 0 | Are Most of India's Phones Made in China? 📱 |
-| 2026-12-10 | 0.3 | 18s | 391 | 6 | 0 | Which Indian Language Makes the Most Films? 🎬 |
-| 2026-12-09 | 0.8 | 18s | 1,234 | 10 | 0 | How Many Indias Fit Inside Russia? 🗺️ |
-| 2026-12-09 | 1.1 | 24s | 13 | 0 | 0 | What Did Petrol Cost in India in 2005? ⛽ |
-| 2026-12-09 | 1.2 | 17s | 560 | 3 | 0 | Where Does India Grow Its Coffee? ☕ |
-| 2026-12-09 | 1.3 | 18s | 1,228 | 11 | 0 | Which Indian Metro City Gets the Most Rain? 🌧️ |
-| 2026-12-08 | 2.0 | 23s | 1,041 | 3 | 1 | Does India Have More People Than All of Africa? 🌍 |
-| 2026-12-08 | 2.0 | 17s | 1,103 | 2 | 1 | How Many European Countries Does It Take to Beat India? 🇮🇳🗺️ |
-| 2026-12-08 | 2.2 | 23s | 1,159 | 9 | 0 | How Many European Countries Fit Inside India? 🗺️ |
-| 2026-12-08 | 2.3 | 23s | 201 | 2 | 0 | How Much Milk Does India Produce Every Single Day? 🥛 |
-| 2026-12-07 | 3.3 | 23s | 41 | 0 | 0 | How Many Electric Vehicles Do Indians Buy in a Year? ⚡ |
-| 2026-12-06 | 4.3 | 24s | 117 | 0 | 0 | India's wild elephants: 22,446, counted from their dung 🐘 |
-| 2026-12-05 | 4.9 | 342s | 4 | 0 | 0 | Why Is Mobile Data So Cheap in India? ₹269 to ₹8 per GB 📱 |
-| 2026-12-05 | 5.3 | 22s | 7 | 0 | 0 | India runs 3,300 domestic flights a day, and 10% fewer than before ✈️ |
-| 2026-12-04 | 6.3 | 24s | 151 | 0 | 0 | India's Olympic medals: 41 ever, and 24 came after 2008 🏅 |
+| 2026-12-10 | 0.3 | 18s | 971 | 1 | 0 | Which European Country Is the Size of Maharashtra? 🗺️ |
+| 2026-12-10 | 0.6 | 24s | 120 | 2 | 0 | Are Most of India's Phones Made in China? 📱 |
+| 2026-12-10 | 0.8 | 18s | 1,431 | 12 | 0 | Which Indian Language Makes the Most Films? 🎬 |
+| 2026-12-09 | 1.3 | 18s | 1,774 | 10 | 0 | How Many Indias Fit Inside Russia? 🗺️ |
+| 2026-12-09 | 1.6 | 24s | 18 | 0 | 0 | What Did Petrol Cost in India in 2005? ⛽ |
+| 2026-12-09 | 1.7 | 17s | 725 | 3 | 0 | Where Does India Grow Its Coffee? ☕ |
+| 2026-12-09 | 1.8 | 18s | 1,486 | 11 | 0 | Which Indian Metro City Gets the Most Rain? 🌧️ |
+| 2026-12-08 | 2.5 | 23s | 1,043 | 3 | 1 | Does India Have More People Than All of Africa? 🌍 |
+| 2026-12-08 | 2.5 | 17s | 1,105 | 2 | 1 | How Many European Countries Does It Take to Beat India? 🇮🇳🗺️ |
+| 2026-12-08 | 2.8 | 23s | 1,161 | 9 | 0 | How Many European Countries Fit Inside India? 🗺️ |
+| 2026-12-08 | 2.8 | 23s | 201 | 2 | 0 | How Much Milk Does India Produce Every Single Day? 🥛 |
+| 2026-12-07 | 3.8 | 23s | 41 | 0 | 0 | How Many Electric Vehicles Do Indians Buy in a Year? ⚡ |
+| 2026-12-06 | 4.8 | 24s | 119 | 0 | 0 | India's wild elephants: 22,446, counted from their dung 🐘 |
+| 2026-12-05 | 5.4 | 342s | 4 | 0 | 0 | Why Is Mobile Data So Cheap in India? ₹269 to ₹8 per GB 📱 |
+| 2026-12-05 | 5.8 | 22s | 8 | 0 | 0 | India runs 3,300 domestic flights a day, and 10% fewer than before ✈️ |
