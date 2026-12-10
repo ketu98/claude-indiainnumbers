@@ -1,0 +1,320 @@
+{
+ "ep": 27,
+ "slug": "school-kids-vs-countries",
+ "format": "map",
+ "topic": "How many children go to school in India, and which countries have fewer people than that?",
+ "research": {
+  "refs": [
+   "Inspector Monkey (8,160 subs): 'Africa and North America vs Every Country in Asia and Europe: Which Is Bigger?' 3.5M views, 0.41% likes, 17 s; a race nobody can call, places piling up until the end",
+   "FactFleet (27K): 'Which Indian State Drinks the Most Tea?' 747K views, 0.63% likes, 0.275% comments, 32 s; an India question people argue about in the comments",
+   "prince maps (32K): 'Is our India this small? The last country will shock you' 135K views, 25 s; India against countries one after another, biggest surprise saved for the last one"
+  ],
+  "comment_bait": "people defend or argue about their own country's number and ask 'what about X?' (Pakistan, Brazil); end on a yes/no about a named country",
+  "ours": "Our maps get ~1,000-1,800 views (Ep 23 Indias in Russia 1,774/10 likes; Ep 24 films 1,431/12; Ep 26 Maharashtra 971 in 0.3 d) while non-map Shorts flop (Ep 25 myth 120, Ep 22 petrol 18). Still ~0 comments: end on a named yes/no question.",
+  "guess_test": {
+   "most_people_guess": "India has 'a few crore' school kids, so only small countries (Germany, the UK) would have fewer people",
+   "real_answer": "24.72 crore students (UDISE+ 2025-26): more than the whole population of Russia (14.4 cr), Bangladesh (17.4 cr), Brazil (21.2 cr) and even Nigeria (23.3 cr), Africa's most populous country",
+   "why_they_are_wrong": "crore-scale numbers feel abstract; nobody expects one country's classrooms to outnumber the 6th-most-populous country on Earth"
+  },
+  "planned_q": "q13 'How many children go to school in India?' re-angled onto its most surprising comparison (a plain count fails the wrong-guess test)"
+ },
+ "hook": {
+  "text": "India's school kids outnumber which countries?",
+  "lines": [
+   "India's",
+   "school kids",
+   "outnumber",
+   "which countries?"
+  ],
+  "stat": "24.72 crore",
+  "stat_label": "school students in India · 2025-26",
+  "map": {
+   "type": "map",
+   "view": {
+    "lon": 50,
+    "lat": 44,
+    "km": 12500
+   },
+   "highlight": [
+    {
+     "id": "IND",
+     "label": "",
+     "color": [
+      255,
+      214,
+      120
+     ],
+     "at": 0
+    },
+    {
+     "id": "DEU",
+     "label": "",
+     "color": [
+      120,
+      200,
+      255
+     ],
+     "at": 1.0
+    }
+   ]
+  }
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "TARA",
+   "say": "Germany? Easy. Even giant Russia has fewer!",
+   "cap": "Germany? Easy. Even giant RUSSIA has fewer!",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 55,
+     "lat": 30,
+     "km": 12500
+    },
+    "highlight": [
+     {
+      "id": "IND",
+      "label": "",
+      "color": [
+       255,
+       214,
+       120
+      ],
+      "at": 0
+     },
+     {
+      "id": "DEU",
+      "label": "Germany 8.4 cr",
+      "color": [
+       120,
+       200,
+       255
+      ],
+      "at": 0,
+      "label_at": [
+       2,
+       47
+      ]
+     },
+     {
+      "id": "RUS",
+      "label": "Russia 14.4 cr",
+      "color": [
+       120,
+       200,
+       255
+      ],
+      "label_at": [
+       95,
+       62
+      ],
+      "at": "RUSSIA"
+     }
+    ]
+   }
+  },
+  {
+   "spk": "REGINALD",
+   "say": "Bangladesh, seventeen crore? Still short, I'm afraid.",
+   "cap": "Bangladesh, 17 crore? Still SHORT, I'm afraid.",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 55,
+     "lat": 30,
+     "km": 12500
+    },
+    "highlight": [
+     {
+      "id": "IND",
+      "label": "",
+      "color": [
+       255,
+       214,
+       120
+      ],
+      "at": 0
+     },
+     {
+      "id": "DEU",
+      "label": "Germany 8.4 cr",
+      "color": [
+       120,
+       200,
+       255
+      ],
+      "at": 0,
+      "label_at": [
+       2,
+       47
+      ]
+     },
+     {
+      "id": "RUS",
+      "label": "Russia 14.4 cr",
+      "color": [
+       120,
+       200,
+       255
+      ],
+      "label_at": [
+       95,
+       62
+      ],
+      "at": 0
+     },
+     {
+      "id": "BGD",
+      "label": "Bangladesh 17.4 cr",
+      "color": [
+       120,
+       200,
+       255
+      ],
+      "at": "Bangladesh,",
+      "label_at": [
+       101,
+       17
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Even Nigeria loses to twenty-four point seven crore kids! Brazil or Pakistan next?",
+   "cap": "Even NIGERIA loses to 24.7 crore kids! Brazil or Pakistan next?",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 55,
+     "lat": 30,
+     "km": 12500
+    },
+    "highlight": [
+     {
+      "id": "IND",
+      "label": "",
+      "color": [
+       255,
+       214,
+       120
+      ],
+      "at": 0
+     },
+     {
+      "id": "DEU",
+      "label": "Germany 8.4 cr",
+      "color": [
+       120,
+       200,
+       255
+      ],
+      "at": 0,
+      "label_at": [
+       2,
+       47
+      ]
+     },
+     {
+      "id": "RUS",
+      "label": "Russia 14.4 cr",
+      "color": [
+       120,
+       200,
+       255
+      ],
+      "label_at": [
+       95,
+       62
+      ],
+      "at": 0
+     },
+     {
+      "id": "BGD",
+      "label": "Bangladesh 17.4 cr",
+      "color": [
+       120,
+       200,
+       255
+      ],
+      "at": 0,
+      "label_at": [
+       101,
+       17
+      ]
+     },
+     {
+      "id": "NGA",
+      "label": "Nigeria 23.3 cr",
+      "color": [
+       255,
+       140,
+       120
+      ],
+      "at": "NIGERIA",
+      "label_at": [
+       8,
+       6
+      ]
+     }
+    ],
+    "card": {
+     "kicker": "School students in India · 2025-26",
+     "big": "24.7 crore",
+     "sub": "= 247 million kids",
+     "at": "loses"
+    }
+   }
+  }
+ ],
+ "title": "India's School Kids Outnumber Which Countries? 🌍",
+ "description": "Most people guess only small countries. India had 24.72 crore students (about 247 million) in its 14.67 lakh schools in 2025-26 (UDISE+), taught by 1.03 crore teachers. That's more than the whole population of Germany (8.4 crore), Russia (14.4 crore), Bangladesh (17.4 crore) and even Nigeria (23.3 crore), Africa's most populous country (World Bank, 2024). Which one would you check next: Brazil (21.2 crore people) or Pakistan (25.1 crore)?",
+ "hashtags": [
+  "#IndianSchools",
+  "#Education",
+  "#Geography",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "how many students in india",
+   "india school students number",
+   "udise plus 2025-26",
+   "india school enrolment",
+   "india vs countries population",
+   "india school kids vs countries",
+   "indian education facts",
+   "countries smaller than india",
+   "india population facts",
+   "geography shorts"
+  ]
+ },
+ "sources": [
+  {
+   "name": "PIB Research, 'Beyond the Numbers' (Aug 2026): UDISE+ 2025-26, over 24.72 crore students, nearly 14.67 lakh schools, 1.03 crore teachers",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026817960201.pdf"
+  },
+  {
+   "name": "Analysis of UDISE+ 2025-26 data (Arun C. Mehta, July 2026): 24.72 crore students, pre-primary to higher secondary",
+   "url": "https://educationforallinindia.com/wp-content/uploads/2026/07/Analysis-of-UDISE-2025-26-Data-by-aruncmehta-educationforallinindia.pdf"
+  },
+  {
+   "name": "PIB, Ministry of Education (28 Aug 2025): UDISE+ 2024-25, teachers cross 1 crore",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2161543"
+  },
+  {
+   "name": "ThePrint (Aug 2025): enrolment 25.18 crore (2022-23) to 24.8 crore (2023-24) and 24.68 crore (2024-25), mainly falling birth rates",
+   "url": "https://theprint.in/india/education/shift-in-demography-is-hitting-indian-classrooms-school-enrolment-has-fallen-to-7-yr-low/2731023"
+  },
+  {
+   "name": "Destatis, World Bank World Development Indicators, population 2024: Germany 83.5M, Russia 143.5M, Bangladesh 173.6M, Brazil 212.0M, Nigeria 232.7M, Pakistan 251.3M",
+   "url": "https://www.destatis.de/EN/Themes/Countries-Regions/International-Statistics/Data-Topic/Tables/BasicData_Population.html?nn=21880"
+  },
+  {
+   "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
+   "url": "https://github.com/datameet/maps"
+  }
+ ]
+}

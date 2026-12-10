@@ -1,0 +1,112 @@
+[
+ {
+  "q": "How many school students did India have in 2025-26 (UDISE+)?",
+  "options": [
+   "18.4 crore",
+   "21.2 crore",
+   "24.72 crore",
+   "31 crore"
+  ],
+  "answer": 2,
+  "why": "UDISE+ 2025-26 counted 24.72 crore students, pre-primary to Class 12."
+ },
+ {
+  "q": "About how many million students is 24.72 crore?",
+  "options": [
+   "247 million",
+   "24.7 million",
+   "2.47 billion",
+   "472 million"
+  ],
+  "answer": 0,
+  "why": "1 crore is 10 million, so 24.72 crore is about 247 million."
+ },
+ {
+  "q": "Which country's population is closest to, but still below, India's school students?",
+  "options": [
+   "Germany",
+   "Nigeria",
+   "Russia",
+   "Bangladesh"
+  ],
+  "answer": 1,
+  "why": "Nigeria had about 23.3 crore people in 2024, below India's 24.72 crore students."
+ },
+ {
+  "q": "What was Russia's population in 2024 according to the World Bank?",
+  "options": [
+   "8.4 crore",
+   "17.4 crore",
+   "23.3 crore",
+   "14.4 crore"
+  ],
+  "answer": 3,
+  "why": "Russia had about 143.5 million people, or 14.4 crore."
+ },
+ {
+  "q": "Which of these countries has MORE people than India has school students?",
+  "options": [
+   "Pakistan",
+   "Brazil",
+   "Bangladesh",
+   "Nigeria"
+  ],
+  "answer": 0,
+  "why": "Pakistan had about 25.1 crore people in 2024, just above 24.72 crore."
+ },
+ {
+  "q": "How many schools did India have in 2025-26?",
+  "options": [
+   "4.2 lakh",
+   "14.67 lakh",
+   "40 lakh",
+   "1.03 crore"
+  ],
+  "answer": 1,
+  "why": "UDISE+ 2025-26 counted nearly 14.67 lakh schools."
+ },
+ {
+  "q": "About how many teachers taught in India's schools in 2025-26?",
+  "options": [
+   "25 lakh",
+   "50 lakh",
+   "1.03 crore",
+   "2.5 crore"
+  ],
+  "answer": 2,
+  "why": "UDISE+ 2025-26 counted about 1.03 crore teachers."
+ },
+ {
+  "q": "In which year did India's teacher count first cross 1 crore?",
+  "options": [
+   "2020-21",
+   "2022-23",
+   "2025-26",
+   "2024-25"
+  ],
+  "answer": 3,
+  "why": "The Ministry of Education said teachers crossed the 1 crore mark in 2024-25."
+ },
+ {
+  "q": "What was India's school enrolment in 2022-23?",
+  "options": [
+   "25.18 crore",
+   "22.1 crore",
+   "27.5 crore",
+   "24.72 crore"
+  ],
+  "answer": 0,
+  "why": "Enrolment was 25.18 crore in 2022-23 and has eased since."
+ },
+ {
+  "q": "What is the main reason given for the fall in enrolment?",
+  "options": [
+   "More home-schooling",
+   "Falling birth rates",
+   "Schools closing",
+   "Students moving abroad"
+  ],
+  "answer": 1,
+  "why": "Officials link the decline mainly to falling birth rates, so fewer children enter the first classes."
+ }
+]
