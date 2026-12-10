@@ -98,7 +98,6 @@ Source hints are starting points; always verify the latest figures.
 - How many Keralas fit inside Rajasthan? (state areas, Census of India)
 - How far is Kanyakumari from Leh by road? (NH distances, MoRTH / BRO)
 - How many Indias fit inside Russia? (World Bank land area)
-- Which country is the same size as Maharashtra? (state area vs World Bank)
 - Where does India grow its tea / coffee / apples? (Tea Board, Coffee Board, NHB state shares)
 - Where are India's tiger reserves? (NTCA list)
 - How many Sri Lankas fit inside Tamil Nadu? (areas)

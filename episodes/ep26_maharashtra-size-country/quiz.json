@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Which European country is closest in size to Maharashtra?",
+  "options": [
+   "Germany",
+   "United Kingdom",
+   "Poland",
+   "Greece"
+  ],
+  "answer": 2,
+  "why": "Poland covers 313,930 km² and Maharashtra 3,07,713 km², only about 2% apart."
+ },
+ {
+  "q": "What is Maharashtra's area according to the Government of India?",
+  "options": [
+   "3,07,713 km²",
+   "2,42,751 km²",
+   "3,53,296 km²",
+   "1,30,000 km²"
+  ],
+  "answer": 0,
+  "why": "Know India gives Maharashtra's area as 3,07,713 km², about 0.31 million km²."
+ },
+ {
+  "q": "What is Poland's total area (2025)?",
+  "options": [
+   "242,751 km²",
+   "302,068 km²",
+   "353,296 km²",
+   "313,930 km²"
+  ],
+  "answer": 3,
+  "why": "Statistics Poland gives 31,393 thousand hectares, which is 313,930 km²."
+ },
+ {
+  "q": "How does the United Kingdom's land area compare with Maharashtra?",
+  "options": [
+   "About 21% smaller",
+   "About the same",
+   "About 15% bigger",
+   "Twice as big"
+  ],
+  "answer": 0,
+  "why": "The UK has 242,751 km² of land, about 21% less than Maharashtra's 3,07,713 km²."
+ },
+ {
+  "q": "How does Germany's land area compare with Maharashtra?",
+  "options": [
+   "About 21% smaller",
+   "About 15% bigger",
+   "About the same",
+   "Three times bigger"
+  ],
+  "answer": 1,
+  "why": "Germany has 353,296 km² of land, about 15% more than Maharashtra."
+ },
+ {
+  "q": "Italy is almost as close in area as Poland. Why doesn't it sit neatly over Maharashtra?",
+  "options": [
+   "It is much bigger",
+   "It is much smaller",
+   "Its long, narrow shape",
+   "It is mostly water"
+  ],
+  "answer": 2,
+  "why": "Italy's 302,068 km² is within about 2% of Maharashtra, but its long boot shape spills outside."
+ },
+ {
+  "q": "How many people did Maharashtra have at the 2011 Census?",
+  "options": [
+   "About 3.7 crore",
+   "About 11.2 crore",
+   "About 20 crore",
+   "About 6 crore"
+  ],
+  "answer": 1,
+  "why": "The 2011 Census counted 11,23,72,972 people in Maharashtra, about 112 million."
+ },
+ {
+  "q": "How many people lived in Poland at the end of 2025?",
+  "options": [
+   "About 83 million",
+   "About 59 million",
+   "About 37.3 million",
+   "About 112 million"
+  ],
+  "answer": 2,
+  "why": "Statistics Poland counted 37,333 thousand people as of 31 December 2025."
+ },
+ {
+  "q": "Roughly how many times more people does Maharashtra have than Poland?",
+  "options": [
+   "About the same",
+   "About 1.5 times",
+   "About 5 times",
+   "About 3 times"
+  ],
+  "answer": 3,
+  "why": "11.24 crore (112 million) against 37.3 million is about 3 times as many."
+ },
+ {
+  "q": "About how far apart are Maharashtra and Poland in area?",
+  "options": [
+   "About 2%",
+   "About 10%",
+   "About 25%",
+   "About 50%"
+  ],
+  "answer": 0,
+  "why": "Maharashtra is 3,07,713 km² and Poland 313,930 km², a difference of about 2%."
+ }
+]
