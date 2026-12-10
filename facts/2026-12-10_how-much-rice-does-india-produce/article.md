@@ -20,7 +20,7 @@ Rice output has grown about four and a half times since 1960-61 (calculated), he
 | 2024-25 | 150.18 | Agriculture Ministry, final estimates |
 | 2025-26 | 155.15 | Agriculture Ministry, final estimates (PIB) |
 
-Between 2014-15 and 2025-26 alone, production rose by about 47% (calculated). The 2024-25 harvest alone was 12.36 million tonnes larger than the year before.
+Between 2014-15 and 2025-26 alone, production rose by about 47% (calculated). The 2024-25 harvest was 12.36 million tonnes larger than the year before.
 
 ## How does India compare with the world?
 
