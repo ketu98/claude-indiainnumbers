@@ -1,0 +1,112 @@
+[
+ {
+  "q": "According to TRAI, how many wired broadband connections did India have at the end of October 2026?",
+  "options": [
+   "19.98 million",
+   "49.28 million",
+   "69.3 million",
+   "104 million"
+  ],
+  "answer": 1,
+  "why": "TRAI counted 49.28 million wired broadband connections in October 2026."
+ },
+ {
+  "q": "Roughly what share of India's 1,114 million broadband connections are fixed (wired or fixed wireless)?",
+  "options": [
+   "1%",
+   "25%",
+   "6%",
+   "40%"
+  ],
+  "answer": 2,
+  "why": "69.26 million of 1,114 million is about 6.2% (calculated); the rest are mobile."
+ },
+ {
+  "q": "By how much did fixed wireless (FWA) connections grow between October 2025 and October 2026?",
+  "options": [
+   "10%",
+   "19%",
+   "104%",
+   "52%"
+  ],
+  "answer": 3,
+  "why": "They rose from 13.18 million to 19.98 million, up 52% (calculated)."
+ },
+ {
+  "q": "How many 5G FWA users did India have in October 2026, according to TRAI?",
+  "options": [
+   "13.72 million",
+   "9.91 million",
+   "5.81 million",
+   "44.82 million"
+  ],
+  "answer": 0,
+  "why": "TRAI counted 13.72 million 5G FWA users, up from 9.91 million a year earlier."
+ },
+ {
+  "q": "Which operator has the most wired broadband connections in India?",
+  "options": [
+   "Bharti Airtel",
+   "BSNL",
+   "ACT",
+   "Reliance Jio"
+  ],
+  "answer": 3,
+  "why": "Jio had 15.02 million wired connections in October 2026, ahead of Airtel's 11.71 million."
+ },
+ {
+  "q": "What share of 5G FWA users does Jio have?",
+  "options": [
+   "30%",
+   "50%",
+   "70%",
+   "90%"
+  ],
+  "answer": 2,
+  "why": "Jio had 9.61 million of the 13.72 million 5G FWA users, about 70%."
+ },
+ {
+  "q": "What share of 5G FWA users live in rural areas?",
+  "options": [
+   "12%",
+   "52%",
+   "30%",
+   "75%"
+  ],
+  "answer": 1,
+  "why": "TRAI says 7.13 million 5G FWA users, 52%, are rural."
+ },
+ {
+  "q": "How much did 5G FWA grow in the single month of October 2026?",
+  "options": [
+   "5.40%",
+   "14.30%",
+   "2.78%",
+   "0.83%"
+  ],
+  "answer": 3,
+  "why": "It grew just 0.83% (112,549 users), down from 5.40% in October 2025."
+ },
+ {
+  "q": "Whose wired broadband base grew fastest in the year to October 2026?",
+  "options": [
+   "Airtel",
+   "Jio",
+   "BSNL",
+   "Kerala Vision"
+  ],
+  "answer": 0,
+  "why": "Airtel's wired base grew 18.2% against Jio's 12.0% (calculated from TRAI data)."
+ },
+ {
+  "q": "In the past year, which added more connections: wired broadband or fixed wireless?",
+  "options": [
+   "Wired, by 10 million",
+   "Both added the same",
+   "Fixed wireless: 6.8 million vs 4.46 million",
+   "Neither grew"
+  ],
+  "answer": 2,
+  "why": "Fixed wireless added 6.8 million connections and wired lines 4.46 million (calculated)."
+ }
+]
