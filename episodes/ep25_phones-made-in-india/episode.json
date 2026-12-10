@@ -147,5 +147,23 @@
   "slot": "Daily",
   "voice": "VEDA",
   "kind": "short"
+ },
+ "upload": {
+  "video_id": "MZ8cEsIbhu4",
+  "url": "https://youtube.com/shorts/MZ8cEsIbhu4",
+  "video_file": "2026-12-10_09-51_ep25_phones-made-in-india_veda.mp4",
+  "slot": "13:30",
+  "slot_mode": "fixed",
+  "uploaded": "2026-12-10 10:21",
+  "publish_at": "2026-12-10T13:30+05:30",
+  "title": "Are Most of India's Phones Made in China? 📱",
+  "hashtags": [
+   "#MadeInIndia",
+   "#Smartphone",
+   "#India",
+   "#Shorts",
+   "#IndiaInNumbers"
+  ],
+  "error": null
  }
 }
