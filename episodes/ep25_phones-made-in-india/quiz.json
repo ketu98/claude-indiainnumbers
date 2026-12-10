@@ -1,0 +1,12 @@
+[
+ {"q": "What share of the mobile phones India uses are made in India (Sep 2026)?", "options": ["About 50%", "99.2%", "About 75%", "About 25%"], "answer": 1, "why": "The Electronics Secretary said India meets about 99.2% of its own mobile phone demand."},
+ {"q": "What share of the phones India needed did it import in 2014-15?", "options": ["10%", "40%", "75%", "99%"], "answer": 2, "why": "India imported 75% of the units it needed in 2014-15."},
+ {"q": "How many mobile manufacturing units did India have in 2014?", "options": ["2", "20", "120", "300"], "answer": 0, "why": "India had only 2 mobile manufacturing units in 2014."},
+ {"q": "Roughly how many mobile manufacturing units does India have now?", "options": ["About 30", "About 100", "About 200", "More than 300"], "answer": 3, "why": "The number grew from 2 to more than 300."},
+ {"q": "About how many mobile phones does India make a year?", "options": ["3 crore", "32 to 33 crore", "100 crore", "8 crore"], "answer": 1, "why": "India makes around 32 to 33 crore phones a year."},
+ {"q": "What were India's mobile phone exports worth in 2014-15?", "options": ["About ₹1,500 crore", "About ₹15,000 crore", "About ₹1.5 lakh crore", "Nothing at all"], "answer": 0, "why": "Exports were about ₹1,500 crore in 2014-15."},
+ {"q": "What were India's mobile phone exports worth in 2025-26?", "options": ["About ₹25,900 crore", "About ₹59,000 crore", "About ₹2.59 lakh crore", "About ₹25 lakh crore"], "answer": 2, "why": "Exports reached about ₹2.59 lakh crore in 2025-26."},
+ {"q": "Roughly how much did phone exports grow from 2014-15 to 2025-26?", "options": ["2 times", "10 times", "50 times", "About 170 times"], "answer": 3, "why": "₹1,500 crore to ₹2.59 lakh crore is roughly 170 times."},
+ {"q": "What was the value of India's mobile phone production in 2025-26?", "options": ["₹18,000 crore", "₹6.27 lakh crore", "₹62.7 lakh crore", "₹1.9 lakh crore"], "answer": 1, "why": "Production grew from ₹18,000 crore in 2014-15 to ₹6.27 lakh crore in 2025-26."},
+ {"q": "Where does the government rank India among the world's mobile phone makers?", "options": ["First", "Fifth", "Tenth", "Second"], "answer": 3, "why": "The government describes India as the second-largest mobile phone manufacturer in the world."}
+]

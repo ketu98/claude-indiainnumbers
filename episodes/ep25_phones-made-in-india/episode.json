@@ -1,0 +1,141 @@
+{
+ "ep": 25,
+ "slug": "phones-made-in-india",
+ "topic": "Are most of the phones Indians use made in China, or in India?",
+ "format": "myth",
+ "research": {
+  "refs": [
+   "Ms facts tamil (80K): '₹1000 coin of India, have you seen it?' 3.1M views, 28 s; an everyday object Indians hold, a belief to check, comments ask 'is it real / where do I get one'",
+   "Inspector Monkey (8K subs): 'Africa and North America vs Every Country in Asia and Europe: Which Is Bigger?' 3.5M views, 17 s; nobody can call the answer, it lands at the end",
+   "Map Kahani (4.6K subs): 'Journey from Kanyakumari to Antarctica' 3.7M views, 1.68% likes; India-first framing, viewers argue in the comments"
+  ],
+  "comment_bait": "top comments argue or check things themselves ('is it real?', 'you forgot X', 'did you put Brunei?'); end on something they can check in their own hand: what does YOUR phone box say?",
+  "ours": "Ep 23 map (Indias inside Russia) 1,059 views/10 likes; Ep 22 non-map petrol 11 views; Ep 21 map coffee 510 views/2 likes; 0 comments anywhere. Two maps in a row, so a non-map today: a belief most people get wrong, the answer held to line 2, an object in the viewer's hand, ~20 s.",
+  "guess_test": {
+   "most_people_guess": "Most phones in India are made in China (Chinese brands, 'Made in China' reputation)",
+   "real_answer": "99.2% of the mobile phones India uses are made in India (Electronics Secretary, Sep 2026); in 2014-15, 75% were imported",
+   "why_they_are_wrong": "Many brands are Chinese and India imported three in four phones only ten years ago; the factories moved to India after 2014 (2 units then, 300+ now)"
+  }
+ },
+ "hook": {
+  "text": "Are most of India's phones made in China?",
+  "lines": [
+   "Are most of",
+   "India's phones",
+   "made in China?"
+  ],
+  "tease": "??% in India",
+  "stat": "99.2%",
+  "stat_label": "of India's phones made in India · 2026"
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "TARA",
+   "say": "Ten years ago, yes! Three in four were imported. India had two phone factories.",
+   "cap": "10 years ago, YES! 3 in 4 were imported. India had 2 phone factories.",
+   "visual": {
+    "type": "fact",
+    "kicker": "Phones India imported · 2014-15",
+    "big": "75%",
+    "lines": [
+     {
+      "text": "Phone factories in India, 2014: just 2",
+      "at": "factories."
+     }
+    ]
+   }
+  },
+  {
+   "spk": "REGINALD",
+   "say": "Today? Ninety-nine point two percent are made in India. Myth, old chap.",
+   "cap": "Today? 99.2% are made in INDIA. MYTH, old chap.",
+   "visual": {
+    "type": "bigstat",
+    "value": 99.2,
+    "suffix": "%",
+    "decimals": 1,
+    "label": "of phones India uses are made in India · 2026",
+    "count_at": "99.2%",
+    "then": {
+     "text": "MYTH · 300+ factories now",
+     "at": "MYTH,"
+    }
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Now India exports them. Two point six lakh crore rupees' worth last year.",
+   "cap": "Now India EXPORTS them: ₹2.59 lakh crore last year.",
+   "visual": {
+    "type": "fact",
+    "kicker": "Mobile phone exports · 2025-26",
+    "big": "₹2.59 lakh cr",
+    "lines": [
+     {
+      "text": "2014-15: about ₹1,500 crore",
+      "at": "EXPORTS"
+     },
+     {
+      "text": "About 170x more in 11 years",
+      "at": "year."
+     }
+    ]
+   }
+  },
+  {
+   "spk": "TARA",
+   "say": "Check your phone's box. Made in India or not? Comment!",
+   "cap": "Check your phone's box: Made in India or not? Comment!",
+   "visual": {
+    "type": "cta",
+    "title": "Your phone's box?",
+    "chips": [
+     "Made in India",
+     "Imported",
+     "No idea"
+    ],
+    "button": "COMMENT"
+   }
+  }
+ ],
+ "title": "Are Most of India's Phones Made in China? 📱",
+ "description": "Most people guess China. In 2014-15, India imported 75% of the mobile phones it needed and had just 2 phone factories. Today India has more than 300 mobile manufacturing units, makes 32 to 33 crore phones a year and meets 99.2% of its own demand, according to the Electronics Secretary (September 2026). Mobile phone exports grew from about ₹1,500 crore in 2014-15 to about ₹2.59 lakh crore in 2025-26. What does your phone's box say: Made in India or imported?",
+ "hashtags": [
+  "#MadeInIndia",
+  "#Smartphone",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "are phones made in india",
+   "made in india phones",
+   "mobile phones made in india percentage",
+   "india mobile manufacturing",
+   "india phone exports",
+   "india vs china phones",
+   "smartphone manufacturing india",
+   "make in india mobile",
+   "how many phones made in india",
+   "india facts"
+  ]
+ },
+ "sources": [
+  {
+   "name": "All India Radio (newsonair): Electronics Secretary S. Krishnan says India meets 99.2% of domestic mobile phone demand, 32-33 crore phones a year (24 Sep 2026)",
+   "url": "https://newsonair.gov.in/electronics-secretary-s-krishnan-says-india-meets-99-2-of-domestic-mobile-phone-demand/"
+  },
+  {
+   "name": "PIB backgrounder 'Mobiles: Catalysts of India's Digital Rise': 75% of units imported in 2014-15; 2 units in 2014, 300+ now; 2nd-largest mobile maker (18 Sep 2025)",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/sep/doc2025918639901.pdf"
+  },
+  {
+   "name": "PIB, Ministry of Electronics & IT: Rajya Sabha reply, mobile manufacturing units up from 2 to more than 300 (5 Dec 2025)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2199336"
+  },
+  {
+   "name": "The Tribune / ANI, quoting the government: mobile exports from about ₹1,500 crore (2014-15) to about ₹2.59 lakh crore (2025-26); production ₹18,000 crore to ₹6.27 lakh crore (29 Jul 2026)",
+   "url": "https://www.tribuneindia.com/news/business/indias-mobile-phone-exports-jump-165-fold-in-a-decade-to-rs-2-59-lakh-crore-govt/"
+  }
+ ]
+}
