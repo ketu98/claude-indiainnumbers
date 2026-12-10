@@ -1,5 +1,21 @@
 {
- "hero": {"big": "99.2%", "label": "of the phones India uses are made in India (2026)"},
- "flow": {"title": "How India went from importing phones to exporting them", "steps": ["2014-15: 75% of phones imported, 2 factories", "Phone makers open assembly units in India", "300+ units, 32-33 crore phones a year", "99.2% of demand met at home", "Exports reach about ₹2.59 lakh crore (2025-26)"]},
- "photos": ["smartphone assembly line India", "mobile phone factory Noida", "smartphone circuit board manufacturing"]
+ "hero": {
+  "big": "99.2%",
+  "label": "of the phones India uses are made in India (2026)"
+ },
+ "flow": {
+  "title": "How India went from importing phones to exporting them",
+  "steps": [
+   "2014-15: 75% of phones imported, 2 factories",
+   "Phone makers open assembly units in India",
+   "300+ units, 32-33 crore phones a year",
+   "99.2% of demand met at home",
+   "Exports reach about ₹2.59 lakh crore (2025-26)"
+  ]
+ },
+ "photos": [
+  "smartphone",
+  "mobile phone factory",
+  "printed circuit board"
+ ]
 }
