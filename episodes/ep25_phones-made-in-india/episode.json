@@ -137,5 +137,15 @@
    "name": "The Tribune / ANI, quoting the government: mobile exports from about ₹1,500 crore (2014-15) to about ₹2.59 lakh crore (2025-26); production ₹18,000 crore to ₹6.27 lakh crore (29 Jul 2026)",
    "url": "https://www.tribuneindia.com/news/business/indias-mobile-phone-exports-jump-165-fold-in-a-decade-to-rs-2-59-lakh-crore-govt/"
   }
- ]
+ ],
+ "github": {
+  "issue": 26,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-10_09-51_ep25_phones-made-in-india_veda.mp4",
+  "video_file": "2026-12-10_09-51_ep25_phones-made-in-india_veda.mp4",
+  "path": "videos/2026-12/2026-12-10_09-51_ep25_phones-made-in-india_veda.mp4",
+  "made": "2026-12-10 09:51",
+  "slot": "Daily",
+  "voice": "VEDA",
+  "kind": "short"
+ }
 }
