@@ -1,0 +1,161 @@
+{
+ "slug": "how-much-rice-does-india-produce",
+ "title": "How much rice does India produce?",
+ "date": "2026-12-10",
+ "category": "food",
+ "topic": "rice",
+ "charts": [
+  {
+   "type": "bigstat",
+   "value": 155.15,
+   "decimals": 2,
+   "suffix": " million tonnes",
+   "label": "rice produced in India in 2025-26, a record",
+   "then": {
+    "text": "Agriculture Ministry final estimates (PIB, 26 Nov 2026)"
+   }
+  },
+  {
+   "type": "bars",
+   "title": "India's rice production over time",
+   "subtitle": "million tonnes · RBI Handbook (to 2014-15), Agriculture Ministry final estimates",
+   "unit": " Mt",
+   "decimals": 1,
+   "items": [
+    [
+     "1960-61",
+     34.58
+    ],
+    [
+     "1980-81",
+     53.63
+    ],
+    [
+     "2000-01",
+     84.98
+    ],
+    [
+     "2014-15",
+     105.48
+    ],
+    [
+     "2023-24",
+     137.82
+    ],
+    [
+     "2024-25",
+     150.18
+    ],
+    [
+     "2025-26",
+     155.15
+    ]
+   ],
+   "highlight": 6
+  },
+  {
+   "type": "vs",
+   "title": "India vs China, rice production",
+   "subtitle": "million tonnes · Agriculture Ministry, Jan 2026 (News On AIR)",
+   "a": [
+    "India",
+    150.18
+   ],
+   "b": [
+    "China",
+    145.28
+   ],
+   "unit": " Mt",
+   "decimals": 2,
+   "highlight": "a",
+   "pill": {
+    "text": "India is now No. 1"
+   }
+  },
+  {
+   "type": "fact",
+   "kicker": "Rice exports, 2024-25 · Commerce Ministry, DGCIS",
+   "big": "₹1 lakh crore+",
+   "lines": [
+    {
+     "text": "About 20.2 million tonnes shipped (US$12.5 billion)"
+    },
+    {
+     "text": "About 38% of world rice exports (IREF)"
+    }
+   ]
+  },
+  {
+   "type": "vs",
+   "title": "Rice yield per hectare, 2024-25",
+   "subtitle": "milled tonnes per hectare · USDA (via ThePrint)",
+   "a": [
+    "India",
+    2.92
+   ],
+   "b": [
+    "China",
+    5.01
+   ],
+   "unit": " t/ha",
+   "decimals": 2,
+   "highlight": "a",
+   "pill": {
+    "text": "China gets 72% more per hectare (calculated)"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "PIB — Final estimates of 2025-26 production of major crops (26 Nov 2026)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2342093"
+  },
+  {
+   "name": "PIB — Third advance estimates 2024-25 (28 May 2025)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2132263"
+  },
+  {
+   "name": "Global Agriculture — 2024-25 final estimate: rice 150.18 million tonnes (21 Nov 2025)",
+   "url": "https://www.global-agriculture.com/global-agriculture/indias-foodgrain-output-jumps-nearly-8-to-357-73-million-tonnes-in-2024-25-shows-final-estimate/"
+  },
+  {
+   "name": "News On AIR — India becomes world's largest rice producer (5 Jan 2026)",
+   "url": "https://www.newsonair.gov.in/india-becomes-worlds-largest-rice-producer-says-union-agriculture-minister-shivraj-singh-chouhan"
+  },
+  {
+   "name": "USA Rice — USDA projects India will pass China in rice production (15 Apr 2025)",
+   "url": "https://www.usarice.com/news-and-events/publications/usa-rice-daily/article/usa-rice-daily/2025/04/15/usda-wasde-report-projects-india-will-dethrone-china-as-world-s-largest-rice-producer"
+  },
+  {
+   "name": "ThePrint — India looks to hit new record in rice exports (24 Nov 2025)",
+   "url": "https://theprint.in/economy/172-countries-counting-india-looks-to-hit-new-record-in-rice-exports-but-theres-a-flip-side/2790840/"
+  },
+  {
+   "name": "UkrAgroConsult / Rural Voice — Rice exports exceed Rs 1 lakh crore (28 May 2025)",
+   "url": "https://ukragroconsult.com/en/news/indias-agricultural-exports-rise-by-6-47-rice-exports-exceed-rs-1-lakh-crore/"
+  },
+  {
+   "name": "RBI Handbook of Statistics — Table 18: Agricultural production, foodgrains",
+   "url": "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=17151"
+  }
+ ],
+ "hero": {
+  "big": "155 Mt",
+  "label": "rice produced in India in 2025-26, a record (Agriculture Ministry)"
+ },
+ "flow": {
+  "title": "How India became the world's biggest rice grower",
+  "steps": [
+   "Green Revolution seeds and irrigation lift yields from the 1960s",
+   "Output grows from 34.6 Mt (1960-61) to 105.5 Mt (2014-15)",
+   "Record 150.18 Mt in 2024-25 overtakes China's 145.28 Mt",
+   "2025-26 sets a new record: 155.15 Mt",
+   "Surplus feeds free-grain schemes and about 20 Mt of exports a year"
+  ]
+ },
+ "photos": [
+  "paddy field India",
+  "rice transplanting India",
+  "rice harvest Punjab"
+ ]
+}

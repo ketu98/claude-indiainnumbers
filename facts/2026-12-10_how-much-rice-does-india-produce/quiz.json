@@ -1,0 +1,112 @@
+[
+ {
+  "q": "According to the Agriculture Ministry's final estimates, how much rice did India produce in 2025-26?",
+  "options": [
+   "105.48 million tonnes",
+   "137.82 million tonnes",
+   "150.18 million tonnes",
+   "155.15 million tonnes"
+  ],
+  "answer": 3,
+  "why": "155.15 million tonnes, a record (PIB, 26 Nov 2026)."
+ },
+ {
+  "q": "Which country did India overtake to become the world's largest rice producer?",
+  "options": [
+   "China",
+   "Indonesia",
+   "Bangladesh",
+   "Thailand"
+  ],
+  "answer": 0,
+  "why": "India's 150.18 Mt in 2024-25 passed China's 145.28 Mt."
+ },
+ {
+  "q": "How much rice did India produce in 2024-25 (final estimate)?",
+  "options": [
+   "120.0 million tonnes",
+   "150.18 million tonnes",
+   "145.28 million tonnes",
+   "84.98 million tonnes"
+  ],
+  "answer": 1,
+  "why": "150.18 million tonnes, up from 137.82 Mt in 2023-24."
+ },
+ {
+  "q": "What was China's rice production quoted by India's Agriculture Ministry in January 2026?",
+  "options": [
+   "160.5 million tonnes",
+   "120.3 million tonnes",
+   "145.28 million tonnes",
+   "98.7 million tonnes"
+  ],
+  "answer": 2,
+  "why": "145.28 million tonnes, against India's 150.18."
+ },
+ {
+  "q": "About how much rice did India export in 2024-25?",
+  "options": [
+   "5 million tonnes",
+   "50 million tonnes",
+   "35 million tonnes",
+   "20.2 million tonnes"
+  ],
+  "answer": 3,
+  "why": "About 20.2 million tonnes (DGCIS data via ThePrint)."
+ },
+ {
+  "q": "India's rice export earnings in 2024-25 crossed which mark?",
+  "options": [
+   "₹1 lakh crore",
+   "₹10,000 crore",
+   "₹5 lakh crore",
+   "₹25,000 crore"
+  ],
+  "answer": 0,
+  "why": "Over ₹1 lakh crore (US$12.5 billion)."
+ },
+ {
+  "q": "Roughly what share of world rice exports does India have, according to the exporters' federation?",
+  "options": [
+   "10%",
+   "38%",
+   "60%",
+   "80%"
+  ],
+  "answer": 1,
+  "why": "About 38%, per the Indian Rice Exporters' Federation."
+ },
+ {
+  "q": "How much rice did India produce in 1960-61?",
+  "options": [
+   "12.1 million tonnes",
+   "74.29 million tonnes",
+   "34.58 million tonnes",
+   "53.63 million tonnes"
+  ],
+  "answer": 2,
+  "why": "34.58 million tonnes (RBI Handbook); output has since grown about 4.5 times."
+ },
+ {
+  "q": "What is India's milled rice yield per hectare, according to USDA?",
+  "options": [
+   "5.01 tonnes",
+   "1.10 tonnes",
+   "4.50 tonnes",
+   "2.92 tonnes"
+  ],
+  "answer": 3,
+  "why": "2.92 t/ha, against China's 5.01 t/ha."
+ },
+ {
+  "q": "What was the buffer norm for central pool rice stocks cited by FCI data in November 2025?",
+  "options": [
+   "10.25 million tonnes",
+   "33.59 million tonnes",
+   "2.5 million tonnes",
+   "50 million tonnes"
+  ],
+  "answer": 0,
+  "why": "10.25 Mt; actual stocks were 33.59 Mt, over three times the norm."
+ }
+]
