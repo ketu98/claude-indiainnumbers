@@ -146,5 +146,15 @@
    "name": "IndexBox: world mango, mangosteen and guava market 2024, 61 million tonnes; India 26 million tonnes, 43% of global volume (FAO-based, 11 Jan 2026)",
    "url": "https://www.indexbox.io/blog/mango-and-mangosteen-world-market-overview-2024-7/"
   }
- ]
+ ],
+ "github": {
+  "issue": 29,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-11_09-52_ep28_mango-exports_veda.mp4",
+  "video_file": "2026-12-11_09-52_ep28_mango-exports_veda.mp4",
+  "path": "videos/2026-12/2026-12-11_09-52_ep28_mango-exports_veda.mp4",
+  "made": "2026-12-11 09:52",
+  "slot": "Daily",
+  "voice": "VEDA",
+  "kind": "short"
+ }
 }
