@@ -35,6 +35,19 @@
     ["q14", "Which is India's most visited monument?", "tourism", "2026-12-12"],
     ["L02", "Why is mobile data so cheap in India?", "digital", "2026-12-12"]
    ]
+  },
+  "Script_03": {
+   "title": "Week 3 (13 Dec - 19 Dec)",
+   "lines": [
+    ["q15", "One Indian village gets five times Mumbai's rain. Which one?", "weather", "2026-12-13"],
+    ["q16", "How much of India's electricity still comes from coal?", "energy", "2026-12-14"],
+    ["q17", "What did India Google the most in 2026?", "digital", "2026-12-15"],
+    ["q18", "Does Uttar Pradesh have more people than Brazil?", "geography", "2026-12-16"],
+    ["q19", "How many biryanis does India order every minute?", "food", "2026-12-17"],
+    ["q20", "How many chess grandmasters does India have now?", "sports", "2026-12-18"],
+    ["q21", "How many bird species live in India?", "nature", "2026-12-19"],
+    ["L03", "Why are Indian train tickets so cheap?", "transport", "2026-12-19"]
+   ]
   }
  }
 }
