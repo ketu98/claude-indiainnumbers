@@ -1,0 +1,12 @@
+[
+ {"q": "Roughly what share of India's mangoes were exported as fresh fruit in 2023-24?", "options": ["About 0.14%", "About 5%", "About 14%", "About 25%"], "answer": 0, "why": "32,104 tonnes out of 223.98 lakh tonnes is about 0.14%, or 1 in 700."},
+ {"q": "How many tonnes of fresh mangoes did India export in 2023-24?", "options": ["3,210 tonnes", "32,104 tonnes", "3.2 lakh tonnes", "32 lakh tonnes"], "answer": 1, "why": "Official trade data (DGCIS) show 32,104 tonnes of fresh mango exports in 2023-24."},
+ {"q": "How large was India's mango harvest in 2023-24?", "options": ["22.4 lakh tonnes", "2.24 lakh tonnes", "223.98 lakh tonnes", "2,239 lakh tonnes"], "answer": 2, "why": "The Ministry of Agriculture put 2023-24 mango production at 223.98 lakh tonnes."},
+ {"q": "What is the second advance estimate for India's 2024-25 mango crop?", "options": ["198.4 lakh tonnes", "210.0 lakh tonnes", "245.6 lakh tonnes", "228.37 lakh tonnes"], "answer": 3, "why": "The 2024-25 second advance estimate is 228.37 lakh tonnes."},
+ {"q": "About what share of the world's mangoes does India grow?", "options": ["About 10%", "About 43%", "About 70%", "About 90%"], "answer": 1, "why": "Market data based on FAO figures give India about 43% of global volume."},
+ {"q": "Which country is the largest buyer of Indian mangoes?", "options": ["United Arab Emirates", "United States", "China", "Japan"], "answer": 0, "why": "APEDA lists the UAE first among destinations, ahead of the UK and the USA."},
+ {"q": "What were India's fresh mango exports worth in 2023-24?", "options": ["About $6 million", "About $600 million", "About $60 million", "About $6 billion"], "answer": 2, "why": "Exports were worth $60.14 million, about ₹500 crore."},
+ {"q": "Which state is India's largest mango producer?", "options": ["Maharashtra", "Kerala", "Punjab", "Uttar Pradesh"], "answer": 3, "why": "Uttar Pradesh had about 26.6% of India's mango production in 2024-25."},
+ {"q": "How many tonnes of fresh mangoes did India export in 2025-26?", "options": ["About 3,200", "About 31,800", "About 3.2 lakh", "About 10 lakh"], "answer": 1, "why": "APEDA reports 31,819 tonnes worth $53.99 million in 2025-26."},
+ {"q": "Which of these is NOT counted in the fresh mango export figure?", "options": ["Alphonso sent to the UK", "Kesar sent to the USA", "Fresh mangoes sent to the UAE", "Mango pulp"], "answer": 3, "why": "Processed products such as mango pulp are counted separately from fresh mangoes."}
+]

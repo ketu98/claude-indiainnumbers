@@ -1,0 +1,150 @@
+{
+ "ep": 28,
+ "slug": "mango-exports",
+ "topic": "How many of India's fresh mangoes are exported?",
+ "format": "guess",
+ "research": {
+  "refs": [
+   "FactFleet (27K subs): 'Which Indian State Drinks the Most Tea? ☕🇮🇳' 748K views in ~1.5 days, 32 s, 0.63% likes, 0.275% comments (10x the niche); an everyday food + an India question everyone has an opinion on",
+   "Inspector Monkey (8K subs): 'Africa and North America vs Every Country in Asia and Europe: Which Is Bigger?' 3.5M views, 17 s; nobody can call the answer, it lands at the end",
+   "Fact Kawsar (261K): '5 Most Expensive & Rare Fruits in India!' 1.9M views, 2.5% likes; fruit Indians know and love pulls likes"
+  ],
+  "comment_bait": "food Shorts get people naming their own state / favourite ('my state drinks more', 'you forgot X'); end on a choice between named mango varieties so everyone has a side",
+  "ours": "Last 3: Ep 27 map (school kids) just out; Ep 26 map Maharashtra size 998 views/1 like; Ep 25 non-map phones myth 124 views at 24 s. Non-map 24 s Shorts flop (Ep 22: 19 views), 18 s ones hold: two maps in a row, so today a non-map kept as short as possible (~19 s), question with a hidden number, answer held to line 2.",
+  "guess_test": {
+   "most_people_guess": "A big share (1 in 4, 1 in 10): India is the world's #1 mango grower and Alphonso is famous abroad",
+   "real_answer": "About 1 in 700: 32,104 tonnes of fresh mangoes exported in 2023-24 out of 223.98 lakh tonnes grown (0.14%)",
+   "why_they_are_wrong": "Famous export varieties hide the scale: India eats almost its whole crop at home; exporters like Mexico ship a far bigger share"
+  }
+ },
+ "hook": {
+  "text": "How many of India's fresh mangoes go abroad?",
+  "lines": [
+   "How many of",
+   "India's fresh",
+   "mangoes go abroad?"
+  ],
+  "tease": "1 in ???",
+  "stat": "1 in 700",
+  "stat_label": "India's fresh mangoes exported · 2023-24"
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "TARA",
+   "say": "Guess first! Hint: India grows four in ten mangoes on Earth.",
+   "cap": "Guess first! Hint: India grows 4 in 10 mangoes on EARTH.",
+   "visual": {
+    "type": "fact",
+    "kicker": "India's share of the world's mangoes · 2024",
+    "big": "~43%",
+    "lines": [
+     {
+      "text": "2.24 crore tonnes grown in India (2023-24)",
+      "at": "EARTH."
+     }
+    ]
+   }
+  },
+  {
+   "spk": "REGINALD",
+   "say": "Just one in seven hundred, old chap. Point one four percent.",
+   "cap": "Just 1 in 700, old chap. 0.14%.",
+   "visual": {
+    "type": "bigstat",
+    "value": 700,
+    "prefix": "1 in ",
+    "label": "of India's mangoes go abroad fresh · 2023-24",
+    "count_at": "700,",
+    "then": {
+     "text": "= only 0.14% exported fresh",
+     "at": "0.14%."
+    }
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Thirty-two thousand tonnes went abroad. Two crore tonnes stayed home.",
+   "cap": "32,000 tonnes went abroad. 2.2 CRORE tonnes stayed home.",
+   "visual": {
+    "type": "fact",
+    "kicker": "Fresh mangoes exported · 2023-24",
+    "big": "32,104 t",
+    "lines": [
+     {
+      "text": "Stayed in India: about 2.24 crore tonnes",
+      "at": "CRORE"
+     },
+     {
+      "text": "Worth about ₹500 crore · top buyer: UAE",
+      "at": "home."
+     }
+    ]
+   }
+  },
+  {
+   "spk": "TARA",
+   "say": "Alphonso or Dasheri: which should stay home? Comment!",
+   "cap": "Alphonso or Dasheri: which should STAY home? Comment!",
+   "visual": {
+    "type": "cta",
+    "title": "Keep which one?",
+    "chips": [
+     "Alphonso",
+     "Dasheri",
+     "Langra",
+     "Kesar"
+    ],
+    "button": "COMMENT"
+   }
+  }
+ ],
+ "title": "How Many of India's Fresh Mangoes Go Abroad? 🥭",
+ "description": "Most people guess way too high. India grows about 43% of the world's mangoes: 223.98 lakh tonnes (about 22.4 million tonnes) in 2023-24, and 228.37 lakh tonnes in 2024-25 (second advance estimate). Yet it exported only 32,104 tonnes of fresh mangoes in 2023-24, worth about $60 million (around ₹500 crore): roughly 1 in every 700 mangoes, or 0.14%. The UAE is the biggest buyer. Which mango should India keep at home: Alphonso, Dasheri, Langra or Kesar?",
+ "hashtags": [
+  "#Mango",
+  "#Alphonso",
+  "#IndiaFacts",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "india mango exports",
+   "how many mangoes does india export",
+   "india mango production",
+   "india largest mango producer",
+   "alphonso mango export",
+   "mango facts india",
+   "india share of world mangoes",
+   "indian mangoes abroad",
+   "mango export percentage india",
+   "india food facts"
+  ]
+ },
+ "sources": [
+  {
+   "name": "PIB, Ministry of Commerce & Industry: Lok Sabha reply on fruit and vegetable exports, mango exports 2019-20 to 2023-24 (32,104 tonnes, $60.14 million in 2023-24; DGCIS) (4 Feb 2025)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2099814"
+  },
+  {
+   "name": "Krishi Jagran: mango production 228.37 lakh tonnes in 2024-25 (second advance estimate) and 223.98 lakh tonnes in 2023-24, Lok Sabha reply of the Ministry of Agriculture (23 Jul 2025)",
+   "url": "https://krishijagran.com/news/mango-production-estimated-at-22837-lmt-for-2024-25-govt-strengthens-support-for-farmers"
+  },
+  {
+   "name": "Global Agriculture: Ministry of Agriculture second advance estimates for horticulture 2024-25, mango 228.37 lakh tonnes vs 223.98 (26 Jun 2025)",
+   "url": "https://www.global-agriculture.com/india-region/record-growth-in-mango-production-drives-indias-2024-25-horticulture-output-agriculture-minister-shivraj-singh-chauhan-announces/"
+  },
+  {
+   "name": "APEDA, Mango product page: exports 31,819 tonnes ($53.99 million) in 2025-26; top buyers UAE, UK, USA (DGCIS)",
+   "url": "https://apeda.gov.in/Mango"
+  },
+  {
+   "name": "Business Today: India 'nearly half' of world mango production; 29,938 tonnes fresh mangoes exported in 2024-25, about $56.5 million; 12,000+ tonnes to the UAE in 2024 (26 May 2026)",
+   "url": "https://www.businesstoday.in/india/story/flying-off-the-shelves-why-indian-mangoes-are-taking-over-global-markets-533248-2026-05-26"
+  },
+  {
+   "name": "IndexBox: world mango, mangosteen and guava market 2024, 61 million tonnes; India 26 million tonnes, 43% of global volume (FAO-based, 11 Jan 2026)",
+   "url": "https://www.indexbox.io/blog/mango-and-mangosteen-world-market-overview-2024-7/"
+  }
+ ]
+}
