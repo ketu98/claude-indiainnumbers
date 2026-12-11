@@ -156,5 +156,24 @@
   "slot": "Daily",
   "voice": "VEDA",
   "kind": "short"
+ },
+ "upload": {
+  "video_id": "YLvFRj95RBQ",
+  "url": "https://youtube.com/shorts/YLvFRj95RBQ",
+  "video_file": "2026-12-11_09-52_ep28_mango-exports_veda.mp4",
+  "slot": "13:30",
+  "slot_mode": "fixed",
+  "uploaded": "2026-12-11 09:58",
+  "publish_at": "2026-12-11T13:30+05:30",
+  "title": "How Many of India's Fresh Mangoes Go Abroad? 🥭",
+  "hashtags": [
+   "#Mango",
+   "#Alphonso",
+   "#IndiaFacts",
+   "#Shorts",
+   "#India",
+   "#IndiaInNumbers"
+  ],
+  "error": null
  }
 }
