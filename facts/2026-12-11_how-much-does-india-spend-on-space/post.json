@@ -1,0 +1,174 @@
+{
+ "slug": "how-much-does-india-spend-on-space",
+ "title": "How much does India spend on space?",
+ "date": "2026-12-11",
+ "category": "space",
+ "topic": "space",
+ "charts": [
+  {
+   "type": "vs",
+   "title": "Department of Space budget",
+   "subtitle": "₹ crore · Union Budget (2014-15 as compiled by Wikipedia)",
+   "a": [
+    "2014-15",
+    5821
+   ],
+   "b": [
+    "2026-27",
+    13706
+   ],
+   "unit": " cr",
+   "decimals": 0,
+   "highlight": "b",
+   "pill": {
+    "text": "2.35x in 12 years"
+   },
+   "prefix": "₹",
+   "indian": true
+  },
+  {
+   "type": "bars",
+   "title": "Department of Space allocation by year",
+   "subtitle": "₹ crore · Union Budget, via Business Today, The Tribune, India CSR",
+   "unit": " cr",
+   "decimals": 0,
+   "items": [
+    [
+     "2025-26 budgeted",
+     13416
+    ],
+    [
+     "2025-26 revised",
+     12449
+    ],
+    [
+     "2026-27 budgeted",
+     13706
+    ]
+   ],
+   "highlight": 2,
+   "prefix": "₹",
+   "indian": true
+  },
+  {
+   "type": "bars",
+   "title": "Where the 2026-27 space money goes",
+   "subtitle": "₹ crore · ETV Bharat, from the budget documents",
+   "unit": " cr",
+   "decimals": 0,
+   "items": [
+    [
+     "Space Technology",
+     10397
+    ],
+    [
+     "Space Applications",
+     1725
+    ],
+    [
+     "Space Sciences",
+     570
+    ],
+    [
+     "INSAT systems",
+     131
+    ]
+   ],
+   "highlight": 0,
+   "prefix": "₹",
+   "indian": true
+  },
+  {
+   "type": "fact",
+   "kicker": "India vs USA · FY2026 · Space.com, Union Budget",
+   "big": "17x",
+   "lines": [
+    {
+     "text": "NASA: US$24.4 billion (about ₹2.28 lakh crore)"
+    },
+    {
+     "text": "India's Department of Space: ₹13,706 crore (about US$1.5 billion)"
+    }
+   ]
+  },
+  {
+   "type": "bigstat",
+   "value": 44,
+   "prefix": "US$",
+   "suffix": " bn",
+   "label": "India's space economy target for 2033, up from about US$8.4 billion (2% of the world market)",
+   "then": {
+    "text": "PIB, Economic Survey 2025-26"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "Business Today — Budget 2026: Department of Space gets Rs 13,705 crore (1 Feb 2026)",
+   "url": "https://www.businesstoday.in/union-budget/news/story/budget-2026-isro-sees-modest-funding-hike-for-2026-27-as-department-of-space-gets-rs-13705-crore-514032-2026-02-01"
+  },
+  {
+   "name": "The Tribune — Budget 2026: India's space sector gets 2% marginal hike",
+   "url": "https://www.tribuneindia.com/news/india/budget-2026-indias-space-sector-gets-2-marginal-hike/"
+  },
+  {
+   "name": "ETV Bharat — Budget 2026: space spending inches up",
+   "url": "https://www.etvbharat.com/en/technology/budget-2026-space-spending-inches-up-big-reforms-still-missing-enn26020205684"
+  },
+  {
+   "name": "India CSR — ISRO revised budget stood at Rs 12,448.60 crore in FY 2025-26",
+   "url": "https://indiacsr.in/isro-revises-budget-stood-at-rs-12448-60-crore-in-fy-2025-26/"
+  },
+  {
+   "name": "PRS Legislative Research — Union Budget 2026-27 analysis",
+   "url": "https://prsindia.org/budgets/parliament/union-budget-2026-27-analysis"
+  },
+  {
+   "name": "PIB — Department of Space, Rajya Sabha reply on Gaganyaan and satellites (17 Dec 2025)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2205291"
+  },
+  {
+   "name": "PIB — Department of Space, space economy target of US$44 billion by 2033 (24 Jul 2025)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2147733"
+  },
+  {
+   "name": "Business Today — Economic Survey: India's space economy at US$8.4 billion (29 Jan 2026)",
+   "url": "https://www.businesstoday.in/union-budget/news/story/economic-survey-startups-launch-services-to-drive-indias-space-economy-to-44-billion-513488-2026-01-29"
+  },
+  {
+   "name": "The Hans India — India's space economy scales US$9 billion mark (Nov 2026)",
+   "url": "https://www.thehansindia.com/news/cities/new-delhi/indias-space-economy-scales-9-billion-mark-1142421"
+  },
+  {
+   "name": "Space.com — Congress passes US$24.4 billion NASA budget",
+   "url": "https://www.space.com/space-exploration/in-rejection-of-trumps-deep-cuts-congress-passes-usd24-4-billion-budget-for-nasa"
+  },
+  {
+   "name": "Wikipedia — Indian space programme (budget by year)",
+   "url": "https://en.wikipedia.org/wiki/Indian_space_programme"
+  },
+  {
+   "name": "Telangana Today — rupee closes at 93.44 per US dollar (18 Nov 2026)",
+   "url": "https://telanganatoday.com/rupee-closes-higher-at-93-44-despite-strong-dollar-and-market-weakness"
+  }
+ ],
+ "hero": {
+  "big": "₹13,706 cr",
+  "label": "Department of Space budget for 2026-27, up 2.2% on 2025-26 (Union Budget)"
+ },
+ "flow": {
+  "title": "Where India's space money comes from and goes",
+  "steps": [
+   "Parliament passes the Union Budget: ₹53.47 lakh crore in 2026-27",
+   "About 0.26% goes to the Department of Space: ₹13,706 crore",
+   "Three quarters goes to Space Technology: rockets and satellites",
+   "Satellites serve weather forecasts, TV, internet and NavIC navigation",
+   "Private start-ups and NSIL grow the wider space economy towards US$44 billion"
+  ]
+ },
+ "photos": [
+  "ISRO PSLV launch Sriharikota",
+  "Satish Dhawan Space Centre launch pad",
+  "GSLV rocket launch"
+ ]
+}

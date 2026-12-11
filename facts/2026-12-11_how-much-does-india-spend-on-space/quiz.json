@@ -1,0 +1,112 @@
+[
+ {
+  "q": "How much did the Union Budget 2026-27 allocate to the Department of Space?",
+  "options": [
+   "₹5,821 crore",
+   "₹13,705.63 crore",
+   "₹20,193 crore",
+   "₹53,473 crore"
+  ],
+  "answer": 1,
+  "why": "₹13,705.63 crore, about 2.2% more than the 2025-26 budget estimate."
+ },
+ {
+  "q": "Which organisation does the Department of Space run?",
+  "options": [
+   "DRDO",
+   "HAL",
+   "ISRO",
+   "BEL"
+  ],
+  "answer": 2,
+  "why": "ISRO works under the Department of Space."
+ },
+ {
+  "q": "What was the Department of Space's revised estimate for 2025-26?",
+  "options": [
+   "₹12,448.60 crore",
+   "₹13,416.20 crore",
+   "₹10,397.06 crore",
+   "₹9,023 crore"
+  ],
+  "answer": 0,
+  "why": "The 2025-26 allocation was cut from ₹13,416.20 crore to ₹12,448.60 crore."
+ },
+ {
+  "q": "Roughly what share of the Union government's 2026-27 spending goes to space?",
+  "options": [
+   "About 2.6%",
+   "About 0.26%",
+   "About 5%",
+   "About 1%"
+  ],
+  "answer": 1,
+  "why": "₹13,706 crore out of ₹53.47 lakh crore is about 0.26% (calculated)."
+ },
+ {
+  "q": "Which budget head of the Department of Space gets the most money in 2026-27?",
+  "options": [
+   "Space Sciences",
+   "INSAT Satellite Systems",
+   "Space Applications",
+   "Space Technology"
+  ],
+  "answer": 3,
+  "why": "Space Technology gets ₹10,397.06 crore."
+ },
+ {
+  "q": "What is the revised total cost of the Gaganyaan programme?",
+  "options": [
+   "₹9,023 crore",
+   "₹13,706 crore",
+   "₹20,193 crore",
+   "₹44,000 crore"
+  ],
+  "answer": 2,
+  "why": "It was raised from ₹9,023 crore to ₹20,193 crore in October 2024."
+ },
+ {
+  "q": "What is India's target for the size of its space economy by 2033?",
+  "options": [
+   "US$44 billion",
+   "US$8.4 billion",
+   "US$24.4 billion",
+   "US$100 billion"
+  ],
+  "answer": 0,
+  "why": "The decadal vision targets US$44 billion by 2033."
+ },
+ {
+  "q": "According to the Economic Survey 2025-26, about what share of the global space economy does India hold?",
+  "options": [
+   "About 10%",
+   "About 2%",
+   "About 25%",
+   "Under 0.5%"
+  ],
+  "answer": 1,
+  "why": "About US$8.4 billion, roughly 2% of the global market."
+ },
+ {
+  "q": "How many foreign satellites did India launch between 2015 and 2024?",
+  "options": [
+   "104",
+   "34",
+   "1,000",
+   "393"
+  ],
+  "answer": 3,
+  "why": "393 satellites for 34 countries."
+ },
+ {
+  "q": "About how many times bigger is NASA's FY2026 budget than India's space budget?",
+  "options": [
+   "2 times",
+   "5 times",
+   "About 50 times",
+   "About 17 times"
+  ],
+  "answer": 3,
+  "why": "US$24.4 billion is about ₹2.28 lakh crore, about 17 times ₹13,706 crore (calculated)."
+ }
+]
