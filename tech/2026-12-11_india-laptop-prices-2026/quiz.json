@@ -1,0 +1,12 @@
+[
+ {"q": "How many traditional PCs did IDC count shipped in India in 2025?", "options": ["15.9 million", "9.8 million", "25.5 million", "4.4 million"], "answer": 0, "why": "IDC counted a record 15.9 million PCs in 2025, up 10.2%."},
+ {"q": "By how much did India's PC shipments grow in April–June 2026, according to IDC?", "options": ["31.1%", "12.1%", "2.6%", "22%"], "answer": 1, "why": "IDC counted 3.9 million units in April–June 2026, up 12.1% in a year."},
+ {"q": "What did Omdia count for the same April–June 2026 quarter?", "options": ["3.5 million", "3.9 million", "4.1 million", "5.7 million"], "answer": 2, "why": "Omdia counted 4.1 million units, up 14%, while IDC counted 3.9 million."},
+ {"q": "What fall does Omdia forecast for India's PC shipments in July–December 2026?", "options": ["10%", "15%", "27%", "22%"], "answer": 3, "why": "Omdia forecasts a 22% decline in the second half of 2026."},
+ {"q": "What is the main reason PC prices are rising in 2026?", "options": ["Costlier memory chips", "A new import tax", "A shortage of screens", "Higher shipping fuel costs"], "answer": 0, "why": "IDC names memory (DRAM and NAND) as the main pressure, as AI data centres buy up supply."},
+ {"q": "In March 2026, how much further did IDC say PC prices could rise?", "options": ["5–8%", "15–20%", "40–50%", "Not at all"], "answer": 1, "why": "IDC said prices were already up over 10% and could rise another 15–20%."},
+ {"q": "Which brand led India's PC market in April–June 2026?", "options": ["Lenovo", "Dell", "HP", "Acer"], "answer": 2, "why": "HP had a 29.4% share, ahead of Lenovo's 20.3% (IDC)."},
+ {"q": "Which major PC brand grew fastest in India in April–June 2026, up 40.3%?", "options": ["HP", "ASUS", "Acer", "Dell"], "answer": 3, "why": "IDC says Dell's shipments rose 40.3% in a year."},
+ {"q": "By how much did global PC shipments fall in July–September 2026, according to Counterpoint?", "options": ["21%", "5%", "12%", "35%"], "answer": 0, "why": "Counterpoint counted 57 million PCs worldwide, down 21% in a year."},
+ {"q": "What share of notebooks shipped in India were AI-capable in April–June 2026, according to Omdia?", "options": ["28%", "44%", "62%", "79%"], "answer": 1, "why": "Omdia says AI-capable notebooks rose from 28% to 44% of shipments."}
+]
