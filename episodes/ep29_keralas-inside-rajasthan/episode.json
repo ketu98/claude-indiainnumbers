@@ -1,0 +1,245 @@
+{
+ "ep": 29,
+ "slug": "keralas-inside-rajasthan",
+ "format": "map",
+ "topic": "How many Keralas fit inside Rajasthan?",
+ "research": {
+  "refs": [
+   "Inspector Monkey (8,220 subs): 'Africa and North America vs Every Country in Asia and Europe: Which Is Bigger?' 3.5M views, 0.41% likes, 0.008% comments, 17 s; true-size shapes pile up from second 1 in a race nobody can call",
+   "Map Contest (545 subs): 'How Many Countries Fit on the Moon? (True Size)' 205K views, 0.42% likes, 16 s; a pure 'how many fit' count with shapes dropping in",
+   "FactFleet (27K): 'Which Indian State Drinks the Most Tea?' 748K views, 0.63% likes, 0.275% comments, 32 s; an Indian-state question makes people defend their own state in the comments"
+  ],
+  "comment_bait": "people argue about their own state and what to compare next ('do Punjab', 'Goa?', 'Did you put Brunei?'); end on a named two-way choice",
+  "ours": "Ep 24 map films 2,132 views/18 likes, Ep 23 'Indias inside Russia' (fit) 1,816 views/11 likes, Ep 26 Maharashtra overlay 997 views/1 like (0.6 d); non-map Ep 25/22 under 130 views. Shapes dropping INTO a place (fit) keep working; still ~0 comments, so end on a two-state choice.",
+  "guess_test": {
+   "most_people_guess": "3 or 4 (Kerala is a famous state, and few people outside Rajasthan picture its size), or no confident guess at all",
+   "real_answer": "almost 9: Rajasthan 3,42,239 km² vs Kerala 38,863 km² (8.8x)",
+   "why_they_are_wrong": "Kerala is long and thin and well known, so it feels big; Rajasthan's desert is rarely seen at true size next to it, and a fit race like this can't be called in advance"
+  }
+ },
+ "hook": {
+  "text": "How many Keralas fit inside India's Rajasthan?",
+  "lines": [
+   "How many Keralas fit",
+   "inside India's Rajasthan?"
+  ],
+  "stat": "almost 9",
+  "stat_label": "Keralas that fit inside Rajasthan by area",
+  "map": {
+   "type": "map",
+   "view": {
+    "lon": 73.9,
+    "lat": 26.6,
+    "km": 1700
+   },
+   "fit": {
+    "into": "state:Rajasthan",
+    "items": [
+     "state:Kerala",
+     "state:Kerala"
+    ],
+    "from": 0,
+    "at": 1.0,
+    "gap": 0.7,
+    "counter": "Keralas",
+    "counter_one": "Kerala",
+    "count": false,
+    "names": false
+   },
+   "highlight": [
+    {
+     "id": "state:Rajasthan",
+     "label": "",
+     "color": [
+      150,
+      140,
+      190
+     ],
+     "at": 0
+    }
+   ],
+   "cy": 840
+  }
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "REGINALD",
+   "say": "Three? I'm afraid that's far too low, old chap.",
+   "cap": "Three? I'm afraid that's FAR too low, old chap.",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 73.9,
+     "lat": 26.6,
+     "km": 1700
+    },
+    "fit": {
+     "into": "state:Rajasthan",
+     "items": [
+      "state:Kerala",
+      "state:Kerala",
+      "state:Kerala",
+      "state:Kerala"
+     ],
+     "from": 2,
+     "at": "Three?",
+     "gap": 0.55,
+     "counter": "Keralas",
+     "counter_one": "Kerala",
+     "count": true,
+     "names": false
+    },
+    "highlight": [
+     {
+      "id": "state:Rajasthan",
+      "label": "",
+      "color": [
+       150,
+       140,
+       190
+      ],
+      "at": 0
+     }
+    ],
+    "cy": 760
+   }
+  },
+  {
+   "spk": "TARA",
+   "say": "Five! And Rajasthan is still swallowing them like chai biscuits!",
+   "cap": "FIVE! And Rajasthan is still swallowing them like chai biscuits!",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 73.9,
+     "lat": 26.6,
+     "km": 1700
+    },
+    "fit": {
+     "into": "state:Rajasthan",
+     "items": [
+      "state:Kerala",
+      "state:Kerala",
+      "state:Kerala",
+      "state:Kerala",
+      "state:Kerala"
+     ],
+     "from": 4,
+     "at": "Five!",
+     "gap": 0.55,
+     "counter": "Keralas",
+     "counter_one": "Kerala",
+     "count": true,
+     "names": false
+    },
+    "highlight": [
+     {
+      "id": "state:Rajasthan",
+      "label": "",
+      "color": [
+       150,
+       140,
+       190
+      ],
+      "at": 0
+     }
+    ],
+    "cy": 760
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Six fit. By area? Almost nine! Punjab or Goa next?",
+   "cap": "SIX fit. By area? Almost NINE! Punjab or Goa next?",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 73.9,
+     "lat": 26.6,
+     "km": 1700
+    },
+    "fit": {
+     "into": "state:Rajasthan",
+     "items": [
+      "state:Kerala",
+      "state:Kerala",
+      "state:Kerala",
+      "state:Kerala",
+      "state:Kerala",
+      "state:Kerala"
+     ],
+     "from": 5,
+     "at": "Six",
+     "gap": 0.55,
+     "counter": "Keralas",
+     "counter_one": "Kerala",
+     "count": true,
+     "names": false
+    },
+    "highlight": [
+     {
+      "id": "state:Rajasthan",
+      "label": "",
+      "color": [
+       150,
+       140,
+       190
+      ],
+      "at": 0
+     }
+    ],
+    "card": {
+     "kicker": "Keralas in Rajasthan, by area",
+     "big": "Almost 9",
+     "sub": "3,42,239 vs 38,863 km²",
+     "at": "nine!",
+     "sub_at": "nine!",
+     "y": 290
+    },
+    "cy": 760
+   }
+  }
+ ],
+ "title": "How Many Keralas Fit Inside Rajasthan? 🗺️",
+ "description": "Most people guess three or four. Rajasthan, India's biggest state, covers 3,42,239 km² (about 0.34 million km², a tenth of India), while Kerala covers 38,863 km² (about 0.04 million km²). By area that is almost nine Keralas inside Rajasthan. Yet Kerala had 3.34 crore people at the 2011 Census (33 million), about half of Rajasthan's 6.86 crore (69 million). Which state should we fit next: Punjab or Goa?",
+ "hashtags": [
+  "#Rajasthan",
+  "#Kerala",
+  "#Geography",
+  "#Maps",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "how many keralas fit inside rajasthan",
+   "rajasthan vs kerala size",
+   "rajasthan area",
+   "kerala area",
+   "largest state in india by area",
+   "true size of indian states",
+   "indian states size comparison",
+   "india map facts",
+   "rajasthan size",
+   "geography shorts"
+  ]
+ },
+ "sources": [
+  {
+   "name": "Know India (Government of India): Rajasthan area 3,42,239 sq km; population 6,86,21,012 (Census 2011, provisional)",
+   "url": "https://knowindia.india.gov.in/states-uts/rajasthan.php"
+  },
+  {
+   "name": "Know India (Government of India): Kerala area 38,863 sq km; population 3,33,87,677 (Census 2011, provisional)",
+   "url": "https://knowindia.india.gov.in/states-uts/kerala.php"
+  },
+  {
+   "name": "Statistics Times (MoSPI, Selected Socio-Economic Statistics India 2017): area of Indian states, Rajasthan largest at 342,239 sq km, 10.4% of India",
+   "url": "https://www.statisticstimes.com/m/geography/area-of-indian-states.php"
+  },
+  {
+   "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
+   "url": "https://github.com/datameet/maps"
+  }
+ ]
+}

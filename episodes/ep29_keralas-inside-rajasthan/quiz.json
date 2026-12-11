@@ -1,0 +1,112 @@
+[
+ {
+  "q": "About how many Keralas fit inside Rajasthan by area?",
+  "options": [
+   "About 3",
+   "About 5",
+   "Almost 9",
+   "About 15"
+  ],
+  "answer": 2,
+  "why": "Rajasthan's 3,42,239 km² is about 8.8 times Kerala's 38,863 km²."
+ },
+ {
+  "q": "What is Rajasthan's area according to the Government of India?",
+  "options": [
+   "3,42,239 km²",
+   "3,07,713 km²",
+   "38,863 km²",
+   "2,40,928 km²"
+  ],
+  "answer": 0,
+  "why": "Know India gives Rajasthan's area as 3,42,239 km², about 0.34 million km²."
+ },
+ {
+  "q": "What is Kerala's area according to the Government of India?",
+  "options": [
+   "1,30,060 km²",
+   "38,863 km²",
+   "50,362 km²",
+   "3,702 km²"
+  ],
+  "answer": 1,
+  "why": "Know India gives Kerala's area as 38,863 km², about 0.04 million km²."
+ },
+ {
+  "q": "Which is India's largest state by area?",
+  "options": [
+   "Madhya Pradesh",
+   "Maharashtra",
+   "Uttar Pradesh",
+   "Rajasthan"
+  ],
+  "answer": 3,
+  "why": "Rajasthan is the largest, at 3,42,239 km²."
+ },
+ {
+  "q": "About what share of India's land does Rajasthan cover?",
+  "options": [
+   "2%",
+   "10%",
+   "25%",
+   "40%"
+  ],
+  "answer": 1,
+  "why": "Rajasthan covers about 10.4% of India's area."
+ },
+ {
+  "q": "How many Kerala-shaped pieces sit inside Rajasthan on the map with little overlap?",
+  "options": [
+   "Two",
+   "Four",
+   "Six",
+   "Twelve"
+  ],
+  "answer": 2,
+  "why": "Six Kerala shapes fit with little overlap; by area the total is almost nine."
+ },
+ {
+  "q": "What was Rajasthan's population in the 2011 Census (provisional)?",
+  "options": [
+   "About 3.3 crore",
+   "About 6.9 crore",
+   "About 11 crore",
+   "About 20 crore"
+  ],
+  "answer": 1,
+  "why": "Rajasthan had 6,86,21,012 people, about 6.9 crore or 69 million."
+ },
+ {
+  "q": "What was Kerala's population in the 2011 Census (provisional)?",
+  "options": [
+   "About 3.3 crore",
+   "About 1 crore",
+   "About 6.9 crore",
+   "About 9 crore"
+  ],
+  "answer": 0,
+  "why": "Kerala had 3,33,87,677 people, about 3.3 crore or 33 million."
+ },
+ {
+  "q": "Rajasthan has about how many times Kerala's population?",
+  "options": [
+   "Half",
+   "About nine times",
+   "About twenty times",
+   "About twice"
+  ],
+  "answer": 3,
+  "why": "6.86 crore against 3.34 crore is about twice as many people."
+ },
+ {
+  "q": "Roughly how much more land per person does Rajasthan have than Kerala?",
+  "options": [
+   "The same",
+   "About 9 times",
+   "About 4 times",
+   "About 20 times"
+  ],
+  "answer": 2,
+  "why": "Almost 9x the land for about 2x the people works out to roughly 4 times the land per person."
+ }
+]

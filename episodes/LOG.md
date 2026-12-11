@@ -30,3 +30,4 @@
 | 26 | 2026-12-10 | geography | map | short | - | - | Which European country is the same size as Maharashtra? | Which European Country Is the Size of Maharashtra? 🗺️ |
 | 27 | 2026-12-11 | education | map | short | - | - | Which countries have fewer people than India's school kids? | India's School Kids Outnumber Which Countries? 🌍 |
 | 28 | 2026-12-11 | food | guess | short | - | - | How many of India's fresh mangoes are exported? | How Many of India's Fresh Mangoes Go Abroad? 🥭 |
+| 29 | 2026-12-11 | geography | map | short | - | - | How many Keralas fit inside Rajasthan? | How Many Keralas Fit Inside Rajasthan? 🗺️ |
