@@ -11,29 +11,50 @@
    "unit": " M",
    "decimals": 1,
    "items": [
-    ["Oct–Dec 2025", 4.1],
-    ["Jan–Mar 2026", 4.4],
-    ["Apr–Jun 2026", 3.9]
+    [
+     "Oct–Dec 2025",
+     4.1
+    ],
+    [
+     "Jan–Mar 2026",
+     4.4
+    ],
+    [
+     "Apr–Jun 2026",
+     3.9
+    ]
    ]
   },
   {
    "type": "vs",
    "title": "Two trackers, one quarter: India PCs, April–June 2026",
    "subtitle": "million units · IDC (+12.1%) and Omdia (+14%) count differently",
-   "a": ["IDC", 3.9],
-   "b": ["Omdia", 4.1],
+   "a": [
+    "IDC",
+    3.9
+   ],
+   "b": [
+    "Omdia",
+    4.1
+   ],
    "unit": " M",
    "decimals": 1,
    "highlight": "b",
-   "pill": {"text": "Both show growth"}
+   "pill": {
+    "text": "Both show growth"
+   }
   },
   {
    "type": "fact",
    "kicker": "Forecast for July–December 2026 · Omdia",
    "big": "-22%",
    "lines": [
-    {"text": "Fall in India's PC shipments as price rises bite"},
-    {"text": "Full year 2026: 15.4 million units, down 2.6%"}
+    {
+     "text": "Fall in India's PC shipments as price rises bite"
+    },
+    {
+     "text": "Full year 2026: 15.4 million units, down 2.6%"
+    }
    ]
   },
   {
@@ -41,8 +62,12 @@
    "kicker": "PC prices in India · IDC, March 2026",
    "big": "+15–20%",
    "lines": [
-    {"text": "Further rise IDC expected in the coming quarters"},
-    {"text": "Prices were already up over 10% in a year"}
+    {
+     "text": "Further rise IDC expected in the coming quarters"
+    },
+    {
+     "text": "Prices were already up over 10% in a year"
+    }
    ]
   },
   {
@@ -52,16 +77,37 @@
    "unit": "%",
    "decimals": 1,
    "items": [
-    ["HP", 29.4],
-    ["Lenovo", 20.3],
-    ["Acer", 14.8],
-    ["Dell", 14.1],
-    ["ASUS", 7.7],
-    ["Others", 13.8]
+    [
+     "HP",
+     29.4
+    ],
+    [
+     "Lenovo",
+     20.3
+    ],
+    [
+     "Acer",
+     14.8
+    ],
+    [
+     "Dell",
+     14.1
+    ],
+    [
+     "ASUS",
+     7.7
+    ],
+    [
+     "Others",
+     13.8
+    ]
    ]
   }
  ],
- "hero": {"big": "-22%", "label": "Omdia's forecast fall in India's PC shipments, July–December 2026"},
+ "hero": {
+  "big": "-22%",
+  "label": "Omdia's forecast fall in India's PC shipments, July–December 2026"
+ },
  "flow": {
   "title": "How AI data centres made your laptop costlier",
   "steps": [
@@ -72,14 +118,39 @@
    "Omdia expects shipments to fall 22% in July–December"
   ]
  },
- "photos": ["laptop computer keyboard", "DDR4 RAM memory module", "desktop computer office"],
+ "photos": [
+  "laptop computer keyboard",
+  "DDR4 RAM memory module",
+  "laptop motherboard"
+ ],
  "sources": [
-  {"name": "IDC — India's PC market grows 12.1% in Q2 2026 (1 Sep 2026)", "url": "https://www.idc.com/resource-center/press-releases/india-pc-market-growth-q2-2026/"},
-  {"name": "IDC — India PC market Q1 2026 (3 Jun 2026)", "url": "https://www.idc.com/resource-center/blog/india-pc-market-q1-2026/"},
-  {"name": "IDC — India PC market 2025 (5 Mar 2026)", "url": "https://www.idc.com/resource-center/press-releases/india-pc-market-2025/"},
-  {"name": "Omdia — India's PC market growth set to reverse with 22% decline forecast in 2H26 (1 Oct 2026)", "url": "https://omdia.tech.informa.com/pr/2026/sep/indias-pc-market-growth-set-to-reverse-with-22percent-decline-forecast-in-2h26"},
-  {"name": "Counterpoint Research — Global PC shipments plunge 21% in Q3 2026 (Oct 2026)", "url": "https://www.counterpointresearch.com/en/insights/global-pc-shipments-plunge-21-percent-in-q3-2026"},
-  {"name": "Storyboard18 — Laptop, desktop prices may rise up to 35% as RAM costs surge (11 Mar 2026)", "url": "https://www.storyboard18.com/digital/laptop-desktop-prices-may-rise-up-to-35-as-ram-costs-surge-and-chip-supply-tightens-91832.htm"},
-  {"name": "Deccan Herald (PTI) — Rupee rises 18 paise to 92.54 against US dollar (8 Dec 2026)", "url": "https://www.deccanherald.com/business/rupee-rises-18-paise-to-9254-against-us-dollar-4246494"}
+  {
+   "name": "IDC — India's PC market grows 12.1% in Q2 2026 (1 Sep 2026)",
+   "url": "https://www.idc.com/resource-center/press-releases/india-pc-market-growth-q2-2026/"
+  },
+  {
+   "name": "IDC — India PC market Q1 2026 (3 Jun 2026)",
+   "url": "https://www.idc.com/resource-center/blog/india-pc-market-q1-2026/"
+  },
+  {
+   "name": "IDC — India PC market 2025 (5 Mar 2026)",
+   "url": "https://www.idc.com/resource-center/press-releases/india-pc-market-2025/"
+  },
+  {
+   "name": "Omdia — India's PC market growth set to reverse with 22% decline forecast in 2H26 (1 Oct 2026)",
+   "url": "https://omdia.tech.informa.com/pr/2026/sep/indias-pc-market-growth-set-to-reverse-with-22percent-decline-forecast-in-2h26"
+  },
+  {
+   "name": "Counterpoint Research — Global PC shipments plunge 21% in Q3 2026 (Oct 2026)",
+   "url": "https://www.counterpointresearch.com/en/insights/global-pc-shipments-plunge-21-percent-in-q3-2026"
+  },
+  {
+   "name": "Storyboard18 — Laptop, desktop prices may rise up to 35% as RAM costs surge (11 Mar 2026)",
+   "url": "https://www.storyboard18.com/digital/laptop-desktop-prices-may-rise-up-to-35-as-ram-costs-surge-and-chip-supply-tightens-91832.htm"
+  },
+  {
+   "name": "Deccan Herald (PTI) — Rupee rises 18 paise to 92.54 against US dollar (8 Dec 2026)",
+   "url": "https://www.deccanherald.com/business/rupee-rises-18-paise-to-9254-against-us-dollar-4246494"
+  }
  ]
 }
