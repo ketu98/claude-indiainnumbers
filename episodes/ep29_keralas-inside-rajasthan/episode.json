@@ -241,5 +241,15 @@
    "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
    "url": "https://github.com/datameet/maps"
   }
- ]
+ ],
+ "github": {
+  "issue": 30,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-11_15-55_ep29_keralas-inside-rajasthan_veda.mp4",
+  "video_file": "2026-12-11_15-55_ep29_keralas-inside-rajasthan_veda.mp4",
+  "path": "videos/2026-12/2026-12-11_15-55_ep29_keralas-inside-rajasthan_veda.mp4",
+  "made": "2026-12-11 15:55",
+  "slot": "Daily",
+  "voice": "VEDA",
+  "kind": "short"
+ }
 }
