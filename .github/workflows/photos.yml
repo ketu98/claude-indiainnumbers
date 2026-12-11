@@ -42,5 +42,11 @@ jobs:
           git add site/photos
           if git diff --cached --quiet; then echo "No new photos"; exit 0; fi
           git commit -m "Website: topic photos from Wikimedia Commons"
-          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin main && break; sleep 5; done
+          pushed=0
+          for i in 1 2 3; do
+            if git pull --rebase -q -X theirs origin main && git push -q origin HEAD:main; then pushed=1; break; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          [ "$pushed" = 1 ] || { echo "Could not push photos"; exit 1; }
           gh workflow run site.yml --ref main

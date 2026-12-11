@@ -41,4 +41,10 @@ jobs:
           git add research/scout
           git diff --cached --quiet && exit 0
           git commit -m "Niche scout $(date -u +%F)"
-          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1
+          # A newer run's report wins on a same-day clash (-X theirs = this commit during a rebase);
+          # abort a failed rebase so the next attempt starts clean.
+          for i in 1 2 3; do
+            if git pull --rebase -q -X theirs origin main && git push -q origin HEAD:main; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done; exit 1
