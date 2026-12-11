@@ -1,6 +1,20 @@
 {
- "hero": {"big": "1 in 700", "label": "of India's mangoes are exported fresh (2023-24)"},
- "flow": {"title": "Where India's mangoes go",
-  "steps": ["India grows about 2.24 crore tonnes (2023-24)", "Almost all of it is eaten or processed at home", "32,104 tonnes are exported fresh", "Biggest buyers: UAE, UK, USA"]},
- "photos": ["Alphonso mango", "mango tree fruit India", "mangoes market India"]
+ "hero": {
+  "big": "1 in 700",
+  "label": "of India's mangoes are exported fresh (2023-24)"
+ },
+ "flow": {
+  "title": "Where India's mangoes go",
+  "steps": [
+   "India grows about 2.24 crore tonnes (2023-24)",
+   "Almost all of it is eaten or processed at home",
+   "32,104 tonnes are exported fresh",
+   "Biggest buyers: UAE, UK, USA"
+  ]
+ },
+ "photos": [
+  "Alphonso mango",
+  "mango tree fruit India",
+  "Langra mango"
+ ]
 }
