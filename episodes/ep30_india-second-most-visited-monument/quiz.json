@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Which was India's most visited ticketed ASI monument for Indian visitors in 2024-25?",
+  "options": [
+   "Red Fort",
+   "Qutub Minar",
+   "Taj Mahal",
+   "Sun Temple, Konark"
+  ],
+  "answer": 2,
+  "why": "The Taj Mahal drew 62,64,225 Indian visitors in 2024-25."
+ },
+ {
+  "q": "Which monument ranked second for Indian visitors in 2024-25?",
+  "options": [
+   "Sun Temple, Konark",
+   "Qutub Minar",
+   "Red Fort",
+   "Agra Fort"
+  ],
+  "answer": 0,
+  "why": "Konark's Sun Temple drew 35,71,289 Indian visitors, second after the Taj Mahal."
+ },
+ {
+  "q": "In which state is the Konark Sun Temple?",
+  "options": [
+   "West Bengal",
+   "Andhra Pradesh",
+   "Tamil Nadu",
+   "Odisha"
+  ],
+  "answer": 3,
+  "why": "Konark is on the coast of Odisha, near Puri."
+ },
+ {
+  "q": "How many Indian visitors did Qutub Minar draw in 2024-25?",
+  "options": [
+   "28.8 lakh",
+   "32.0 lakh",
+   "35.7 lakh",
+   "62.6 lakh"
+  ],
+  "answer": 1,
+  "why": "Qutub Minar drew 32,04,760 Indian visitors, third on the list."
+ },
+ {
+  "q": "Where did Red Fort rank among ASI monuments for Indian visitors in 2024-25?",
+  "options": [
+   "Second",
+   "Third",
+   "Fourth",
+   "Fifth"
+  ],
+  "answer": 2,
+  "why": "Red Fort was fourth with 28,84,399 Indian visitors."
+ },
+ {
+  "q": "Which publication lists these visitor figures?",
+  "options": [
+   "Census of India 2011",
+   "India Tourism Data Compendium 2025",
+   "Economic Survey 2025",
+   "RBI Annual Report"
+  ],
+  "answer": 1,
+  "why": "The Ministry of Tourism's India Tourism Data Compendium 2025 has the table of top ASI monuments."
+ },
+ {
+  "q": "About how many foreign visitors did Konark record in 2024-25?",
+  "options": [
+   "5,059",
+   "50,590",
+   "2,24,924",
+   "6,45,624"
+  ],
+  "answer": 0,
+  "why": "Konark recorded only 5,059 foreign visitors in 2024-25."
+ },
+ {
+  "q": "Which monument drew the most foreign visitors in 2024-25?",
+  "options": [
+   "Qutub Minar",
+   "Agra Fort",
+   "Taj Mahal",
+   "Humayun's Tomb"
+  ],
+  "answer": 2,
+  "why": "The Taj Mahal drew 6,45,624 foreign visitors, the most of any ASI monument."
+ },
+ {
+  "q": "Roughly how many times as many Indian visitors did the Taj Mahal draw as Konark?",
+  "options": [
+   "1.2 times",
+   "1.75 times",
+   "3 times",
+   "5 times"
+  ],
+  "answer": 1,
+  "why": "62.6 lakh divided by 35.7 lakh is about 1.75."
+ },
+ {
+  "q": "By about how many visitors did Konark beat Qutub Minar among Indian visitors?",
+  "options": [
+   "37,000",
+   "1 lakh",
+   "10 lakh",
+   "3.7 lakh"
+  ],
+  "answer": 3,
+  "why": "35,71,289 minus 32,04,760 is about 3.7 lakh."
+ }
+]

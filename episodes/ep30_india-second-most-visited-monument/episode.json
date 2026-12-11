@@ -1,0 +1,381 @@
+{
+ "ep": 30,
+ "slug": "india-second-most-visited-monument",
+ "format": "map",
+ "topic": "Which is India's second most visited monument after the Taj Mahal?",
+ "research": {
+  "refs": [
+   "Which Indian Language Makes the Most Films? (ours, Ep 24): 6,734 views, 33 likes, 18 s; the famous answer (Bollywood) lights up first and gets beaten, the real winner lands last",
+   "DARK MERIDIAN (4,570 subs): 'Indian Army Me Sabse Zyada Jawan Kahan Se Aate Hain?' 1.86M views, 2.18% likes, 0.237% comments, 85 s; a 'which Indian state' map question makes people defend their state",
+   "geoglobalman (3,920 subs): 'Which State Is the Coldest in India?' 4.1M views, 118 s; an India-map ranking where viewers can't call the order in advance"
+  ],
+  "comment_bait": "people argue for their own state's monument and 'you forgot X' (Golden Temple, Charminar, Gateway of India); end on a two-name choice",
+  "ours": "Ep 24 films map (beat-the-obvious ranking) 6,734 views/33 likes is our best; fit maps ~1-2K (Ep 23 1,955, Ep 26 1,019); non-map Ep 28 mangoes 120, Ep 25 168. Repeat: famous answer lights up then loses; still 0 comments, so end on a two-name question.",
+  "guess_test": {
+   "most_people_guess": "#1 is obviously the Taj Mahal, so the question is #2; most guess Delhi's Red Fort or Qutub Minar",
+   "real_answer": "Konark Sun Temple, Odisha: 35.7 lakh Indian visitors in 2024-25, ahead of Qutub Minar (32.0 lakh) and Red Fort (28.8 lakh)",
+   "why_they_are_wrong": "Delhi's monuments are the famous ones on every tourist list; Konark is rarely thought of outside Odisha, and the Taj answer is given away in the question so there is nothing obvious left to guess"
+  },
+  "planned_q": "q14 'Which is India's most visited monument?' (SIGMA paused); re-angled to #2 because everyone guesses the Taj Mahal"
+ },
+ "hook": {
+  "text": "Taj Mahal is India's #1 monument. What's #2?",
+  "say": "Taj Mahal is India's top monument. What's number two?",
+  "lines": [
+   "Taj Mahal is India's",
+   "#1 monument.",
+   "What's #2?"
+  ],
+  "stat": "35.7 lakh",
+  "stat_label": "Konark Sun Temple · Indian visitors 2024-25",
+  "map": {
+   "type": "map",
+   "view": "india",
+   "states": true,
+   "highlight": [
+    {
+     "id": "state:Uttar Pradesh",
+     "label": "",
+     "color": [
+      255,
+      214,
+      120
+     ],
+     "at": 0.7
+    }
+   ],
+   "pins": [
+    {
+     "ll": [
+      78.0421,
+      27.1751
+     ],
+     "text": "#1 Taj Mahal",
+     "size": 32,
+     "at": 0.8,
+     "dx": 150,
+     "dy": 30,
+     "color": [
+      255,
+      214,
+      120
+     ]
+    }
+   ]
+  }
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "TARA",
+   "say": "Delhi's Red Fort? Twenty-nine lakh. Only fourth!",
+   "cap": "Delhi's RED FORT? 29 lakh. Only FOURTH!",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 81.8,
+     "lat": 24.2,
+     "km": 2500
+    },
+    "states": true,
+    "highlight": [
+     {
+      "id": "state:Uttar Pradesh",
+      "label": "",
+      "color": [
+       255,
+       214,
+       120
+      ],
+      "at": 0
+     }
+    ],
+    "pins": [
+     {
+      "ll": [
+       78.0421,
+       27.1751
+      ],
+      "text": "#1 Taj Mahal 63 lakh",
+      "size": 32,
+      "at": 0,
+      "dx": 150,
+      "dy": 30,
+      "color": [
+       255,
+       214,
+       120
+      ]
+     },
+     {
+      "ll": [
+       77.241,
+       28.6562
+      ],
+      "text": "#4 Red Fort 29 lakh",
+      "size": 32,
+      "at": "FORT?",
+      "dx": -40,
+      "dy": -50,
+      "color": [
+       90,
+       200,
+       255
+      ]
+     }
+    ],
+    "cy": 720
+   }
+  },
+  {
+   "spk": "REGINALD",
+   "say": "Qutub Minar? Thirty-two lakh. Only third!",
+   "cap": "QUTUB MINAR? 32 lakh. Only THIRD!",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 81.8,
+     "lat": 24.2,
+     "km": 2500
+    },
+    "states": true,
+    "highlight": [
+     {
+      "id": "state:Uttar Pradesh",
+      "label": "",
+      "color": [
+       255,
+       214,
+       120
+      ],
+      "at": 0
+     },
+     {
+      "id": "state:Delhi",
+      "label": "",
+      "color": [
+       255,
+       120,
+       170
+      ],
+      "at": "QUTUB"
+     }
+    ],
+    "pins": [
+     {
+      "ll": [
+       78.0421,
+       27.1751
+      ],
+      "text": "#1 Taj Mahal 63 lakh",
+      "size": 32,
+      "at": 0,
+      "dx": 150,
+      "dy": 30,
+      "color": [
+       255,
+       214,
+       120
+      ]
+     },
+     {
+      "ll": [
+       77.241,
+       28.6562
+      ],
+      "text": "#4 Red Fort 29 lakh",
+      "size": 32,
+      "at": 0,
+      "dx": -40,
+      "dy": -50,
+      "color": [
+       90,
+       200,
+       255
+      ]
+     },
+     {
+      "ll": [
+       77.1855,
+       28.5245
+      ],
+      "text": "#3 Qutub Minar 32 lakh",
+      "size": 32,
+      "at": "QUTUB",
+      "dx": -150,
+      "dy": 40,
+      "color": [
+       255,
+       120,
+       170
+      ]
+     }
+    ],
+    "cy": 720
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Odisha's Konark Sun Temple is number two! Konark or Qutub?",
+   "cap": "Odisha's KONARK Sun Temple is #2! Konark or Qutub?",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 81.8,
+     "lat": 24.2,
+     "km": 2500
+    },
+    "states": true,
+    "highlight": [
+     {
+      "id": "state:Uttar Pradesh",
+      "label": "",
+      "color": [
+       255,
+       214,
+       120
+      ],
+      "at": 0
+     },
+     {
+      "id": "state:Delhi",
+      "label": "",
+      "color": [
+       255,
+       120,
+       170
+      ],
+      "at": 0
+     },
+     {
+      "id": "state:Odisha",
+      "label": "",
+      "color": [
+       190,
+       110,
+       255
+      ],
+      "at": "Odisha's"
+     }
+    ],
+    "pins": [
+     {
+      "ll": [
+       78.0421,
+       27.1751
+      ],
+      "text": "#1 Taj Mahal 63 lakh",
+      "size": 32,
+      "at": 0,
+      "dx": 150,
+      "dy": 30,
+      "color": [
+       255,
+       214,
+       120
+      ]
+     },
+     {
+      "ll": [
+       77.241,
+       28.6562
+      ],
+      "text": "#4 Red Fort 29 lakh",
+      "size": 32,
+      "at": 0,
+      "dx": -40,
+      "dy": -50,
+      "color": [
+       90,
+       200,
+       255
+      ]
+     },
+     {
+      "ll": [
+       77.1855,
+       28.5245
+      ],
+      "text": "#3 Qutub Minar 32 lakh",
+      "size": 32,
+      "at": 0,
+      "dx": -150,
+      "dy": 40,
+      "color": [
+       255,
+       120,
+       170
+      ]
+     },
+     {
+      "ll": [
+       86.0945,
+       19.8876
+      ],
+      "text": "#2 Konark 36 lakh",
+      "size": 38,
+      "at": "KONARK",
+      "dx": -60,
+      "dy": -56,
+      "color": [
+       190,
+       110,
+       255
+      ]
+     }
+    ],
+    "card": {
+     "kicker": "India's #2 monument · 2024-25",
+     "big": "Konark",
+     "sub": "35.7 lakh Indian visitors",
+     "at": "KONARK",
+     "sub_at": "KONARK",
+     "y": 290
+    },
+    "cy": 720
+   }
+  }
+ ],
+ "title": "Taj Mahal Is India's #1 Monument. What's #2? 🗺️",
+ "description": "Most people guess a Delhi monument. In 2024-25 the Taj Mahal drew 62.6 lakh Indian visitors (6.3 million), the most of any ticketed ASI monument. Number two was Odisha's Konark Sun Temple with 35.7 lakh (3.6 million), ahead of Qutub Minar (32.0 lakh) and Red Fort (28.8 lakh), per the Ministry of Tourism's India Tourism Data Compendium 2025. Konark or Qutub Minar: which have you visited?",
+ "hashtags": [
+  "#Konark",
+  "#TajMahal",
+  "#Monuments",
+  "#Maps",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "most visited monument in india",
+   "second most visited monument in india",
+   "konark sun temple",
+   "taj mahal visitors",
+   "qutub minar",
+   "red fort",
+   "asi monuments visitors 2024-25",
+   "india tourism data compendium 2025",
+   "india heritage sites",
+   "india map facts",
+   "odisha tourism"
+  ]
+ },
+ "sources": [
+  {
+   "name": "Ministry of Tourism, India Tourism Data Compendium 2025, Table 4.2.2 (p. 201): domestic visitors at the 10 most popular ticketed ASI monuments, FY 2024-25 (Taj Mahal 62,64,225; Sun Temple Konark 35,71,289; Qutub Minar 32,04,760; Red Fort 28,84,399); Table 4.2.3: Konark foreign visitors 5,059",
+   "url": "https://tourism.gov.in/sites/default/files/2025-09/India%20Tourism%20Data%20Compendium%202025_1.pdf"
+  },
+  {
+   "name": "Deccan Herald / PTI (27 Sep 2025): Taj Mahal most-visited ticketed ASI monument in 2024-25; Konark 3.57 million, Qutub Minar 3.20 million",
+   "url": "https://www.deccanherald.com/india/uttar-pradesh/taj-mahal-most-visited-ticketed-asi-monument-in-2024-25-3745326"
+  },
+  {
+   "name": "Orissa Post (28 Sep 2025): Sun Temple attracts 3.57 million domestic visitors in 2024-25",
+   "url": "https://www.orissapost.com/sun-temple-attracts-3-57mn-domestic-visitors-in-2024-25/"
+  },
+  {
+   "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
+   "url": "https://github.com/datameet/maps"
+  }
+ ]
+}
