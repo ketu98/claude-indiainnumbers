@@ -144,7 +144,7 @@ def verdict(r):
 def groups(rows, key):
     g = {}
     for r in rows:
-        if r.get('stayed_pct') is not None and r.get(key): g.setdefault(r[key], []).append(r)
+        if r.get('stayed_pct') is not None and r.get(key) and r['views'] >= 100: g.setdefault(r[key], []).append(r)
     out = []
     for k, v in g.items():
         out.append({'name': k, 'n': len(v), 'stayed': round(statistics.median(x['stayed_pct'] for x in v), 1),
@@ -174,7 +174,7 @@ def render(D):
                 L += [f'**{title}** (median stayed % · median views · count · best one)', '']
                 L += [f"- {'🟢' if g['stayed'] >= GOOD else '🔴' if g['stayed'] < BAD else '🟡'} `{g['name']}`: {g['stayed']}% · {g['views']:,} views · {g['n']} · {g['best'][:60]}" for g in G]
                 L.append('')
-        top = [r for r in S if r.get('stayed_pct') is not None][:5]
+        top = [r for r in S if r.get('stayed_pct') is not None and r['views'] >= 200][:5]   # tiny samples aren't examples to copy
         low = sorted([r for r in S if r.get('stayed_pct') is not None], key=lambda r: r['stayed_pct'])[:5]
         L += ['**Best 5** (copy the hook mechanics: what the first second shows, what the viewer guesses wrong)', '']
         L += [f"- Ep {r['ep']:02d} · {r['stayed_pct']}% stayed · {r['views']:,} views · {r['title']}" + (f" · common guess: {r['guess'][:60]}" if r.get('guess') else '') for r in top]
