@@ -1,0 +1,172 @@
+{
+ "ep": 31,
+ "slug": "ev-state-number-one",
+ "topic": "Which Indian state buys the most electric vehicles?",
+ "format": "ranking",
+ "research": {
+  "refs": [
+   "FactFleet (27K subs): 'Which Indian State Drinks the Most Tea? ☕🇮🇳' 752K views, 32 s, 0.275% comments (10x the niche): a 'which state is #1' question about daily life, people defend their own state",
+   "Dark Meridian (5.6K subs): 'Indian Army Me Sabse Zyada Jawan Kahan Se Aate Hain?' 2.2M views, 0.227% comments, 5,014 comments: a state ranking where #1 is named at the end and viewers post their own state's rank",
+   "Ankit map (62K): 'Aapka Mobile Kis Desh Ne Banaya Hai?' 1.3M views in 17 s: an everyday object + a 'which place' answer people don't expect"
+  ],
+  "comment_bait": "state rankings pull 'my state is #1 / what rank is my state / you forgot X' comments; end on a choice between two named states (UP or Maharashtra next year)",
+  "ours": "Last 3: Ep 30 map (monument #2) 89 views at 5 h; Ep 29 map Keralas in Rajasthan 110; Ep 28 non-map mango guess 130. Best recent is Ep 24 'Which Indian language makes the most films?' 6,829 views: a 'which one is #1' question with a surprising answer. Non-map Shorts at 23-24 s flop: keep this ~19 s, question first, answer held to line 2.",
+  "guess_test": {
+   "most_people_guess": "Karnataka (Bengaluru's electric scooters), Maharashtra or Delhi",
+   "real_answer": "Uttar Pradesh: 3,77,526 EVs in FY2025, about 19% of India's 19.65 lakh, 1.5x Maharashtra and over 2x Karnataka; still #1 in 2025 with 4+ lakh",
+   "why_they_are_wrong": "People picture EVs as electric cars and scooters in tech cities; about 7 in 10 of UP's EVs are three-wheelers, mostly e-rickshaws"
+  }
+ },
+ "hook": {
+  "text": "Which Indian state buys the most EVs?",
+  "lines": [
+   "Which Indian state",
+   "buys the",
+   "most EVs?"
+  ],
+  "tease": "#1 = ????",
+  "stat": "3.78 lakh EVs",
+  "stat_label": "EVs sold in India's #1 state · FY2025"
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "VEDA",
+   "say": "Bengaluru's scooters? Karnataka's only third. Maharashtra's second.",
+   "cap": "Bengaluru's scooters? Karnataka's only THIRD. Maharashtra's SECOND.",
+   "visual": {
+    "type": "bars",
+    "title": "EVs sold · FY2025 · #2 to #5",
+    "subtitle": "lakh vehicles · Source: Vahan via Autocar Pro",
+    "items": [
+     [
+      "Maharashtra",
+      2.46
+     ],
+     [
+      "Karnataka",
+      1.74
+     ],
+     [
+      "Tamil Nadu",
+      1.38
+     ],
+     [
+      "Bihar",
+      1.14
+     ]
+    ],
+    "unit": " lakh",
+    "decimals": 2,
+    "highlight": 1,
+    "badges": [
+     {
+      "text": "Karnataka #3",
+      "at": "THIRD."
+     },
+     {
+      "text": "Maharashtra #2",
+      "at": "SECOND."
+     }
+    ]
+   }
+  },
+  {
+   "spk": "REGINALD",
+   "say": "It's Uttar Pradesh, old chap. Three point eight lakh!",
+   "cap": "It's UTTAR PRADESH, old chap. 3.8 lakh!",
+   "visual": {
+    "type": "bigstat",
+    "value": 3.78,
+    "decimals": 2,
+    "suffix": " lakh",
+    "label": "EVs sold in Uttar Pradesh · FY2025",
+    "count_at": "UTTAR",
+    "then": {
+     "text": "= 19% of all India's EVs",
+     "at": "lakh!"
+    }
+   }
+  },
+  {
+   "spk": "TARA",
+   "say": "The secret? E-rickshaws! Seven in ten have three wheels.",
+   "cap": "The secret? E-RICKSHAWS! 7 in 10 have 3 wheels.",
+   "visual": {
+    "type": "fact",
+    "kicker": "UP's EVs with 3 wheels · FY2025",
+    "big": "71%",
+    "lines": [
+     {
+      "text": "2.67 lakh electric 3-wheelers in UP",
+      "at": "E-RICKSHAWS!"
+     },
+     {
+      "text": "Electric cars? Maharashtra leads",
+      "at": "wheels."
+     }
+    ]
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Number one next year: UP or Maharashtra? Comment!",
+   "cap": "#1 NEXT year: UP or Maharashtra? Comment!",
+   "visual": {
+    "type": "cta",
+    "title": "#1 next year?",
+    "chips": [
+     "Uttar Pradesh",
+     "Maharashtra",
+     "Karnataka",
+     "My state!"
+    ],
+    "button": "COMMENT"
+   }
+  }
+ ],
+ "title": "Which Indian State Buys the Most Electric Vehicles? ⚡",
+ "description": "It's not Bengaluru's state. Uttar Pradesh sold 3,77,526 electric vehicles in FY2025 (Vahan data), about 19% of India's 19.65 lakh EVs, ahead of Maharashtra (2.46 lakh), Karnataka (1.74 lakh), Tamil Nadu (1.38 lakh) and Bihar (1.14 lakh). About 7 in 10 of UP's EVs were electric three-wheelers, mostly e-rickshaws, and UP stayed #1 in calendar 2025 with over 4 lakh EVs. Maharashtra leads for electric cars. Who will be #1 next year: UP or Maharashtra?",
+ "hashtags": [
+  "#ElectricVehicles",
+  "#UttarPradesh",
+  "#EV",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "which state sells the most electric vehicles in india",
+   "ev sales by state india",
+   "uttar pradesh ev sales",
+   "india ev sales 2025",
+   "e rickshaw india",
+   "electric vehicles india facts",
+   "top states ev sales india",
+   "maharashtra electric cars",
+   "karnataka ev sales",
+   "vahan ev data"
+  ]
+ },
+ "sources": [
+  {
+   "name": "Autocar Professional: state-wise EV sales FY2025 from the Vahan portal: India 19,65,490; Uttar Pradesh 3,77,526 (2,66,819 electric 3-wheelers), Maharashtra 2,46,221, Karnataka 1,73,559, Tamil Nadu 1,37,699, Bihar 1,13,645 (7 Apr 2025)",
+   "url": "https://www.autocarpro.in/analysis-sales/exclusive-up-maharashtra-karnataka-and-tamil-nadu-drive-double-digit-ev-sales-growth-in-fy2025-125759"
+  },
+  {
+   "name": "News On AIR (Prasar Bharati): Vahan data, 23 lakh EVs sold in India in 2025, 8% of new registrations; Uttar Pradesh over 4 lakh, 18% of national EV sales (12 Jan 2026)",
+   "url": "https://newsonair.gov.in/indias-electric-vehicle-market-accounts-for-8-of-new-vehicle-registrations-in-2025-vahan-portal-data/"
+  },
+  {
+   "name": "Saur Energy: 22.7 lakh EVs sold in 2025, Uttar Pradesh leads with over 4 lakh, 2.74 lakh electric 3-wheelers in UP; Maharashtra 33,000 electric cars (1 Jan 2026)",
+   "url": "https://www.saurenergy.com/solar-energy-blog/indias-ev-sales-surge-to-227-lakh-units-in-2025-uttar-pradesh-leads-nationally-10963414"
+  },
+  {
+   "name": "Down To Earth: Vahan dashboard analysis FY2025-26, UP registered the most e-rickshaws in India, more than 2 lakh (20 Jul 2026)",
+   "url": "https://www.downtoearth.org.in/energy/india-on-e-wheels-e-rickshaws-powering-electric-mobility-growth-in-several-states-finds-dte-analysis"
+  },
+  {
+   "name": "Autocar Professional: Maharashtra is the top buyer of electric cars and SUVs in CY2025",
+   "url": "https://www.autocarpro.in/analysis-sales/maharashtra-is-top-buyer-of-electric-cars-and-suvs-in-cy2025-130468"
+  }
+ ]
+}

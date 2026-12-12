@@ -1,0 +1,12 @@
+[
+ {"q": "Which state sold the most electric vehicles in India in FY2025?", "options": ["Uttar Pradesh", "Karnataka", "Maharashtra", "Delhi"], "answer": 0, "why": "Uttar Pradesh registered 3,77,526 EVs in FY2025, the most of any state."},
+ {"q": "About what share of India's EVs in FY2025 were sold in Uttar Pradesh?", "options": ["About 5%", "About 19%", "About 35%", "About 50%"], "answer": 1, "why": "3,77,526 out of 19.65 lakh EVs is about 19%."},
+ {"q": "Which state came second in EV sales in FY2025?", "options": ["Tamil Nadu", "Bihar", "Maharashtra", "Karnataka"], "answer": 2, "why": "Maharashtra was second with 2,46,221 EVs."},
+ {"q": "Where did Karnataka rank in EV sales in FY2025?", "options": ["First", "Second", "Fifth", "Third"], "answer": 3, "why": "Karnataka was third with 1,73,559 EVs."},
+ {"q": "Which type of vehicle made up about 71% of Uttar Pradesh's EVs in FY2025?", "options": ["Electric three-wheelers", "Electric cars", "Electric scooters", "Electric buses"], "answer": 0, "why": "2,66,819 of UP's 3,77,526 EVs were electric three-wheelers, mostly e-rickshaws."},
+ {"q": "Which state completed the top five in FY2025 EV sales?", "options": ["Kerala", "Bihar", "Gujarat", "Delhi"], "answer": 1, "why": "Bihar was fifth with 1,13,645 EVs."},
+ {"q": "How many EVs were sold in India in calendar year 2025?", "options": ["About 2.3 lakh", "About 8 lakh", "About 23 lakh", "About 2.3 crore"], "answer": 2, "why": "Vahan data show about 23 lakh EVs sold in India in 2025."},
+ {"q": "Roughly what share of new vehicle registrations in India were electric in 2025?", "options": ["About 1%", "About 25%", "About 50%", "About 8%"], "answer": 3, "why": "EVs were about 8% of all new vehicle registrations in 2025."},
+ {"q": "Which state was the top buyer of electric cars and SUVs in calendar 2025?", "options": ["Maharashtra", "Uttar Pradesh", "Bihar", "Tamil Nadu"], "answer": 0, "why": "Maharashtra led electric car and SUV sales in 2025, with about 33,000."},
+ {"q": "How many e-rickshaws did Uttar Pradesh register in FY2025-26, according to a Down To Earth analysis of Vahan data?", "options": ["About 20,000", "More than 2 lakh", "About 20 lakh", "About 2 crore"], "answer": 1, "why": "Uttar Pradesh registered more than 2 lakh e-rickshaws in FY2025-26, the most in India."}
+]

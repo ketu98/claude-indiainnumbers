@@ -32,3 +32,4 @@
 | 28 | 2026-12-11 | food | guess | short | - | - | How many of India's fresh mangoes are exported? | How Many of India's Fresh Mangoes Go Abroad? 🥭 |
 | 29 | 2026-12-11 | geography | map | short | - | - | How many Keralas fit inside Rajasthan? | How Many Keralas Fit Inside Rajasthan? 🗺️ |
 | 30 | 2026-12-12 | tourism | map | short | - | - | Which is India's second most visited monument after the Taj Mahal? | Taj Mahal Is India's #1 Monument. What's #2? 🗺️ |
+| 31 | 2026-12-12 | transport | ranking | short | - | - | Which Indian state buys the most electric vehicles? | Which Indian State Buys the Most Electric Vehicles? ⚡ |
