@@ -33,3 +33,4 @@
 | 29 | 2026-12-11 | geography | map | short | - | - | How many Keralas fit inside Rajasthan? | How Many Keralas Fit Inside Rajasthan? 🗺️ |
 | 30 | 2026-12-12 | tourism | map | short | - | - | Which is India's second most visited monument after the Taj Mahal? | Taj Mahal Is India's #1 Monument. What's #2? 🗺️ |
 | 31 | 2026-12-12 | transport | ranking | short | - | - | Which Indian state buys the most electric vehicles? | Which Indian State Buys the Most Electric Vehicles? ⚡ |
+| 32 | 2026-12-12 | cities | versus | short | - | - | Is Mumbai one of the world's 10 biggest cities? | Is Mumbai One of the World's 10 Biggest Cities? 🏙️ |

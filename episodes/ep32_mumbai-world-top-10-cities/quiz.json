@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Which city is the world's largest in the UN's World Urbanization Prospects 2025?",
+  "options": [
+   "Tokyo",
+   "Delhi",
+   "Jakarta",
+   "Shanghai"
+  ],
+  "answer": 2,
+  "why": "Jakarta is first with 41.9 million people."
+ },
+ {
+  "q": "Where does Delhi rank among the world's cities in 2025?",
+  "options": [
+   "4th",
+   "1st",
+   "2nd",
+   "10th"
+  ],
+  "answer": 0,
+  "why": "Delhi is fourth with 30.2 million people."
+ },
+ {
+  "q": "How many people live in Delhi's urban area, per the UN 2025 list?",
+  "options": [
+   "22.5 million",
+   "30.2 million",
+   "41.9 million",
+   "36.6 million"
+  ],
+  "answer": 1,
+  "why": "Delhi has 30.2 million people."
+ },
+ {
+  "q": "Which Indian city besides Delhi is in the world's top 10?",
+  "options": [
+   "Mumbai",
+   "Bengaluru",
+   "Chennai",
+   "Kolkata"
+  ],
+  "answer": 3,
+  "why": "Kolkata is ninth with 22.5 million people."
+ },
+ {
+  "q": "How many people live in Kolkata on the UN 2025 list?",
+  "options": [
+   "30.2 million",
+   "22.5 million",
+   "33.4 million",
+   "29.6 million"
+  ],
+  "answer": 1,
+  "why": "Kolkata has 22.5 million people."
+ },
+ {
+  "q": "Which city is second in the world in 2025?",
+  "options": [
+   "Tokyo",
+   "Shanghai",
+   "Dhaka",
+   "Delhi"
+  ],
+  "answer": 2,
+  "why": "Dhaka is second with 36.6 million people."
+ },
+ {
+  "q": "Where does Tokyo rank in the UN's 2025 list?",
+  "options": [
+   "3rd",
+   "1st",
+   "2nd",
+   "5th"
+  ],
+  "answer": 0,
+  "why": "Tokyo is third with 33.4 million people."
+ },
+ {
+  "q": "How many megacities (10 million+) does India have?",
+  "options": [
+   "Three",
+   "Four",
+   "Six",
+   "Five"
+  ],
+  "answer": 3,
+  "why": "India has five of the world's 33 megacities."
+ },
+ {
+  "q": "Which city does the UN expect to be the world's largest by 2050?",
+  "options": [
+   "Jakarta",
+   "Dhaka",
+   "Delhi",
+   "Tokyo"
+  ],
+  "answer": 1,
+  "why": "Dhaka is projected to become the largest by mid-century."
+ },
+ {
+  "q": "Why did the city rankings change in the 2025 edition?",
+  "options": [
+   "A new common definition of a city",
+   "Tokyo lost land",
+   "Mumbai was split in two",
+   "Only capitals were counted"
+  ],
+  "answer": 0,
+  "why": "The UN used one definition of a city for every country, counting whole built-up areas."
+ }
+]

@@ -1,0 +1,156 @@
+{
+ "ep": 32,
+ "slug": "mumbai-world-top-10-cities",
+ "topic": "Is Mumbai one of the world's 10 biggest cities?",
+ "format": "versus",
+ "research": {
+  "refs": [
+   "Eight Billion Dots (1,970 subs): 'If an Indian State Has More People Than Your Country, It's Deleted' 190K views; India vs the world on population, viewers argue about their own country",
+   "Inspector Monkey (8K subs): 'Africa and North America vs Every Country in Asia and Europe: Which Is Bigger?' 3.5M views, 17 s; a race nobody can call, answer held to the end",
+   "Our Ep 24 'Which Indian Language Makes the Most Films?' 70% stayed, 7,094 views: the famous answer (Bollywood) is wrong, the closing line asks people to pick a side"
+  ],
+  "comment_bait": "city pride: Mumbai vs Delhi vs Kolkata people defend their own city ('Mumbai is bigger, the UN is wrong', 'what about Bengaluru?'); end on a two-city choice",
+  "ours": "Builds on Ep 24 (70% stayed): the famous answer is wrong + 'Team X or team Y?' close. Cities is a 🟢 category (Ep 20 metro rain). Avoids the 🔴 pattern of a single number with no opponent (Ep 22 petrol 11%). Non-map today (Eps 29-30 were map), kept to ~19 s because long non-map Shorts lose viewers.",
+  "guess_test": {
+   "most_people_guess": "Yes, Mumbai is in the top 10, and Tokyo is the world's biggest city",
+   "real_answer": "On the UN's 2025 list Mumbai is not in the top 10; Jakarta is #1 (41.9 million), Tokyo #3, Delhi #4 (30.2 million) and India's other top-10 city is Kolkata (22.5 million)",
+   "why_they_are_wrong": "Mumbai is India's famous mega-city and Tokyo topped every older list; the UN's new 2025 city definition counts whole built-up urban areas, which moved Jakarta, Dhaka and Kolkata up"
+  }
+ },
+ "hook": {
+  "text": "Is Mumbai one of the world's 10 biggest cities?",
+  "lines": [
+   "Is Mumbai one",
+   "of the world's",
+   "10 biggest",
+   "cities?"
+  ],
+  "tease": "Mumbai: #??",
+  "stat": "Delhi #4",
+  "stat_label": "world's biggest cities · UN 2025"
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "TARA",
+   "say": "Most say yes, and Tokyo at number one. Wrong twice!",
+   "cap": "Most say YES, and Tokyo at #1. WRONG twice!",
+   "visual": {
+    "type": "fact",
+    "kicker": "World's biggest city · UN 2025",
+    "big": "Not Tokyo",
+    "lines": [
+     {
+      "text": "Tokyo led every UN list since 2000",
+      "at": "WRONG"
+     }
+    ]
+   }
+  },
+  {
+   "spk": "REGINALD",
+   "say": "Jakarta leads, old chap. Delhi is fourth, with thirty million.",
+   "cap": "Jakarta leads. Delhi is #4 with 30.2 MILLION.",
+   "visual": {
+    "type": "bars",
+    "title": "World's biggest cities · 2025",
+    "subtitle": "million people · UN World Urbanization Prospects",
+    "items": [
+     [
+      "Jakarta",
+      41.9
+     ],
+     [
+      "Dhaka",
+      36.6
+     ],
+     [
+      "Tokyo",
+      33.4
+     ],
+     [
+      "Delhi",
+      30.2
+     ]
+    ],
+    "unit": "M",
+    "decimals": 1,
+    "highlight": 3,
+    "badges": [
+     {
+      "text": "#4 in the world",
+      "at": "#4"
+     }
+    ]
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "India's other top-ten city? Not Mumbai. Kolkata!",
+   "cap": "India's other top-10 city? Not Mumbai. KOLKATA!",
+   "visual": {
+    "type": "bigstat",
+    "value": 22.5,
+    "decimals": 1,
+    "suffix": " million",
+    "label": "Kolkata · world #9 · Mumbai not in the top 10",
+    "count_at": "Mumbai."
+   }
+  },
+  {
+   "spk": "TARA",
+   "say": "Team Mumbai or team Kolkata? Comment!",
+   "cap": "Team Mumbai or team KOLKATA? Comment!",
+   "visual": {
+    "type": "cta",
+    "title": "Which feels bigger?",
+    "chips": [
+     "Mumbai",
+     "Kolkata",
+     "Delhi"
+    ],
+    "button": "COMMENT"
+   }
+  }
+ ],
+ "title": "Is Mumbai One of the World's 10 Biggest Cities? 🏙️",
+ "description": "Most people say yes, and guess Tokyo is number one. On the UN's World Urbanization Prospects 2025, Jakarta is now the world's biggest city with 41.9 million people, ahead of Dhaka (36.6 million) and Tokyo (33.4 million). Delhi is fourth with 30.2 million, and India's other top-10 city is not Mumbai but Kolkata, with 22.5 million. India has five of the world's 33 megacities: Delhi, Mumbai, Kolkata, Bengaluru and Chennai. Team Mumbai or team Kolkata?",
+ "hashtags": [
+  "#Mumbai",
+  "#Kolkata",
+  "#Delhi",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "biggest cities in the world 2025",
+   "is mumbai in top 10 biggest cities",
+   "world largest city 2025",
+   "jakarta largest city",
+   "delhi population 2025",
+   "kolkata population 2025",
+   "un world urbanization prospects 2025",
+   "india megacities",
+   "mumbai vs kolkata",
+   "tokyo no longer largest city"
+  ]
+ },
+ "sources": [
+  {
+   "name": "UN DESA, World Urbanization Prospects 2025 press release (Nov 2025)",
+   "url": "https://www.un.org/sustainabledevelopment/blog/2025/11/press-release-wup2025/"
+  },
+  {
+   "name": "Destatis (Federal Statistical Office of Germany): largest urban agglomerations, WUP 2025 table",
+   "url": "https://www.destatis.de/EN/Themes/Countries-Regions/International-Statistics/Data-Topic/Population-Labour-Social-Issues/DemographyMigration/UrbanPopulation.html"
+  },
+  {
+   "name": "Al Jazeera: Jakarta now the world's largest city (top 10 with New Delhi 30.2m, Kolkata 22.5m)",
+   "url": "https://www.aljazeera.com/news/2025/11/26/indonesias-jakarta-now-the-worlds-largest-city-tokyo-falls-to-third-un"
+  },
+  {
+   "name": "Deccan Herald: India houses five of the 33 megacities (UN report)",
+   "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fbengaluru-among-worlds-top-10-most-densely-populated-cities-india-houses-five-megacities-un-report-3802567"
+  }
+ ]
+}
