@@ -178,5 +178,24 @@
   "slot": "Daily",
   "voice": "VEDA",
   "kind": "short"
+ },
+ "upload": {
+  "video_id": "vYdFAh3KKUw",
+  "url": "https://youtube.com/shorts/vYdFAh3KKUw",
+  "video_file": "2026-12-12_09-54_ep31_ev-state-number-one_veda.mp4",
+  "slot": "13:30",
+  "slot_mode": "fixed",
+  "uploaded": "2026-12-12 09:58",
+  "publish_at": "2026-12-12T13:30+05:30",
+  "title": "Which Indian State Buys the Most Electric Vehicles? ⚡",
+  "hashtags": [
+   "#ElectricVehicles",
+   "#UttarPradesh",
+   "#EV",
+   "#Shorts",
+   "#India",
+   "#IndiaInNumbers"
+  ],
+  "error": null
  }
 }
