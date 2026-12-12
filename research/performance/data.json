@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:16+05:30",
+ "updated": "2026-12-12T10:18+05:30",
  "mode": "analytics",
  "videos": {
   "01": {
@@ -121,7 +121,7 @@
    "guess": "",
    "published": "2026-11-28T21:30:00+05:30",
    "age_h": 324.8,
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "secs": 317,
@@ -231,7 +231,7 @@
    "guess": "",
    "published": "2026-12-02T08:30:00+05:30",
    "age_h": 241.8,
-   "views": 96,
+   "views": 98,
    "likes": 0,
    "comments": 0,
    "secs": 24,
@@ -316,7 +316,7 @@
    "guess": "",
    "published": "2026-12-05T08:30:00+05:30",
    "age_h": 169.8,
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "comments": 0,
    "secs": 22,
@@ -344,7 +344,6 @@
    "guess": "",
    "published": "2026-12-05T17:30:00+05:30",
    "age_h": 160.8,
-   "views": 4,
    "likes": 0,
    "comments": 0,
    "secs": 342,
@@ -358,8 +357,11 @@
     "YT_SEARCH": 50,
     "RELATED_VIDEO": 50
    },
-   "measured": "2026-12-12T10:16+05:30",
-   "final": false
+   "measured": "2026-12-12T10:18+05:30",
+   "final": false,
+   "api_views": 4,
+   "views": 4,
+   "complete": true
   },
   "14": {
    "ep": 14,
@@ -371,7 +373,6 @@
    "guess": "",
    "published": "2026-12-06T08:30:00+05:30",
    "age_h": 145.8,
-   "views": 117,
    "likes": 0,
    "comments": 0,
    "secs": 24,
@@ -387,8 +388,11 @@
     "YT_CHANNEL": 1,
     "YT_OTHER_PAGE": 1
    },
-   "measured": "2026-12-12T10:16+05:30",
-   "final": false
+   "measured": "2026-12-12T10:18+05:30",
+   "final": false,
+   "api_views": 117,
+   "views": 119,
+   "complete": true
   },
   "15": {
    "ep": 15,
@@ -400,7 +404,6 @@
    "guess": "",
    "published": "2026-12-07T08:30:00+05:30",
    "age_h": 121.8,
-   "views": 41,
    "likes": 0,
    "comments": 0,
    "secs": 23,
@@ -415,8 +418,11 @@
     "YT_CHANNEL": 5,
     "YT_SEARCH": 5
    },
-   "measured": "2026-12-12T10:16+05:30",
-   "final": false
+   "measured": "2026-12-12T10:18+05:30",
+   "final": false,
+   "api_views": 41,
+   "views": 43,
+   "complete": true
   },
   "16": {
    "ep": 16,
@@ -428,7 +434,6 @@
    "guess": "",
    "published": "2026-12-08T08:30:00+05:30",
    "age_h": 97.8,
-   "views": 201,
    "likes": 2,
    "comments": 0,
    "secs": 23,
@@ -444,8 +449,11 @@
     "YT_CHANNEL": 1,
     "YT_OTHER_PAGE": 1
    },
-   "measured": "2026-12-12T10:16+05:30",
-   "final": false
+   "measured": "2026-12-12T10:18+05:30",
+   "final": false,
+   "api_views": 201,
+   "views": 202,
+   "complete": true
   },
   "17": {
    "ep": 17,
@@ -456,8 +464,7 @@
    "category": "geography",
    "guess": "",
    "published": "2026-12-08T09:39:00+05:30",
-   "age_h": 96.6,
-   "views": 1160,
+   "age_h": 96.7,
    "likes": 9,
    "comments": 0,
    "secs": 23,
@@ -473,8 +480,11 @@
     "YT_OTHER_PAGE": 0,
     "YT_CHANNEL": 0
    },
-   "measured": "2026-12-12T10:16+05:30",
-   "final": false
+   "measured": "2026-12-12T10:18+05:30",
+   "final": false,
+   "api_views": 1160,
+   "views": 1162,
+   "complete": true
   },
   "18": {
    "ep": 18,
@@ -486,7 +496,6 @@
    "guess": "",
    "published": "2026-12-08T15:25:00+05:30",
    "age_h": 90.9,
-   "views": 1104,
    "likes": 2,
    "comments": 1,
    "secs": 17,
@@ -501,8 +510,11 @@
     "YT_SEARCH": 6,
     "YT_OTHER_PAGE": 1
    },
-   "measured": "2026-12-12T10:16+05:30",
-   "final": false
+   "measured": "2026-12-12T10:18+05:30",
+   "final": false,
+   "api_views": 1104,
+   "views": 1109,
+   "complete": true
   },
   "19": {
    "ep": 19,
@@ -514,7 +526,6 @@
    "guess": "",
    "published": "2026-12-08T15:41:00+05:30",
    "age_h": 90.6,
-   "views": 1044,
    "likes": 3,
    "comments": 1,
    "secs": 23,
@@ -530,8 +541,11 @@
     "YT_OTHER_PAGE": 0,
     "SUBSCRIBER": 0
    },
-   "measured": "2026-12-12T10:16+05:30",
-   "final": false
+   "measured": "2026-12-12T10:18+05:30",
+   "final": false,
+   "api_views": 1044,
+   "views": 1048,
+   "complete": true
   },
   "20": {
    "ep": 20,
@@ -543,7 +557,6 @@
    "guess": "",
    "published": "2026-12-09T08:30:00+05:30",
    "age_h": 73.8,
-   "views": 1226,
    "likes": 11,
    "comments": 0,
    "secs": 18,
@@ -558,8 +571,11 @@
     "YT_SEARCH": 3,
     "YT_OTHER_PAGE": 2
    },
-   "measured": "2026-12-12T10:16+05:30",
-   "final": false
+   "measured": "2026-12-12T10:18+05:30",
+   "final": false,
+   "api_views": 1226,
+   "views": 1637,
+   "complete": false
   },
   "21": {
    "ep": 21,
@@ -571,7 +587,6 @@
    "guess": "",
    "published": "2026-12-09T10:04:00+05:30",
    "age_h": 72.2,
-   "views": 562,
    "likes": 3,
    "comments": 0,
    "secs": 17,
@@ -587,8 +602,11 @@
     "YT_OTHER_PAGE": 1,
     "YT_CHANNEL": 0
    },
-   "measured": "2026-12-12T10:16+05:30",
-   "final": false
+   "measured": "2026-12-12T10:18+05:30",
+   "final": false,
+   "api_views": 562,
+   "views": 832,
+   "complete": false
   },
   "22": {
    "ep": 22,
@@ -600,7 +618,6 @@
    "guess": "",
    "published": "2026-12-09T13:30:00+05:30",
    "age_h": 68.8,
-   "views": 13,
    "likes": 0,
    "comments": 0,
    "secs": 24,
@@ -614,8 +631,11 @@
     "YT_SEARCH": 77,
     "SHORTS": 23
    },
-   "measured": "2026-12-12T10:16+05:30",
-   "final": false
+   "measured": "2026-12-12T10:18+05:30",
+   "final": false,
+   "api_views": 13,
+   "views": 23,
+   "complete": true
   },
   "23": {
    "ep": 23,
@@ -627,7 +647,6 @@
    "guess": "10 or more Indias: on the flat (Mercator) world map Russia looks gigantic next to India",
    "published": "2026-12-09T19:30:00+05:30",
    "age_h": 62.8,
-   "views": 1246,
    "likes": 10,
    "comments": 0,
    "secs": 18,
@@ -643,8 +662,11 @@
     "YT_OTHER_PAGE": 0,
     "NO_LINK_OTHER": 0
    },
-   "measured": "2026-12-12T10:16+05:30",
-   "final": false
+   "measured": "2026-12-12T10:18+05:30",
+   "final": false,
+   "api_views": 1246,
+   "views": 1960,
+   "complete": false
   },
   "24": {
    "ep": 24,
@@ -656,7 +678,6 @@
    "guess": "Hindi (Bollywood is India's famous film industry)",
    "published": "2026-12-10T08:30:00+05:30",
    "age_h": 49.8,
-   "views": 245,
    "likes": 2,
    "comments": 0,
    "secs": 18,
@@ -671,8 +692,11 @@
     "YT_SEARCH": 2,
     "YT_OTHER_PAGE": 2
    },
-   "measured": "2026-12-12T10:16+05:30",
-   "final": false
+   "measured": "2026-12-12T10:18+05:30",
+   "final": false,
+   "api_views": 245,
+   "views": 6829,
+   "complete": false
   },
   "25": {
    "ep": 25,
@@ -759,7 +783,7 @@
    "guess": "#1 is obviously the Taj Mahal, so the question is #2; most guess Delhi's Red Fort or Qutub Minar",
    "published": "2026-12-12T08:30:00+05:30",
    "age_h": 1.8,
-   "views": 177,
+   "views": 180,
    "likes": 3,
    "comments": 0,
    "secs": 17
@@ -774,7 +798,7 @@
    "guess": "Yes, Mumbai is in the top 10, and Tokyo is the world's biggest city",
    "published": "2026-12-12T10:01:00+05:30",
    "age_h": 0.3,
-   "views": 121,
+   "views": 136,
    "likes": 0,
    "comments": 0,
    "secs": 19
