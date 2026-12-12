@@ -168,5 +168,15 @@
    "name": "Autocar Professional: Maharashtra is the top buyer of electric cars and SUVs in CY2025",
    "url": "https://www.autocarpro.in/analysis-sales/maharashtra-is-top-buyer-of-electric-cars-and-suvs-in-cy2025-130468"
   }
- ]
+ ],
+ "github": {
+  "issue": 32,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-12_09-54_ep31_ev-state-number-one_veda.mp4",
+  "video_file": "2026-12-12_09-54_ep31_ev-state-number-one_veda.mp4",
+  "path": "videos/2026-12/2026-12-12_09-54_ep31_ev-state-number-one_veda.mp4",
+  "made": "2026-12-12 09:54",
+  "slot": "Daily",
+  "voice": "VEDA",
+  "kind": "short"
+ }
 }
