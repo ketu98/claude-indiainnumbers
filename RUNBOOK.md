@@ -46,7 +46,7 @@ YouTube refuses to pay channels whose videos look template-made with little vari
      isn't today's (GitHub sometimes skips scheduled runs), start it yourself: `gh workflow run scout.yml -R ketu98/claude-indiainnumbers --ref main`,
      wait ~2 minutes, `git pull`, and read it again; only if that fails, say so in your message and carry on with WebSearch only.
    - Read `research/performance/latest.md` (our own results from YouTube Analytics, refreshed every 6 hours by the uploader workflow:
-     every Short's **stayed %**, the ≈ "Stayed to watch" number in Studio, plus views, average % watched, subscribers gained, and the
+     every Short's **stayed %** (engaged views ÷ views; it reads about 10 points below Studio's "Stayed to watch"; videos marked ⏳ are still waiting for data and are not judged yet), plus views, average % watched, subscribers gained, and the
      groups by format and category marked 🟢 repeat / 🟡 / 🔴 avoid). This is the channel's own verdict and it beats any rule of thumb
      in this file when they disagree. If its top says "Public numbers only", go by views and say so in your message.
    - **Use our results to pick (required):**

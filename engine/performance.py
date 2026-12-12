@@ -26,8 +26,10 @@ IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 NOW = dt.datetime.now(dt.timezone.utc)
 DRY, FORCE = '--dry-run' in sys.argv, '--force' in sys.argv
 MIN_AGE_H, FINAL_AGE_D, EVERY_H = 48, 7, 6
-# Shorts: thresholds on stayed-to-watch % (Studio, Dec 2026: 70% → 7,100 views, 58% → 1,960; under 35% → under 200)
-GOOD, BAD = 55.0, 40.0
+# Shorts: thresholds on stayed % = engaged views ÷ views from the API. It reads ~10 points LOWER than Studio's "Stayed to watch"
+# (Dec 2026: Ep 23 Studio 58% → API 48%, Ep 22 Studio 11% → API 8%), so Studio's 55 / 40 become 45 / 30 here.
+GOOD, BAD = 45.0, 30.0
+COMPLETE = 0.85   # the Analytics API runs 1–2 days behind public counts: judge a video only once it has >= 85% of its public views
 
 
 def log(*a): print(*a, flush=True)
@@ -152,7 +154,8 @@ def groups(rows, key):
 
 def render(D):
     rows = list(D['videos'].values())
-    S = sorted([r for r in rows if not r['long'] and r.get('age_h', 0) >= MIN_AGE_H], key=lambda r: (r.get('stayed_pct') is None, -(r.get('stayed_pct') or 0), -r['views']))
+    pending = sorted([r for r in rows if not r['long'] and r.get('age_h', 0) >= MIN_AGE_H and r.get('complete') is False], key=lambda r: -r['ep'])
+    S = sorted([r for r in rows if not r['long'] and r.get('age_h', 0) >= MIN_AGE_H and r.get('complete') is not False], key=lambda r: (r.get('stayed_pct') is None, -(r.get('stayed_pct') or 0), -r['views']))
     Lg = sorted([r for r in rows if r['long'] and r.get('age_h', 0) >= MIN_AGE_H], key=lambda r: -r['ep'])
     fresh = sorted([r for r in rows if r.get('age_h', 0) < MIN_AGE_H], key=lambda r: -r['ep'])
     L = [f"# Our performance · {D['updated'][:16].replace('T', ' ')} IST", '']
@@ -160,7 +163,7 @@ def render(D):
         L += [f"⚠️ **Public numbers only** ({D.get('why', 'analytics not readable')}): no stayed-to-watch or retention yet. "
               'Fix: channel/YOUTUBE_SETUP.md step 7. Judge Shorts by views only until then.', '']
     L += ['How our own videos did (48 h+ old; updated daily until day 7). **Read this before picking every topic.**',
-          f'Shorts are judged by **stayed %** (engaged views ÷ views ≈ Studio\'s "Stayed to watch"): 🟢 ≥ {GOOD:.0f}% (YouTube keeps pushing it), '
+          f'Shorts are judged by **stayed %** (engaged views ÷ views; reads ~10 points below Studio\'s "Stayed to watch"): 🟢 ≥ {GOOD:.0f}% (YouTube keeps pushing it), '
           f'🟡 {BAD:.0f}–{GOOD:.0f}%, 🔴 < {BAD:.0f}% (the feed stops after a small test). Views follow stayed %, not the other way round.', '']
     if S and D.get('mode') == 'analytics':
         recent = sorted(S, key=lambda r: -r['ep'])[:21]    # the last ~week of Shorts: what works with today's style
@@ -186,6 +189,9 @@ def render(D):
         L.append(f"| {verdict(r)} | {r['ep']:02d} | {r['age_h'] / 24:.1f} | {r.get('secs', '')}s | {r['views']:,} | {r.get('stayed_pct', '–')} | "
                  f"{r.get('avg_view_pct', '–')}% | {r['likes']} | {r['comments']} | {r.get('shares', '–')} | {r.get('subs_gained', '–')} | "
                  f"{(r.get('sources') or {}).get('SHORTS', '–')} | {r['format']} | {r['category']} | [{r['title'][:60]}]({r['url']}) |")
+    if pending:
+        L += ['', '⏳ Data still coming in (YouTube Analytics is 1–2 days behind; judged once it catches up): ' +
+              '; '.join(f"Ep {r['ep']:02d} {r['views']:,} public views (analytics so far {r.get('api_views', 0):,}, stayed so far {r.get('stayed_pct', '–')}%) · {r['title'][:50]}" for r in pending)]
     if fresh:
         L += ['', f"Under 48 h old (not judged yet): " + '; '.join(f"Ep {r['ep']:02d} {r['views']:,} views" for r in fresh)]
     L += ['', '## Long-form', '']
@@ -229,7 +235,9 @@ def main():
         if age_h >= MIN_AGE_H and D['mode'] == 'analytics' and not done:
             try:
                 row.update(measure(yt, ya, e, p.get('secs', 0)))
-                row['measured'] = D['updated']; row['final'] = age_h >= FINAL_AGE_D * 24
+                row['api_views'] = row.pop('views'); row['views'] = p.get('views', row['api_views'])
+                row['complete'] = row['api_views'] >= COMPLETE * max(row['views'], 1) or row['views'] < 50
+                row['measured'] = D['updated']; row['final'] = age_h >= FINAL_AGE_D * 24 and row['complete']
             except Exception as x:
                 msg = str(x)
                 if any(s in msg for s in ('403', 'insufficient', 'Insufficient', 'has not been used', 'disabled', 'forbidden', 'Forbidden')):
