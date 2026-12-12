@@ -55,6 +55,20 @@ https://github.com/ketu98/claude-indiainnumbers/settings/secrets/actions → **N
 From then on it's hands-off: each new episode is uploaded as private and goes public in a posting slot at least 3 hours later.
 To stop one, label its Issue `skipped` before then.
 
+## 7. Let the pipeline read your analytics (read-only, about 5 minutes)
+`engine/performance.py` (run by the same workflow) reads each video's stayed-to-watch %, retention and subscribers gained, so
+every new video learns from the last ones. It only reads; it can't change anything. If `research/performance/latest.md` says
+**"Public numbers only"**, do this once:
+1. https://console.cloud.google.com (project `India in Numbers uploader`) → search bar → **YouTube Analytics API** → **Enable**.
+2. **Google Auth Platform** → **Data access** → **Add or remove scopes** → manually add
+   `https://www.googleapis.com/auth/yt-analytics.readonly` → Add → Update → Save.
+3. Redo step 4 with all three scopes in the box:
+   `https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/yt-analytics.readonly`
+   (pick the India in Numbers channel again), copy the new **Refresh token**.
+4. GitHub → Settings → Secrets → Actions → **YT_REFRESH_TOKEN** → Update with the new token. Uploads keep working with it.
+5. Actions → **YouTube uploader** → Run workflow → tick **Refresh research/performance now** → Run. After ~3 minutes,
+   `research/performance/latest.md` shows a stayed % for every Short.
+
 ## When something goes wrong
 - **Issue labelled `upload-failed` saying "YouTube kept it private"**: Google is restricting uploads from this unaudited API project.
   Make the video public in Studio by hand, and apply (free) at https://support.google.com/youtube/contact/yt_api_form.

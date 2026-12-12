@@ -5,7 +5,7 @@ Runs in a GitHub workflow (daily before the Short is made, and on demand) with a
 and our own channel's public upload stats); it never uploads, edits or comments, and it doesn't use the upload credentials. Claude sessions can't reach YouTube, so they read the report:
 research/scout/latest.md (and research/scout/YYYY-MM-DD.json). Queries: channel/scout.json.
 
-Quota: each search costs 100 units (10,000 a day are free); about 10 searches + a few cheap lookups per run.
+Quota: each search costs 100 units (10,000 a day are free); about 16 Shorts + 8 long-form searches + a few cheap lookups per run (~2,500 units).
 usage: python3 engine/scout.py [--dry-run]   (--dry-run prints the report instead of writing it)
 """
 import datetime as dt, json, os, re, sys
@@ -87,6 +87,29 @@ def main():
     for v in top[:cfg.get('comments_for', 6)]:
         v['top_comments'] = top_comments(yt, v['id'])
 
+    # long-form (4–30 min) in the same niche, for the weekly deep dive (LONGFORM.md step 1b)
+    longs = []
+    if cfg.get('long_queries'):
+        lafter = (now - dt.timedelta(days=cfg.get('long_days', 30))).strftime('%Y-%m-%dT%H:%M:%SZ'); lf = {}
+        for q in cfg['long_queries']:
+            r = yt.search().list(part='id', q=q, type='video', videoDuration='medium', order='viewCount', publishedAfter=lafter,
+                                 regionCode=cfg.get('region', 'IN'), maxResults=cfg.get('long_per_query', 25)).execute()
+            for it in r.get('items', []):
+                lf.setdefault(it['id']['videoId'], set()).add(q)
+        LV = {k: v for k, v in videos(yt, lf).items() if 240 <= v['secs'] <= 1800}
+        LC = channels(yt, {v['channel_id'] for v in LV.values()})
+        for v in LV.values():
+            age_d = max(0.25, (now - dt.datetime.fromisoformat(v['published'].replace('Z', '+00:00'))).total_seconds() / 86400)
+            ch = LC.get(v['channel_id'], {})
+            v.update(queries=sorted(lf[v['id']]), age_days=round(age_d, 1), views_per_day=int(v['views'] / age_d),
+                     like_rate=round(100 * v['likes'] / max(1, v['views']), 2), comment_rate=round(100 * v['comments'] / max(1, v['views']), 3),
+                     subs=ch.get('subs'), breakout=bool(ch.get('subs') is not None and v['views'] > 3 * max(ch.get('subs', 0), 1000)))
+            longs.append(v)
+        longs.sort(key=lambda v: -v['views_per_day'])
+        longs = longs[:cfg.get('long_top', 15)]
+        for v in longs[:cfg.get('long_comments_for', 5)]:
+            v['top_comments'] = top_comments(yt, v['id'])
+
     # our own recent Shorts, for the feedback loop
     mine = []
     try:
@@ -100,7 +123,7 @@ def main():
     except Exception as e:
         mine = [{'error': str(e)[:200]}]
 
-    rep = {'date': now.strftime('%Y-%m-%d'), 'window_days': cfg.get('days', 10), 'queries': cfg['queries'], 'top': top, 'ours': mine}
+    rep = {'date': now.strftime('%Y-%m-%d'), 'window_days': cfg.get('days', 10), 'queries': cfg['queries'], 'top': top, 'long': longs, 'ours': mine}
     md = render_md(rep)
     if DRY:
         print(md); return
@@ -126,6 +149,22 @@ def render_md(r):
             L.append(f"**{v['title'][:70]}** ({v['comments']:,} comments)")
             L += [f"- {c}" for c in v['top_comments']]
             L.append('')
+    if r.get('long'):
+        L += ['## Long-form in our niche (last 30 days, 4–30 min)', '',
+              'For the weekly deep dive. Breakout here = views more than 3x the channel\'s subscribers. Look at the title wording (what people',
+              'search), the thumbnail promise, the length, and what the comments argue about.', '',
+              '| # | Views/day | Views | Likes % | Comm. % | Len | Channel (subs) | Title |', '|---|---|---|---|---|---|---|---|']
+        for k, v in enumerate(r['long'], 1):
+            subs = f"{v['subs']:,}" if v.get('subs') is not None else '?'
+            L.append(f"| {k} | {v['views_per_day']:,} | {v['views']:,} | {v['like_rate']} | {v['comment_rate']} | {v['secs'] // 60}:{v['secs'] % 60:02d} | "
+                     f"{v['channel']} ({subs}){' 🔥' if v['breakout'] else ''} | [{v['title'][:70]}](https://youtube.com/watch?v={v['id']}) |")
+        L.append('')
+        for v in r['long']:
+            if v.get('top_comments'):
+                L.append(f"**{v['title'][:70]}** ({v['comments']:,} comments)")
+                L += [f"- {c}" for c in v['top_comments']]
+                L.append('')
+    L += ['Our own numbers in depth (stayed %, retention, subscribers): research/performance/latest.md', '']
     L += ['## Our latest uploads', '', '| Published | Age (days) | Len | Views | Likes | Comments | Title |', '|---|---|---|---|---|---|---|']
     for v in r['ours']:
         if 'error' in v: L.append(f"| error: {v['error']} |"); continue

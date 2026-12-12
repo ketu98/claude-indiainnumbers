@@ -45,10 +45,22 @@ YouTube refuses to pay channels whose videos look template-made with little vari
      comment rates, length, channel size, their top comments, and our own latest uploads' numbers). Its first line has the date. If it
      isn't today's (GitHub sometimes skips scheduled runs), start it yourself: `gh workflow run scout.yml -R ketu98/claude-indiainnumbers --ref main`,
      wait ~2 minutes, `git pull`, and read it again; only if that fails, say so in your message and carry on with WebSearch only.
+   - Read `research/performance/latest.md` (our own results from YouTube Analytics, refreshed every 6 hours by the uploader workflow:
+     every Short's **stayed %**, the ≈ "Stayed to watch" number in Studio, plus views, average % watched, subscribers gained, and the
+     groups by format and category marked 🟢 repeat / 🟡 / 🔴 avoid). This is the channel's own verdict and it beats any rule of thumb
+     in this file when they disagree. If its top says "Public numbers only", go by views and say so in your message.
+   - **Use our results to pick (required):**
+     - **At least 2 of every 3 Shorts in a day** come from a 🟢 format or category, or copy the hook mechanics of one of the "Best 5"
+       (same kind of question and first-second visual, new subject and data). The 3rd may test something new.
+     - A 🔴 category or format is allowed only re-angled into the shape of a 🟢 winner (e.g. petrol prices → a matchup between two
+       named cities or years where the common guess is wrong). Never repeat the angle of a "Worst 5" Short.
+     - If the subscribers line says more than 1,000 views per subscriber, write the closing line as a reason to come back (name the
+       next matchup: "Next: Punjab vs Belgium. Follow so you don't miss it.") instead of a generic follow line.
    - Write down, in `episode.json` under `"research"`: `"refs"`, 2–3 of today's top Shorts you learn from (title, link, views, likes %,
      comments %, length, what made it work: the first-second visual, the question, the twist, the ending), `"comment_bait"` (what
-     people argue about in their top comments, e.g. "which state is bigger", "you forgot X") and `"ours"` (how our last 3 Shorts did:
-     views, likes, comments; what to repeat or avoid). Keep it short: one line each.
+     people argue about in their top comments, e.g. "which state is bigger", "you forgot X") and `"ours"` (from
+     research/performance/latest.md: the 🟢 group or Best-5 Short this episode builds on, with its stayed % and views, and the 🔴
+     pattern you are avoiding). Keep it short: one line each.
    - Use it: pick a topic/angle in the same family as what's pulling views (but our own, with our own data), match the length of the
      winners, copy the hook mechanics (motion in the first second, a question people want answered), and write the last line so
      people want to comment (a choice between two named things, or "which one did I miss?"). Never copy a video, its title word for

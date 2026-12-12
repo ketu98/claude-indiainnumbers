@@ -22,5 +22,19 @@
   "indian states comparison population",
   "world map facts shorts",
   "countryballs map shorts"
+ ],
+ "long_days": 30,
+ "long_per_query": 25,
+ "long_top": 15,
+ "long_comments_for": 5,
+ "long_queries": [
+  "india explained",
+  "why is india",
+  "how does india",
+  "india economy explained",
+  "indian railways explained",
+  "india vs china explained",
+  "india geography explained",
+  "india facts documentary"
  ]
 }

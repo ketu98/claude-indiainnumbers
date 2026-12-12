@@ -14,6 +14,10 @@ on:
         description: 'Dry run (show what would be posted, change nothing)'
         type: boolean
         default: false
+      measure_now:
+        description: 'Refresh research/performance now (ignore the 6-hour wait)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -51,3 +55,21 @@ jobs:
           git config user.name "India in Numbers uploader"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python3 engine/youtube_upload.py ${{ inputs.dry_run && '--dry-run' || '' }}
+      - name: Measure how our videos did (read-only analytics, at most every 6 hours)
+        # engine/performance.py only READS YouTube Analytics and writes research/performance/. A failure here never blocks uploads.
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          git pull --rebase -q origin main || git rebase --abort || true
+          python3 engine/performance.py ${{ inputs.measure_now && '--force' || '' }}
+          git add research/performance
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Performance update $(date -u +%F)"
+          for i in 1 2 3; do
+            if git pull --rebase -q -X theirs origin main && git push -q origin HEAD:main; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done; exit 1

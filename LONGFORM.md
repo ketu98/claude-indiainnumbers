@@ -2,7 +2,24 @@
 
 The long-form "deep dive" answers one bigger question in 4–6 chapters. It builds watch hours (a second route into YouTube's Partner Program,
 since Shorts-feed watch time doesn't count toward it) and shows the depth that YouTube's reviewers look for. Same cast, same rules
-(RUNBOOK.md: cast, off-limits, sourcing, anonymity of SIGMA). Follow RUNBOOK steps 1 (setup, voice bank) and 4 (research) and the steps below.
+(RUNBOOK.md: cast, off-limits, sourcing, anonymity of SIGMA). Follow RUNBOOK step 1 (setup, voice bank), then step 0 below, RUNBOOK step 4 (research standards) and the rest of the steps below.
+
+0. **Research before anything else (required, every long-form video).** A deep dive takes hours to make; make sure people want it first.
+   - Read `research/scout/latest.md`, section **"Long-form in our niche"** (the top 4–30 min videos in our niche from the last 30 days:
+     views per day, like and comment rates, length, channel size, top comments). If the file isn't from today, start the scout
+     (`gh workflow run scout.yml -R ketu98/claude-indiainnumbers --ref main`), wait ~2 minutes, `git pull`, read it again.
+   - Read `research/performance/latest.md`: the **Long-form** table (our past deep dives: kept at 30 s, average % watched, the
+     biggest drop and its chapter, where views came from) and the Shorts groups marked 🟢 (subjects our audience already stays for).
+   - WebSearch the planned question's wording: what people actually type (YouTube/Google autocomplete phrasing, "why…", "how much…").
+   - Write it down in `episode.json` → `"research"`: `"refs"` (3 long-form videos you learn from: title, link, views/day, length,
+     what made people click: the title words and the thumbnail promise, how the first 30 s open), `"search_phrase"` (the exact phrase
+     people type, which goes in the first 40 chars of the title), `"from_shorts"` (which 🟢 Shorts subject or matchup this expands,
+     with its stayed %), and `"ours"` (what our last deep dive's numbers say to fix: e.g. "lost 40% by 0:30: open on the answer's
+     stakes, not an intro"; "0% search views: title wasn't a typed question").
+   - **Rules from it:** the topic must expand a 🟢 Shorts subject or a breakout long-form angle from the scout (never a compilation of
+     unrelated numbers: Ep 05 "One Day in India in Numbers" got 0 views in 48 h). The first 30 s must restate the title's question
+     and show its most surprising number as a teaser within 10 s (no slow intro). If our last deep dive's biggest drop was in a
+     particular kind of chapter (a list of numbers, a slow history part), don't build one like it again.
 
 1. **Topic**: first an open Issue labelled `idea` marked "Long-form" (oldest, or one dated this week; then comment the episode Issue link
    on it and close it), else this week's planned long-form question (the `L` line in `channel/sigma_script.json` dated today, or the newest one not yet in the
