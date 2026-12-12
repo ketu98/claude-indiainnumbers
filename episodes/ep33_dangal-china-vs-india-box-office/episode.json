@@ -263,5 +263,15 @@
    "name": "Business Today (Jan 2025): 63% of Dangal's earnings came from China",
    "url": "https://businesstoday.in/trending/box-office/story/63-of-dangals-rs2070-crore-came-from-china-can-allu-arjuns-pushpa-2-crack-the-same-market-459874-2025-01-07"
   }
- ]
+ ],
+ "github": {
+  "issue": 34,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-12_10-28_ep33_dangal-china-vs-india-box-office_veda.mp4",
+  "video_file": "2026-12-12_10-28_ep33_dangal-china-vs-india-box-office_veda.mp4",
+  "path": "videos/2026-12/2026-12-12_10-28_ep33_dangal-china-vs-india-box-office_veda.mp4",
+  "made": "2026-12-12 10:28",
+  "slot": "Daily",
+  "voice": "VEDA",
+  "kind": "short"
+ }
 }
