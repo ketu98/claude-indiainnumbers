@@ -97,9 +97,13 @@ YouTube refuses to pay channels whose videos look template-made with little vari
      personal finance or investment advice, disasters or death tolls, anything that ranks people or states as "worse" in a demeaning way.
      Factual brand and company mentions are fine.
 
-3. **Pick the format**. **`map` is the main format: at least 4 Shorts in every 7 are `map`** (count the last 6 in `episodes/LOG.md`;
-   if fewer than 4 are `map`, today is `map`). Never 3 `map` in a row: after 2 in a row, pick another format. Other formats: not the same
-   as either of the last 2 episodes. Set `"format"` in episode.json.
+3. **Pick the format**. **Every Short is `map`** (owner's decision, 12 Dec 2026). Variety comes from the **map shape**, not from
+   leaving the map: never the same shape (table below: fit inside, true size, people vs places, distance, where in India, map ranking)
+   as either of the last 2 episodes, and at least 3 different shapes in every 6 (write `"shape"` in episode.json → `"research"`).
+   **Why (learned 12 Dec 2026):** Ep 32 "Is Mumbai one of the world's 10 biggest cities?" was made non-map only to follow the old
+   "never 3 maps in a row" rule: it opened on a still text card and kept **22%** of viewers. Every non-map format so far sits at
+   23–33% stayed, the map Shorts at 45–58%. A non-map format (`versus`, `ranking`, `guess` …) is allowed only if the owner asks for
+   it, and even then its first frame must move (a map, a race, shapes appearing), never a text card. Set `"format"` in episode.json.
 
    **Why maps (research, 8 Dec 2026):** the channel's own Shorts lost ~71% of viewers in the first seconds (dark text cards, no picture of
    the subject). The breakout facts channels in this niche are map-first: Geoventra (434 subscribers, 29 Shorts) gets 24K–150K views

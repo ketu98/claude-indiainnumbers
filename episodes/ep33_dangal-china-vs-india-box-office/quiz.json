@@ -1,0 +1,112 @@
+[
+ {
+  "q": "How much did Dangal gross in India?",
+  "options": [
+   "About ₹535 crore",
+   "About ₹1,227 crore",
+   "About ₹200 crore",
+   "About ₹1,979 crore"
+  ],
+  "answer": 0,
+  "why": "Dangal grossed about ₹535 crore in India."
+ },
+ {
+  "q": "How much did Dangal gross in China?",
+  "options": [
+   "About ₹535 crore",
+   "About ₹1,227 crore",
+   "About ₹716 crore",
+   "About ₹36 crore"
+  ],
+  "answer": 1,
+  "why": "It earned about ₹1,227 crore (US$193 million) in China."
+ },
+ {
+  "q": "Roughly how many times its Indian gross did Dangal earn in China?",
+  "options": [
+   "Half",
+   "The same",
+   "More than twice",
+   "Ten times"
+  ],
+  "answer": 2,
+  "why": "₹1,227 crore vs ₹535 crore is about 2.3 times."
+ },
+ {
+  "q": "When did Dangal release in China?",
+  "options": [
+   "December 2016",
+   "January 2017",
+   "August 2018",
+   "May 2017"
+  ],
+  "answer": 3,
+  "why": "It opened in China on 5 May 2017."
+ },
+ {
+  "q": "When did Dangal first release in India?",
+  "options": [
+   "December 2016",
+   "May 2017",
+   "March 2016",
+   "October 2017"
+  ],
+  "answer": 0,
+  "why": "It opened in India in December 2016."
+ },
+ {
+  "q": "What was Dangal's China gross in US dollars?",
+  "options": [
+   "US$50 million",
+   "US$193 million",
+   "US$500 million",
+   "US$19 million"
+  ],
+  "answer": 1,
+  "why": "China contributed about US$193 million."
+ },
+ {
+  "q": "About what share of Dangal's worldwide earnings came from China?",
+  "options": [
+   "About 20%",
+   "About 40%",
+   "About 62%",
+   "About 90%"
+  ],
+  "answer": 2,
+  "why": "About ₹1,227 crore of ₹1,979 crore, around 62%."
+ },
+ {
+  "q": "What was Dangal's worldwide total in Bollywood Hungama's final tally?",
+  "options": [
+   "About ₹750 crore",
+   "About ₹1,227 crore",
+   "About ₹3,000 crore",
+   "About ₹1,979 crore"
+  ],
+  "answer": 3,
+  "why": "The final worldwide tally was about ₹1,979 crore."
+ },
+ {
+  "q": "Which other market added about ₹36 crore?",
+  "options": [
+   "Taiwan",
+   "Japan",
+   "UK",
+   "USA"
+  ],
+  "answer": 0,
+  "why": "Taiwan added about ₹36 crore."
+ },
+ {
+  "q": "Which film's China numbers are later Indian hits like Pushpa 2 measured against?",
+  "options": [
+   "RRR",
+   "Dangal",
+   "Jawan",
+   "Baahubali"
+  ],
+  "answer": 1,
+  "why": "Dangal's ₹1,227 crore in China is the mark every big Indian release is compared with."
+ }
+]

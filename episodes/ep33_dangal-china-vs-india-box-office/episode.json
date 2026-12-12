@@ -1,0 +1,267 @@
+{
+ "ep": 33,
+ "slug": "dangal-china-vs-india-box-office",
+ "topic": "Where did Bollywood's Dangal earn the most money: India or China?",
+ "format": "map",
+ "research": {
+  "shape": "people vs places",
+  "refs": [
+   "Our Ep 24 'Which Indian Language Makes the Most Films?' (70% stayed in Studio, 7,094 views): films + the famous answer is wrong + 'Team X or team Y?' close",
+   "Inspector Monkey (8K subs): 'X vs every country: which is bigger?' 3.5M views, 17 s; two places racing on a map, answer held to the end",
+   "Business Today (Jan 2025) on Pushpa 2 chasing Dangal: the China question is what Indian film fans argue about"
+  ],
+  "comment_bait": "fans argue which film should release in China next and defend their star (Aamir, SRK, Allu Arjun); end on a two-film choice",
+  "ours": "Owner asked for a Bollywood test. Builds on Ep 24 (films, 70% stayed). Map from frame 0 with India and China lighting up in the first 1.5 s (fixes Ep 32's still text card, 22% stayed). ~16 s, no cta card.",
+  "guess_test": {
+   "most_people_guess": "India (it's a Hindi film; Indians made it a hit)",
+   "real_answer": "China: about ₹1,227 crore (US$193 million) vs ₹535 crore gross in India, more than twice as much",
+   "why_they_are_wrong": "Dangal's China release in May 2017 came months after India's and few Indians followed it; about 6 in 10 rupees of its ~₹1,979 crore worldwide came from China"
+  }
+ },
+ "hook": {
+  "text": "Where did Bollywood's Dangal earn the most money?",
+  "lines": [
+   "Where did Bollywood's",
+   "Dangal earn",
+   "the most money?"
+  ],
+  "stat": "China 2.3x",
+  "stat_label": "Dangal box office, China vs India",
+  "map": {
+   "type": "map",
+   "view": {
+    "lon": 95.0,
+    "lat": 30.0,
+    "km": 6200
+   },
+   "highlight": [
+    {
+     "id": "IND",
+     "label": "?",
+     "at": 0.8,
+     "color": [
+      255,
+      153,
+      51
+     ],
+     "size": 44,
+     "label_at": [
+      78.5,
+      21.5
+     ]
+    },
+    {
+     "id": "CHN",
+     "label": "?",
+     "at": 1.4,
+     "color": [
+      230,
+      60,
+      70
+     ],
+     "size": 44,
+     "label_at": [
+      103,
+      31
+     ]
+    }
+   ],
+   "cy": 840
+  }
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "TARA",
+   "say": "India, obviously! Five hundred and thirty-five crore, right here!",
+   "cap": "INDIA, obviously! ₹535 crore, right here!",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 95.0,
+     "lat": 30.0,
+     "km": 6200
+    },
+    "highlight": [
+     {
+      "id": "IND",
+      "label": "₹535 cr",
+      "at": "INDIA,",
+      "color": [
+       255,
+       153,
+       51
+      ],
+      "size": 44,
+      "label_at": [
+       78.5,
+       21.5
+      ]
+     },
+     {
+      "id": "CHN",
+      "label": "?",
+      "at": 0,
+      "color": [
+       230,
+       60,
+       70
+      ],
+      "size": 44,
+      "label_at": [
+       103,
+       31
+      ]
+     }
+    ],
+    "cy": 760
+   }
+  },
+  {
+   "spk": "REGINALD",
+   "say": "China, old chap. Twelve hundred crore. More than double!",
+   "cap": "CHINA, old chap. ₹1,227 crore. More than DOUBLE!",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 95.0,
+     "lat": 30.0,
+     "km": 6200
+    },
+    "highlight": [
+     {
+      "id": "IND",
+      "label": "₹535 cr",
+      "at": 0,
+      "color": [
+       255,
+       153,
+       51
+      ],
+      "size": 44,
+      "label_at": [
+       78.5,
+       21.5
+      ]
+     },
+     {
+      "id": "CHN",
+      "label": "₹1,227 cr",
+      "at": "CHINA,",
+      "color": [
+       230,
+       60,
+       70
+      ],
+      "size": 44,
+      "label_at": [
+       103,
+       31
+      ]
+     }
+    ],
+    "card": {
+     "kicker": "Dangal box office",
+     "big": "China ₹1,227 cr",
+     "sub": "India ₹535 cr · US$193 million in China",
+     "at": "DOUBLE!",
+     "y": 380
+    },
+    "cy": 760
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Six in ten rupees came from China! Next there: RRR or Jawan?",
+   "cap": "6 in 10 rupees came from CHINA! Next there: RRR or Jawan?",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 95.0,
+     "lat": 30.0,
+     "km": 6200
+    },
+    "highlight": [
+     {
+      "id": "IND",
+      "label": "₹535 cr",
+      "at": 0,
+      "color": [
+       255,
+       153,
+       51
+      ],
+      "size": 44,
+      "label_at": [
+       78.5,
+       21.5
+      ]
+     },
+     {
+      "id": "CHN",
+      "label": "₹1,227 cr",
+      "at": 0,
+      "color": [
+       230,
+       60,
+       70
+      ],
+      "size": 44,
+      "label_at": [
+       103,
+       31
+      ]
+     }
+    ],
+    "card": {
+     "kicker": "Dangal's ₹1,979 cr worldwide",
+     "big": "62% from China",
+     "sub": "China ₹1,227 cr · India + rest ₹716 cr",
+     "at": "CHINA!",
+     "y": 380
+    },
+    "cy": 760
+   }
+  }
+ ],
+ "title": "Where Did Bollywood's Dangal Earn the Most Money? 🎬",
+ "description": "Most people say India. Aamir Khan's Dangal earned about ₹535 crore gross in India, but about ₹1,227 crore (US$193 million) in China after its May 2017 release there: more than twice as much. Of its roughly ₹1,979 crore worldwide (Bollywood Hungama's final tally), about 6 in 10 rupees came from China. Which Indian film should release in China next: RRR or Jawan?",
+ "hashtags": [
+  "#Dangal",
+  "#Bollywood",
+  "#AamirKhan",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "dangal china box office",
+   "dangal box office collection",
+   "dangal india vs china",
+   "bollywood in china",
+   "highest grossing indian film",
+   "aamir khan china",
+   "dangal worldwide collection",
+   "indian films china box office",
+   "bollywood box office facts",
+   "dangal 2000 crore"
+  ]
+ },
+ "sources": [
+  {
+   "name": "Box Office Mojo: Dangal, China gross US$193,050,870",
+   "url": "https://www.boxofficemojo.com/title/tt5074352"
+  },
+  {
+   "name": "Bollywood Hungama: Dangal's final worldwide tally (China ₹1,227 cr, India + other overseas ₹716 cr, total ₹1,979.12 cr)",
+   "url": "https://www.bollywoodhungama.com/?p=740593"
+  },
+  {
+   "name": "DNA India (Sacnilk figures): Dangal ₹535 crore gross in India",
+   "url": "https://dnaindia.com/bollywood/report-india-biggest-hit-film-in-china-dangal-grossed-rs-1300-crore-not-bajrangi-bhaijaan-jawan-rrr-baahubali-pk-3107232/amp"
+  },
+  {
+   "name": "Business Today (Jan 2025): 63% of Dangal's earnings came from China",
+   "url": "https://businesstoday.in/trending/box-office/story/63-of-dangals-rs2070-crore-came-from-china-can-allu-arjuns-pushpa-2-crack-the-same-market-459874-2025-01-07"
+  }
+ ]
+}
