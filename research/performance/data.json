@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:18+05:30",
+ "updated": "2026-12-12T16:30+05:30",
  "mode": "analytics",
  "videos": {
   "01": {
@@ -11,7 +11,7 @@
    "category": "transport",
    "guess": "",
    "published": "2026-11-27T16:01:00+05:30",
-   "age_h": 354.3,
+   "age_h": 360.5,
    "views": 48,
    "likes": 0,
    "comments": 0,
@@ -38,7 +38,7 @@
    "category": "digital",
    "guess": "",
    "published": "2026-11-27T16:01:00+05:30",
-   "age_h": 354.3,
+   "age_h": 360.5,
    "views": 15,
    "likes": 0,
    "comments": 0,
@@ -66,7 +66,7 @@
    "category": "transport",
    "guess": "",
    "published": "2026-11-27T16:01:00+05:30",
-   "age_h": 354.3,
+   "age_h": 360.5,
    "views": 37,
    "likes": 1,
    "comments": 0,
@@ -94,7 +94,7 @@
    "category": "geography",
    "guess": "",
    "published": "2026-11-28T17:30:00+05:30",
-   "age_h": 328.8,
+   "age_h": 335.0,
    "views": 27,
    "likes": 0,
    "comments": 0,
@@ -120,7 +120,7 @@
    "category": "everyday",
    "guess": "",
    "published": "2026-11-28T21:30:00+05:30",
-   "age_h": 324.8,
+   "age_h": 331.0,
    "views": 4,
    "likes": 0,
    "comments": 0,
@@ -147,7 +147,7 @@
    "category": "nature",
    "guess": "",
    "published": "2026-11-29T08:30:00+05:30",
-   "age_h": 313.8,
+   "age_h": 320.0,
    "views": 41,
    "likes": 0,
    "comments": 0,
@@ -174,7 +174,7 @@
    "category": "space",
    "guess": "",
    "published": "2026-11-30T08:30:00+05:30",
-   "age_h": 289.8,
+   "age_h": 296.0,
    "views": 56,
    "likes": 0,
    "comments": 0,
@@ -202,7 +202,7 @@
    "category": "energy",
    "guess": "",
    "published": "2026-12-01T09:18:00+05:30",
-   "age_h": 265.0,
+   "age_h": 271.2,
    "views": 29,
    "likes": 0,
    "comments": 0,
@@ -230,7 +230,7 @@
    "category": "food",
    "guess": "",
    "published": "2026-12-02T08:30:00+05:30",
-   "age_h": 241.8,
+   "age_h": 248.0,
    "views": 98,
    "likes": 0,
    "comments": 0,
@@ -258,8 +258,8 @@
    "category": "tourism",
    "guess": "",
    "published": "2026-12-03T08:30:00+05:30",
-   "age_h": 217.8,
-   "views": 53,
+   "age_h": 224.0,
+   "views": 54,
    "likes": 0,
    "comments": 0,
    "secs": 22,
@@ -287,7 +287,7 @@
    "category": "sports",
    "guess": "",
    "published": "2026-12-04T08:30:00+05:30",
-   "age_h": 193.8,
+   "age_h": 200.0,
    "views": 151,
    "likes": 0,
    "comments": 0,
@@ -315,7 +315,7 @@
    "category": "transport",
    "guess": "",
    "published": "2026-12-05T08:30:00+05:30",
-   "age_h": 169.8,
+   "age_h": 176.0,
    "views": 8,
    "likes": 0,
    "comments": 0,
@@ -343,7 +343,7 @@
    "category": "digital",
    "guess": "",
    "published": "2026-12-05T17:30:00+05:30",
-   "age_h": 160.8,
+   "age_h": 167.0,
    "likes": 0,
    "comments": 0,
    "secs": 342,
@@ -357,11 +357,11 @@
     "YT_SEARCH": 50,
     "RELATED_VIDEO": 50
    },
-   "measured": "2026-12-12T10:18+05:30",
+   "measured": "2026-12-12T16:30+05:30",
    "final": false,
    "api_views": 4,
-   "views": 4,
-   "complete": true
+   "complete": true,
+   "views": 4
   },
   "14": {
    "ep": 14,
@@ -372,7 +372,7 @@
    "category": "nature",
    "guess": "",
    "published": "2026-12-06T08:30:00+05:30",
-   "age_h": 145.8,
+   "age_h": 152.0,
    "likes": 0,
    "comments": 0,
    "secs": 24,
@@ -388,11 +388,11 @@
     "YT_CHANNEL": 1,
     "YT_OTHER_PAGE": 1
    },
-   "measured": "2026-12-12T10:18+05:30",
+   "measured": "2026-12-12T16:30+05:30",
    "final": false,
    "api_views": 117,
-   "views": 119,
-   "complete": true
+   "complete": true,
+   "views": 119
   },
   "15": {
    "ep": 15,
@@ -403,7 +403,7 @@
    "category": "energy",
    "guess": "",
    "published": "2026-12-07T08:30:00+05:30",
-   "age_h": 121.8,
+   "age_h": 128.0,
    "likes": 0,
    "comments": 0,
    "secs": 23,
@@ -418,11 +418,11 @@
     "YT_CHANNEL": 5,
     "YT_SEARCH": 5
    },
-   "measured": "2026-12-12T10:18+05:30",
+   "measured": "2026-12-12T16:30+05:30",
    "final": false,
    "api_views": 41,
-   "views": 43,
-   "complete": true
+   "complete": true,
+   "views": 43
   },
   "16": {
    "ep": 16,
@@ -433,7 +433,7 @@
    "category": "food",
    "guess": "",
    "published": "2026-12-08T08:30:00+05:30",
-   "age_h": 97.8,
+   "age_h": 104.0,
    "likes": 2,
    "comments": 0,
    "secs": 23,
@@ -449,11 +449,11 @@
     "YT_CHANNEL": 1,
     "YT_OTHER_PAGE": 1
    },
-   "measured": "2026-12-12T10:18+05:30",
+   "measured": "2026-12-12T16:30+05:30",
    "final": false,
    "api_views": 201,
-   "views": 202,
-   "complete": true
+   "complete": true,
+   "views": 202
   },
   "17": {
    "ep": 17,
@@ -464,7 +464,7 @@
    "category": "geography",
    "guess": "",
    "published": "2026-12-08T09:39:00+05:30",
-   "age_h": 96.7,
+   "age_h": 102.9,
    "likes": 9,
    "comments": 0,
    "secs": 23,
@@ -480,11 +480,11 @@
     "YT_OTHER_PAGE": 0,
     "YT_CHANNEL": 0
    },
-   "measured": "2026-12-12T10:18+05:30",
+   "measured": "2026-12-12T16:30+05:30",
    "final": false,
    "api_views": 1160,
-   "views": 1162,
-   "complete": true
+   "complete": true,
+   "views": 1162
   },
   "18": {
    "ep": 18,
@@ -495,7 +495,7 @@
    "category": "geography",
    "guess": "",
    "published": "2026-12-08T15:25:00+05:30",
-   "age_h": 90.9,
+   "age_h": 97.1,
    "likes": 2,
    "comments": 1,
    "secs": 17,
@@ -510,11 +510,11 @@
     "YT_SEARCH": 6,
     "YT_OTHER_PAGE": 1
    },
-   "measured": "2026-12-12T10:18+05:30",
+   "measured": "2026-12-12T16:30+05:30",
    "final": false,
    "api_views": 1104,
-   "views": 1109,
-   "complete": true
+   "complete": true,
+   "views": 1110
   },
   "19": {
    "ep": 19,
@@ -525,7 +525,7 @@
    "category": "world",
    "guess": "",
    "published": "2026-12-08T15:41:00+05:30",
-   "age_h": 90.6,
+   "age_h": 96.8,
    "likes": 3,
    "comments": 1,
    "secs": 23,
@@ -541,11 +541,11 @@
     "YT_OTHER_PAGE": 0,
     "SUBSCRIBER": 0
    },
-   "measured": "2026-12-12T10:18+05:30",
+   "measured": "2026-12-12T16:30+05:30",
    "final": false,
    "api_views": 1044,
-   "views": 1048,
-   "complete": true
+   "complete": true,
+   "views": 1048
   },
   "20": {
    "ep": 20,
@@ -556,7 +556,7 @@
    "category": "cities",
    "guess": "",
    "published": "2026-12-09T08:30:00+05:30",
-   "age_h": 73.8,
+   "age_h": 80.0,
    "likes": 11,
    "comments": 0,
    "secs": 18,
@@ -571,11 +571,11 @@
     "YT_SEARCH": 3,
     "YT_OTHER_PAGE": 2
    },
-   "measured": "2026-12-12T10:18+05:30",
+   "measured": "2026-12-12T16:30+05:30",
    "final": false,
    "api_views": 1226,
-   "views": 1637,
-   "complete": false
+   "complete": false,
+   "views": 1640
   },
   "21": {
    "ep": 21,
@@ -586,7 +586,7 @@
    "category": "food",
    "guess": "",
    "published": "2026-12-09T10:04:00+05:30",
-   "age_h": 72.2,
+   "age_h": 78.4,
    "likes": 3,
    "comments": 0,
    "secs": 17,
@@ -602,11 +602,11 @@
     "YT_OTHER_PAGE": 1,
     "YT_CHANNEL": 0
    },
-   "measured": "2026-12-12T10:18+05:30",
+   "measured": "2026-12-12T16:30+05:30",
    "final": false,
    "api_views": 562,
-   "views": 832,
-   "complete": false
+   "complete": false,
+   "views": 833
   },
   "22": {
    "ep": 22,
@@ -617,7 +617,7 @@
    "category": "prices",
    "guess": "",
    "published": "2026-12-09T13:30:00+05:30",
-   "age_h": 68.8,
+   "age_h": 75.0,
    "likes": 0,
    "comments": 0,
    "secs": 24,
@@ -631,11 +631,11 @@
     "YT_SEARCH": 77,
     "SHORTS": 23
    },
-   "measured": "2026-12-12T10:18+05:30",
+   "measured": "2026-12-12T16:30+05:30",
    "final": false,
    "api_views": 13,
-   "views": 23,
-   "complete": true
+   "complete": true,
+   "views": 23
   },
   "23": {
    "ep": 23,
@@ -646,7 +646,7 @@
    "category": "geography",
    "guess": "10 or more Indias: on the flat (Mercator) world map Russia looks gigantic next to India",
    "published": "2026-12-09T19:30:00+05:30",
-   "age_h": 62.8,
+   "age_h": 69.0,
    "likes": 10,
    "comments": 0,
    "secs": 18,
@@ -662,11 +662,11 @@
     "YT_OTHER_PAGE": 0,
     "NO_LINK_OTHER": 0
    },
-   "measured": "2026-12-12T10:18+05:30",
+   "measured": "2026-12-12T16:30+05:30",
    "final": false,
    "api_views": 1246,
-   "views": 1960,
-   "complete": false
+   "complete": false,
+   "views": 1963
   },
   "24": {
    "ep": 24,
@@ -677,7 +677,7 @@
    "category": "culture",
    "guess": "Hindi (Bollywood is India's famous film industry)",
    "published": "2026-12-10T08:30:00+05:30",
-   "age_h": 49.8,
+   "age_h": 56.0,
    "likes": 2,
    "comments": 0,
    "secs": 18,
@@ -692,11 +692,11 @@
     "YT_SEARCH": 2,
     "YT_OTHER_PAGE": 2
    },
-   "measured": "2026-12-12T10:18+05:30",
+   "measured": "2026-12-12T16:30+05:30",
    "final": false,
    "api_views": 245,
-   "views": 6829,
-   "complete": false
+   "complete": false,
+   "views": 8439
   },
   "25": {
    "ep": 25,
@@ -707,11 +707,21 @@
    "category": "business",
    "guess": "Most phones in India are made in China (Chinese brands, 'Made in China' reputation)",
    "published": "2026-12-10T13:30:00+05:30",
-   "age_h": 44.8,
-   "views": 176,
-   "likes": 3,
+   "age_h": 51.0,
+   "likes": 0,
    "comments": 0,
-   "secs": 24
+   "secs": 24,
+   "shares": 0,
+   "subs_gained": 0,
+   "avg_view_s": 0.0,
+   "avg_view_pct": 0.0,
+   "watch_min": 0.0,
+   "sources": {},
+   "api_views": 0,
+   "views": 191,
+   "complete": false,
+   "measured": "2026-12-12T16:30+05:30",
+   "final": false
   },
   "26": {
    "ep": 26,
@@ -722,8 +732,8 @@
    "category": "geography",
    "guess": "Germany or the UK (the big-name European countries), or no confident guess at all",
    "published": "2026-12-10T19:30:00+05:30",
-   "age_h": 38.8,
-   "views": 1019,
+   "age_h": 45.0,
+   "views": 1020,
    "likes": 1,
    "comments": 0,
    "secs": 18
@@ -737,8 +747,8 @@
    "category": "education",
    "guess": "India has 'a few crore' school kids, so only small countries (Germany, the UK) would have fewer people",
    "published": "2026-12-11T08:30:00+05:30",
-   "age_h": 25.8,
-   "views": 924,
+   "age_h": 32.0,
+   "views": 935,
    "likes": 7,
    "comments": 0,
    "secs": 18
@@ -752,8 +762,8 @@
    "category": "food",
    "guess": "A big share (1 in 4, 1 in 10): India is the world's #1 mango grower and Alphonso is famous abroad",
    "published": "2026-12-11T13:30:00+05:30",
-   "age_h": 20.8,
-   "views": 130,
+   "age_h": 27.0,
+   "views": 157,
    "likes": 0,
    "comments": 0,
    "secs": 21
@@ -767,8 +777,8 @@
    "category": "geography",
    "guess": "3 or 4 (Kerala is a famous state, and few people outside Rajasthan picture its size), or no confident guess at all",
    "published": "2026-12-11T19:30:00+05:30",
-   "age_h": 14.8,
-   "views": 110,
+   "age_h": 21.0,
+   "views": 117,
    "likes": 0,
    "comments": 0,
    "secs": 16
@@ -782,9 +792,9 @@
    "category": "tourism",
    "guess": "#1 is obviously the Taj Mahal, so the question is #2; most guess Delhi's Red Fort or Qutub Minar",
    "published": "2026-12-12T08:30:00+05:30",
-   "age_h": 1.8,
-   "views": 180,
-   "likes": 3,
+   "age_h": 8.0,
+   "views": 739,
+   "likes": 4,
    "comments": 0,
    "secs": 17
   },
@@ -797,11 +807,41 @@
    "category": "cities",
    "guess": "Yes, Mumbai is in the top 10, and Tokyo is the world's biggest city",
    "published": "2026-12-12T10:01:00+05:30",
-   "age_h": 0.3,
-   "views": 136,
-   "likes": 0,
+   "age_h": 6.5,
+   "views": 518,
+   "likes": 2,
    "comments": 0,
    "secs": 19
+  },
+  "31": {
+   "ep": 31,
+   "title": "Which Indian State Buys the Most Electric Vehicles? ⚡",
+   "url": "https://youtube.com/shorts/vYdFAh3KKUw",
+   "long": false,
+   "format": "ranking",
+   "category": "transport",
+   "guess": "Karnataka (Bengaluru's electric scooters), Maharashtra or Delhi",
+   "published": "2026-12-12T13:30:00+05:30",
+   "age_h": 3.0,
+   "views": 351,
+   "likes": 2,
+   "comments": 0,
+   "secs": 20
+  },
+  "33": {
+   "ep": 33,
+   "title": "Where Did Bollywood's Dangal Earn the Most Money? 🎬",
+   "url": "https://youtube.com/shorts/PgQQ31spmMY",
+   "long": false,
+   "format": "map",
+   "category": "culture",
+   "guess": "India (it's a Hindi film; Indians made it a hit)",
+   "published": "2026-12-12T10:30:00+05:30",
+   "age_h": 6.0,
+   "views": 809,
+   "likes": 3,
+   "comments": 0,
+   "secs": 18
   }
  }
 }
