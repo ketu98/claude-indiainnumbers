@@ -152,5 +152,15 @@
    "name": "Deccan Herald: India houses five of the 33 megacities (UN report)",
    "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fbengaluru-among-worlds-top-10-most-densely-populated-cities-india-houses-five-megacities-un-report-3802567"
   }
- ]
+ ],
+ "github": {
+  "issue": 33,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-12_10-00_ep32_mumbai-world-top-10-cities_veda.mp4",
+  "video_file": "2026-12-12_10-00_ep32_mumbai-world-top-10-cities_veda.mp4",
+  "path": "videos/2026-12/2026-12-12_10-00_ep32_mumbai-world-top-10-cities_veda.mp4",
+  "made": "2026-12-12 10:00",
+  "slot": "Daily",
+  "voice": "VEDA",
+  "kind": "short"
+ }
 }
