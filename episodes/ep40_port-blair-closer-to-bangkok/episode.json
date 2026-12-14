@@ -1,0 +1,339 @@
+{
+ "ep": 40,
+ "slug": "port-blair-closer-to-bangkok",
+ "format": "map",
+ "topic": "Is Port Blair closer to Chennai or to Bangkok?",
+ "research": {
+  "refs": [
+   "Map Contest 'How Many Countries Fit in the Atlantic?' https://youtube.com/shorts/mTUwt-vtFPg · 1.94M views, 0.48% likes, 0.011% comm, 16s · shapes move from the first second, answer only at the end",
+   "Map Kahani 'Journey from Kanyakumari to Antarctica' https://youtube.com/shorts/Tew9UsNvIjM · 5.69M, 1.58% likes, 0.006% comm, 94s · a line travels across the map and you wait to see where it lands",
+   "Geo Space 'India Is 9 Times Bigger Than Germany' https://youtube.com/shorts/DYr3aVtiCMc · 846K, 19s · one surprising size claim on a map, no context needed"
+  ],
+  "comment_bait": "'do my country/state next', 'you forgot X'; end on a two-city choice",
+  "ours": "Builds on Ep 24 (49.5% stayed, 8,738 views: the obvious guess is wrong) and 🟢 map/cities; avoiding Ep 22 (8.7%, nothing to wait for).",
+  "guess_test": {
+   "most_people_guess": "Chennai, because it is in India",
+   "real_answer": "Bangkok: about 876 km straight line vs 1,362 km to Chennai",
+   "why_they_are_wrong": "The Andamans sit across the Bay of Bengal, close to South-East Asia; Chennai is about 1.55x as far as Bangkok"
+  },
+  "shape": "distance (route with a km counter)"
+ },
+ "hook": {
+  "text": "Is India's Port Blair closer to Chennai or Bangkok?",
+  "lines": [
+   "Is India's",
+   "Port Blair closer",
+   "to Chennai",
+   "or Bangkok?"
+  ],
+  "stat": "Bangkok",
+  "stat_label": "876 km from Port Blair · Chennai 1,362",
+  "map": {
+   "type": "map",
+   "view": {
+    "lon": 90.4,
+    "lat": 11.6,
+    "km": 2700
+   },
+   "states": false,
+   "pins": [
+    {
+     "ll": [
+      92.7265,
+      11.6234
+     ],
+     "text": "Port Blair",
+     "size": 30,
+     "at": 0.3,
+     "dx": 0,
+     "dy": 58,
+     "color": [
+      255,
+      214,
+      120
+     ]
+    }
+   ],
+   "route": {
+    "from": [
+     92.7265,
+     11.6234
+    ],
+    "to": [
+     80.2707,
+     13.0827
+    ],
+    "at": 0.8,
+    "dur": 2.8,
+    "km": 1362,
+    "color": [
+     90,
+     200,
+     255
+    ]
+   }
+  }
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "TARA",
+   "say": "Chennai, obviously! It's India. Right?",
+   "cap": "Chennai, obviously! It's INDIA. Right?",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 90.4,
+     "lat": 11.6,
+     "km": 2700
+    },
+    "pins": [
+     {
+      "ll": [
+       92.7265,
+       11.6234
+      ],
+      "text": "Port Blair",
+      "size": 30,
+      "at": 0,
+      "dx": 0,
+      "dy": 58,
+      "color": [
+       255,
+       214,
+       120
+      ]
+     }
+    ],
+    "cy": 700,
+    "route": {
+     "from": [
+      92.7265,
+      11.6234
+     ],
+     "to": [
+      80.2707,
+      13.0827
+     ],
+     "at": 0,
+     "dur": 0.01,
+     "km": 1362,
+     "label": "1,362 km",
+     "to_label": "Chennai",
+     "color": [
+      90,
+      200,
+      255
+     ]
+    }
+   }
+  },
+  {
+   "spk": "REGINALD",
+   "say": "Now Bangkok, another country. Watch that counter.",
+   "cap": "Now BANGKOK, another country. Watch that counter.",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 90.4,
+     "lat": 11.6,
+     "km": 2700
+    },
+    "cy": 700,
+    "pins": [
+     {
+      "ll": [
+       92.7265,
+       11.6234
+      ],
+      "text": "Port Blair",
+      "size": 30,
+      "at": 0,
+      "dx": 0,
+      "dy": 58,
+      "color": [
+       255,
+       214,
+       120
+      ]
+     },
+     {
+      "ll": [
+       80.2707,
+       13.0827
+      ],
+      "text": "Chennai 1,362 km",
+      "size": 30,
+      "at": 0,
+      "dx": 20,
+      "dy": -50,
+      "color": [
+       90,
+       200,
+       255
+      ]
+     }
+    ],
+    "route": {
+     "from": [
+      92.7265,
+      11.6234
+     ],
+     "to": [
+      100.5018,
+      13.7563
+     ],
+     "at": "BANGKOK,",
+     "dur": 3.2,
+     "km": 876,
+     "color": [
+      255,
+      120,
+      170
+     ]
+    }
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Bangkok, by nearly five hundred kilometres! Even Phuket's closer. Kochi or Guwahati next?",
+   "cap": "BANGKOK, by nearly 500 km! Even Phuket's closer. Kochi or Guwahati next?",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 90.4,
+     "lat": 11.6,
+     "km": 2700
+    },
+    "cy": 700,
+    "pins": [
+     {
+      "ll": [
+       92.7265,
+       11.6234
+      ],
+      "text": "Port Blair",
+      "size": 30,
+      "at": 0,
+      "dx": 0,
+      "dy": 58,
+      "color": [
+       255,
+       214,
+       120
+      ]
+     },
+     {
+      "ll": [
+       80.2707,
+       13.0827
+      ],
+      "text": "Chennai 1,362 km",
+      "size": 30,
+      "at": 0,
+      "dx": 20,
+      "dy": -50,
+      "color": [
+       90,
+       200,
+       255
+      ]
+     },
+     {
+      "ll": [
+       98.3923,
+       7.8804
+      ],
+      "text": "Phuket 747 km",
+      "size": 28,
+      "at": "Phuket's",
+      "dx": 70,
+      "dy": 50,
+      "color": [
+       120,
+       230,
+       140
+      ]
+     }
+    ],
+    "route": {
+     "from": [
+      92.7265,
+      11.6234
+     ],
+     "to": [
+      100.5018,
+      13.7563
+     ],
+     "at": 0,
+     "dur": 0.01,
+     "km": 876,
+     "label": "876 km",
+     "to_label": "Bangkok",
+     "color": [
+      255,
+      120,
+      170
+     ]
+    },
+    "card": {
+     "kicker": "Closer to Port Blair",
+     "big": "BANGKOK",
+     "sub": "876 km vs Chennai 1,362 km",
+     "at": "BANGKOK",
+     "sub_at": "500",
+     "y": 350
+    }
+   }
+  }
+ ],
+ "title": "Is Port Blair Closer to Chennai or to Bangkok? 🗺️",
+ "description": "Most people pick Chennai. In a straight line, Port Blair (now officially Sri Vijaya Puram) is about 876 km from Bangkok but 1,362 km from Chennai, and even Phuket (about 747 km) is closer. These are map distances, not flight routes. Kochi or Guwahati: which city should we measure next? Follow for the next one.",
+ "hashtags": [
+  "#Andaman",
+  "#PortBlair",
+  "#Bangkok",
+  "#Maps",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "port blair to bangkok distance",
+   "port blair to chennai distance",
+   "andaman closer to thailand",
+   "sri vijaya puram",
+   "andaman and nicobar facts",
+   "india map facts",
+   "distance facts india",
+   "andaman islands map",
+   "bangkok from india",
+   "geography facts"
+  ]
+ },
+ "sources": [
+  {
+   "name": "Straight-line (great-circle) distances between city centres, computed by India in Numbers: Port Blair–Bangkok 876 km, Port Blair–Chennai 1,362 km, Port Blair–Phuket 747 km, Port Blair–Yangon 689 km, Port Blair–Kuala Lumpur 1,365 km",
+   "url": "https://en.wikipedia.org/wiki/Great-circle_distance"
+  },
+  {
+   "name": "Prokerala: Port Blair to Bangkok air distance 874 km",
+   "url": "https://www.prokerala.com/travel/distance/from-port-blair/to-bangkok/"
+  },
+  {
+   "name": "Air India: Port Blair to Chennai flight distance 1,364 km",
+   "url": "https://www.airindia.com/en/book-flights/port-blair-to-chennai-flights"
+  },
+  {
+   "name": "A&N Directorate of Economics and Statistics, Basic Statistics 2022-23: 836 islands, islets and rocky outcrops; sea distances from Port Blair",
+   "url": "https://ecostat.andamannicobar.gov.in/basicstatPDF2022_23/0.GeneralInformation.pdf"
+  },
+  {
+   "name": "PIB (MHA): Port Blair renamed Sri Vijaya Puram (13 Sep 2024)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2054647"
+  },
+  {
+   "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
+   "url": "https://github.com/datameet/maps"
+  }
+ ]
+}

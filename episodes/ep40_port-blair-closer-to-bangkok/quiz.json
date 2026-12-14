@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Which is closer to Port Blair in a straight line?",
+  "options": [
+   "Chennai",
+   "Bangkok",
+   "They are equal",
+   "Delhi"
+  ],
+  "answer": 1,
+  "why": "Bangkok is about 876 km away, Chennai about 1,362 km."
+ },
+ {
+  "q": "About how far is Bangkok from Port Blair in a straight line?",
+  "options": [
+   "About 1,860 km",
+   "About 1,360 km",
+   "About 876 km",
+   "About 250 km"
+  ],
+  "answer": 2,
+  "why": "The straight-line distance is about 876 km."
+ },
+ {
+  "q": "About how far is Chennai from Port Blair in a straight line?",
+  "options": [
+   "About 1,362 km",
+   "About 700 km",
+   "About 2,500 km",
+   "About 3,000 km"
+  ],
+  "answer": 0,
+  "why": "It is about 1,362 km; Air India lists the flight at 1,364 km."
+ },
+ {
+  "q": "Which of these is nearest to Port Blair?",
+  "options": [
+   "Chennai",
+   "Kolkata",
+   "Kuala Lumpur",
+   "Yangon"
+  ],
+  "answer": 3,
+  "why": "Yangon is about 689 km away."
+ },
+ {
+  "q": "How does Phuket compare with Chennai, from Port Blair?",
+  "options": [
+   "It is farther",
+   "It is much closer",
+   "It is the same",
+   "It is twice as far"
+  ],
+  "answer": 1,
+  "why": "Phuket is about 747 km away against 1,362 km for Chennai."
+ },
+ {
+  "q": "Which city is about as far from Port Blair as Chennai?",
+  "options": [
+   "Yangon",
+   "Phuket",
+   "Kuala Lumpur",
+   "Delhi"
+  ],
+  "answer": 2,
+  "why": "Kuala Lumpur is about 1,365 km away."
+ },
+ {
+  "q": "What is Port Blair now officially called?",
+  "options": [
+   "Sri Vijaya Puram",
+   "Indira Point",
+   "Vijayanagar",
+   "Netaji Nagar"
+  ],
+  "answer": 0,
+  "why": "It was renamed Sri Vijaya Puram in September 2024."
+ },
+ {
+  "q": "How many islands, islets and rocky outcrops does the official count list?",
+  "options": [
+   "36",
+   "212",
+   "5,000",
+   "836"
+  ],
+  "answer": 3,
+  "why": "The 2022-23 statistics list 836."
+ },
+ {
+  "q": "What is the area of the Andaman and Nicobar Islands?",
+  "options": [
+   "825 sq km",
+   "8,249 sq km",
+   "38,000 sq km",
+   "82,490 sq km"
+  ],
+  "answer": 1,
+  "why": "The official area is 8,249 sq km."
+ },
+ {
+  "q": "Which sea distance does the official report give for Port Blair to Kolkata?",
+  "options": [
+   "About 3,200 km",
+   "About 500 km",
+   "About 2,400 km",
+   "About 1,230 km"
+  ],
+  "answer": 3,
+  "why": "The report lists 1,230 km by sea."
+ }
+]
