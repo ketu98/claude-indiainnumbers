@@ -1,0 +1,295 @@
+{
+ "ep": 41,
+ "slug": "state-most-unesco-sites",
+ "format": "map",
+ "topic": "Which Indian state has the most UNESCO World Heritage Sites?",
+ "research": {
+  "refs": [
+   "DARK MERIDIAN 'Indian Army me sabse zyada jawan kahan se?' https://youtube.com/shorts/ZmqFLpM4QVU · 3.7M, 2.23% likes, 0.171% comm, 85s · states ranked on the map, viewers wait for their own state",
+   "Map Contest 'How Many Countries Fit Inside South America?' https://youtube.com/shorts/V73_AZm7wcI · 631K, 0.43% likes, 0.006% comm, 16s · map moves at once, answer builds to the end",
+   "geoglobalman 'Which State Is the Coldest in India?' https://youtube.com/shorts/4bpZMaYfnzk · 5.1M, 118s · 'which Indian state' question on a map"
+  ],
+  "comment_bait": "people defend their own state ('what about mine?'); end on a two-place choice",
+  "ours": "Builds on 🟢 map/culture, Ep 24 'Which Indian language makes the most films?' (49.5% stayed, 8,738 views: obvious guess is wrong); avoiding 🔴 ranking cards and Ep 30's monument-footfall angle.",
+  "guess_test": {
+   "most_people_guess": "Rajasthan (forts) or Uttar Pradesh (Taj Mahal)",
+   "real_answer": "Maharashtra: 7 sites (2 shared with other states); Tamil Nadu 5; UP and Rajasthan 4",
+   "why_they_are_wrong": "The famous-monument states are not even second"
+  },
+  "shape": "map ranking (states light up one by one, smallest first, biggest last)"
+ },
+ "hook": {
+  "text": "Which Indian state has the most World Heritage Sites?",
+  "lines": [
+   "Which Indian",
+   "state has the most",
+   "World Heritage",
+   "Sites?"
+  ],
+  "stat": "7",
+  "stat_label": "World Heritage Sites in Maharashtra · 2026",
+  "map": {
+   "type": "map",
+   "view": "india",
+   "states": true,
+   "highlight": [
+    {
+     "label_at": [
+      82.6,
+      26.8
+     ],
+     "id": "state:Uttar Pradesh",
+     "label": "Taj Mahal?",
+     "color": [
+      255,
+      120,
+      170
+     ],
+     "at": 0.6,
+     "size": 32
+    },
+    {
+     "label_at": [
+      71.6,
+      26.4
+     ],
+     "id": "state:Rajasthan",
+     "label": "Forts?",
+     "color": [
+      255,
+      214,
+      120
+     ],
+     "at": 1.3,
+     "size": 32
+    }
+   ]
+  }
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "REGINALD",
+   "say": "The Taj Mahal's state? Just four. Rajasthan? Also four.",
+   "cap": "The Taj Mahal's state? Just 4. Rajasthan? Also 4.",
+   "visual": {
+    "type": "map",
+    "view": "india",
+    "states": true,
+    "highlight": [
+     {
+      "label_at": [
+       82.6,
+       26.8
+      ],
+      "id": "state:Uttar Pradesh",
+      "label": "UP: 4",
+      "color": [
+       255,
+       120,
+       170
+      ],
+      "at": "4.",
+      "size": 32
+     },
+     {
+      "label_at": [
+       71.6,
+       26.4
+      ],
+      "id": "state:Rajasthan",
+      "label": "Rajasthan: 4",
+      "color": [
+       255,
+       214,
+       120
+      ],
+      "at": "Also",
+      "size": 32
+     }
+    ],
+    "zoom": 1.2,
+    "cy": 800
+   }
+  },
+  {
+   "spk": "TARA",
+   "say": "Tamil Nadu has five. But the winner has seven!",
+   "cap": "Tamil Nadu has 5. But the WINNER has 7!",
+   "visual": {
+    "type": "map",
+    "view": "india",
+    "states": true,
+    "highlight": [
+     {
+      "label_at": [
+       82.6,
+       26.8
+      ],
+      "id": "state:Uttar Pradesh",
+      "label": "UP: 4",
+      "color": [
+       255,
+       120,
+       170
+      ],
+      "at": 0,
+      "size": 32
+     },
+     {
+      "label_at": [
+       71.6,
+       26.4
+      ],
+      "id": "state:Rajasthan",
+      "label": "Rajasthan: 4",
+      "color": [
+       255,
+       214,
+       120
+      ],
+      "at": 0,
+      "size": 32
+     },
+     {
+      "id": "state:Tamil Nadu",
+      "label": "Tamil Nadu: 5",
+      "color": [
+       120,
+       230,
+       140
+      ],
+      "at": "5.",
+      "size": 32
+     }
+    ],
+    "zoom": 1.2,
+    "cy": 800
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Maharashtra! Ajanta or Taj Mahal, which first? Follow for more maps.",
+   "cap": "MAHARASHTRA! Ajanta or Taj Mahal, which first? Follow for more maps.",
+   "visual": {
+    "type": "map",
+    "view": "india",
+    "states": true,
+    "highlight": [
+     {
+      "label_at": [
+       82.6,
+       26.8
+      ],
+      "id": "state:Uttar Pradesh",
+      "label": "UP: 4",
+      "color": [
+       255,
+       120,
+       170
+      ],
+      "at": 0,
+      "size": 32
+     },
+     {
+      "label_at": [
+       71.6,
+       26.4
+      ],
+      "id": "state:Rajasthan",
+      "label": "Rajasthan: 4",
+      "color": [
+       255,
+       214,
+       120
+      ],
+      "at": 0,
+      "size": 32
+     },
+     {
+      "id": "state:Tamil Nadu",
+      "label": "Tamil Nadu: 5",
+      "color": [
+       120,
+       230,
+       140
+      ],
+      "at": 0,
+      "size": 32
+     },
+     {
+      "id": "state:Maharashtra",
+      "label": "7",
+      "color": [
+       120,
+       160,
+       255
+      ],
+      "at": "MAHARASHTRA!",
+      "size": 32
+     }
+    ],
+    "zoom": 1.2,
+    "cy": 800,
+    "card": {
+     "kicker": "Most World Heritage Sites",
+     "big": "MAHARASHTRA",
+     "sub": "7 sites, 2 shared with other states",
+     "at": "MAHARASHTRA!",
+     "sub_at": "Ajanta",
+     "y": 330
+    }
+   }
+  }
+ ],
+ "title": "Which Indian State Has the Most World Heritage Sites? 🗺️",
+ "description": "Most people guess Rajasthan or Uttar Pradesh. It is Maharashtra, with 7 UNESCO World Heritage Sites (2 of them shared with other states), ahead of Tamil Nadu with 5. Uttar Pradesh, home of the Taj Mahal, has 4 after Sarnath joined in July 2026, the same as Rajasthan, Karnataka and Gujarat. India has 45 sites in all. Ajanta caves or Taj Mahal: which would you see first? Follow for the next map.",
+ "hashtags": [
+  "#Maharashtra",
+  "#UNESCO",
+  "#IncredibleIndia",
+  "#Maps",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "unesco world heritage sites in india",
+   "which state has most unesco sites",
+   "maharashtra unesco sites",
+   "india 45 world heritage sites",
+   "ajanta ellora caves",
+   "sarnath unesco 2026",
+   "india heritage facts",
+   "state wise unesco sites",
+   "india map facts",
+   "taj mahal uttar pradesh"
+  ]
+ },
+ "sources": [
+  {
+   "name": "UNESCO: Ancient Buddhist Site of Sarnath inscribed, India now has 45 World Heritage sites (25 Jul 2026)",
+   "url": "https://www.unesco.org/en/articles/ancient-buddhist-site-sarnath-inscribed-unesco-world-heritage-list"
+  },
+  {
+   "name": "PIB: Sarnath inscribed; India ranks 6th globally (25 Jul 2026)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289399&reg=48&lang=1"
+  },
+  {
+   "name": "Wikipedia: List of World Heritage Sites in India (site by state; counts by India in Numbers, adding Sarnath)",
+   "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_India"
+  },
+  {
+   "name": "Business Today: Maharashtra tops with 7 UNESCO sites (25 Aug 2026)",
+   "url": "https://www.businesstoday.in/india/story/which-indian-state-has-the-most-unesco-world-heritage-sites-the-answer-may-surprise-you-551156-2026-08-25"
+  },
+  {
+   "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
+   "url": "https://github.com/datameet/maps"
+  }
+ ],
+ "photos": [
+  "Ajanta Caves Maharashtra",
+  "Kailasa Temple Ellora",
+  "Chhatrapati Shivaji Terminus Mumbai"
+ ]
+}

@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Which Indian state has the most World Heritage Sites?",
+  "options": [
+   "Maharashtra",
+   "Rajasthan",
+   "Uttar Pradesh",
+   "Tamil Nadu"
+  ],
+  "answer": 0,
+  "why": "Maharashtra has 7, counting two shared sites."
+ },
+ {
+  "q": "How many World Heritage Sites does India have in all?",
+  "options": [
+   "35",
+   "45",
+   "40",
+   "52"
+  ],
+  "answer": 1,
+  "why": "Sarnath took India to 45 in July 2026."
+ },
+ {
+  "q": "Which state comes second?",
+  "options": [
+   "Gujarat",
+   "Karnataka",
+   "Tamil Nadu",
+   "Rajasthan"
+  ],
+  "answer": 2,
+  "why": "Tamil Nadu has 5 sites."
+ },
+ {
+  "q": "How many World Heritage Sites does Uttar Pradesh have?",
+  "options": [
+   "2",
+   "3",
+   "6",
+   "4"
+  ],
+  "answer": 3,
+  "why": "Taj Mahal, Agra Fort, Fatehpur Sikri and Sarnath make 4."
+ },
+ {
+  "q": "Which site became India's 45th?",
+  "options": [
+   "Sarnath",
+   "Santiniketan",
+   "Dholavira",
+   "Nalanda"
+  ],
+  "answer": 0,
+  "why": "Sarnath was inscribed on 25 July 2026."
+ },
+ {
+  "q": "Sarnath is near which city?",
+  "options": [
+   "Agra",
+   "Varanasi",
+   "Patna",
+   "Lucknow"
+  ],
+  "answer": 1,
+  "why": "Sarnath is near Varanasi in Uttar Pradesh."
+ },
+ {
+  "q": "Which of these is in Maharashtra?",
+  "options": [
+   "Bhimbetka rock shelters",
+   "Hampi",
+   "Elephanta Caves",
+   "Konark Sun Temple"
+  ],
+  "answer": 2,
+  "why": "Elephanta is one of Maharashtra's 7."
+ },
+ {
+  "q": "Which Maharashtra-linked site was added in 2025?",
+  "options": [
+   "Ajanta Caves",
+   "Western Ghats",
+   "Ellora Caves",
+   "Maratha Military Landscapes"
+  ],
+  "answer": 3,
+  "why": "The Maratha Military Landscapes joined the list in 2025."
+ },
+ {
+  "q": "The Western Ghats site is shared by how many states?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answer": 2,
+  "why": "It covers Maharashtra, Karnataka, Kerala and Tamil Nadu (4 states)."
+ },
+ {
+  "q": "What is India's world rank for number of World Heritage Sites?",
+  "options": [
+   "2nd",
+   "6th",
+   "10th",
+   "15th"
+  ],
+  "answer": 1,
+  "why": "The Government said India ranks 6th globally."
+ }
+]
