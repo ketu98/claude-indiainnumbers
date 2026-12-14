@@ -339,5 +339,26 @@
   "slot": "Manual",
   "voice": "VEDA",
   "kind": "short"
+ },
+ "upload": {
+  "video_id": "nXvpoDolRHE",
+  "url": "https://youtube.com/shorts/nXvpoDolRHE",
+  "video_file": "2026-12-14_14-53_ep36_kolkata-closer-to-bangkok_veda.mp4",
+  "slot": null,
+  "slot_mode": "now",
+  "uploaded": "2026-12-14 15:01",
+  "publish_at": "2026-12-14T15:01+05:30",
+  "title": "Is Kolkata Closer to Mumbai or to Bangkok? ✈️",
+  "hashtags": [
+   "#Kolkata",
+   "#Bangkok",
+   "#Distance",
+   "#Shorts",
+   "#Maps",
+   "#India",
+   "#IndiaInNumbers"
+  ],
+  "error": null,
+  "published": "2026-12-14 15:01"
  }
 }

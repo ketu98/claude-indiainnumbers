@@ -322,5 +322,26 @@
   "slot": "Manual",
   "voice": "VEDA",
   "kind": "short"
+ },
+ "upload": {
+  "video_id": "h_3O9s0pIrQ",
+  "url": "https://youtube.com/shorts/h_3O9s0pIrQ",
+  "video_file": "2026-12-14_14-51_ep34_wettest-village-india_veda.mp4",
+  "slot": null,
+  "slot_mode": "now",
+  "uploaded": "2026-12-14 15:01",
+  "publish_at": "2026-12-14T15:01+05:30",
+  "title": "Which Indian Village Gets 5x Mumbai's Rain? 🌧️",
+  "hashtags": [
+   "#Mawsynram",
+   "#Meghalaya",
+   "#Monsoon",
+   "#Shorts",
+   "#Maps",
+   "#India",
+   "#IndiaInNumbers"
+  ],
+  "error": null,
+  "published": "2026-12-14 15:01"
  }
 }
