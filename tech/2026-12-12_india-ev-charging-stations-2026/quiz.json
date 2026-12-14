@@ -1,0 +1,112 @@
+[
+ {
+  "q": "How many public EV charging stations did India have on 31 March 2026?",
+  "options": [
+   "52,718",
+   "8,400",
+   "1,20,000",
+   "29,277"
+  ],
+  "answer": 0,
+  "why": "The government told Parliament 52,718."
+ },
+ {
+  "q": "How many public stations have fast chargers for cars?",
+  "options": [
+   "2,050",
+   "16,561",
+   "45,000",
+   "9,332"
+  ],
+  "answer": 1,
+  "why": "16,561 have fast chargers for cars."
+ },
+ {
+  "q": "About how many EVs are there per public station?",
+  "options": [
+   "About 20",
+   "About 1,000",
+   "About 190",
+   "About 5"
+  ],
+  "answer": 2,
+  "why": "Over 1 crore EVs and 52,718 stations: about 190."
+ },
+ {
+  "q": "Which state led in public charging stations in August 2025?",
+  "options": [
+   "Delhi",
+   "Gujarat",
+   "Maharashtra",
+   "Karnataka"
+  ],
+  "answer": 3,
+  "why": "Karnataka had 6,097."
+ },
+ {
+  "q": "How many public stations were reported in August 2025?",
+  "options": [
+   "29,277",
+   "52,718",
+   "6,645",
+   "12,500"
+  ],
+  "answer": 0,
+  "why": "PIB reported 29,277 in August 2025."
+ },
+ {
+  "q": "How many FAME-II stations were working on 1 March 2026?",
+  "options": [
+   "9,332",
+   "6,645",
+   "1,200",
+   "27,737"
+  ],
+  "answer": 1,
+  "why": "6,645 of 9,332 sanctioned."
+ },
+ {
+  "q": "How much has PM E-DRIVE set aside for public charging?",
+  "options": [
+   "₹200 crore",
+   "₹50,000 crore",
+   "₹2,000 crore",
+   "₹912 crore"
+  ],
+  "answer": 2,
+  "why": "₹2,000 crore."
+ },
+ {
+  "q": "How many stations did oil companies install from FY2021 to FY2026?",
+  "options": [
+   "2,700",
+   "1,00,000",
+   "16,561",
+   "27,737"
+  ],
+  "answer": 3,
+  "why": "Mercom reports 27,737."
+ },
+ {
+  "q": "What was EV penetration in FY26?",
+  "options": [
+   "0.71%",
+   "8.26%",
+   "25%",
+   "2.1%"
+  ],
+  "answer": 1,
+  "why": "Up from 0.71% in FY20."
+ },
+ {
+  "q": "What share of the top 10 states hold of all stations (Aug 2025)?",
+  "options": [
+   "About 40%",
+   "About 99%",
+   "About 85%",
+   "About 60%"
+  ],
+  "answer": 2,
+  "why": "The top 10 states held about 85%."
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "q": "How many FASTag payments were made in October 2026?",
+  "options": [
+   "About 36.5 crore",
+   "About 3.6 crore",
+   "About 120 crore",
+   "About 6.2 crore"
+  ],
+  "answer": 0,
+  "why": "365.09 million payments."
+ },
+ {
+  "q": "What was the value of FASTag payments in October 2026?",
+  "options": [
+   "₹778 crore",
+   "₹7,785.98 crore",
+   "₹77,860 crore",
+   "₹1,200 crore"
+  ],
+  "answer": 1,
+  "why": "₹7,785.98 crore, the highest in two years."
+ },
+ {
+  "q": "What share of NH user fees is collected through FASTag?",
+  "options": [
+   "About 50%",
+   "About 75%",
+   "Over 98%",
+   "About 25%"
+  ],
+  "answer": 2,
+  "why": "More than 98%."
+ },
+ {
+  "q": "How many active FASTag users were there in June 2026?",
+  "options": [
+   "62 lakh",
+   "20 crore",
+   "1.1 crore",
+   "6.23 crore"
+  ],
+  "answer": 3,
+  "why": "6.23 crore active users."
+ },
+ {
+  "q": "When did the FASTag Annual Pass start?",
+  "options": [
+   "15 August 2025",
+   "1 April 2024",
+   "26 January 2026",
+   "2 October 2025"
+  ],
+  "answer": 0,
+  "why": "It started on 15 August 2025."
+ },
+ {
+  "q": "How many annual passes had been issued by June 2026?",
+  "options": [
+   "About 5 lakh",
+   "Over 77 lakh",
+   "About 7.7 crore",
+   "About 20 lakh"
+  ],
+  "answer": 1,
+  "why": "Over 77 lakh."
+ },
+ {
+  "q": "What share of car, jeep and van ETC transactions use the Annual Pass?",
+  "options": [
+   "About 5%",
+   "About 80%",
+   "About 33%",
+   "About 50%"
+  ],
+  "answer": 2,
+  "why": "About 33%."
+ },
+ {
+  "q": "What was the average FASTag payment in October 2026?",
+  "options": [
+   "About ₹21",
+   "About ₹900",
+   "About ₹1,500",
+   "About ₹213"
+  ],
+  "answer": 3,
+  "why": "₹7,786 crore ÷ 36.5 crore ≈ ₹213."
+ },
+ {
+  "q": "Why do NPCI's monthly numbers undercount car trips?",
+  "options": [
+   "Trucks are excluded",
+   "Annual-pass trips are excluded",
+   "Only cash is counted",
+   "State highways are excluded"
+  ],
+  "answer": 1,
+  "why": "NPCI data exclude annual-pass trips."
+ },
+ {
+  "q": "How many FASTag payments were made in December 2025?",
+  "options": [
+   "About 3.8 crore",
+   "About 60 crore",
+   "About 38.2 crore",
+   "About 25 crore"
+  ],
+  "answer": 2,
+  "why": "381.98 million."
+ }
+]

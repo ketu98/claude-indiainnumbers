@@ -1,0 +1,112 @@
+[
+ {
+  "q": "How many credit cards were in circulation in India in October 2026?",
+  "options": [
+   "12.67 crore",
+   "4.5 crore",
+   "30 crore",
+   "1.2 crore"
+  ],
+  "answer": 0,
+  "why": "RBI data: 12.67 crore."
+ },
+ {
+  "q": "How much did Indians spend on credit cards in October 2026?",
+  "options": [
+   "₹45,000 crore",
+   "₹2.45 lakh crore",
+   "₹10 lakh crore",
+   "₹1.2 lakh crore"
+  ],
+  "answer": 1,
+  "why": "A record ₹2.45 lakh crore."
+ },
+ {
+  "q": "By how much did October spending rise from a year earlier?",
+  "options": [
+   "2%",
+   "55%",
+   "14.4%",
+   "32%"
+  ],
+  "answer": 2,
+  "why": "From ₹2.14 lakh crore to ₹2.45 lakh crore: 14.4%."
+ },
+ {
+  "q": "How many credit card payments were made in October 2026?",
+  "options": [
+   "6.8 crore",
+   "300 crore",
+   "12.67 crore",
+   "68.33 crore"
+  ],
+  "answer": 3,
+  "why": "68.33 crore payments."
+ },
+ {
+  "q": "What was the average credit card payment in October 2026?",
+  "options": [
+   "About ₹3,585",
+   "About ₹350",
+   "About ₹15,000",
+   "About ₹9,800"
+  ],
+  "answer": 0,
+  "why": "₹2.45 lakh crore ÷ 68.33 crore ≈ ₹3,585."
+ },
+ {
+  "q": "How many cards did banks add (net) in October 2026?",
+  "options": [
+   "1 lakh",
+   "14 lakh",
+   "1.4 crore",
+   "50,000"
+  ],
+  "answer": 1,
+  "why": "From 12.53 crore to 12.67 crore."
+ },
+ {
+  "q": "Which bank led credit card spending in October 2026?",
+  "options": [
+   "SBI Card",
+   "Axis Bank",
+   "HDFC Bank",
+   "ICICI Bank"
+  ],
+  "answer": 2,
+  "why": "HDFC Bank: ₹70,115 crore."
+ },
+ {
+  "q": "Which bank added the most new cards in October 2026?",
+  "options": [
+   "HDFC Bank",
+   "Kotak Bank",
+   "SBI Card",
+   "Axis Bank"
+  ],
+  "answer": 3,
+  "why": "Axis Bank: 2,81,705 net additions."
+ },
+ {
+  "q": "About how many credit cards were there in FY2020?",
+  "options": [
+   "About 12 crore",
+   "Fewer than 6 crore",
+   "About 1 crore",
+   "About 20 crore"
+  ],
+  "answer": 1,
+  "why": "Fewer than 60 million in FY2020."
+ },
+ {
+  "q": "Why did the average payment size fall?",
+  "options": [
+   "Prices fell",
+   "Fewer people shopped",
+   "More small payments, e.g. via UPI-linked cards",
+   "Banks capped spending"
+  ],
+  "answer": 2,
+  "why": "Payments rose 32% while spending rose 14.4%."
+ }
+]

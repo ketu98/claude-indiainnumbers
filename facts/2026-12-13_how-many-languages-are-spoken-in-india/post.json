@@ -1,0 +1,107 @@
+{
+ "slug": "how-many-languages-are-spoken-in-india",
+ "title": "How many languages are spoken in India?",
+ "date": "2026-12-13",
+ "category": "culture",
+ "topic": "languages",
+ "charts": [
+  {
+   "type": "bigstat",
+   "value": 121,
+   "title": "Languages in India",
+   "subtitle": "Census 2011 · Registrar General of India",
+   "label": "languages spoken by 10,000 or more people"
+  },
+  {
+   "type": "bars",
+   "title": "From raw answers to languages",
+   "subtitle": "Census 2011 mother-tongue data",
+   "items": [
+    [
+     "Raw mother-tongue answers",
+     19569
+    ],
+    [
+     "Rationalised mother tongues",
+     1369
+    ],
+    [
+     "Languages (10,000+ speakers)",
+     121
+    ],
+    [
+     "Scheduled languages",
+     22
+    ]
+   ],
+   "indian": true,
+   "highlight": 2
+  },
+  {
+   "type": "vs",
+   "title": "Language families",
+   "subtitle": "% of population · Language Atlas of India 2011",
+   "a": [
+    "Dravidian",
+    19.64
+   ],
+   "b": [
+    "Indo-European",
+    78.07
+   ],
+   "unit": "%",
+   "decimals": 2,
+   "highlight": "b"
+  },
+  {
+   "type": "fact",
+   "kicker": "Census 2011",
+   "big": "96.71%",
+   "subtitle": "Registrar General of India",
+   "title": "Scheduled languages",
+   "lines": [
+    {
+     "text": "have one of the 22 scheduled languages as mother tongue"
+    },
+    {
+     "text": "Hindi alone: 43.63%"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Census 2011 language data via Gulf News (July 2018): 19,569 raw mother-tongue returns, 121 languages with 10,000+ speakers, 96.71% with a scheduled language",
+   "url": "https://gulfnews.com/amp/story/world%2Fasia%2Findia%2Fcensus-more-than-19500-languages-spoken-in-india-as-mother-tongues-1.2244791"
+  },
+  {
+   "name": "Census 2011 via The Hans India: 1,369 rationalised mother tongues; 1,474 names unclassified",
+   "url": "https://www.thehansindia.com/posts/index/National/2018-07-01/Over-19500-languages-spoken-in-India-as-mother-tongue-Census/telangana"
+  },
+  {
+   "name": "Office of the Registrar General, Language Atlas of India 2011 (via PARI): Hindi 43.63%; English 0.02% as mother tongue; bilingualism over 26%; Indo-European 78.07%, Dravidian 19.64%",
+   "url": "https://ruralindiaonline.org/en/library/resource/language-atlas-of-india-2011/"
+  },
+  {
+   "name": "Language Atlas of India 2011 (via PARI): 22 scheduled languages in the Eighth Schedule",
+   "url": "https://ruralindiaonline.org/kn/library/resource/language-atlas-of-india-2011/"
+  },
+  {
+   "name": "Language Atlas of India 2011 (via PARI): 71 mother tongues spoken by major Scheduled Tribes",
+   "url": "https://ruralindiaonline.org/hi/library/resource/language-atlas-of-india-2011/"
+  },
+  {
+   "name": "Vajiram & Ravi: 121 languages = 22 scheduled + 99 non-scheduled; 1961 Census recorded 1,652 mother tongues",
+   "url": "https://vajiramandravi.com/current-affairs/linguistic-diversity-in-india/"
+  }
+ ],
+ "hero": {
+  "big": "121",
+  "label": "languages spoken by 10,000+ people in India (Census 2011)"
+ },
+ "photos": [
+  "Indian languages signboard",
+  "Devanagari script inscription",
+  "Tamil script stone inscription"
+ ]
+}

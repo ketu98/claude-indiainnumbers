@@ -1,0 +1,122 @@
+{
+ "slug": "fastag-toll-payments-2026",
+ "title": "How many FASTag toll payments does India make in 2026?",
+ "date": "2026-12-14",
+ "topic": "FASTag",
+ "charts": [
+  {
+   "type": "bigstat",
+   "value": 36.5,
+   "decimals": 1,
+   "suffix": " crore",
+   "title": "FASTag toll payments",
+   "subtitle": "October 2026 · NPCI NETC data",
+   "label": "FASTag toll payments in October 2026"
+  },
+  {
+   "type": "bars",
+   "title": "FASTag toll value per month",
+   "subtitle": "₹ crore · NPCI NETC (annual-pass trips excluded)",
+   "items": [
+    [
+     "Nov 2025",
+     6070
+    ],
+    [
+     "Dec 2025",
+     6642
+    ],
+    [
+     "Sep 2026",
+     7096
+    ],
+    [
+     "Oct 2026",
+     7786
+    ]
+   ],
+   "indian": true,
+   "prefix": "₹",
+   "highlight": 3
+  },
+  {
+   "type": "fact",
+   "kicker": "FASTag Annual Pass, June 2026",
+   "big": "77 lakh",
+   "title": "Annual passes",
+   "subtitle": "Ministry of Road Transport in Parliament",
+   "lines": [
+    {
+     "text": "63 crore toll crossings since 15 August 2025"
+    },
+    {
+     "text": "33% of car, jeep and van toll transactions"
+    }
+   ]
+  },
+  {
+   "type": "vs",
+   "title": "Average toll per FASTag payment",
+   "subtitle": "₹ · calculated from NPCI data",
+   "a": [
+    "Dec 2025",
+    174
+   ],
+   "b": [
+    "Oct 2026",
+    213
+   ],
+   "prefix": "₹",
+   "highlight": "b"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Lapaas Voice, NPCI NETC data: 365.09 million transactions worth ₹7,785.98 crore in October 2026; September 337.34 million, ₹7,096.35 crore",
+   "url": "https://lapaasvoice.com/fastag-transactions-reach-365-09-million-in-october-2026-as-toll-payments-rise-to-%E2%82%B97785-98-crore/"
+  },
+  {
+   "name": "GoCredit, citing MediaNama (24 Nov 2026): October 2026 the highest monthly FASTag value in two years; NPCI figures exclude annual-pass holders",
+   "url": "https://gocredit.money/news/fastag-hits-7785-cr-are-you-overpaying-tolls-20261124"
+  },
+  {
+   "name": "IMPRI, citing PIB: December 2025 381.98 million transactions (₹6,642 crore), November 2025 358.84 million (₹6,070 crore); over 98% of NH user fee via FASTag",
+   "url": "https://www.impriindia.com/insights/policy-update/fastag/"
+  },
+  {
+   "name": "Business Today (31 Jul 2026): 6.23 crore active FASTag users and over 77 lakh annual passes as of June 2026; 63 crore transactions; 33% of car, jeep and van ETC transactions",
+   "url": "https://www.businesstoday.in/amp/india/story/indias-toll-revolution-6-23-crore-fastag-users-77-lakh-annual-passes-and-no-stop-tolling-push-546431-2026-07-31"
+  },
+  {
+   "name": "Business Standard (Feb 2026): about 42 lakh annual passes and 19 crore trips by 31 Dec 2025",
+   "url": "https://www.business-standard.com/industry/news/nitin-gadkari-5-9-cr-fastags-active-india-11-86-cr-issued-so-far-126020401576_1.html"
+  },
+  {
+   "name": "Autocar Professional (6 Feb 2026): annual pass crossed 50 lakh users, 26.55 crore transactions, about 28% of car transactions on NHs; Chandigarh 14%, Tamil Nadu 12.3%",
+   "url": "https://www.autocarpro.in/news/fastag-annual-pass-surpasses-50-lakh-users-in-six-months-131050"
+  },
+  {
+   "name": "Dataful: NPCI NETC monthly data (FASTags issued, volume, value), note that annual-pass data are not included",
+   "url": "https://dataful.in/datasets/337/"
+  }
+ ],
+ "hero": {
+  "big": "₹7,786 cr",
+  "label": "paid through FASTag at toll plazas in October 2026 (NPCI)"
+ },
+ "flow": {
+  "title": "How a FASTag toll payment works",
+  "steps": [
+   "An RFID sticker on the windscreen is read at the toll lane",
+   "The toll plaza's bank sends the charge to NPCI's clearing house",
+   "NPCI routes it to the bank that issued the tag",
+   "The tag's wallet or account is debited in seconds",
+   "Annual-pass cars skip the charge until their trips run out"
+  ]
+ },
+ "photos": [
+  "FASTag toll plaza India",
+  "toll plaza National Highway India",
+  "Mumbai Pune Expressway toll"
+ ]
+}

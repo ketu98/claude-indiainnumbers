@@ -1,0 +1,112 @@
+[
+ {
+  "q": "How many languages with 10,000+ speakers did Census 2011 find?",
+  "options": [
+   "121",
+   "22",
+   "1,369",
+   "19,569"
+  ],
+  "answer": 0,
+  "why": "121 languages had 10,000 or more speakers."
+ },
+ {
+  "q": "How many scheduled languages are in the Eighth Schedule?",
+  "options": [
+   "14",
+   "22",
+   "18",
+   "29"
+  ],
+  "answer": 1,
+  "why": "The Eighth Schedule lists 22 languages."
+ },
+ {
+  "q": "How many raw mother-tongue answers did Census 2011 receive?",
+  "options": [
+   "1,652",
+   "3,372",
+   "19,569",
+   "121"
+  ],
+  "answer": 2,
+  "why": "People gave 19,569 different raw answers."
+ },
+ {
+  "q": "What share of Indians have a scheduled language as mother tongue?",
+  "options": [
+   "43.63%",
+   "78.07%",
+   "62.5%",
+   "96.71%"
+  ],
+  "answer": 3,
+  "why": "96.71% have one of the 22 scheduled languages."
+ },
+ {
+  "q": "What share of Indians gave Hindi as their mother tongue in 2011?",
+  "options": [
+   "43.63%",
+   "26%",
+   "60.2%",
+   "19.64%"
+  ],
+  "answer": 0,
+  "why": "Hindi: 43.63%."
+ },
+ {
+  "q": "How many 'rationalised' mother tongues did linguists arrive at?",
+  "options": [
+   "121",
+   "1,369",
+   "19,569",
+   "2,800"
+  ],
+  "answer": 1,
+  "why": "The 19,569 answers were rationalised into 1,369 mother tongues."
+ },
+ {
+  "q": "What share of Indians speak Dravidian languages?",
+  "options": [
+   "5.2%",
+   "78.07%",
+   "19.64%",
+   "1.11%"
+  ],
+  "answer": 2,
+  "why": "19.64%, per the Language Atlas of India 2011."
+ },
+ {
+  "q": "About what share gave English as a mother tongue?",
+  "options": [
+   "2%",
+   "10%",
+   "0.5%",
+   "0.02%"
+  ],
+  "answer": 3,
+  "why": "Only about 0.02%."
+ },
+ {
+  "q": "How many mother tongues did the 1961 Census record?",
+  "options": [
+   "121",
+   "1,652",
+   "19,569",
+   "540"
+  ],
+  "answer": 1,
+  "why": "The 1961 Census recorded 1,652 mother tongues."
+ },
+ {
+  "q": "What share of Indians reported speaking a second language in 2011?",
+  "options": [
+   "About 5%",
+   "About 75%",
+   "More than 26%",
+   "About 12%"
+  ],
+  "answer": 2,
+  "why": "Bilingualism was more than 26%, an all-time high."
+ }
+]

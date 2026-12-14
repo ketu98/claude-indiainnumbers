@@ -1,0 +1,135 @@
+{
+ "slug": "india-ev-charging-stations-2026",
+ "title": "How many EV charging stations does India have in 2026?",
+ "date": "2026-12-12",
+ "topic": "EV charging",
+ "charts": [
+  {
+   "type": "bigstat",
+   "value": 52718,
+   "indian": true,
+   "title": "Public EV charging stations",
+   "subtitle": "as of 31 March 2026 · Ministry of Heavy Industries in Parliament",
+   "label": "public EV charging stations in India"
+  },
+  {
+   "type": "vs",
+   "title": "Chargers vs cars",
+   "subtitle": "count · Parliament reply (Jul 2026); VAHAN",
+   "a": [
+    "Public stations",
+    52718
+   ],
+   "b": [
+    "Registered EVs",
+    10000000
+   ],
+   "indian": true,
+   "highlight": "b",
+   "pill": {
+    "text": "~190 EVs per station"
+   }
+  },
+  {
+   "type": "bars",
+   "title": "Top states for public chargers (Aug 2025)",
+   "subtitle": "stations · Ministry of Power data via PIB (29,277 total then)",
+   "items": [
+    [
+     "Karnataka",
+     6097
+    ],
+    [
+     "Maharashtra",
+     4155
+    ],
+    [
+     "Uttar Pradesh",
+     2326
+    ],
+    [
+     "Delhi",
+     1967
+    ],
+    [
+     "Tamil Nadu",
+     1781
+    ]
+   ],
+   "indian": true,
+   "highlight": 0
+  },
+  {
+   "type": "fact",
+   "kicker": "FAME-II scheme, 1 March 2026",
+   "big": "71%",
+   "subtitle": "Ministry of Heavy Industries",
+   "title": "FAME-II chargers",
+   "lines": [
+    {
+     "text": "6,645 working out of 9,332 sanctioned"
+    },
+    {
+     "text": "₹2,000 crore set aside under PM E-DRIVE"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Government reply in Parliament via LatestLY/ANI (21 Jul 2026): 52,718 public EV charging stations, 16,561 with fast chargers for cars",
+   "url": "https://www.latestly.com/agency-news/business-news-india-has-over-52700-public-ev-charging-stations-including-16561-fast-chargers-for-cars-govt-7525682.html/amp"
+  },
+  {
+   "name": "Outlook Business (2026): over 10 million registered EVs as of July 2026; 52,718 public stations as of 31 March 2026; about one station per 190 EVs; EV penetration 8.26% in FY26",
+   "url": "https://www.outlookbusiness.com/news/india-hits-10-million-ev-mark-but-charging-network-struggles-to-keep-pace"
+  },
+  {
+   "name": "PIB, Ministry of Heavy Industries (1 Aug 2025): 29,277 public EV charging stations; state-wise annexure",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2151390"
+  },
+  {
+   "name": "PIB annexure (Aug 2025): Karnataka 6,097; Maharashtra 4,155; Uttar Pradesh 2,326",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc202581598101.pdf"
+  },
+  {
+   "name": "e-Vehicleinfo, citing PIB: Delhi 1,967; Tamil Nadu 1,781; top 10 states about 85%",
+   "url": "https://e-vehicleinfo.com/?p=18047"
+  },
+  {
+   "name": "Construction World (2026): 6,645 FAME-II public charging stations operational out of 9,332 sanctioned, as of 1 March 2026",
+   "url": "https://www.constructionworld.in/amp/policy-updates-and-economic-news/government-reports-status-of-public-electric-vehicle-charging-network/89028"
+  },
+  {
+   "name": "Free Press Journal (21 Jul 2026): ₹912.50 crore under FAME-II and ₹2,000 crore under PM E-DRIVE for public charging",
+   "url": "https://www.freepressjournal.in/business/ev-infrastructure-expands-as-india-adds-over-52000-public-charging-stations"
+  },
+  {
+   "name": "Mercom: oil marketing companies installed 27,737 public EV charging stations between FY2021 and FY2026",
+   "url": "https://mercomindia.com/oil-firms-install-27737-ev-chargers-between-fy-2021-fy-2026"
+  },
+  {
+   "name": "Ministry of Heavy Industries, Rajya Sabha reply (Mar 2026): ₹2,000 crore under PM E-DRIVE for public charging; no funds released as on 24 March 2026",
+   "url": "https://www.heavyindustries.gov.in/sites/default/files/2026-03/rsauq3910.pdf"
+  }
+ ],
+ "hero": {
+  "big": "52,718",
+  "label": "public EV charging stations in India, March 2026"
+ },
+ "flow": {
+  "title": "Why chargers lag behind EVs",
+  "steps": [
+   "EV sales jump: over 1 crore EVs registered by July 2026",
+   "Most are two- and three-wheelers charged at home",
+   "Public chargers need land, power connections and payback time",
+   "Fast car chargers cost the most and grow slowest",
+   "Result: about one public station for every 190 EVs"
+  ]
+ },
+ "photos": [
+  "electric vehicle charging station India",
+  "EV charger petrol pump",
+  "electric car charging station"
+ ]
+}

@@ -1,0 +1,112 @@
+[
+ {
+  "q": "How many overseas Indians did the MEA count in January 2026?",
+  "options": [
+   "About 3.73 crore",
+   "About 1.2 crore",
+   "About 6.5 crore",
+   "About 10 crore"
+  ],
+  "answer": 0,
+  "why": "The MEA put the total at 3,72,80,845."
+ },
+ {
+  "q": "What is an NRI?",
+  "options": [
+   "A foreign citizen of Indian origin",
+   "An Indian citizen living abroad",
+   "A foreign tourist in India",
+   "An Indian who returned home"
+  ],
+  "answer": 1,
+  "why": "NRIs are Indian citizens living abroad."
+ },
+ {
+  "q": "How many PIOs did the MEA count in January 2026?",
+  "options": [
+   "About 0.5 crore",
+   "About 3 crore",
+   "About 1.95 crore",
+   "About 1.2 crore"
+  ],
+  "answer": 2,
+  "why": "PIOs numbered 1,95,20,317."
+ },
+ {
+  "q": "Which country has the largest overseas Indian community?",
+  "options": [
+   "UAE",
+   "UK",
+   "Canada",
+   "USA"
+  ],
+  "answer": 3,
+  "why": "The USA has about 53 lakh, per MEA figures for January 2025."
+ },
+ {
+  "q": "About how many overseas Indians lived in the UAE in January 2025?",
+  "options": [
+   "About 39 lakh",
+   "About 5 lakh",
+   "About 90 lakh",
+   "About 1.5 crore"
+  ],
+  "answer": 0,
+  "why": "The UAE had 38,97,567."
+ },
+ {
+  "q": "By roughly how much did the count grow between January 2025 and January 2026?",
+  "options": [
+   "About 1 lakh",
+   "About 29 lakh",
+   "About 1 crore",
+   "It fell"
+  ],
+  "answer": 1,
+  "why": "From 3,43,56,193 to 3,72,80,845."
+ },
+ {
+  "q": "What was the MEA count in December 2021?",
+  "options": [
+   "1.5 crore",
+   "2.4 crore",
+   "3.22 crore",
+   "4.1 crore"
+  ],
+  "answer": 2,
+  "why": "A Lok Sabha answer gave 3.22 crore."
+ },
+ {
+  "q": "In which country are most overseas Indians PIOs rather than NRIs?",
+  "options": [
+   "UAE",
+   "Kuwait",
+   "Saudi Arabia",
+   "Malaysia"
+  ],
+  "answer": 3,
+  "why": "Malaysia's community is mostly PIOs whose families moved generations ago."
+ },
+ {
+  "q": "What did SBI Research expect remittances to reach in FY26?",
+  "options": [
+   "US$40-50 billion",
+   "US$137-140 billion",
+   "US$300 billion",
+   "US$10 billion"
+  ],
+  "answer": 1,
+  "why": "A record US$137-140 billion."
+ },
+ {
+  "q": "About what share of India's population does the diaspora equal?",
+  "options": [
+   "About 10%",
+   "About 0.1%",
+   "About 2.5%",
+   "About 25%"
+  ],
+  "answer": 2,
+  "why": "3.73 crore against 146.4 crore is about 2.5%."
+ }
+]

@@ -1,0 +1,114 @@
+{
+ "slug": "how-many-indians-live-abroad",
+ "title": "How many Indians live abroad?",
+ "date": "2026-12-12",
+ "category": "world",
+ "topic": "diaspora",
+ "charts": [
+  {
+   "type": "bigstat",
+   "value": 3.73,
+   "decimals": 2,
+   "suffix": " crore",
+   "title": "Overseas Indians, January 2026",
+   "subtitle": "NRIs + PIOs · Ministry of External Affairs",
+   "label": "Indians and people of Indian origin living abroad"
+  },
+  {
+   "type": "vs",
+   "title": "Who they are",
+   "subtitle": "crore people, January 2026 · MEA",
+   "a": [
+    "NRIs (Indian citizens)",
+    1.78
+   ],
+   "b": [
+    "PIOs (foreign citizens)",
+    1.95
+   ],
+   "decimals": 2,
+   "highlight": "b"
+  },
+  {
+   "type": "bars",
+   "title": "Overseas Indians over time",
+   "subtitle": "crore · MEA estimates",
+   "items": [
+    [
+     "Dec 2021",
+     3.22
+    ],
+    [
+     "Jan 2025",
+     3.44
+    ],
+    [
+     "Jan 2026",
+     3.73
+    ]
+   ],
+   "decimals": 2,
+   "highlight": 2
+  },
+  {
+   "type": "bars",
+   "title": "Biggest overseas Indian communities, Jan 2025",
+   "subtitle": "lakh people · MEA, via parliamentary replies",
+   "items": [
+    [
+     "USA",
+     53.0
+    ],
+    [
+     "UAE",
+     39.0
+    ],
+    [
+     "Canada",
+     36.1
+    ],
+    [
+     "Malaysia",
+     29.3
+    ]
+   ],
+   "decimals": 1,
+   "highlight": 0
+  }
+ ],
+ "sources": [
+  {
+   "name": "Ministry of External Affairs: Population of Overseas Indians (data as of January 2026): PIOs 1,95,20,317; NRIs 1,77,60,528; total 3,72,80,845",
+   "url": "https://mea.gov.in/population-of-overseas-indians.htm"
+  },
+  {
+   "name": "MEA reply in Parliament via The Week (Sep 2025): 3,43,56,193 overseas Indians as of January 2025; USA about 53 lakh, UAE 38,97,567",
+   "url": "https://www.theweek.in/news/middle-east/2025/09/06/how-many-indians-live-in-gulf-arab-countries-new-report-sheds-light-on-migrant-numbers-for-better-policy-making.amp.html"
+  },
+  {
+   "name": "MEA reply in Rajya Sabha via Kashmir Life: Canada about 36.1 lakh, Malaysia 29.3 lakh (January 2025)",
+   "url": "https://kashmirlife.net/indias-global-family-over-3-5-crore-overseas-indians-canada-tops-the-list-402379/"
+  },
+  {
+   "name": "Lok Sabha answer (Dec 2021): PIOs 1.87 crore, NRIs 1.35 crore, total 3.22 crore",
+   "url": "https://eparlib.sansad.in/bitstream/123456789/984279/1/AU689.pdf"
+  },
+  {
+   "name": "SBI Research via Times of Oman/ANI (Apr 2026): remittances to India expected at a record US$137-140 billion in FY26",
+   "url": "https://timesofoman.com/article/170488-indias-remittances-to-reach-record-140-billion-in-fy26-sbi-research"
+  },
+  {
+   "name": "UNFPA World Population Dashboard: India 1,463,900,000 (2025)",
+   "url": "https://www.unfpa.org/data/world-population/IN"
+  }
+ ],
+ "hero": {
+  "big": "3.73 crore",
+  "label": "Indians and people of Indian origin living abroad, January 2026 (MEA)"
+ },
+ "photos": [
+  "Little India Singapore",
+  "Indian community Dubai",
+  "Diwali Trafalgar Square"
+ ]
+}

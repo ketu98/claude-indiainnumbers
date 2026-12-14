@@ -1,0 +1,123 @@
+{
+ "slug": "india-credit-cards-2026",
+ "title": "How many credit cards do Indians have in 2026?",
+ "date": "2026-12-13",
+ "topic": "credit cards",
+ "charts": [
+  {
+   "type": "bigstat",
+   "value": 12.67,
+   "decimals": 2,
+   "suffix": " crore",
+   "title": "Credit cards in circulation",
+   "subtitle": "October 2026 · RBI payment system data",
+   "label": "credit cards in India, October 2026"
+  },
+  {
+   "type": "bars",
+   "title": "Cards in circulation, 2026",
+   "subtitle": "crore · RBI data via news reports",
+   "items": [
+    [
+     "Jan 2026",
+     11.67
+    ],
+    [
+     "Mar 2026",
+     11.86
+    ],
+    [
+     "Jul 2026",
+     12.29
+    ],
+    [
+     "Sep 2026",
+     12.53
+    ],
+    [
+     "Oct 2026",
+     12.67
+    ]
+   ],
+   "decimals": 2,
+   "highlight": 4
+  },
+  {
+   "type": "vs",
+   "title": "Monthly credit card spending",
+   "subtitle": "₹ lakh crore · RBI",
+   "a": [
+    "Oct 2025",
+    2.14
+   ],
+   "b": [
+    "Oct 2026",
+    2.45
+   ],
+   "decimals": 2,
+   "prefix": "₹",
+   "highlight": "b",
+   "pill": {
+    "text": "+14.4% in a year"
+   }
+  },
+  {
+   "type": "fact",
+   "kicker": "October 2026 · RBI",
+   "big": "₹3,585",
+   "title": "Average swipe",
+   "subtitle": "RBI data via LoansJagat",
+   "lines": [
+    {
+     "text": "68.33 crore credit card payments in the month"
+    },
+    {
+     "text": "up 32% from 51.83 crore a year earlier"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Free Press Journal (25 Nov 2026), RBI data: spending ₹2.45 lakh crore in October 2026 vs ₹2.04 lakh crore in September; 12.67 crore cards, up from 12.53 crore",
+   "url": "https://freepressjournal.in/business/credit-card-spending-soars-20-to-245-lakh-crore-festive-shopping-spree-drives-october-surge"
+  },
+  {
+   "name": "NewsBytes (26 Nov 2026), RBI data: ₹2.14 lakh crore in October 2025 (+14.4% YoY); 68.33 crore transactions vs 51.83 crore a year earlier",
+   "url": "https://www.newsbytesapp.com/news/business/credit-card-spending-in-india-jumps-20-in-october/story"
+  },
+  {
+   "name": "LoansJagat (25 Nov 2026): average payment about ₹3,585; Axis Bank 2,81,705, SBI Card 2,55,338, ICICI Bank 2,12,758 net additions in October",
+   "url": "https://www.loansjagat.com/news/india-credit-card-spending-2-45-lakh-crore-october"
+  },
+  {
+   "name": "New Kerala/IANS (25 Nov 2026): HDFC Bank led with ₹70,115 crore of transactions in October",
+   "url": "https://www.newkerala.com/news/a/credit-card-spending-surges-20-pc-rs-245-411.htm"
+  },
+  {
+   "name": "Business Standard (Feb 2026): 116.65 million cards in January 2026",
+   "url": "https://www.business-standard.com/industry/banking/credit-card-spends-dip-marginally-in-jan-over-dec-126022401088_1.html"
+  },
+  {
+   "name": "StartupTalky, RBI data: 118.63 million cards in March 2026, up 7.96% from 109.88 million; fewer than 60 million in FY2020",
+   "url": "https://startuptalky.com/news/india-credit-card-spending-fy2026-trends-risks-rbi-changes/"
+  },
+  {
+   "name": "Business Standard (Dec 2025): November 2025 spending ₹1.89 trillion; HDFC Bank 25.64 million, SBI Card 21.74 million, ICICI Bank 18.58 million, Axis Bank 15.57 million cards in force",
+   "url": "https://www.business-standard.com/amp/industry/banking/credit-card-spending-moderates-rs-1-89-trillion-november-2025-125122300958_1.html"
+  },
+  {
+   "name": "Physics Wallah/Economic Times, RBI data: 122.9 million cards and ₹2.08 lakh crore spending in July 2026",
+   "url": "https://www.pw.live/gyaane/exams/india-adds-1-26-million-credit-cards-july-2026-spending-rises"
+  }
+ ],
+ "hero": {
+  "big": "12.67 crore",
+  "label": "credit cards in circulation in India, October 2026 (RBI)"
+ },
+ "photos": [
+  "credit card payment terminal",
+  "contactless card payment",
+  "point of sale terminal India"
+ ]
+}
