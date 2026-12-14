@@ -40,3 +40,4 @@
 | 36 | 2026-12-14 | cities | map | short | - | - | Is Kolkata closer to Mumbai or to Bangkok? | Is Kolkata Closer to Mumbai or to Bangkok? ✈️ |
 | 37 | 2026-12-14 | world | map | short | - | - | Does India's Maharashtra have more people than Japan? | Does India's Maharashtra Have More People Than Japan? 🇯🇵 |
 | 38 | 2026-12-14 | geography | map | short | - | - | How many Frances fit inside India? | How Many Frances Fit Inside India? 🗺️ |
+| 39 | 2026-12-14 | geography | long | long | - | - | How big is India, really? | How Big Is India? Its True Size vs Europe, USA & China 🗺️ |
