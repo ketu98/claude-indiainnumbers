@@ -1198,5 +1198,42 @@
    "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
    "url": "https://github.com/datameet/maps"
   }
- ]
+ ],
+ "github": {
+  "issue": 41,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-14_15-55_ep39_how-big-is-india_veda.mp4",
+  "video_file": "2026-12-14_15-55_ep39_how-big-is-india_veda.mp4",
+  "path": "videos/2026-12/2026-12-14_15-55_ep39_how-big-is-india_veda.mp4",
+  "made": "2026-12-14 15:55",
+  "slot": "Weekly",
+  "voice": "VEDA",
+  "kind": "long",
+  "chapters": [
+   [
+    0.0,
+    "Intro"
+   ],
+   [
+    3.9,
+    "The map that shrinks India"
+   ],
+   [
+    62.2,
+    "Europe, poured into India"
+   ],
+   [
+    126.8,
+    "Against the giants"
+   ],
+   [
+    179.0,
+    "States the size of countries"
+   ],
+   [
+    236.2,
+    "So much India, so little land"
+   ]
+  ],
+  "thumb": "videos/2026-12/2026-12-14_15-55_ep39_how-big-is-india_thumb.jpg"
+ }
 }
