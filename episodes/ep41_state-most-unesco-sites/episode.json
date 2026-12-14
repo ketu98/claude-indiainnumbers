@@ -291,5 +291,15 @@
   "Ajanta Caves Maharashtra",
   "Kailasa Temple Ellora",
   "Chhatrapati Shivaji Terminus Mumbai"
- ]
+ ],
+ "github": {
+  "issue": 42,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-15_03-55_ep41_state-most-unesco-sites_veda.mp4",
+  "video_file": "2026-12-15_03-55_ep41_state-most-unesco-sites_veda.mp4",
+  "path": "videos/2026-12/2026-12-15_03-55_ep41_state-most-unesco-sites_veda.mp4",
+  "made": "2026-12-15 03:55",
+  "slot": "Daily",
+  "voice": "VEDA",
+  "kind": "short"
+ }
 }
