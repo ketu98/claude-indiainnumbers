@@ -1,0 +1,16 @@
+TITLE
+Does India's Maharashtra Have More People Than Japan? 🇯🇵
+
+DESCRIPTION
+Most people say Japan. Japan counted 12.30 crore people (122.97 million) in its 2025 census. India's Maharashtra is projected at about 12.96 crore people in 2026 (Technical Group on Population Projections; the state's Economic Survey gives 12.93 crore for March 2026), so one Indian state now has more people than all of Japan, on about 19% less land (3.08 lakh km² vs 3.78 lakh km²). Which should we compare next: Bihar or Germany?
+
+Source: Statistics Bureau of Japan, News Bulletin 30 Nov 2026: 2025 Population Census, population 122,973 thousand (1 Oct 2025) — https://www.stat.go.jp/english/info/news/20261130.html
+Source: Statistics Times, citing the Report of the Technical Group on Population Projections (MoHFW): Maharashtra 129,584,000 (12.96 crore) on 1 July 2026 — https://www.statisticstimes.com/m/demographics/india/maharashtra-population.php
+Source: Devdiscourse (Mar 2026), citing the Economic Survey of Maharashtra 2025-26: 12.93 crore by March 2026 — https://www.devdiscourse.com/article/science-environment/3827360-demographic-shift-maharashtras-population-dynamics-unveiled
+Source: Know India (Government of India): Maharashtra area 3,07,713 sq km — https://knowindia.india.gov.in/states-uts/maharashtra.php
+Source: Geospatial Information Authority of Japan: national area 377,975 km² — https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm
+Source: Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0) — https://github.com/datameet/maps
+#Maharashtra #Japan #Population #Maps #India
+
+HOOK LINE
+"Does India's Maharashtra have more people than Japan?"
