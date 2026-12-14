@@ -254,23 +254,11 @@
  },
  "upload": {
   "video_id": "CuISM_gTWe8",
-  "url": "https://youtube.com/shorts/CuISM_gTWe8",
   "video_file": "2026-12-14_15-16_ep35_uttar-pradesh-vs-uk-size_veda.mp4",
+  "published": "2026-12-14 15:17",
   "slot": null,
-  "slot_mode": "now",
-  "uploaded": "2026-12-14 15:17",
   "publish_at": "2026-12-14T15:17+05:30",
-  "title": "Is India's Uttar Pradesh Bigger Than the UK? 🗺️",
-  "hashtags": [
-   "#UttarPradesh",
-   "#UK",
-   "#TrueSize",
-   "#Shorts",
-   "#Maps",
-   "#India",
-   "#IndiaInNumbers"
-  ],
-  "error": null,
-  "published": "2026-12-14 15:17"
+  "url": "https://youtube.com/shorts/CuISM_gTWe8",
+  "error": null
  }
 }
