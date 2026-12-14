@@ -20,5 +20,16 @@
   "desc": "Kanyakumari sea_",
   "file": "2.jpg",
   "query": "Kanyakumari sea"
+ },
+ {
+  "title": "File:Dunes, Désert du Thar.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Dunes%2C_D%C3%A9sert_du_Thar.jpg/1280px-Dunes%2C_D%C3%A9sert_du_Thar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Dunes,_D%C3%A9sert_du_Thar.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Clément Bardot",
+  "desc": "Dunes in the Thar Desert (Great Indian Desert)",
+  "file": "3.jpg",
+  "query": "Thar Desert Rajasthan"
  }
 ]
