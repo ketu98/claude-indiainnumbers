@@ -329,5 +329,15 @@
    "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
    "url": "https://github.com/datameet/maps"
   }
- ]
+ ],
+ "github": {
+  "issue": 36,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-14_14-53_ep36_kolkata-closer-to-bangkok_veda.mp4",
+  "video_file": "2026-12-14_14-53_ep36_kolkata-closer-to-bangkok_veda.mp4",
+  "path": "videos/2026-12/2026-12-14_14-53_ep36_kolkata-closer-to-bangkok_veda.mp4",
+  "made": "2026-12-14 14:53",
+  "slot": "Manual",
+  "voice": "VEDA",
+  "kind": "short"
+ }
 }

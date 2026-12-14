@@ -1,0 +1,15 @@
+TITLE
+Is Kolkata Closer to Mumbai or to Bangkok? ✈️
+
+DESCRIPTION
+Most people pick Mumbai. In a straight line, Kolkata is about 1,613 km from Bangkok but 1,655 km from Mumbai, and even Goa (1,717 km) and Kochi (1,906 km) are farther than Bangkok. Air India lists the Kolkata–Bangkok flight at 1,638 km and Kolkata–Mumbai at 1,652 km. Bangkok or Goa: where would you fly from Kolkata?
+
+Source: Straight-line (great-circle) distances between city centres, computed by India in Numbers from coordinates: Kolkata–Bangkok 1,613 km, Kolkata–Mumbai 1,655 km, Kolkata–Goa (Panaji) 1,717 km, Kolkata–Kochi 1,906 km — https://en.wikipedia.org/wiki/Great-circle_distance
+Source: Air India: Kolkata to Bangkok flight distance 1,638 km — https://www.airindia.com/en-au/book-flights/kolkata-to-bangkok-flights
+Source: Air India: Kolkata to Mumbai flight distance 1,652 km — https://www.airindia.com/en-jp/book-flights/kolkata-to-mumbai-flights
+Source: ixigo: Kolkata (CCU) to Mumbai (BOM) flight distance 1,667 km, road 1,906 km — https://www.ixigo.com/flights/kolkata-ccu-to-mumbai-bom-distance
+Source: Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0) — https://github.com/datameet/maps
+#Kolkata #Bangkok #Distance #Maps #India
+
+HOOK LINE
+"Is Kolkata closer to Mumbai or to Bangkok?"
