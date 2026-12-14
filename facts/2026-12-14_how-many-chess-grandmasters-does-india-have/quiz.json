@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Who was India's first chess grandmaster?",
+  "options": [
+   "Viswanathan Anand",
+   "Manuel Aaron",
+   "Koneru Humpy",
+   "D Gukesh"
+  ],
+  "answer": 0,
+  "why": "Viswanathan Anand became India's first grandmaster in 1988."
+ },
+ {
+  "q": "In which year did India get its first chess grandmaster?",
+  "options": [
+   "1961",
+   "1988",
+   "2002",
+   "1995"
+  ],
+  "answer": 1,
+  "why": "Anand earned the title in 1988."
+ },
+ {
+  "q": "Who became India's 100th grandmaster in November 2026?",
+  "options": [
+   "Aswath S",
+   "R Vaishali",
+   "Anuj Shrivatri",
+   "Arjun Erigaisi"
+  ],
+  "answer": 2,
+  "why": "Anuj Shrivatri of Madhya Pradesh became the 100th in November 2026."
+ },
+ {
+  "q": "Which state has produced the most Indian grandmasters?",
+  "options": [
+   "West Bengal",
+   "Maharashtra",
+   "Delhi",
+   "Tamil Nadu"
+  ],
+  "answer": 3,
+  "why": "Tamil Nadu has 39 of the 100."
+ },
+ {
+  "q": "Who was India's first International Master, in 1961?",
+  "options": [
+   "Manuel Aaron",
+   "Viswanathan Anand",
+   "Pentala Harikrishna",
+   "Dibyendu Barua"
+  ],
+  "answer": 0,
+  "why": "Manuel Aaron became India's first International Master in 1961."
+ },
+ {
+  "q": "Who was the first Indian woman to earn the grandmaster title, in 2002?",
+  "options": [
+   "Harika Dronavalli",
+   "Koneru Humpy",
+   "Divya Deshmukh",
+   "R Vaishali"
+  ],
+  "answer": 1,
+  "why": "Koneru Humpy earned the title in 2002."
+ },
+ {
+  "q": "Which country had the most grandmasters on FIDE's December 2026 list?",
+  "options": [
+   "United States",
+   "India",
+   "Russia",
+   "China"
+  ],
+  "answer": 2,
+  "why": "Russia had 184, ahead of the United States with 115."
+ },
+ {
+  "q": "Which medal did India's Open team win at the 2026 Chess Olympiad?",
+  "options": [
+   "Gold",
+   "Bronze",
+   "No medal",
+   "Silver"
+  ],
+  "answer": 3,
+  "why": "India won Open silver and Women's bronze in Samarkand."
+ },
+ {
+  "q": "Where was the 2026 Chess Olympiad held?",
+  "options": [
+   "Samarkand",
+   "Budapest",
+   "Chennai",
+   "Geneva"
+  ],
+  "answer": 0,
+  "why": "The 2026 Olympiad was held in Samarkand, Uzbekistan."
+ },
+ {
+  "q": "Who won the 2026 World Chess Championship by beating D Gukesh?",
+  "options": [
+   "Nodirbek Abdusattorov",
+   "Javokhir Sindarov",
+   "Magnus Carlsen",
+   "R Praggnanandhaa"
+  ],
+  "answer": 1,
+  "why": "Javokhir Sindarov of Uzbekistan won the match 7.5 to 5.5."
+ }
+]
