@@ -4,10 +4,11 @@ Auto-generated on every run (newest first). Status comes from each episode's Iss
 
 | Ep | Made (IST) | Status | Live (IST) | Title | Voice | Video | Issue | YouTube | Views 48h |
 |---:|---|---|---|---|---|---|---|---|---:|
+| 39 |  | ⚪ Not published |  | How Big Is India? Its True Size vs Europe, USA & China 🗺️ |  |  |  |  |  |
 | 38 |  | ⚪ Not published |  | How Many Frances Fit Inside India? 🗺️ |  |  |  |  |  |
 | 37 |  | ⚪ Not published |  | Does India's Maharashtra Have More People Than Japan? 🇯🇵 |  |  |  |  |  |
 | 36 | 2026-12-14 14:53 | ✅ Uploaded | 2026-12-14 15:01 | Is Kolkata Closer to Mumbai or to Bangkok? ✈️ | VEDA | [▶ mp4](https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-14_14-53_ep36_kolkata-closer-to-bangkok_veda.mp4) | [issue](https://github.com/ketu98/claude-indiainnumbers/issues/36) | [watch](https://youtube.com/shorts/nXvpoDolRHE) |  |
-| 35 |  | ⚪ Not published |  | Is India's Uttar Pradesh Bigger Than the UK? 🗺️ |  |  |  |  |  |
+| 35 | 2026-12-14 15:16 | 🟡 Queued for YouTube |  | Is India's Uttar Pradesh Bigger Than the UK? 🗺️ | VEDA | [▶ mp4](https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-14_15-16_ep35_uttar-pradesh-vs-uk-size_veda.mp4) | [issue](https://github.com/ketu98/claude-indiainnumbers/issues/37) |  |  |
 | 34 | 2026-12-14 14:51 | ✅ Uploaded | 2026-12-14 15:01 | Which Indian Village Gets 5x Mumbai's Rain? 🌧️ | VEDA | [▶ mp4](https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-14_14-51_ep34_wettest-village-india_veda.mp4) | [issue](https://github.com/ketu98/claude-indiainnumbers/issues/35) | [watch](https://youtube.com/shorts/h_3O9s0pIrQ) |  |
 | 33 | 2026-12-12 10:28 | ✅ Uploaded | 2026-12-12 10:30 | Where Did Bollywood's Dangal Earn the Most Money? 🎬 | VEDA | [▶ mp4](https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-12_10-28_ep33_dangal-china-vs-india-box-office_veda.mp4) | [issue](https://github.com/ketu98/claude-indiainnumbers/issues/34) | [watch](https://youtube.com/shorts/PgQQ31spmMY) | 1050 |
 | 32 | 2026-12-12 10:00 | ✅ Uploaded | 2026-12-12 10:01 | Is Mumbai One of the World's 10 Biggest Cities? 🏙️ | VEDA | [▶ mp4](https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-12_10-00_ep32_mumbai-world-top-10-cities_veda.mp4) | [issue](https://github.com/ketu98/claude-indiainnumbers/issues/33) | [watch](https://youtube.com/shorts/U01Ws91fPdU) | 715 |
