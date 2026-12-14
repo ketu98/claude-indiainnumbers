@@ -1,0 +1,316 @@
+{
+ "ep": 34,
+ "slug": "wettest-village-india",
+ "format": "map",
+ "topic": "Which Indian village gets about five times Mumbai's rain?",
+ "research": {
+  "refs": [
+   "DARK MERIDIAN (7,500 subs): 'Indian Army Me Sabse Zyada Jawan Kahan Se Aate Hain?' 3.7M views, 2.23% likes, 0.172% comments, 85 s; a 'which Indian place' map question makes people defend their state",
+   "Ours Ep 24 (films by language): the famous answer lights up first and gets beaten, the real winner lands last; 8,738 views, 49.5% stayed"
+  ],
+  "comment_bait": "people who know the North-East say 'everyone knows it's Cherrapunji' and others argue Mawsynram vs Cherrapunji; end on a two-name choice",
+  "ours": "Builds on Ep 20 (metro rain, 50.4% stayed, our #1) but re-angled as RUNBOOK suggested: the surprise (Mawsynram) is the question, not the last line. Avoiding the 🔴 Ep 22 still-card opening.",
+  "guess_test": {
+   "most_people_guess": "Cherrapunji (Sohra), famous from school books as the wettest place",
+   "real_answer": "Mawsynram, ~16 km west of Cherrapunji: 11,802 mm a year (IMD, 1974-2022 average) vs Cherrapunji 11,359 mm and Mumbai 2,502 mm",
+   "why_they_are_wrong": "Cherrapunji held the title for decades and is in textbooks; its quiet neighbour Mawsynram overtook it in the long-term averages"
+  },
+  "shape": "where in India (pins one by one, smallest first, biggest last)",
+  "planned_q": "q15 'One Indian village gets five times Mumbai's rain. Which one?' (SIGMA paused, so VEDA asks it; 'nearly' added because the IMD averages give 4.7x)"
+ },
+ "hook": {
+  "text": "Which Indian village gets almost 5x Mumbai's rain?",
+  "say": "Which Indian village gets almost five times Mumbai's rain?",
+  "lines": [
+   "Which Indian village",
+   "gets almost 5x",
+   "Mumbai's rain?"
+  ],
+  "tease": "??,??? mm",
+  "stat": "11,802 mm",
+  "stat_label": "Mawsynram's rain in a year · India",
+  "map": {
+   "type": "map",
+   "view": {
+    "lon": 82.0,
+    "lat": 22.5,
+    "km": 2900
+   },
+   "states": true,
+   "pins": [
+    {
+     "ll": [
+      72.8777,
+      19.076
+     ],
+     "text": "Mumbai 2,502 mm",
+     "size": 30,
+     "at": 0.8,
+     "dx": 40,
+     "dy": -50,
+     "color": [
+      90,
+      200,
+      255
+     ]
+    }
+   ],
+   "highlight": [
+    {
+     "id": "state:Meghalaya",
+     "label": "",
+     "color": [
+      190,
+      110,
+      255
+     ],
+     "at": 1.3
+    }
+   ]
+  }
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "TARA",
+   "say": "Cherrapunji? Close! But it's only number two.",
+   "cap": "CHERRAPUNJI? Close! But it's only NUMBER TWO.",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 82.0,
+     "lat": 22.5,
+     "km": 2900
+    },
+    "states": true,
+    "highlight": [
+     {
+      "id": "state:Meghalaya",
+      "label": "",
+      "color": [
+       190,
+       110,
+       255
+      ],
+      "at": 0
+     }
+    ],
+    "pins": [
+     {
+      "ll": [
+       72.8777,
+       19.076
+      ],
+      "text": "Mumbai 2,502 mm",
+      "size": 30,
+      "at": 0,
+      "dx": 40,
+      "dy": -50,
+      "color": [
+       90,
+       200,
+       255
+      ]
+     },
+     {
+      "ll": [
+       91.7362,
+       25.2702
+      ],
+      "text": "Cherrapunji 11,359 mm",
+      "size": 30,
+      "at": "CHERRAPUNJI?",
+      "dx": 120,
+      "dy": 50,
+      "color": [
+       255,
+       120,
+       170
+      ]
+     }
+    ],
+    "cy": 700
+   }
+  },
+  {
+   "spk": "REGINALD",
+   "say": "The winner is its neighbour. Bring a big umbrella!",
+   "cap": "The winner is its NEIGHBOUR. Bring a BIG umbrella!",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 91.0,
+     "lat": 24.9,
+     "km": 900
+    },
+    "states": true,
+    "highlight": [
+     {
+      "id": "state:Meghalaya",
+      "label": "",
+      "color": [
+       190,
+       110,
+       255
+      ],
+      "at": 0
+     }
+    ],
+    "pins": [
+     {
+      "ll": [
+       91.7362,
+       25.2702
+      ],
+      "text": "Cherrapunji 11,359 mm",
+      "size": 30,
+      "at": 0,
+      "dx": 150,
+      "dy": 60,
+      "color": [
+       255,
+       120,
+       170
+      ]
+     },
+     {
+      "ll": [
+       91.5814,
+       25.2989
+      ],
+      "text": "?",
+      "size": 40,
+      "at": "NEIGHBOUR.",
+      "dx": -40,
+      "dy": -60,
+      "color": [
+       255,
+       214,
+       120
+      ]
+     }
+    ],
+    "cy": 700
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Mawsynram! Eleven thousand eight hundred millimetres. Mawsynram or Cherrapunji?",
+   "cap": "MAWSYNRAM! 11,802 mm a year. Mawsynram or Cherrapunji?",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 91.0,
+     "lat": 24.9,
+     "km": 900
+    },
+    "states": true,
+    "highlight": [
+     {
+      "id": "state:Meghalaya",
+      "label": "",
+      "color": [
+       190,
+       110,
+       255
+      ],
+      "at": 0
+     }
+    ],
+    "pins": [
+     {
+      "ll": [
+       91.7362,
+       25.2702
+      ],
+      "text": "Cherrapunji 11,359 mm",
+      "size": 30,
+      "at": 0,
+      "dx": 150,
+      "dy": 60,
+      "color": [
+       255,
+       120,
+       170
+      ]
+     },
+     {
+      "ll": [
+       91.5814,
+       25.2989
+      ],
+      "text": "#1 Mawsynram",
+      "size": 38,
+      "at": "MAWSYNRAM!",
+      "dx": -60,
+      "dy": -60,
+      "color": [
+       255,
+       214,
+       120
+      ]
+     }
+    ],
+    "card": {
+     "kicker": "India's wettest place",
+     "big": "Mawsynram",
+     "sub": "11,802 mm a year · 4.7x Mumbai",
+     "at": "MAWSYNRAM!",
+     "sub_at": "11,802",
+     "y": 300
+    },
+    "cy": 700
+   }
+  }
+ ],
+ "title": "Which Indian Village Gets 5x Mumbai's Rain? 🌧️",
+ "description": "Most people say Cherrapunji. Mumbai gets about 2,502 mm of rain in a normal year (IMD Santacruz, 1991-2020), but Meghalaya's Mawsynram averages 11,802 mm, nearly five times as much, ahead of its neighbour Cherrapunji (11,359 mm). On 17 June 2022 Mawsynram got 1,003.6 mm in 24 hours, about 40% of Mumbai's whole year in a single day. Mawsynram or Cherrapunji: which one did you guess?",
+ "hashtags": [
+  "#Mawsynram",
+  "#Meghalaya",
+  "#Monsoon",
+  "#Maps",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "wettest place in india",
+   "wettest place on earth",
+   "mawsynram",
+   "cherrapunji",
+   "mawsynram vs cherrapunji",
+   "meghalaya rain",
+   "mumbai annual rainfall",
+   "india rainfall facts",
+   "india geography facts",
+   "india map facts",
+   "monsoon india"
+  ]
+ },
+ "sources": [
+  {
+   "name": "PTI via ThePrint (17 Jun 2022): IMD, Mawsynram 1,003.6 mm in 24 hours; Cherrapunji 972 mm",
+   "url": "https://theprint.in/india/indias-wettest-place-mawsynram-gets-record-1003-6-mm-rainfall-on-a-june-day-cherrapunji-gauges-972-mm-imd/1001205"
+  },
+  {
+   "name": "PTI via Udayavani (17 Jun 2022): IMD, Mawsynram average annual rainfall 11,802.4 mm (1974-2022)",
+   "url": "https://udayavani.com/english-news/another-record-for-cherrapunji-972-mm-rainfall-in-a-day"
+  },
+  {
+   "name": "South Asia Views (17 Jun 2022): Mawsynram 11,802.4 mm (1974-2022 average), Cherrapunji 11,359.4 mm (1971-2020 average), citing IMD and the WMO extremes archive",
+   "url": "https://southasiaviews.com/?p=26619"
+  },
+  {
+   "name": "WMO Weather and Climate Extremes Archive: greatest average annual rainfall in Asia, Mawsynram 11,872 mm (1941-1979)",
+   "url": "https://wmo.int/asu-map?map=Rain_041"
+  },
+  {
+   "name": "IMD climate normals 1991-2020 via Climate of Mumbai: Santacruz 2,502.3 mm, Colaba 2,213.4 mm a year",
+   "url": "https://en.wikipedia.org/wiki/Climate_of_Mumbai"
+  },
+  {
+   "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
+   "url": "https://github.com/datameet/maps"
+  }
+ ]
+}

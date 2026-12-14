@@ -1,0 +1,230 @@
+{
+ "ep": 37,
+ "slug": "maharashtra-vs-japan-population",
+ "format": "map",
+ "topic": "Does India's Maharashtra have more people than Japan?",
+ "research": {
+  "refs": [
+   "DARK MERIDIAN (7,500 subs): 'Indian Army Me Sabse Zyada Jawan Kahan Se Aate Hain?' 3.7M views, 2.23% likes, 0.172% comments, 85 s; a 'which Indian place' map question makes people defend their state",
+   "Replay Mapping (6,930 subs): 'India vs 6 Asian countries: who has more land?' 287K views, 19 s; India against a famous country, answer held to the end"
+  ],
+  "comment_bait": "people from other states ask 'what about UP/Bihar?', others doubt it; end on a two-name 'next' choice",
+  "ours": "Builds on Ep 19 (India vs Africa population, 36% stayed, 1,056 views) but as a 🟢 map (people vs places) instead of the 🟡 versus card.",
+  "guess_test": {
+   "most_people_guess": "Japan, a famously crowded country of 12+ crore",
+   "real_answer": "Maharashtra: about 12.96 crore (projected, 2026) vs Japan 12.30 crore (2025 census), on 19% less land",
+   "why_they_are_wrong": "Japan is known as a huge, crowded nation; few people know a single Indian state has more people"
+  },
+  "shape": "people vs places (highlight + card)"
+ },
+ "hook": {
+  "text": "Does India's Maharashtra have more people than Japan?",
+  "lines": [
+   "Does India's",
+   "Maharashtra have",
+   "more people",
+   "than Japan?"
+  ],
+  "tease": "?? crore people",
+  "stat": "12.96 cr",
+  "stat_label": "Maharashtra's people · 2026 projection",
+  "map": {
+   "type": "map",
+   "view": {
+    "lon": 106.0,
+    "lat": 26.0,
+    "km": 7800
+   },
+   "highlight": [
+    {
+     "id": "JPN",
+     "label": "",
+     "color": [
+      255,
+      120,
+      170
+     ],
+     "at": 0.8
+    },
+    {
+     "id": "state:Maharashtra",
+     "label": "",
+     "color": [
+      120,
+      160,
+      255
+     ],
+     "at": 1.4
+    }
+   ]
+  }
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "REGINALD",
+   "say": "Japan has over twelve crore people. No state comes close, surely?",
+   "cap": "Japan has over 12 CRORE people. No state comes close, surely?",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 106.0,
+     "lat": 26.0,
+     "km": 7800
+    },
+    "highlight": [
+     {
+      "id": "JPN",
+      "label": "Japan 12.3 cr",
+      "color": [
+       255,
+       120,
+       170
+      ],
+      "at": "Japan"
+     },
+     {
+      "id": "state:Maharashtra",
+      "label": "",
+      "color": [
+       120,
+       160,
+       255
+      ],
+      "at": 0
+     }
+    ],
+    "cy": 700
+   }
+  },
+  {
+   "spk": "TARA",
+   "say": "And Maharashtra is even smaller than Japan!",
+   "cap": "And Maharashtra is even SMALLER than Japan!",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 106.0,
+     "lat": 26.0,
+     "km": 7800
+    },
+    "highlight": [
+     {
+      "id": "JPN",
+      "label": "Japan 3.8 lakh km²",
+      "color": [
+       255,
+       120,
+       170
+      ],
+      "at": 0
+     },
+     {
+      "id": "state:Maharashtra",
+      "label": "3.1 lakh km²",
+      "color": [
+       120,
+       160,
+       255
+      ],
+      "at": "SMALLER"
+     }
+    ],
+    "cy": 700
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Yet Maharashtra has about thirteen crore, more than Japan! Bihar or Germany next?",
+   "cap": "Yet Maharashtra has about 13 CRORE, more than Japan! Bihar or Germany next?",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 106.0,
+     "lat": 26.0,
+     "km": 7800
+    },
+    "highlight": [
+     {
+      "id": "JPN",
+      "label": "Japan 12.3 cr",
+      "color": [
+       255,
+       120,
+       170
+      ],
+      "at": 0
+     },
+     {
+      "id": "state:Maharashtra",
+      "label": "13.0 cr",
+      "color": [
+       120,
+       160,
+       255
+      ],
+      "at": 0
+     }
+    ],
+    "card": {
+     "kicker": "Maharashtra vs Japan · people",
+     "big": "13.0 vs 12.3 cr",
+     "sub": "Maharashtra wins, on less land",
+     "at": "CRORE",
+     "sub_at": "Japan!",
+     "y": 300
+    },
+    "cy": 700
+   }
+  }
+ ],
+ "title": "Does India's Maharashtra Have More People Than Japan? 🇯🇵",
+ "description": "Most people say Japan. Japan counted 12.30 crore people (122.97 million) in its 2025 census. India's Maharashtra is projected at about 12.96 crore people in 2026 (Technical Group on Population Projections; the state's Economic Survey gives 12.93 crore for March 2026), so one Indian state now has more people than all of Japan, on about 19% less land (3.08 lakh km² vs 3.78 lakh km²). Which should we compare next: Bihar or Germany?",
+ "hashtags": [
+  "#Maharashtra",
+  "#Japan",
+  "#Population",
+  "#Maps",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "maharashtra vs japan",
+   "maharashtra population 2026",
+   "japan population 2025 census",
+   "indian state vs country population",
+   "india population facts",
+   "maharashtra facts",
+   "japan vs india",
+   "india map facts",
+   "population comparison",
+   "geography facts"
+  ]
+ },
+ "sources": [
+  {
+   "name": "Statistics Bureau of Japan, News Bulletin 30 Nov 2026: 2025 Population Census, population 122,973 thousand (1 Oct 2025)",
+   "url": "https://www.stat.go.jp/english/info/news/20261130.html"
+  },
+  {
+   "name": "Statistics Times, citing the Report of the Technical Group on Population Projections (MoHFW): Maharashtra 129,584,000 (12.96 crore) on 1 July 2026",
+   "url": "https://www.statisticstimes.com/m/demographics/india/maharashtra-population.php"
+  },
+  {
+   "name": "Devdiscourse (Mar 2026), citing the Economic Survey of Maharashtra 2025-26: 12.93 crore by March 2026",
+   "url": "https://www.devdiscourse.com/article/science-environment/3827360-demographic-shift-maharashtras-population-dynamics-unveiled"
+  },
+  {
+   "name": "Know India (Government of India): Maharashtra area 3,07,713 sq km",
+   "url": "https://knowindia.india.gov.in/states-uts/maharashtra.php"
+  },
+  {
+   "name": "Geospatial Information Authority of Japan: national area 377,975 km²",
+   "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm"
+  },
+  {
+   "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
+   "url": "https://github.com/datameet/maps"
+  }
+ ]
+}

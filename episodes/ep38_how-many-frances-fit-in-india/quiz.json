@@ -1,0 +1,112 @@
+[
+ {
+  "q": "About how many Frances fit inside India by area?",
+  "options": [
+   "About 2",
+   "About 4",
+   "About 6",
+   "About 10"
+  ],
+  "answer": 2,
+  "why": "32,87,263 km² ÷ 551,500 km² is about 5.96."
+ },
+ {
+  "q": "What is India's area?",
+  "options": [
+   "32,87,263 km²",
+   "24,00,000 km²",
+   "41,50,000 km²",
+   "17,10,000 km²"
+  ],
+  "answer": 0,
+  "why": "India covers 32,87,263 km²."
+ },
+ {
+  "q": "About how big is metropolitan France?",
+  "options": [
+   "243,610 km²",
+   "551,500 km²",
+   "357,588 km²",
+   "945,000 km²"
+  ],
+  "answer": 1,
+  "why": "Metropolitan France covers about 551,500 km²."
+ },
+ {
+  "q": "France is the largest country in which group by area?",
+  "options": [
+   "The G7",
+   "NATO",
+   "The Commonwealth",
+   "The European Union"
+  ],
+  "answer": 3,
+  "why": "Metropolitan France is the biggest EU country by area."
+ },
+ {
+  "q": "What was India's population in 2025, per UNFPA?",
+  "options": [
+   "About 146.4 crore",
+   "About 120 crore",
+   "About 160 crore",
+   "About 133 crore"
+  ],
+  "answer": 0,
+  "why": "UNFPA gives 1,463.9 million for 2025."
+ },
+ {
+  "q": "About how many people lived in metropolitan France on 1 January 2026?",
+  "options": [
+   "6.68 crore",
+   "8.4 crore",
+   "5.2 crore",
+   "10 crore"
+  ],
+  "answer": 0,
+  "why": "INSEE estimates 66.8 million in metropolitan France."
+ },
+ {
+  "q": "About how many times France's population does India have?",
+  "options": [
+   "6x",
+   "10x",
+   "22x",
+   "50x"
+  ],
+  "answer": 2,
+  "why": "146.4 crore ÷ 6.68 crore is about 22."
+ },
+ {
+  "q": "Roughly how many times as densely populated as France is India?",
+  "options": [
+   "About 1.5x",
+   "About 3.7x",
+   "About 10x",
+   "About the same"
+  ],
+  "answer": 1,
+  "why": "22x the people on 6x the land is about 3.7x the density."
+ },
+ {
+  "q": "Which map projection makes France look bigger relative to India?",
+  "options": [
+   "Mercator",
+   "Equal Earth",
+   "Gall-Peters",
+   "Goode homolosine"
+  ],
+  "answer": 0,
+  "why": "Mercator stretches countries far from the equator."
+ },
+ {
+  "q": "How many whole France shapes can be placed inside India's outline?",
+  "options": [
+   "Two",
+   "Three",
+   "Eight",
+   "Five"
+  ],
+  "answer": 3,
+  "why": "Shapes don't tile perfectly, so five fit whole; by area it's almost six."
+ }
+]

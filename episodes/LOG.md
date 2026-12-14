@@ -35,3 +35,8 @@
 | 31 | 2026-12-12 | transport | ranking | short | - | - | Which Indian state buys the most electric vehicles? | Which Indian State Buys the Most Electric Vehicles? ⚡ |
 | 32 | 2026-12-12 | cities | versus | short | - | - | Is Mumbai one of the world's 10 biggest cities? | Is Mumbai One of the World's 10 Biggest Cities? 🏙️ |
 | 33 | 2026-12-12 | culture | map | short | - | - | Where did Bollywood's Dangal earn the most money: India or China? | Where Did Bollywood's Dangal Earn the Most Money? 🎬 |
+| 34 | 2026-12-14 | weather | map | short | - | - | Which Indian village gets almost 5x Mumbai's rain? | Which Indian Village Gets 5x Mumbai's Rain? 🌧️ |
+| 35 | 2026-12-14 | geography | map | short | - | - | Is India's Uttar Pradesh bigger than the UK? | Is India's Uttar Pradesh Bigger Than the UK? 🗺️ |
+| 36 | 2026-12-14 | cities | map | short | - | - | Is Kolkata closer to Mumbai or to Bangkok? | Is Kolkata Closer to Mumbai or to Bangkok? ✈️ |
+| 37 | 2026-12-14 | world | map | short | - | - | Does India's Maharashtra have more people than Japan? | Does India's Maharashtra Have More People Than Japan? 🇯🇵 |
+| 38 | 2026-12-14 | geography | map | short | - | - | How many Frances fit inside India? | How Many Frances Fit Inside India? 🗺️ |

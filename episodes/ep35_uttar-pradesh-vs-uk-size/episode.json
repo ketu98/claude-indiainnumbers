@@ -1,0 +1,245 @@
+{
+ "ep": 35,
+ "slug": "uttar-pradesh-vs-uk-size",
+ "format": "map",
+ "topic": "Is India's Uttar Pradesh bigger than the UK?",
+ "research": {
+  "refs": [
+   "Geo Space (19,100 subs): 'India Is 9 Times Bigger Than Germany!' 824K views, 19 s; a true-size comparison nobody can call in advance",
+   "Ours Ep 26 (Maharashtra vs Europe, overlay): wrong-size countries slide on first; 1,035 views, 43.9% stayed"
+  ],
+  "comment_bait": "Brits and Indians argue about which looks bigger on Google Maps; 'do Bihar next'; end on a two-state choice",
+  "ours": "Builds on the 🟢 geography true-size group (Ep 23 49.1%, Ep 26 43.9%). Avoiding the 🔴 pattern of a still card: the UK starts sliding in at 1 s.",
+  "guess_test": {
+   "most_people_guess": "The UK is much bigger (it looks huge on the flat Mercator map and once ruled an empire)",
+   "real_answer": "Almost exactly the same: UP 2,40,928 km² vs UK 2,43,610 km² (UK about 1% bigger), but UP has 3.5x the people",
+   "why_they_are_wrong": "Mercator maps stretch places far from the equator, so Britain looks about twice its real size next to India"
+  },
+  "shape": "true size (overlay)"
+ },
+ "hook": {
+  "text": "Is India's Uttar Pradesh bigger than the UK?",
+  "lines": [
+   "Is India's",
+   "Uttar Pradesh",
+   "bigger than the UK?"
+  ],
+  "stat": "Same size",
+  "stat_label": "Uttar Pradesh vs the UK · area",
+  "map": {
+   "type": "map",
+   "view": {
+    "lon": 80.5,
+    "lat": 26.8,
+    "km": 1500
+   },
+   "states": true,
+   "highlight": [
+    {
+     "id": "state:Uttar Pradesh",
+     "label": "",
+     "color": [
+      120,
+      160,
+      255
+     ],
+     "at": 0.3
+    }
+   ],
+   "overlay": {
+    "shape": "GBR",
+    "onto": [
+     78.9,
+     27.5
+    ],
+    "at": 1.0,
+    "color": [
+     255,
+     120,
+     170
+    ],
+    "highlight_onto": false
+   }
+  }
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "REGINALD",
+   "say": "Flat maps make Britain look huge. I'm afraid that's a fib, old chap.",
+   "cap": "Flat maps make Britain look HUGE. I'm afraid that's a FIB, old chap.",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 80.5,
+     "lat": 26.8,
+     "km": 1500
+    },
+    "states": true,
+    "highlight": [
+     {
+      "id": "state:Uttar Pradesh",
+      "label": "",
+      "color": [
+       120,
+       160,
+       255
+      ],
+      "at": 0
+     }
+    ],
+    "overlay": {
+     "shape": "GBR",
+     "onto": [
+      78.9,
+      27.5
+     ],
+     "at": -5,
+     "color": [
+      255,
+      120,
+      170
+     ],
+     "highlight_onto": false
+    },
+    "cy": 700
+   }
+  },
+  {
+   "spk": "TARA",
+   "say": "At true size, the UK sits right on top of UP!",
+   "cap": "At TRUE SIZE, the UK sits right on top of UP!",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 80.5,
+     "lat": 26.8,
+     "km": 1500
+    },
+    "states": true,
+    "highlight": [
+     {
+      "id": "state:Uttar Pradesh",
+      "label": "",
+      "color": [
+       120,
+       160,
+       255
+      ],
+      "at": 0
+     }
+    ],
+    "overlay": {
+     "shape": "GBR",
+     "onto": [
+      78.9,
+      27.5
+     ],
+     "at": -5,
+     "color": [
+      255,
+      120,
+      170
+     ],
+     "highlight_onto": false,
+     "label": "UK at true size"
+    },
+    "cy": 700
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Same size! But UP has three and a half times the people. Bihar or Gujarat next?",
+   "cap": "SAME SIZE! But UP has 3.5x the people. Bihar or Gujarat next?",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 80.5,
+     "lat": 26.8,
+     "km": 1500
+    },
+    "states": true,
+    "highlight": [
+     {
+      "id": "state:Uttar Pradesh",
+      "label": "",
+      "color": [
+       120,
+       160,
+       255
+      ],
+      "at": 0
+     }
+    ],
+    "overlay": {
+     "shape": "GBR",
+     "onto": [
+      78.9,
+      27.5
+     ],
+     "at": -5,
+     "color": [
+      255,
+      120,
+      170
+     ],
+     "highlight_onto": false
+    },
+    "card": {
+     "kicker": "Uttar Pradesh vs the UK",
+     "big": "SAME SIZE",
+     "sub": "but UP has 3.5x the people",
+     "at": "SAME",
+     "sub_at": "UP",
+     "y": 300
+    },
+    "cy": 700
+   }
+  }
+ ],
+ "title": "Is India's Uttar Pradesh Bigger Than the UK? 🗺️",
+ "description": "Flat maps make Britain look about twice as big. At true size, Uttar Pradesh (2,40,928 km², about 241,000 km²) and the United Kingdom (243,610 km²) are almost exactly the same size, with the UK only about 1% bigger. But UP is projected to have about 24.35 crore people in 2026, around 3.5 times the UK's 6.95 crore (69.5 million). Which state should we compare next: Bihar or Gujarat?",
+ "hashtags": [
+  "#UttarPradesh",
+  "#UK",
+  "#TrueSize",
+  "#Maps",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "uttar pradesh vs uk",
+   "uttar pradesh size",
+   "uk true size",
+   "true size of countries",
+   "india vs uk size",
+   "uttar pradesh population 2026",
+   "mercator projection",
+   "india map facts",
+   "indian states vs countries",
+   "geography facts"
+  ]
+ },
+ "sources": [
+  {
+   "name": "Know India (Government of India): Uttar Pradesh, area 2,40,928 sq km",
+   "url": "https://knowindia.india.gov.in/states-uts/uttar-pradesh.php"
+  },
+  {
+   "name": "CIA World Factbook via Index Mundi: United Kingdom total area 243,610 sq km",
+   "url": "https://www.indexmundi.com/united_kingdom/area.html"
+  },
+  {
+   "name": "ONS: Provisional population estimate for the UK, mid-2025 (69,487,000)",
+   "url": "https://ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/provisionalpopulationestimatefortheuk/latest"
+  },
+  {
+   "name": "Statistics Times, citing the Report of the Technical Group on Population Projections (MoHFW): Uttar Pradesh projected 24.35 crore in 2026",
+   "url": "https://www.statisticstimes.com/m/demographics/india/indian-states-population.php"
+  },
+  {
+   "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
+   "url": "https://github.com/datameet/maps"
+  }
+ ]
+}

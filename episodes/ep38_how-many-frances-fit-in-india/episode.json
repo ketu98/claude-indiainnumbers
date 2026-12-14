@@ -1,0 +1,190 @@
+{
+ "ep": 38,
+ "slug": "how-many-frances-fit-in-india",
+ "format": "map",
+ "topic": "How many Frances fit inside India?",
+ "research": {
+  "refs": [
+   "Map Contest (1,370 subs): 'How Many Countries Fit Inside Texas? (True Size)' 384K views, 0.31% likes, 16 s; shapes drop in from the first second and the count runs to the end",
+   "Geo Space (19,100 subs): 'India Is 9 Times Bigger Than Germany!' 824K views, 19 s; a true-size comparison nobody can call in advance"
+  ],
+  "comment_bait": "Europeans and Indians argue the count and ask for their own country next; 'do Germany'; end on a two-country choice",
+  "ours": "Copies the hook mechanics of our Best-5 Ep 17 (countries dropping into India, 50.0% stayed) and Ep 23 (repeated shapes, 49.1%), new subject and data.",
+  "guess_test": {
+   "most_people_guess": "2 or 3 (France is the EU's biggest country and looks large on world maps)",
+   "real_answer": "About 6: India 32,87,263 km² vs metropolitan France 551,500 km² (5.96x); India also has about 22x France's people",
+   "why_they_are_wrong": "Mercator maps inflate France and shrink India, which sits closer to the equator"
+  },
+  "shape": "fit inside"
+ },
+ "hook": {
+  "text": "How many Frances fit inside India?",
+  "lines": [
+   "How many",
+   "Frances fit",
+   "inside India?"
+  ],
+  "stat": "about 6",
+  "stat_label": "Frances that fit inside India by area",
+  "map": {
+   "type": "map",
+   "view": "india",
+   "fit": {
+    "into": "IND",
+    "counter": "Frances",
+    "counter_one": "France",
+    "labels": {
+     "FRA": "France"
+    },
+    "items": [
+     "FRA",
+     "FRA"
+    ],
+    "from": 0,
+    "at": 1.0,
+    "gap": 0.7,
+    "count": false
+   }
+  }
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "TARA",
+   "say": "France is the EU's biggest country. Two? Maybe three?",
+   "cap": "France is the EU's BIGGEST country. Two? Maybe THREE?",
+   "visual": {
+    "type": "map",
+    "view": "india",
+    "fit": {
+     "into": "IND",
+     "counter": "Frances",
+     "counter_one": "France",
+     "labels": {
+      "FRA": "France"
+     },
+     "items": [
+      "FRA",
+      "FRA",
+      "FRA"
+     ],
+     "from": 2,
+     "at": "THREE?",
+     "gap": 0.6,
+     "count": true
+    },
+    "cy": 700
+   }
+  },
+  {
+   "spk": "REGINALD",
+   "say": "Four, five... I'm afraid India is still hungry, old chap.",
+   "cap": "FOUR, FIVE... I'm afraid India is still HUNGRY, old chap.",
+   "visual": {
+    "type": "map",
+    "view": "india",
+    "fit": {
+     "into": "IND",
+     "counter": "Frances",
+     "counter_one": "France",
+     "labels": {
+      "FRA": "France"
+     },
+     "items": [
+      "FRA",
+      "FRA",
+      "FRA",
+      "FRA",
+      "FRA"
+     ],
+     "from": 3,
+     "at": "FOUR,",
+     "gap": 0.6,
+     "count": true
+    },
+    "cy": 700
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Almost six Frances, by area! And India has twenty-two times its people. Germany or Spain next?",
+   "cap": "Almost SIX Frances, by area! And India has 22x its people. Germany or Spain next?",
+   "visual": {
+    "type": "map",
+    "view": "india",
+    "fit": {
+     "into": "IND",
+     "counter": "Frances",
+     "counter_one": "France",
+     "labels": {
+      "FRA": "France"
+     },
+     "items": [
+      "FRA",
+      "FRA",
+      "FRA",
+      "FRA",
+      "FRA"
+     ],
+     "from": 5,
+     "at": "SIX",
+     "gap": 0.6,
+     "count": true
+    },
+    "card": {
+     "big": "5.96 Frances",
+     "sub": "by area · and 22x the people",
+     "at": "SIX",
+     "sub_at": "22x",
+     "y": 280
+    },
+    "cy": 700
+   }
+  }
+ ],
+ "title": "How Many Frances Fit Inside India? 🗺️",
+ "description": "Most people guess two or three. India covers 32,87,263 km² (about 3.29 million km²), while metropolitan France, the biggest country in the EU, covers about 551,500 km². That means almost six Frances (5.96) fit inside India. And India's 146 crore people are about 22 times metropolitan France's 6.68 crore. Germany or Spain: which country should we drop into India next?",
+ "hashtags": [
+  "#France",
+  "#TrueSize",
+  "#Geography",
+  "#Maps",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "how many frances fit in india",
+   "india vs france size",
+   "india true size",
+   "true size of countries",
+   "how big is india",
+   "india area",
+   "france area",
+   "india map facts",
+   "geography facts",
+   "countries inside india"
+  ]
+ },
+ "sources": [
+  {
+   "name": "Know India (Government of India): India's area 32,87,263 sq km",
+   "url": "https://knowindia.india.gov.in/profile/india-at-a-glance.php"
+  },
+  {
+   "name": "CIA World Factbook via Index Mundi: metropolitan France 551,500 sq km",
+   "url": "https://www.indexmundi.com/France/area.html"
+  },
+  {
+   "name": "UNFPA World Population Dashboard: India 1,463,900,000 (2025)",
+   "url": "https://www.unfpa.org/data/world-population/IN"
+  },
+  {
+   "name": "INSEE, Bilan démographique 2025 (Jan 2026): 66.8 million in metropolitan France, 69.1 million in France on 1 Jan 2026",
+   "url": "https://www.insee.fr/fr/statistiques/8719824"
+  },
+  {
+   "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
+   "url": "https://github.com/datameet/maps"
+  }
+ ]
+}

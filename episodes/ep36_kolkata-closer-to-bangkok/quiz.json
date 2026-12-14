@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Which is closer to Kolkata in a straight line?",
+  "options": [
+   "Mumbai",
+   "Goa",
+   "Bangkok",
+   "Kochi"
+  ],
+  "answer": 2,
+  "why": "Bangkok is about 1,613 km away, Mumbai about 1,655 km."
+ },
+ {
+  "q": "About how far is Kolkata from Mumbai in a straight line?",
+  "options": [
+   "1,655 km",
+   "1,200 km",
+   "2,100 km",
+   "950 km"
+  ],
+  "answer": 0,
+  "why": "The great-circle distance between the city centres is about 1,655 km."
+ },
+ {
+  "q": "About how far is Kolkata from Bangkok in a straight line?",
+  "options": [
+   "1,100 km",
+   "1,613 km",
+   "2,400 km",
+   "1,950 km"
+  ],
+  "answer": 1,
+  "why": "The great-circle distance is about 1,613 km."
+ },
+ {
+  "q": "By roughly how much is Bangkok nearer to Kolkata than Mumbai is?",
+  "options": [
+   "42 km",
+   "400 km",
+   "5 km",
+   "250 km"
+  ],
+  "answer": 0,
+  "why": "1,655 km minus 1,613 km is about 42 km."
+ },
+ {
+  "q": "What flight distance does Air India list for Kolkata–Bangkok?",
+  "options": [
+   "1,320 km",
+   "1,890 km",
+   "2,050 km",
+   "1,638 km"
+  ],
+  "answer": 3,
+  "why": "Air India lists 1,638 km."
+ },
+ {
+  "q": "What flight distance does Air India list for Kolkata–Mumbai?",
+  "options": [
+   "1,410 km",
+   "1,652 km",
+   "1,980 km",
+   "2,200 km"
+  ],
+  "answer": 1,
+  "why": "Air India lists 1,652 km."
+ },
+ {
+  "q": "About how far is Goa (Panaji) from Kolkata in a straight line?",
+  "options": [
+   "1,717 km",
+   "1,250 km",
+   "2,300 km",
+   "1,500 km"
+  ],
+  "answer": 0,
+  "why": "Goa is about 1,717 km away, farther than Bangkok."
+ },
+ {
+  "q": "Which of these is farthest from Kolkata?",
+  "options": [
+   "Bangkok",
+   "Mumbai",
+   "Goa",
+   "Kochi"
+  ],
+  "answer": 3,
+  "why": "Kochi is about 1,906 km away."
+ },
+ {
+  "q": "About how long is the road route from Kolkata to Mumbai?",
+  "options": [
+   "1,300 km",
+   "2,600 km",
+   "1,906 km",
+   "1,500 km"
+  ],
+  "answer": 2,
+  "why": "ixigo lists about 1,906 km by road."
+ },
+ {
+  "q": "About how long is a direct Kolkata–Bangkok flight, per Air India?",
+  "options": [
+   "1 hour 10 minutes",
+   "2 hours 35 minutes",
+   "4 hours 40 minutes",
+   "6 hours"
+  ],
+  "answer": 1,
+  "why": "Air India lists about 2 hours 35 minutes for a direct flight."
+ }
+]

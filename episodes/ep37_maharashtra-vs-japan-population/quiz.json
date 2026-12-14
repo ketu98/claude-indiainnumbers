@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Which has more people?",
+  "options": [
+   "Japan",
+   "Maharashtra",
+   "They are equal",
+   "Neither: both under 10 crore"
+  ],
+  "answer": 1,
+  "why": "Maharashtra (about 12.96 crore) has more people than Japan (12.30 crore)."
+ },
+ {
+  "q": "What was Japan's population in its October 2025 census?",
+  "options": [
+   "About 12.30 crore",
+   "About 14.2 crore",
+   "About 9.8 crore",
+   "About 16 crore"
+  ],
+  "answer": 0,
+  "why": "Japan counted 122,973 thousand people (12.30 crore)."
+ },
+ {
+  "q": "What is Maharashtra's projected population for 2026?",
+  "options": [
+   "About 11.2 crore",
+   "About 15.5 crore",
+   "About 12.96 crore",
+   "About 24 crore"
+  ],
+  "answer": 2,
+  "why": "The Technical Group projects 12.96 crore for July 2026."
+ },
+ {
+  "q": "What does Maharashtra's Economic Survey 2025-26 give for March 2026?",
+  "options": [
+   "11.24 crore",
+   "12.93 crore",
+   "13.70 crore",
+   "14.10 crore"
+  ],
+  "answer": 1,
+  "why": "The state survey projects 12.93 crore by March 2026."
+ },
+ {
+  "q": "What is Maharashtra's area?",
+  "options": [
+   "3,07,713 km²",
+   "2,40,928 km²",
+   "1,96,244 km²",
+   "3,42,239 km²"
+  ],
+  "answer": 0,
+  "why": "Maharashtra covers 3,07,713 km²."
+ },
+ {
+  "q": "What is Japan's area?",
+  "options": [
+   "243,610 km²",
+   "551,500 km²",
+   "357,588 km²",
+   "377,975 km²"
+  ],
+  "answer": 3,
+  "why": "Japan covers 377,975 km²."
+ },
+ {
+  "q": "About how much smaller than Japan is Maharashtra by area?",
+  "options": [
+   "5%",
+   "19%",
+   "40%",
+   "60%"
+  ],
+  "answer": 1,
+  "why": "3,07,713 ÷ 3,77,975 is about 0.81, so about 19% smaller."
+ },
+ {
+  "q": "How did Japan's population change from 2020 to 2025?",
+  "options": [
+   "Fell by about 31.7 lakh",
+   "Rose by 10 lakh",
+   "Stayed the same",
+   "Doubled"
+  ],
+  "answer": 0,
+  "why": "The 2025 census counted about 3.17 million fewer people than 2020."
+ },
+ {
+  "q": "What is Maharashtra projected to reach by 2036?",
+  "options": [
+   "About 10 crore",
+   "About 20 crore",
+   "About 13.7 crore",
+   "About 25 crore"
+  ],
+  "answer": 2,
+  "why": "The Technical Group projects about 13.7 crore by 2036."
+ },
+ {
+  "q": "Which is India's most populous state?",
+  "options": [
+   "Maharashtra",
+   "Bihar",
+   "West Bengal",
+   "Uttar Pradesh"
+  ],
+  "answer": 3,
+  "why": "Uttar Pradesh has nearly twice Maharashtra's population."
+ }
+]

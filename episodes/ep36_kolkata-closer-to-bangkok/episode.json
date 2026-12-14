@@ -1,0 +1,333 @@
+{
+ "ep": 36,
+ "slug": "kolkata-closer-to-bangkok",
+ "format": "map",
+ "topic": "Is Kolkata closer to Mumbai or to Bangkok?",
+ "research": {
+  "refs": [
+   "Map Kahani (6,770 subs): 'Journey from Kanyakumari to Antarctica' 5.5M views, 94 s; a route with a running km counter keeps people watching to the end",
+   "Map Contest (1,370 subs): 16 s true-size races; nothing is settled until the last second"
+  ],
+  "comment_bait": "Kolkata people say 'we always knew', Mumbai people dispute it, others ask 'what about Chennai/Delhi'; end on a two-city trip choice",
+  "ours": "Builds on the 🟢 cities group (Ep 20, 50.4%) and the owner's distance-shape request (Port Blair); avoiding the 🔴 Ep 22 pattern (answer guessable, still opening).",
+  "guess_test": {
+   "most_people_guess": "Mumbai, because it is in the same country",
+   "real_answer": "Bangkok: 1,613 km straight-line from Kolkata vs 1,655 km to Mumbai (and Goa 1,717 km, Kochi 1,906 km)",
+   "why_they_are_wrong": "People think in borders, not distances; Kolkata sits on India's eastern edge, so South-East Asia is surprisingly close"
+  },
+  "shape": "distance (route with a km counter)"
+ },
+ "hook": {
+  "text": "Is Kolkata closer to Mumbai or to Bangkok?",
+  "lines": [
+   "Is Kolkata",
+   "closer to Mumbai",
+   "or to Bangkok?"
+  ],
+  "stat": "Bangkok",
+  "stat_label": "1,613 km from Kolkata · Mumbai 1,655",
+  "map": {
+   "type": "map",
+   "view": {
+    "lon": 86.7,
+    "lat": 18.0,
+    "km": 3300
+   },
+   "states": false,
+   "pins": [
+    {
+     "ll": [
+      88.3639,
+      22.5726
+     ],
+     "text": "Kolkata",
+     "size": 30,
+     "at": 0.4,
+     "dx": 0,
+     "dy": -50,
+     "color": [
+      255,
+      214,
+      120
+     ]
+    }
+   ],
+   "route": {
+    "from": [
+     88.3639,
+     22.5726
+    ],
+    "to": [
+     72.8777,
+     19.076
+    ],
+    "at": 1.0,
+    "dur": 3.0,
+    "km": 1655,
+    "color": [
+     90,
+     200,
+     255
+    ]
+   }
+  }
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "TARA",
+   "say": "Mumbai's in India, so it's closer. Right?",
+   "cap": "Mumbai's in INDIA, so it's closer. Right?",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 86.7,
+     "lat": 18.0,
+     "km": 3300
+    },
+    "pins": [
+     {
+      "ll": [
+       88.3639,
+       22.5726
+      ],
+      "text": "Kolkata",
+      "size": 30,
+      "at": 0,
+      "dx": 0,
+      "dy": -50,
+      "color": [
+       255,
+       214,
+       120
+      ]
+     }
+    ],
+    "route": {
+     "from": [
+      88.3639,
+      22.5726
+     ],
+     "to": [
+      72.8777,
+      19.076
+     ],
+     "at": 0,
+     "dur": 0.01,
+     "km": 1655,
+     "label": "1,655 km",
+     "to_label": "Mumbai",
+     "color": [
+      90,
+      200,
+      255
+     ]
+    },
+    "cy": 700
+   }
+  },
+  {
+   "spk": "REGINALD",
+   "say": "Now Bangkok. Do watch that counter, old chap.",
+   "cap": "Now BANGKOK. Do watch that counter, old chap.",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 86.7,
+     "lat": 18.0,
+     "km": 3300
+    },
+    "pins": [
+     {
+      "ll": [
+       88.3639,
+       22.5726
+      ],
+      "text": "Kolkata",
+      "size": 30,
+      "at": 0,
+      "dx": 0,
+      "dy": -50,
+      "color": [
+       255,
+       214,
+       120
+      ]
+     },
+     {
+      "ll": [
+       72.8777,
+       19.076
+      ],
+      "text": "Mumbai 1,655 km",
+      "size": 30,
+      "at": 0,
+      "dx": 60,
+      "dy": -50,
+      "color": [
+       90,
+       200,
+       255
+      ]
+     }
+    ],
+    "route": {
+     "from": [
+      88.3639,
+      22.5726
+     ],
+     "to": [
+      100.5018,
+      13.7563
+     ],
+     "at": "BANGKOK.",
+     "dur": 3.4,
+     "km": 1613,
+     "color": [
+      255,
+      120,
+      170
+     ]
+    },
+    "cy": 700
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Bangkok wins at sixteen thirteen! Even Goa is farther. Bangkok or Goa?",
+   "cap": "BANGKOK wins at 1,613 km! Even Goa is farther. Bangkok or Goa?",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 86.7,
+     "lat": 18.0,
+     "km": 3300
+    },
+    "pins": [
+     {
+      "ll": [
+       88.3639,
+       22.5726
+      ],
+      "text": "Kolkata",
+      "size": 30,
+      "at": 0,
+      "dx": 0,
+      "dy": -50,
+      "color": [
+       255,
+       214,
+       120
+      ]
+     },
+     {
+      "ll": [
+       72.8777,
+       19.076
+      ],
+      "text": "Mumbai 1,655 km",
+      "size": 30,
+      "at": 0,
+      "dx": 60,
+      "dy": -50,
+      "color": [
+       90,
+       200,
+       255
+      ]
+     },
+     {
+      "ll": [
+       73.8278,
+       15.4909
+      ],
+      "text": "Goa 1,717 km",
+      "size": 28,
+      "at": "Goa",
+      "dx": 40,
+      "dy": 50,
+      "color": [
+       120,
+       230,
+       140
+      ]
+     }
+    ],
+    "route": {
+     "from": [
+      88.3639,
+      22.5726
+     ],
+     "to": [
+      100.5018,
+      13.7563
+     ],
+     "at": 0,
+     "dur": 0.01,
+     "km": 1613,
+     "label": "1,613 km",
+     "to_label": "Bangkok",
+     "color": [
+      255,
+      120,
+      170
+     ]
+    },
+    "card": {
+     "kicker": "Closer to Kolkata",
+     "big": "BANGKOK",
+     "sub": "1,613 km vs Mumbai 1,655 km",
+     "at": "BANGKOK",
+     "sub_at": "1,613",
+     "y": 300
+    },
+    "cy": 700
+   }
+  }
+ ],
+ "title": "Is Kolkata Closer to Mumbai or to Bangkok? ✈️",
+ "description": "Most people pick Mumbai. In a straight line, Kolkata is about 1,613 km from Bangkok but 1,655 km from Mumbai, and even Goa (1,717 km) and Kochi (1,906 km) are farther than Bangkok. Air India lists the Kolkata–Bangkok flight at 1,638 km and Kolkata–Mumbai at 1,652 km. Bangkok or Goa: where would you fly from Kolkata?",
+ "hashtags": [
+  "#Kolkata",
+  "#Bangkok",
+  "#Distance",
+  "#Maps",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "kolkata to bangkok distance",
+   "kolkata to mumbai distance",
+   "kolkata closer to bangkok",
+   "kolkata bangkok flight",
+   "india map facts",
+   "distance facts india",
+   "kolkata facts",
+   "bangkok from india",
+   "geography facts",
+   "india vs thailand distance"
+  ]
+ },
+ "sources": [
+  {
+   "name": "Straight-line (great-circle) distances between city centres, computed by India in Numbers from coordinates: Kolkata–Bangkok 1,613 km, Kolkata–Mumbai 1,655 km, Kolkata–Goa (Panaji) 1,717 km, Kolkata–Kochi 1,906 km",
+   "url": "https://en.wikipedia.org/wiki/Great-circle_distance"
+  },
+  {
+   "name": "Air India: Kolkata to Bangkok flight distance 1,638 km",
+   "url": "https://www.airindia.com/en-au/book-flights/kolkata-to-bangkok-flights"
+  },
+  {
+   "name": "Air India: Kolkata to Mumbai flight distance 1,652 km",
+   "url": "https://www.airindia.com/en-jp/book-flights/kolkata-to-mumbai-flights"
+  },
+  {
+   "name": "ixigo: Kolkata (CCU) to Mumbai (BOM) flight distance 1,667 km, road 1,906 km",
+   "url": "https://www.ixigo.com/flights/kolkata-ccu-to-mumbai-bom-distance"
+  },
+  {
+   "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
+   "url": "https://github.com/datameet/maps"
+  }
+ ]
+}

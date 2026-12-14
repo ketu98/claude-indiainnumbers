@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Which Indian village has the highest average annual rainfall?",
+  "options": [
+   "Cherrapunji",
+   "Mawsynram",
+   "Agumbe",
+   "Shillong"
+  ],
+  "answer": 1,
+  "why": "Mawsynram averages about 11,802 mm a year (1974-2022)."
+ },
+ {
+  "q": "In which state is Mawsynram?",
+  "options": [
+   "Assam",
+   "Mizoram",
+   "Meghalaya",
+   "Sikkim"
+  ],
+  "answer": 2,
+  "why": "Mawsynram is in the East Khasi Hills of Meghalaya."
+ },
+ {
+  "q": "About how much rain does Mumbai's Santacruz observatory get in a normal year?",
+  "options": [
+   "1,200 mm",
+   "2,502 mm",
+   "4,100 mm",
+   "6,000 mm"
+  ],
+  "answer": 1,
+  "why": "The IMD normal for Santacruz (1991-2020) is about 2,502 mm."
+ },
+ {
+  "q": "Roughly how many times Mumbai's yearly rain does Mawsynram get?",
+  "options": [
+   "About 2x",
+   "About 3x",
+   "About 4.7x",
+   "About 10x"
+  ],
+  "answer": 2,
+  "why": "11,802 mm vs 2,502 mm is about 4.7 times."
+ },
+ {
+  "q": "What is Cherrapunji's average annual rainfall (1971-2020)?",
+  "options": [
+   "About 11,359 mm",
+   "About 8,000 mm",
+   "About 13,500 mm",
+   "About 5,200 mm"
+  ],
+  "answer": 0,
+  "why": "Cherrapunji averages about 11,359 mm, just behind Mawsynram."
+ },
+ {
+  "q": "How much rain did Mawsynram get in 24 hours on 17 June 2022?",
+  "options": [
+   "503 mm",
+   "744 mm",
+   "868 mm",
+   "1,003.6 mm"
+  ],
+  "answer": 3,
+  "why": "IMD recorded 1,003.6 mm, Mawsynram's highest one-day total."
+ },
+ {
+  "q": "About what share of Mumbai's average year fell on Mawsynram on 17 June 2022?",
+  "options": [
+   "10%",
+   "40%",
+   "75%",
+   "100%"
+  ],
+  "answer": 1,
+  "why": "1,003.6 mm is about 40% of Mumbai's 2,502 mm."
+ },
+ {
+  "q": "What does the WMO list as Mawsynram's average annual rainfall for 1941-1979?",
+  "options": [
+   "9,300 mm",
+   "10,450 mm",
+   "11,872 mm",
+   "12,900 mm"
+  ],
+  "answer": 2,
+  "why": "The WMO extremes archive gives 11,872 mm, the greatest average in Asia."
+ },
+ {
+  "q": "How much rain did Cherrapunji get on 17 June 2022?",
+  "options": [
+   "972 mm",
+   "610 mm",
+   "1,250 mm",
+   "455 mm"
+  ],
+  "answer": 0,
+  "why": "Cherrapunji gauged 972 mm in the same 24 hours."
+ },
+ {
+  "q": "Which hills force the monsoon winds up over Mawsynram?",
+  "options": [
+   "Garo Hills",
+   "Nilgiri Hills",
+   "Aravalli Hills",
+   "Khasi Hills"
+  ],
+  "answer": 3,
+  "why": "The steep Khasi Hills lift the moist air from the Bay of Bengal."
+ }
+]

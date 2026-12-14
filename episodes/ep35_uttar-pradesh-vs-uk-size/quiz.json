@@ -1,0 +1,112 @@
+[
+ {
+  "q": "What is the area of Uttar Pradesh?",
+  "options": [
+   "1,30,060 km²",
+   "2,40,928 km²",
+   "3,42,239 km²",
+   "1,96,244 km²"
+  ],
+  "answer": 1,
+  "why": "Uttar Pradesh covers 2,40,928 km²."
+ },
+ {
+  "q": "What is the total area of the United Kingdom?",
+  "options": [
+   "243,610 km²",
+   "357,588 km²",
+   "130,279 km²",
+   "551,500 km²"
+  ],
+  "answer": 0,
+  "why": "The UK's total area is 243,610 km²."
+ },
+ {
+  "q": "Which is bigger by area, and by how much?",
+  "options": [
+   "UP, by 20%",
+   "The UK, by 50%",
+   "The UK, by about 1%",
+   "UP, by 2x"
+  ],
+  "answer": 2,
+  "why": "243,610 km² vs 2,40,928 km²: the UK is about 1% bigger."
+ },
+ {
+  "q": "What is Uttar Pradesh's projected population in 2026?",
+  "options": [
+   "About 12.9 crore",
+   "About 18 crore",
+   "About 30 crore",
+   "About 24.35 crore"
+  ],
+  "answer": 3,
+  "why": "The Technical Group projects about 24.35 crore for 2026."
+ },
+ {
+  "q": "What was the UK's estimated population in mid-2025?",
+  "options": [
+   "About 69.5 million",
+   "About 55 million",
+   "About 83 million",
+   "About 120 million"
+  ],
+  "answer": 0,
+  "why": "ONS estimates 69,487,000 people in mid-2025."
+ },
+ {
+  "q": "About how many times the UK's population does Uttar Pradesh have?",
+  "options": [
+   "1.5x",
+   "2x",
+   "3.5x",
+   "10x"
+  ],
+  "answer": 2,
+  "why": "24.35 crore vs 6.95 crore is about 3.5 times."
+ },
+ {
+  "q": "Which map projection makes Britain look bigger than it is?",
+  "options": [
+   "Robinson",
+   "Mercator",
+   "Equal Earth",
+   "Mollweide"
+  ],
+  "answer": 1,
+  "why": "Mercator stretches places far from the equator."
+ },
+ {
+  "q": "Why does Mercator stretch the UK more than Uttar Pradesh?",
+  "options": [
+   "The UK is farther from the equator",
+   "The UK is an island",
+   "UP is in Asia",
+   "UP is landlocked"
+  ],
+  "answer": 0,
+  "why": "Stretching grows with distance from the equator; the UK lies at about 50-58°N."
+ },
+ {
+  "q": "Uttar Pradesh is India's most ... state.",
+  "options": [
+   "Largest by area",
+   "Coastal",
+   "Populous",
+   "Forested"
+  ],
+  "answer": 2,
+  "why": "UP has the most people of any Indian state."
+ },
+ {
+  "q": "Which country does UP's population exceed, as the article mentions?",
+  "options": [
+   "China",
+   "Brazil",
+   "USA",
+   "Indonesia"
+  ],
+  "answer": 1,
+  "why": "At about 24 crore, UP has more people than Brazil."
+ }
+]
