@@ -1,0 +1,1202 @@
+{
+ "ep": 39,
+ "kind": "long",
+ "format": "long",
+ "slug": "how-big-is-india",
+ "topic": "How big is India, really?",
+ "research": {
+  "refs": [
+   "Chat Geography (13,600 subs): 'India Is WAY Bigger Than You Think' 103,306 views, 14,860/day, 4:20; the title promises a correction of what you believe, the thumbnail is India over another map",
+   "MapSnark (171 subs): 'How Big Is INDIA Really?! (SWALLOWS EUROPE!!)' 17,379 views, 14,783/day, 8:46; true-size overlays of India on Europe, from a tiny channel",
+   "Planet B (5,870 subs): 'Why North India Is Mud and South India Is Rock' 316,681 views, 8:22; a single why-question about India's geography with maps throughout"
+  ],
+  "search_phrase": "how big is india",
+  "from_shorts": "Expands our 🟢 geography true-size Shorts: Ep 17 (European countries in India, 50.0% stayed), Ep 23 (Indias in Russia, 49.1%), Ep 26 (Maharashtra = Poland, 43.9%)",
+  "ours": "Ep 13 kept viewers for ~2 s on average and Ep 05 got 4 views: open on the answer's most surprising number right away (no host introductions), use maps throughout instead of text cards, and keep the title a typed question",
+  "planned_q": "Catch-up for the missed 12 Dec long-form; L03 (train tickets) is kept for this Saturday's run"
+ },
+ "hook": {
+  "text": "How big is India, really? Nine Germanys could fit inside it.",
+  "lines": [
+   "How big is India,",
+   "really?"
+  ],
+  "map": {
+   "type": "map",
+   "view": "india",
+   "fit": {
+    "into": "IND",
+    "items": [
+     "DEU",
+     "DEU",
+     "DEU"
+    ],
+    "at": 1.0,
+    "gap": 0.6,
+    "counter": "Germanys",
+    "counter_one": "Germany",
+    "count": false
+   }
+  }
+ },
+ "welcome": false,
+ "chapters": [
+  {
+   "title": "The map that shrinks India",
+   "lines": [
+    {
+     "spk": "VEDA",
+     "say": "Here's the short answer. India covers about thirty two lakh eighty seven thousand square kilometres. That's three point three million.",
+     "cap": "India: 32.87 LAKH km² (3.29 million km²)",
+     "visual": {
+      "type": "bigstat",
+      "value": 32.87,
+      "decimals": 2,
+      "suffix": " lakh km²",
+      "label": "India's total area (Government of India)",
+      "count_at": "32.87"
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "Okay, but is that big? Numbers like that don't mean anything to me!",
+     "cap": "Is that BIG? Numbers like that mean NOTHING to me!",
+     "visual": {
+      "type": "map",
+      "view": "world",
+      "highlight": [
+       {
+        "id": "IND",
+        "label": "India",
+        "color": [
+         255,
+         214,
+         120
+        ],
+        "at": "BIG?"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "REGINALD",
+     "say": "Then look at the map on your classroom wall. Greenland looks bigger than India. Practically a continent.",
+     "cap": "On the classroom map, GREENLAND looks bigger than India",
+     "visual": {
+      "type": "map",
+      "view": {
+       "lon": 20,
+       "lat": 50,
+       "km": 14000
+      },
+      "highlight": [
+       {
+        "id": "GRL",
+        "label": "Greenland",
+        "color": [
+         90,
+         200,
+         255
+        ],
+        "at": "GREENLAND"
+       },
+       {
+        "id": "IND",
+        "label": "India",
+        "color": [
+         255,
+         214,
+         120
+        ],
+        "at": "India"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "That map is the Mercator projection. It stretches everything far from the equator, and Greenland sits right near the North Pole.",
+     "cap": "MERCATOR maps stretch places far from the equator",
+     "visual": {
+      "type": "fact",
+      "kicker": "Why flat maps lie",
+      "big": "Mercator",
+      "lines": [
+       {
+        "text": "Stretches places near the poles",
+        "at": "stretch"
+       },
+       {
+        "text": "India sits close to the equator",
+        "at": "equator,"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "So what happens if we slide Greenland down next to India at its real size?",
+     "cap": "Slide GREENLAND onto India at its REAL size?",
+     "visual": {
+      "type": "map",
+      "view": "asia",
+      "overlay": {
+       "shape": "GRL",
+       "onto": [
+        79.5,
+        22.5
+       ],
+       "at": "GREENLAND",
+       "color": [
+        90,
+        200,
+        255
+       ],
+       "label": "Greenland at true size"
+      }
+     }
+    },
+    {
+     "spk": "REGINALD",
+     "say": "Oh dear. Greenland is two point one seven million square kilometres. India is half as big again. One point five Greenlands.",
+     "cap": "Greenland 21.7 lakh km². India = 1.5 GREENLANDS",
+     "visual": {
+      "type": "vs",
+      "title": "True size",
+      "subtitle": "lakh km² (CIA World Factbook)",
+      "a": [
+       "Greenland",
+       21.66
+      ],
+      "b": [
+       "India",
+       32.87
+      ],
+      "decimals": 2,
+      "highlight": "b",
+      "pill": {
+       "text": "1.5x",
+       "at": "GREENLANDS"
+      }
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "India is the seventh largest country on Earth. Only Russia, Canada, the USA, China, Brazil and Australia are bigger.",
+     "cap": "India: the world's 7th LARGEST country",
+     "visual": {
+      "type": "bars",
+      "title": "Biggest countries by area",
+      "subtitle": "lakh km² (CIA World Factbook)",
+      "items": [
+       [
+        "Russia",
+        170.98
+       ],
+       [
+        "Canada",
+        99.85
+       ],
+       [
+        "USA",
+        98.34
+       ],
+       [
+        "China",
+        95.97
+       ],
+       [
+        "Brazil",
+        85.16
+       ],
+       [
+        "Australia",
+        77.41
+       ],
+       [
+        "India",
+        32.87
+       ]
+      ],
+      "decimals": 1,
+      "highlight": 6,
+      "badges": [
+       {
+        "text": "#7 in the world",
+        "at": "LARGEST"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "Seventh in the world, and still everyone guesses smaller. Let's fix that, one continent at a time.",
+     "cap": "7th in the world. Let's fix the guessing, one CONTINENT at a time",
+     "visual": {
+      "type": "map",
+      "view": "india",
+      "highlight": [
+       {
+        "id": "IND",
+        "label": "",
+        "color": [
+         255,
+         214,
+         120
+        ],
+        "at": 0
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Europe, poured into India",
+   "lines": [
+    {
+     "spk": "REGINALD",
+     "say": "Let's start with my side of the world. France is the biggest country in the European Union.",
+     "cap": "France: the EU's BIGGEST country",
+     "visual": {
+      "type": "map",
+      "view": "europe",
+      "highlight": [
+       {
+        "id": "FRA",
+        "label": "France 5.5 lakh km²",
+        "color": [
+         120,
+         160,
+         255
+        ],
+        "at": "France"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "Drop France into India and keep going. Metropolitan France is five point five lakh square kilometres. India is almost six times that.",
+     "cap": "India ≈ 6 Frances (5.96)",
+     "visual": {
+      "type": "map",
+      "view": "india",
+      "fit": {
+       "into": "IND",
+       "items": [
+        "FRA",
+        "FRA",
+        "FRA",
+        "FRA",
+        "FRA"
+       ],
+       "at": "Drop",
+       "gap": 0.6,
+       "counter": "Frances",
+       "counter_one": "France",
+       "labels": {
+        "FRA": "France"
+       }
+      }
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "Six Frances! Now do Germany. Europe's biggest economy must be huge, right?",
+     "cap": "6 Frances! Now GERMANY. It must be huge, right?",
+     "visual": {
+      "type": "map",
+      "view": "europe",
+      "highlight": [
+       {
+        "id": "DEU",
+        "label": "Germany 3.6 lakh km²",
+        "color": [
+         255,
+         120,
+         170
+        ],
+        "at": "GERMANY."
+       }
+      ]
+     }
+    },
+    {
+     "spk": "REGINALD",
+     "say": "I'm afraid not. You could fit Germany into India more than nine times. Nine point two, to be precise.",
+     "cap": "Germany fits into India 9.2 TIMES",
+     "visual": {
+      "type": "bigstat",
+      "value": 9.2,
+      "decimals": 1,
+      "suffix": "x",
+      "label": "Germanys that fit inside India, by area",
+      "count_at": "9.2",
+      "tiles": {
+       "n": 8,
+       "label": "DE",
+       "icon": "note",
+       "at": "TIMES"
+      }
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "And the United Kingdom? Thirteen and a half UKs fit inside India.",
+     "cap": "UK: 13.5 fit inside India",
+     "visual": {
+      "type": "bars",
+      "title": "How many fit inside India?",
+      "subtitle": "by area (CIA World Factbook)",
+      "items": [
+       [
+        "France",
+        5.96
+       ],
+       [
+        "Germany",
+        9.21
+       ],
+       [
+        "UK",
+        13.49
+       ]
+      ],
+      "decimals": 1,
+      "unit": "x",
+      "highlight": 2
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "Okay, what about the whole European Union? All twenty-seven countries together. Surely that beats India by miles.",
+     "cap": "The WHOLE EU, all 27 countries? Surely it beats India by miles",
+     "visual": {
+      "type": "map",
+      "view": "india-europe",
+      "highlight": [
+       {
+        "id": "IND",
+        "label": "India",
+        "color": [
+         255,
+         214,
+         120
+        ],
+        "at": 0
+       }
+      ]
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "It's bigger, but not by miles. The EU is about forty two lakh square kilometres. India is seventy eight percent of the entire EU.",
+     "cap": "EU 42.3 lakh km². India = 78% of the WHOLE EU",
+     "visual": {
+      "type": "vs",
+      "title": "India vs the European Union",
+      "subtitle": "lakh km² (Eurostat, CIA)",
+      "a": [
+       "EU (27)",
+       42.33
+      ],
+      "b": [
+       "India",
+       32.87
+      ],
+      "decimals": 1,
+      "highlight": "b",
+      "pill": {
+       "text": "India = 78% of the EU",
+       "at": "78%"
+      }
+     }
+    },
+    {
+     "spk": "REGINALD",
+     "say": "Twenty-seven countries, twenty-four official languages, and India nearly covers the lot. Humbling, frankly.",
+     "cap": "27 countries, and India nearly covers the LOT",
+     "visual": {
+      "type": "fact",
+      "kicker": "India vs the EU",
+      "big": "78%",
+      "lines": [
+       {
+        "text": "of the EU's area, in one country",
+        "at": "LOT"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "If you're enjoying this, a quick like really helps a small channel like ours. Thank you!",
+     "cap": "Enjoying it? A quick LIKE really helps!",
+     "visual": {
+      "type": "cta",
+      "title": "Enjoying it?",
+      "chips": [
+       "Tap LIKE"
+      ],
+      "button": "LIKE"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Against the giants",
+   "lines": [
+    {
+     "spk": "VEDA",
+     "say": "Now the heavyweights. The United States is about three times India's size. Ninety eight lakh square kilometres.",
+     "cap": "USA: about 3x India (98.3 lakh km²)",
+     "visual": {
+      "type": "map",
+      "view": "world",
+      "highlight": [
+       {
+        "id": "USA",
+        "label": "USA 3x",
+        "color": [
+         90,
+         200,
+         255
+        ],
+        "at": "United"
+       },
+       {
+        "id": "IND",
+        "label": "India",
+        "color": [
+         255,
+         214,
+         120
+        ],
+        "at": 0
+       }
+      ]
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "Three Indias for one America. That I can picture!",
+     "cap": "THREE Indias for one America",
+     "visual": {
+      "type": "map",
+      "view": {
+       "lon": -98,
+       "lat": 40,
+       "km": 6500
+      },
+      "fit": {
+       "into": "USA",
+       "items": [
+        "IND",
+        "IND",
+        "IND"
+       ],
+       "at": "THREE",
+       "gap": 0.7,
+       "counter": "Indias",
+       "counter_one": "India"
+      }
+     }
+    },
+    {
+     "spk": "REGINALD",
+     "say": "China is almost the same: two point nine Indias. And Russia, the biggest of them all, holds five point two.",
+     "cap": "China 2.9 Indias. RUSSIA: 5.2 Indias",
+     "visual": {
+      "type": "bars",
+      "title": "How many Indias fit inside?",
+      "subtitle": "by area (CIA World Factbook)",
+      "items": [
+       [
+        "Australia",
+        2.35
+       ],
+       [
+        "Brazil",
+        2.59
+       ],
+       [
+        "China",
+        2.92
+       ],
+       [
+        "USA",
+        2.99
+       ],
+       [
+        "Russia",
+        5.2
+       ]
+      ],
+      "decimals": 1,
+      "unit": "x",
+      "highlight": 4
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "Here's Russia, with five Indias dropped inside it.",
+     "cap": "Russia: 5 Indias, and a bit",
+     "visual": {
+      "type": "map",
+      "view": {
+       "lon": 96,
+       "lat": 63,
+       "km": 9000
+      },
+      "fit": {
+       "into": "RUS",
+       "items": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+       ],
+       "at": "Russia,",
+       "gap": 0.6,
+       "counter": "Indias",
+       "counter_one": "India"
+      }
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "Wait. If those countries are three or five times bigger, do they have three or five times the people?",
+     "cap": "Do they have 3x or 5x the PEOPLE too?",
+     "visual": {
+      "type": "fact",
+      "kicker": "The real question",
+      "big": "Land vs people",
+      "lines": [
+       {
+        "text": "Bigger land, more people?",
+        "at": "PEOPLE"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "Not even close. China has almost three times India's land, but fewer people. One forty point five crore, against India's one forty six.",
+     "cap": "China: 2.9x the land, FEWER people (140.5 cr vs 146.4 cr)",
+     "visual": {
+      "type": "vs",
+      "title": "People",
+      "subtitle": "crore (NBS China 2025, UNFPA 2025)",
+      "a": [
+       "China",
+       140.5
+      ],
+      "b": [
+       "India",
+       146.4
+      ],
+      "decimals": 1,
+      "highlight": "b",
+      "pill": {
+       "text": "on 1/3 of the land",
+       "at": "FEWER"
+      }
+     }
+    },
+    {
+     "spk": "REGINALD",
+     "say": "Which makes India roughly three times as crowded as China, per square kilometre. Do mind your elbows.",
+     "cap": "India: about 3x as CROWDED as China",
+     "visual": {
+      "type": "bigstat",
+      "value": 3.0,
+      "decimals": 1,
+      "suffix": "x",
+      "label": "people per km², India vs China",
+      "count_at": "3x"
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "And Russia has five Indias of land, with far fewer people than India. Imagine the parking!",
+     "cap": "Russia: 5 Indias of land, far FEWER people",
+     "visual": {
+      "type": "map",
+      "view": {
+       "lon": 96,
+       "lat": 63,
+       "km": 9000
+      },
+      "highlight": [
+       {
+        "id": "RUS",
+        "label": "",
+        "color": [
+         190,
+         110,
+         255
+        ],
+        "at": 0
+       }
+      ],
+      "fit": {
+       "into": "RUS",
+       "items": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+       ],
+       "from": 5,
+       "count": false
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "States the size of countries",
+   "host": "TARA",
+   "lines": [
+    {
+     "spk": "VEDA",
+     "say": "Here's where it gets fun. Many single Indian states are as big as whole European countries.",
+     "cap": "Indian STATES as big as whole countries",
+     "visual": {
+      "type": "map",
+      "view": "india",
+      "states": true,
+      "highlight": [
+       {
+        "id": "state:Rajasthan",
+        "label": "",
+        "color": [
+         255,
+         120,
+         170
+        ],
+        "at": "STATES"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "REGINALD",
+     "say": "Rajasthan, India's largest state, is three point four lakh square kilometres. Germany is three point six. Ninety six percent of Germany, in one state.",
+     "cap": "RAJASTHAN = 96% of Germany",
+     "visual": {
+      "type": "map",
+      "view": {
+       "lon": 73.8,
+       "lat": 26.6,
+       "km": 1700
+      },
+      "states": true,
+      "highlight": [
+       {
+        "id": "state:Rajasthan",
+        "label": "",
+        "color": [
+         255,
+         120,
+         170
+        ],
+        "at": 0
+       }
+      ],
+      "overlay": {
+       "shape": "DEU",
+       "onto": [
+        73.6,
+        26.8
+       ],
+       "at": "Germany",
+       "color": [
+        90,
+        200,
+        255
+       ],
+       "label": "Germany at true size"
+      }
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "Maharashtra matches Poland almost exactly. Ninety eight percent!",
+     "cap": "MAHARASHTRA ≈ Poland (98%)",
+     "visual": {
+      "type": "map",
+      "view": {
+       "lon": 76.5,
+       "lat": 19.5,
+       "km": 1900
+      },
+      "states": true,
+      "highlight": [
+       {
+        "id": "state:Maharashtra",
+        "label": "",
+        "color": [
+         120,
+         160,
+         255
+        ],
+        "at": 0
+       }
+      ],
+      "overlay": {
+       "shape": "POL",
+       "onto": [
+        75.8,
+        19.0
+       ],
+       "at": "Poland",
+       "color": [
+        120,
+        230,
+        140
+       ],
+       "label": "Poland at true size"
+      }
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "Uttar Pradesh and the United Kingdom: almost the same size. The UK is only about one percent bigger.",
+     "cap": "UTTAR PRADESH ≈ the UK (UK only 1% bigger)",
+     "visual": {
+      "type": "map",
+      "view": {
+       "lon": 80.5,
+       "lat": 26.8,
+       "km": 1800
+      },
+      "states": true,
+      "highlight": [
+       {
+        "id": "state:Uttar Pradesh",
+        "label": "",
+        "color": [
+         120,
+         160,
+         255
+        ],
+        "at": 0
+       }
+      ],
+      "overlay": {
+       "shape": "GBR",
+       "onto": [
+        78.9,
+        27.5
+       ],
+       "at": "United",
+       "color": [
+        255,
+        120,
+        170
+       ],
+       "label": "UK at true size"
+      }
+     }
+    },
+    {
+     "spk": "REGINALD",
+     "say": "Kerala and the Netherlands? Kerala is ninety three percent of it. Small state, big country energy.",
+     "cap": "KERALA = 94% of the Netherlands",
+     "visual": {
+      "type": "vs",
+      "title": "Kerala vs the Netherlands",
+      "subtitle": "km² (Government of India, CIA)",
+      "a": [
+       "Netherlands",
+       41543
+      ],
+      "b": [
+       "Kerala",
+       38863
+      ],
+      "highlight": "b",
+      "indian": true,
+      "pill": {
+       "text": "94%",
+       "at": "KERALA"
+      }
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "And my favourite. Goa, India's smallest state, is bigger than the whole country of Luxembourg. One point four times!",
+     "cap": "GOA is 1.4x LUXEMBOURG",
+     "visual": {
+      "type": "vs",
+      "title": "Goa vs Luxembourg",
+      "subtitle": "km²",
+      "a": [
+       "Luxembourg",
+       2586
+      ],
+      "b": [
+       "Goa",
+       3702
+      ],
+      "highlight": "b",
+      "pill": {
+       "text": "1.4x",
+       "at": "LUXEMBOURG"
+      }
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "Bihar is a touch bigger than Portugal too. Ninety four thousand square kilometres against ninety two.",
+     "cap": "BIHAR > Portugal (94,163 vs 92,090 km²)",
+     "visual": {
+      "type": "bars",
+      "title": "Indian states vs countries",
+      "subtitle": "thousand km²",
+      "items": [
+       [
+        "Rajasthan",
+        342.2
+       ],
+       [
+        "Germany",
+        357.0
+       ],
+       [
+        "Maharashtra",
+        307.7
+       ],
+       [
+        "Poland",
+        312.7
+       ],
+       [
+        "Bihar",
+        94.2
+       ],
+       [
+        "Portugal",
+        92.1
+       ]
+      ],
+      "decimals": 1,
+      "highlight": [
+       0,
+       2,
+       4
+      ]
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "So next time someone asks how big Rajasthan is, just say: about one Germany.",
+     "cap": "How big is Rajasthan? About ONE GERMANY",
+     "visual": {
+      "type": "fact",
+      "kicker": "Your new party fact",
+      "big": "1 Germany",
+      "lines": [
+       {
+        "text": "≈ Rajasthan, India's largest state",
+        "at": "GERMANY"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "So much India, so little land",
+   "lines": [
+    {
+     "spk": "VEDA",
+     "say": "Now stretch out a measuring tape. India runs about thirty two hundred kilometres from north to south, and twenty nine hundred from east to west.",
+     "cap": "3,214 km north to south · 2,933 km east to west",
+     "visual": {
+      "type": "map",
+      "view": "india",
+      "route": {
+       "from": [
+        77.0,
+        35.5
+       ],
+       "to": [
+        77.54,
+        8.08
+       ],
+       "at": "north",
+       "km": 3214,
+       "label": "3,214 km",
+       "from_label": "North",
+       "to_label": "Kanyakumari"
+      }
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "That's so wide that the sun rises in Arunachal Pradesh almost two hours before it rises in Gujarat!",
+     "cap": "Sunrise: ARUNACHAL ~2 hours before GUJARAT",
+     "visual": {
+      "type": "map",
+      "view": "india",
+      "states": true,
+      "highlight": [
+       {
+        "id": "state:Arunachal Pradesh",
+        "label": "Sunrise first",
+        "color": [
+         255,
+         214,
+         120
+        ],
+        "at": "ARUNACHAL"
+       },
+       {
+        "id": "state:Gujarat",
+        "label": "~2 h later",
+        "color": [
+         120,
+         160,
+         255
+        ],
+        "at": "GUJARAT"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "REGINALD",
+     "say": "Twenty nine degrees of longitude, four minutes of sun each. One clock for the whole lot, mind you: Indian Standard Time.",
+     "cap": "29° of longitude ≈ 117 minutes of sun. ONE clock: IST",
+     "visual": {
+      "type": "fact",
+      "kicker": "One country, one clock",
+      "big": "~2 hours",
+      "lines": [
+       {
+        "text": "68°7'E to 97°25'E",
+        "at": "longitude,"
+       },
+       {
+        "text": "All on IST (UTC+5:30)",
+        "at": "ONE"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "And the coastline was re-measured in twenty twenty-five. It's not seventy five hundred kilometres any more. It's eleven thousand and ninety eight.",
+     "cap": "Coastline re-measured: 11,098 km (was 7,516)",
+     "visual": {
+      "type": "vs",
+      "title": "India's coastline",
+      "subtitle": "km (Ministry of Earth Sciences, Dec 2025)",
+      "a": [
+       "Old figure",
+       7516.6
+      ],
+      "b": [
+       "Re-measured",
+       11098.81
+      ],
+      "decimals": 0,
+      "highlight": "b",
+      "pill": {
+       "text": "+48%",
+       "at": "eleven"
+      }
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "Same India, forty eight percent more coast. Just from measuring every little bend properly.",
+     "cap": "Same land, 48% MORE coast, from measuring every bend",
+     "visual": {
+      "type": "map",
+      "view": "south-india",
+      "states": true,
+      "highlight": [
+       {
+        "id": "state:Gujarat",
+        "label": "Gujarat 2,341 km",
+        "color": [
+         90,
+         200,
+         255
+        ],
+        "at": "MORE"
+       }
+      ]
+     }
+    },
+    {
+     "spk": "VEDA",
+     "say": "Here's the twist. For all that size, India is only about two point four percent of the world's land.",
+     "cap": "India: just 2.4% of the world's LAND",
+     "visual": {
+      "type": "bigstat",
+      "value": 2.4,
+      "decimals": 1,
+      "suffix": "%",
+      "label": "of the world's land area (NCERT)",
+      "count_at": "2.4%"
+     }
+    },
+    {
+     "spk": "REGINALD",
+     "say": "Yet on that sliver live one in every six humans. Nearly eighteen percent of the world's people.",
+     "cap": "...and nearly 18% of the world's PEOPLE",
+     "visual": {
+      "type": "vs",
+      "title": "India's share of the world",
+      "subtitle": "% (NCERT; UNFPA 2025)",
+      "a": [
+       "Land",
+       2.4
+      ],
+      "b": [
+       "People",
+       17.8
+      ],
+      "decimals": 1,
+      "unit": "%",
+      "highlight": "b",
+      "pill": {
+       "text": "1 in 6 humans",
+       "at": "PEOPLE"
+      }
+     }
+    },
+    {
+     "spk": "TARA",
+     "say": "So India is big. Really big. Just not as big as its crowd. That's the real story of India's size.",
+     "cap": "Big land. Even BIGGER crowd.",
+     "visual": {
+      "type": "map",
+      "view": "india",
+      "highlight": [
+       {
+        "id": "IND",
+        "label": "146 crore people",
+        "color": [
+         255,
+         214,
+         120
+        ],
+        "at": "BIGGER"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "spk": "TARA",
+   "say": "Which comparison surprised you most? Tell us in the comments!",
+   "cap": "Which one SURPRISED you most?",
+   "visual": {
+    "type": "cta",
+    "title": "Most surprising?",
+    "chips": [
+     "9 Germanys",
+     "78% of the EU",
+     "Goa > Luxembourg"
+    ],
+    "button": "COMMENT"
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Thank you for spending these minutes with us. If you learned something, give it a like, share it with a friend who loves maps, and subscribe for next week's deep dive.",
+   "cap": "Thank you! LIKE, SHARE with a map lover, and SUBSCRIBE",
+   "visual": {
+    "type": "cta",
+    "title": "Thank you!",
+    "chips": [
+     "LIKE",
+     "SHARE",
+     "SUBSCRIBE"
+    ],
+    "button": "SUBSCRIBE"
+   }
+  }
+ ],
+ "thumb_number": "9 GERMANYS",
+ "thumb_text": "fit inside India",
+ "title": "How Big Is India? Its True Size vs Europe, USA & China 🗺️",
+ "description": "How big is India, really? Flat world maps make it look small. This deep dive puts India at its true size next to Greenland, Europe, the USA, China and Russia, and compares Indian states with whole countries, using official Government of India, CIA World Factbook and Eurostat figures.\n\nThe standouts: India covers 32,87,263 km² (3.29 million km²), enough for about 6 Frances, 9.2 Germanys or 13.5 UKs, and 78% of the entire European Union. Rajasthan is 96% of Germany, Maharashtra matches Poland, Goa is 1.4 times Luxembourg. Yet India is only about 2.4% of the world's land while holding nearly 18% of its people.\n\nWhich comparison surprised you most? Tell us in the comments.",
+ "hashtags": [
+  "#TrueSize",
+  "#Geography",
+  "#Maps",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "how big is india",
+   "india true size",
+   "how big is india compared to europe",
+   "india vs usa size",
+   "india vs china size",
+   "true size of countries",
+   "mercator projection explained",
+   "india size comparison",
+   "indian states vs countries",
+   "how many countries fit in india",
+   "india area in km",
+   "is india bigger than europe",
+   "india map facts",
+   "geography explained"
+  ]
+ },
+ "sources": [
+  {
+   "name": "Know India (Government of India), India at a Glance: area 32,87,263 sq km; 3,214 km north-south, 2,933 km east-west; latitudes 8°4'–37°6' N, longitudes 68°7'–97°25' E",
+   "url": "https://knowindia.india.gov.in/profile/india-at-a-glance.php"
+  },
+  {
+   "name": "NCERT Class 11 Geography, India: Location: 3.28 million sq km, 2.4% of the world's land surface area, seventh largest country",
+   "url": "https://sathee.iitk.ac.in/ncert-books/class-11/geography/india-physical-environment/chapter-01-india-location"
+  },
+  {
+   "name": "CIA World Factbook, Area country comparison: Russia 17,098,242; Canada 9,984,670; USA 9,833,517; China 9,596,960; Brazil 8,515,770; Australia 7,741,220; India 3,287,263; Greenland 2,166,086 sq km",
+   "url": "https://www.cia.gov/the-world-factbook/field/area/country-comparison"
+  },
+  {
+   "name": "CIA World Factbook (via Index Mundi): metropolitan France 551,500 sq km; United Kingdom 243,610 sq km; Germany 357,022 sq km; Poland 312,685 sq km; Netherlands 41,543 sq km; Luxembourg 2,586 sq km; Portugal 92,090 sq km",
+   "url": "https://www.indexmundi.com/France/area.html"
+  },
+  {
+   "name": "European Union, Facts and figures (Eurostat): EU-27 area 4,233,262 km² (about 4.2 million km²)",
+   "url": "https://european-union.europa.eu/principles-countries-history/facts-and-figures-european-union_en"
+  },
+  {
+   "name": "Know India (Government of India), state profiles: Rajasthan 3,42,239; Maharashtra 3,07,713; Uttar Pradesh 2,40,928; Bihar 94,163; Kerala 38,863; Goa 3,702 sq km",
+   "url": "https://knowindia.india.gov.in/states-uts/"
+  },
+  {
+   "name": "Ministry of Earth Sciences, Rajya Sabha reply (4 Dec 2025): India's coastline re-assessed from 7,516.6 km to 11,098.81 km; Gujarat 2,340.62 km",
+   "url": "https://moes.gov.in/sites/default/files/589English.pdf"
+  },
+  {
+   "name": "UNFPA World Population Dashboard 2025: India 1,463.9 million; world 8,232 million",
+   "url": "https://www.unfpa.org/data/world-population/IN"
+  },
+  {
+   "name": "National Bureau of Statistics of China, 2025 Statistical Communiqué: population 1,404.89 million at end-2025",
+   "url": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html"
+  },
+  {
+   "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
+   "url": "https://github.com/datameet/maps"
+  }
+ ]
+}
