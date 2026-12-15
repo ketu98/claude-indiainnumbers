@@ -10,7 +10,6 @@ Keep every matchup friendly: things people are proud of, never "worst" lists, an
 - Which state grows the most mangoes? (guess: Maharashtra for Alphonso · check Uttar Pradesh, Andhra Pradesh · agriculture ministry)
 - Which state grows the most rice? (guess: West Bengal or Punjab · check Telangana, Uttar Pradesh · agriculture ministry)
 - Which state drinks the most milk per person? (guess: Gujarat or Punjab · check Haryana, Rajasthan · NSS consumption survey)
-- Which state has the most tigers? (guess: West Bengal · check Madhya Pradesh, Karnataka · NTCA)
 - Which state has the most forest? (guess: Kerala or Assam · check Madhya Pradesh, Arunachal · Forest Survey of India)
 - Which state has the longest coastline? (guess: Tamil Nadu or Kerala · check Gujarat, newly measured figures · MHA / Survey of India)
 - Which state has the most international airports? (guess: Maharashtra · check Kerala, Uttar Pradesh, Tamil Nadu · AAI)

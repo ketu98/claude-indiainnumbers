@@ -42,6 +42,9 @@ def check(ep_dir):
     if is_long(E): return bad
     R, H, L = E.get('research') or {}, E.get('hook') or {}, E.get('lines') or []
     last = (L[-1].get('say', '') if L else '')
+    # "photo": the HyperFrames style (real photo first, no robots). Its own layout, so the map-scene checks don't apply.
+    # Only for episodes the owner asked for, until he switches the daily Shorts to it. Every other check still applies.
+    photo = E.get('format') == 'photo' and R.get('owner_request') is True
 
     # --- the topic
     lane = R.get('lane')
@@ -62,12 +65,15 @@ def check(ep_dir):
     if len(R.get('candidates') or []) < 3: bad.append('research.candidates: compare at least 3 topic ideas, say why this one won')
     if len(R.get('refs') or []) < 2: bad.append('research.refs: at least 2 niche Shorts studied')
     shape = R.get('shape')
-    if shape not in SHAPES: bad.append(f'research.shape must be one of {SHAPES}')
+    if photo: pass
+    elif shape not in SHAPES: bad.append(f'research.shape must be one of {SHAPES}')
     elif len(prev) >= 2 and all((e.get('research') or {}).get('shape') == shape for e in prev[:2]):
         bad.append(f'third "{shape}" map in a row: use another shape')
 
     # --- the first two seconds
-    if E.get('format') != 'map' or not H.get('map'): bad.append('format must be "map" with a map in the hook (first frame)')
+    if photo:
+        if not H.get('photo'): bad.append('photo format: hook.photo (the first-frame photo and its licence) is missing')
+    elif E.get('format') != 'map' or not H.get('map'): bad.append('format must be "map" with a map in the hook (first frame)')
     else:
         t = first_move(H['map'])
         if t is None or t > 0.6: bad.append(f'nothing moves by 0.6 s in the hook map (first move: {t}); set a numeric "at" of 0.2-0.6')
@@ -81,10 +87,10 @@ def check(ep_dir):
         bad.append('the title gives the answer away')
 
     # --- the script
-    if len(L) != 3: bad.append(f'{len(L)} host lines (need exactly 3, no cta card)')
+    if not photo and len(L) != 3: bad.append(f'{len(L)} host lines (need exactly 3, no cta card)')
     for i, x in enumerate(L, 1):
         if words(x.get('say')) > 15: bad.append(f'line {i} is {words(x.get("say"))} words (max 15)')
-        if (x.get('visual') or {}).get('type') != 'map': bad.append(f'line {i} leaves the map')
+        if not photo and (x.get('visual') or {}).get('type') != 'map': bad.append(f'line {i} leaves the map')
     if '?' not in last: bad.append('the last line must ask viewers to pick a side')
     if sum(str(s.get('url', '')).startswith('http') for s in E.get('sources') or []) < 2: bad.append('at least 2 linked sources')
 

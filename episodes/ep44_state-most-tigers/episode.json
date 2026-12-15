@@ -1,0 +1,98 @@
+{
+ "ep": 44,
+ "slug": "state-most-tigers",
+ "format": "photo",
+ "topic": "Which Indian state has the most tigers?",
+ "research": {
+  "lane": "rivalry",
+  "owner_request": true,
+  "shape": "ranking",
+  "sides": [
+   "West Bengal",
+   "Karnataka",
+   "M.P."
+  ],
+  "candidates": [
+   "Most tigers · guess West Bengal · Madhya Pradesh 785, West Bengal 103 · WON: strongest first-frame photo, and the name itself sets up the wrong guess",
+   "Most mangoes · guess Maharashtra · Uttar Pradesh (not researched further) · lost: weaker first-frame photo, food was used today",
+   "Second most spoken language · guess Tamil or Telugu · Bengali (Census 2011) · lost: no strong photo, old data"
+  ],
+  "guess_test": {
+   "most_people_guess": "West Bengal, because of the name Bengal tiger",
+   "real_answer": "Madhya Pradesh 785; Karnataka 563; Uttarakhand 560; West Bengal 103 (2022 estimate)",
+   "why_they_are_wrong": "Bengal tiger is the name of the population across India, not where most of them live"
+  },
+  "refs": [
+   "DARK MERIDIAN 'Indian Army me sabse zyada jawan kahan se' https://youtube.com/shorts/ZmqFLpM4QVU · state vs state",
+   "geoglobalman 'Which State Is the Coldest in India?' https://youtube.com/shorts/4bpZMaYfnzk · plain 'which state' question"
+  ],
+  "comment_bait": "should it be renamed the M.P. tiger?",
+  "ours": "TEST of a new opening made in HyperFrames: full-screen photo, two huge words, no robots, logo or episode tag. Every earlier Short opened on the same navy map. Compare its stayed % with the map Shorts."
+ },
+ "hook": {
+  "text": "Most Bengal tigers don't live in Bengal!",
+  "stat": "785",
+  "stat_label": "tigers in Madhya Pradesh · 2022 estimate",
+  "photo": "Bengal tiger in Bandhavgarh National Park, Bernard Gagnon, CC BY 4.0"
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "REGINALD",
+   "say": "West Bengal has just one hundred and three."
+  },
+  {
+   "spk": "REGINALD",
+   "say": "Karnataka? Five hundred and sixty-three!"
+  },
+  {
+   "spk": "TARA",
+   "say": "But one state beats them all."
+  },
+  {
+   "spk": "VEDA",
+   "say": "Madhya Pradesh! Seven hundred and eighty-five tigers."
+  },
+  {
+   "spk": "VEDA",
+   "say": "So, should we rename it the M.P. tiger?"
+  }
+ ],
+ "title": "Which Indian State Has the Most Bengal Tigers? 🐯",
+ "description": "Most Bengal tigers don't live in Bengal. Madhya Pradesh has the most of any Indian state: 785, ahead of Karnataka (563) and Uttarakhand (560). West Bengal has 103, nearly all of them in the Sundarbans. Figures are from the official 2022 tiger estimate, the latest published; the next report is expected in 2027. So, should we call it the M.P. tiger?\n\nPhotos (cropped and edited): Bernard Gagnon (CC BY 4.0), Kingshuk Mondal (CC BY 4.0), Giles Laurent (CC BY-SA 4.0), all via Wikimedia Commons.",
+ "hashtags": [
+  "#Tiger",
+  "#BengalTiger",
+  "#MadhyaPradesh",
+  "#Wildlife",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "which state has most tigers in india",
+   "bengal tiger",
+   "madhya pradesh tigers",
+   "tiger state of india",
+   "karnataka tigers",
+   "sundarbans tiger",
+   "tiger census india",
+   "india wildlife facts",
+   "indian states compared",
+   "india facts"
+  ]
+ },
+ "sources": [
+  {
+   "name": "PIB, Ministry of Environment: Madhya Pradesh 785, Karnataka 563, Uttarakhand 560 (2022 estimate)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1943922"
+  },
+  {
+   "name": "PIB: tiger numbers by state and landscape, incl. Sundarbans 101 and northern West Bengal 2",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2076921"
+  },
+  {
+   "name": "Map data: DataMeet India states (CC BY 4.0)",
+   "url": "https://github.com/datameet/maps"
+  }
+ ]
+}

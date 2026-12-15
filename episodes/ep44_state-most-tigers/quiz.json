@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Which Indian state has the most tigers (2022 estimate)?",
+  "options": [
+   "West Bengal",
+   "Karnataka",
+   "Madhya Pradesh",
+   "Assam"
+  ],
+  "answer": 2,
+  "why": "Madhya Pradesh leads with 785 tigers."
+ },
+ {
+  "q": "How many tigers does Madhya Pradesh have?",
+  "options": [
+   "103",
+   "444",
+   "563",
+   "785"
+  ],
+  "answer": 3,
+  "why": "The 2022 estimate is 785."
+ },
+ {
+  "q": "Which state is second?",
+  "options": [
+   "Karnataka",
+   "Maharashtra",
+   "Uttarakhand",
+   "West Bengal"
+  ],
+  "answer": 0,
+  "why": "Karnataka has 563 tigers."
+ },
+ {
+  "q": "How far behind Karnataka is Uttarakhand?",
+  "options": [
+   "3 tigers",
+   "33 tigers",
+   "103 tigers",
+   "259 tigers"
+  ],
+  "answer": 0,
+  "why": "563 minus 560 is 3."
+ },
+ {
+  "q": "How many tigers does West Bengal have?",
+  "options": [
+   "2",
+   "103",
+   "308",
+   "560"
+  ],
+  "answer": 1,
+  "why": "101 in the Sundarbans and 2 in the north."
+ },
+ {
+  "q": "Where do most of West Bengal's tigers live?",
+  "options": [
+   "Darjeeling hills",
+   "Kolkata",
+   "The Sundarbans",
+   "The Thar desert"
+  ],
+  "answer": 2,
+  "why": "101 of the 103 are in the Sundarbans."
+ },
+ {
+  "q": "How many tigers did Madhya Pradesh have in 2018?",
+  "options": [
+   "308",
+   "444",
+   "526",
+   "785"
+  ],
+  "answer": 2,
+  "why": "It rose from 526 in 2018 to 785 in 2022."
+ },
+ {
+  "q": "By how many did Madhya Pradesh's tigers rise from 2018 to 2022?",
+  "options": [
+   "59",
+   "159",
+   "259",
+   "359"
+  ],
+  "answer": 2,
+  "why": "785 minus 526 is 259."
+ },
+ {
+  "q": "How often does India estimate its tigers nationally?",
+  "options": [
+   "Every year",
+   "Every 2 years",
+   "Every 4 years",
+   "Every 10 years"
+  ],
+  "answer": 2,
+  "why": "The estimate is made every four years."
+ },
+ {
+  "q": "When is the next national tiger report expected?",
+  "options": [
+   "2027",
+   "2029",
+   "2030",
+   "2035"
+  ],
+  "answer": 0,
+  "why": "Fieldwork began in January 2026 and the report is expected in 2027."
+ }
+]
