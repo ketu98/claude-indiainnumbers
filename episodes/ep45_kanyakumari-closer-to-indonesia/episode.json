@@ -323,5 +323,15 @@
    "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
    "url": "https://github.com/datameet/maps"
   }
- ]
+ ],
+ "github": {
+  "issue": 46,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-15_15-52_ep45_kanyakumari-closer-to-indonesia_veda.mp4",
+  "video_file": "2026-12-15_15-52_ep45_kanyakumari-closer-to-indonesia_veda.mp4",
+  "path": "videos/2026-12/2026-12-15_15-52_ep45_kanyakumari-closer-to-indonesia_veda.mp4",
+  "made": "2026-12-15 15:52",
+  "slot": "Daily",
+  "voice": "VEDA",
+  "kind": "short"
+ }
 }
