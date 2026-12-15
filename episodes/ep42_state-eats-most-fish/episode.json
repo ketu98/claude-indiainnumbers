@@ -272,5 +272,15 @@
    "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
    "url": "https://github.com/datameet/maps"
   }
- ]
+ ],
+ "github": {
+  "issue": 43,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-15_09-25_ep42_state-eats-most-fish_veda.mp4",
+  "video_file": "2026-12-15_09-25_ep42_state-eats-most-fish_veda.mp4",
+  "path": "videos/2026-12/2026-12-15_09-25_ep42_state-eats-most-fish_veda.mp4",
+  "made": "2026-12-15 09:25",
+  "slot": "Manual",
+  "voice": "VEDA",
+  "kind": "short"
+ }
 }
