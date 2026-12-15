@@ -46,3 +46,4 @@
 | 42 | 2026-12-15 | food | map | short | - | - | Which Indian state eats the most fish per person? | Which Indian State Eats the Most Fish? 🐟 |
 | 43 | 2026-12-15 | transport | map | short | - | - | Which Indian railway station handles the most passengers? | Which Is India's Busiest Railway Station? 🚆 |
 | 44 | 2026-12-15 | nature | photo | short | - | - | Which Indian state has the most tigers? | Which Indian State Has the Most Bengal Tigers? 🐯 |
+| 45 | 2026-12-15 | geography | map | short | - | - | Is Kanyakumari closer to Delhi or to Indonesia? | Is India's Kanyakumari Closer to Delhi or Indonesia? 🗺️ |

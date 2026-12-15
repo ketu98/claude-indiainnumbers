@@ -1,0 +1,327 @@
+{
+ "ep": 45,
+ "slug": "kanyakumari-closer-to-indonesia",
+ "format": "map",
+ "topic": "Is Kanyakumari closer to Delhi or to Indonesia?",
+ "research": {
+  "lane": "size-distance",
+  "shape": "distance",
+  "candidates": [
+   "Kanyakumari: Delhi or Indonesia? · guess Delhi (same country) · Banda Aceh about 1,980 km vs Delhi about 2,290 km (Indonesia is 310 km nearer) · WON: wrong guess, India's famous southern tip, clean 2-way choice, answer unknown until the counter stops",
+   "Is Rajasthan bigger than Germany? · guess unclear · could not verify the two official areas from a fetched source this run · LOST: no solid sourced numbers",
+   "Srinagar: Kanyakumari or Moscow? · guess Kanyakumari · computed 2,904 km vs Moscow 3,717 km · LOST: the obvious guess is right"
+  ],
+  "guess_test": {
+   "most_people_guess": "Delhi, because it is in the same country",
+   "real_answer": "Indonesia: about 1,980 km to Banda Aceh vs about 2,290 km to Delhi in a straight line",
+   "why_they_are_wrong": "India's southern tip points far into the Indian Ocean; Sumatra is across the Bay of Bengal, about 310 km nearer than the capital"
+  },
+  "refs": [
+   "Map Kahani 'Journey from Kanyakumari, India's Southern Tip, to Antarctica' https://youtube.com/shorts/Tew9UsNvIjM · 5.8M views, 1.57% likes, 94s · a line travels from Kanyakumari and you wait to see where it lands",
+   "Map Contest 'How Many Countries Fit in the Atlantic?' https://youtube.com/shorts/mTUwt-vtFPg · 1.98M views, 0.48% likes, 16s · shapes move from the first second, answer only at the end",
+   "Geo Space 'India Is 9 Times Bigger Than Germany' https://youtube.com/shorts/DYr3aVtiCMc · 875K views, 19s · one surprising claim on a map, no context needed"
+  ],
+  "comment_bait": "people argue 'but Delhi is in India' and ask for their own city next; end on Delhi or Indonesia",
+  "ours": "Ep 24 recipe (49.6% stayed, 8.9K views: obvious guess knocked out, rival rises, narrow winner) and Ep 40 route-counter mechanic; size-distance 43.9% median. Avoids Ep 22 (8.3%, nothing to wait for).",
+  "self_check": [
+   "a yes: the question and the pulsing route from Kanyakumari fill the first frame with the sound off",
+   "b yes: nearly everyone says Delhi, and some will say Indonesia is a trick",
+   "c yes: the Indonesia counter only passes Delhi's 2,290 km mark near the end, the card lands at about 12 s",
+   "d yes: Delhi-side viewers will argue that Delhi is in India, which brings comments"
+  ]
+ },
+ "hook": {
+  "text": "Is India's Kanyakumari closer to Delhi or Indonesia?",
+  "lines": [
+   "Is India's",
+   "Kanyakumari closer",
+   "to Delhi",
+   "or Indonesia?"
+  ],
+  "stat": "1,980 km",
+  "stat_label": "Kanyakumari to Banda Aceh · Delhi 2,290 km",
+  "map": {
+   "type": "map",
+   "view": {
+    "lon": 88.0,
+    "lat": 16.5,
+    "km": 4400
+   },
+   "states": false,
+   "pins": [
+    {
+     "ll": [
+      77.5385,
+      8.0883
+     ],
+     "text": "Kanyakumari",
+     "size": 30,
+     "at": 0.3,
+     "dx": 0,
+     "dy": 58,
+     "color": [
+      255,
+      214,
+      120
+     ]
+    }
+   ],
+   "route": {
+    "from": [
+     77.5385,
+     8.0883
+    ],
+    "to": [
+     77.209,
+     28.6139
+    ],
+    "at": 0.6,
+    "dur": 2.2,
+    "km": 2290,
+    "color": [
+     90,
+     200,
+     255
+    ]
+   }
+  }
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "TARA",
+   "say": "Delhi, obviously! Same country. Easy, right?",
+   "cap": "DELHI, obviously! Same country. Easy, right?",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 88.0,
+     "lat": 16.5,
+     "km": 4400
+    },
+    "pins": [
+     {
+      "ll": [
+       77.5385,
+       8.0883
+      ],
+      "text": "Kanyakumari",
+      "size": 30,
+      "at": 0,
+      "dx": 0,
+      "dy": 58,
+      "color": [
+       255,
+       214,
+       120
+      ]
+     }
+    ],
+    "cy": 700,
+    "route": {
+     "from": [
+      77.5385,
+      8.0883
+     ],
+     "to": [
+      77.209,
+      28.6139
+     ],
+     "at": 0,
+     "dur": 0.01,
+     "km": 2290,
+     "label": "2,290 km",
+     "to_label": "Delhi",
+     "color": [
+      90,
+      200,
+      255
+     ]
+    }
+   }
+  },
+  {
+   "spk": "REGINALD",
+   "say": "Now Indonesia. Watch that counter, old chap.",
+   "cap": "Now INDONESIA. Watch that counter!",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 88.0,
+     "lat": 16.5,
+     "km": 4400
+    },
+    "cy": 700,
+    "pins": [
+     {
+      "ll": [
+       77.5385,
+       8.0883
+      ],
+      "text": "Kanyakumari",
+      "size": 30,
+      "at": 0,
+      "dx": 0,
+      "dy": 58,
+      "color": [
+       255,
+       214,
+       120
+      ]
+     },
+     {
+      "ll": [
+       77.209,
+       28.6139
+      ],
+      "text": "Delhi 2,290 km",
+      "size": 30,
+      "at": 0,
+      "dx": 0,
+      "dy": -50,
+      "color": [
+       90,
+       200,
+       255
+      ]
+     }
+    ],
+    "route": {
+     "from": [
+      77.5385,
+      8.0883
+     ],
+     "to": [
+      95.3238,
+      5.5483
+     ],
+     "at": "INDONESIA.",
+     "dur": 3.4,
+     "km": 1980,
+     "color": [
+      255,
+      120,
+      170
+     ]
+    }
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Indonesia, by three hundred kilometres! Delhi or Indonesia: your pick?",
+   "cap": "INDONESIA, by 300 km! Delhi or Indonesia: your pick?",
+   "visual": {
+    "type": "map",
+    "view": {
+     "lon": 88.0,
+     "lat": 16.5,
+     "km": 4400
+    },
+    "cy": 700,
+    "pins": [
+     {
+      "ll": [
+       77.5385,
+       8.0883
+      ],
+      "text": "Kanyakumari",
+      "size": 30,
+      "at": 0,
+      "dx": 0,
+      "dy": 58,
+      "color": [
+       255,
+       214,
+       120
+      ]
+     },
+     {
+      "ll": [
+       77.209,
+       28.6139
+      ],
+      "text": "Delhi 2,290 km",
+      "size": 30,
+      "at": 0,
+      "dx": 0,
+      "dy": -50,
+      "color": [
+       90,
+       200,
+       255
+      ]
+     }
+    ],
+    "route": {
+     "from": [
+      77.5385,
+      8.0883
+     ],
+     "to": [
+      95.3238,
+      5.5483
+     ],
+     "at": 0,
+     "dur": 0.01,
+     "km": 1980,
+     "label": "1,980 km",
+     "to_label": "Banda Aceh",
+     "color": [
+      255,
+      120,
+      170
+     ]
+    },
+    "card": {
+     "kicker": "Closer to Kanyakumari",
+     "big": "INDONESIA",
+     "sub": "1,980 km vs Delhi 2,290 km",
+     "at": "Indonesia",
+     "sub_at": "three",
+     "y": 350
+    }
+   }
+  }
+ ],
+ "title": "Is India's Kanyakumari Closer to Delhi or Indonesia? 🗺️",
+ "description": "Most people say Delhi. In a straight line, Kanyakumari, India's southern tip, is about 1,980 km from Banda Aceh in Indonesia but about 2,290 km from Delhi, so Indonesia is roughly 300 km nearer. These are map distances between city centres, not road or flight routes. Delhi or Indonesia: which did you pick? Follow for the next map question.",
+ "hashtags": [
+  "#Kanyakumari",
+  "#Indonesia",
+  "#Maps",
+  "#Geography",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "kanyakumari to delhi distance",
+   "kanyakumari to indonesia distance",
+   "kanyakumari closer to indonesia",
+   "southern tip of india",
+   "india map facts",
+   "distance facts india",
+   "banda aceh from india",
+   "india geography",
+   "straight line distance india",
+   "geography facts"
+  ]
+ },
+ "sources": [
+  {
+   "name": "Straight-line (great-circle) distances between city centres, computed by India in Numbers: Kanyakumari–Banda Aceh 1,984 km, Kanyakumari–Delhi 2,283 km, rounded to about 1,980 and 2,290",
+   "url": "https://en.wikipedia.org/wiki/Great-circle_distance"
+  },
+  {
+   "name": "DistanceBetween2: Kanyakumari to Delhi straight-line distance 2,293 km",
+   "url": "https://distancebetween2.com/kanyakumari/delhi"
+  },
+  {
+   "name": "DistanceCalculator.net: Thiruvananthapuram to Banda Aceh 2,053 km (about 70 km further north than Kanyakumari)",
+   "url": "https://www.distancecalculator.net/from-thiruvananthapuram-to-banda-aceh"
+  },
+  {
+   "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
+   "url": "https://github.com/datameet/maps"
+  }
+ ]
+}

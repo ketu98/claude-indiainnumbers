@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Which is closer to Kanyakumari in a straight line?",
+  "options": [
+   "Delhi",
+   "Banda Aceh, Indonesia",
+   "They are equal",
+   "Moscow"
+  ],
+  "answer": 1,
+  "why": "Banda Aceh is about 1,980 km away, Delhi about 2,290 km."
+ },
+ {
+  "q": "About how far is Kanyakumari from Delhi in a straight line?",
+  "options": [
+   "1,290 km",
+   "1,980 km",
+   "2,290 km",
+   "3,290 km"
+  ],
+  "answer": 2,
+  "why": "The straight-line distance is about 2,290 km."
+ },
+ {
+  "q": "About how much closer is Banda Aceh than Delhi?",
+  "options": [
+   "30 km",
+   "300 km",
+   "1,000 km",
+   "2,000 km"
+  ],
+  "answer": 1,
+  "why": "2,290 km minus 1,980 km is about 310 km."
+ },
+ {
+  "q": "Which city is nearest to Kanyakumari in the table?",
+  "options": [
+   "Chennai",
+   "Mumbai",
+   "Bengaluru",
+   "Colombo"
+  ],
+  "answer": 3,
+  "why": "Colombo is about 290 km away."
+ },
+ {
+  "q": "Roughly how far is Kanyakumari from Mumbai in a straight line?",
+  "options": [
+   "About 1,320 km",
+   "About 620 km",
+   "About 2,320 km",
+   "About 3,000 km"
+  ],
+  "answer": 0,
+  "why": "Mumbai is about 1,320 km away."
+ },
+ {
+  "q": "What kind of distance is used in this article?",
+  "options": [
+   "Road distance",
+   "Flight time",
+   "Straight line over the Earth's surface",
+   "Rail distance"
+  ],
+  "answer": 2,
+  "why": "They are great-circle distances between city centres."
+ },
+ {
+  "q": "About how long is the road route from Kanyakumari to Delhi?",
+  "options": [
+   "About 1,980 km",
+   "About 2,830 km",
+   "About 3,830 km",
+   "About 1,000 km"
+  ],
+  "answer": 1,
+  "why": "The driving distance is about 2,830 km."
+ },
+ {
+  "q": "Banda Aceh is at the northern tip of which island?",
+  "options": [
+   "Java",
+   "Borneo",
+   "Sumatra",
+   "Sulawesi"
+  ],
+  "answer": 2,
+  "why": "Banda Aceh is in the north of Sumatra."
+ },
+ {
+  "q": "Roughly what latitude is Kanyakumari?",
+  "options": [
+   "About 8 degrees north",
+   "About 18 degrees north",
+   "About 28 degrees north",
+   "About 38 degrees north"
+  ],
+  "answer": 0,
+  "why": "Kanyakumari is at about 8 degrees north."
+ },
+ {
+  "q": "Why is Delhi further than Banda Aceh?",
+  "options": [
+   "It is across the sea",
+   "India is wider",
+   "Roads are longer",
+   "It is much further north"
+  ],
+  "answer": 3,
+  "why": "Delhi is at about 28.6 degrees north, far from the southern tip."
+ }
+]
