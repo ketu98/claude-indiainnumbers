@@ -2,7 +2,7 @@
 
 You are making ONE new episode of **India in Numbers** (YouTube @IndiaInNumbersPanel): an 18–24 second vertical Short where three
 animated hosts answer one question about India with real, sourced data, opened and closed by **SIGMA (Σ)**, the channel's anonymous narrator.
-One Short is made per day. For the weekly long-form video, follow **LONGFORM.md** instead.
+Three Shorts are made per day, one per run. For the weekly long-form video, follow **LONGFORM.md** instead.
 After you publish to GitHub (step 9), the YouTube uploader workflow posts the episode automatically: it checks it, uploads it as private and
 schedules it to go public at the next free Shorts slot, 8:30 AM, 1:30 PM or 7:30 PM IST, at least 3 hours after the push (`short_slots` in `channel/youtube.json`). There are **3 Shorts a day** (runs at about 3:47, 9:47 and 15:47 IST), so "the last 2 episodes" and "never 3 map in a row" count across all of them. **You (Claude) never upload or post anything yourself.** Your title, description and hashtags go straight to YouTube.
 
@@ -49,13 +49,17 @@ YouTube refuses to pay channels whose videos look template-made with little vari
      every Short's **stayed %** (engaged views ÷ views; it reads about 10 points below Studio's "Stayed to watch"; videos marked ⏳ are still waiting for data and are not judged yet), plus views, average % watched, subscribers gained, and the
      groups by format and category marked 🟢 repeat / 🟡 / 🔴 avoid). This is the channel's own verdict and it beats any rule of thumb
      in this file when they disagree. If its top says "Public numbers only", go by views and say so in your message.
-   - **Use our results to pick (required):**
-     - **At least 2 of every 3 Shorts in a day** come from a 🟢 format or category, or copy the hook mechanics of one of the "Best 5"
-       (same kind of question and first-second visual, new subject and data). The 3rd may test something new.
-     - A 🔴 category or format is allowed only re-angled into the shape of a 🟢 winner (e.g. petrol prices → a matchup between two
-       named cities or years where the common guess is wrong). Never repeat the angle of a "Worst 5" Short.
-     - If the subscribers line says more than 1,000 views per subscriber, write the closing line as a reason to come back (name the
-       next matchup: "Next: Punjab vs Belgium. Follow so you don't miss it.") instead of a generic follow line.
+   - **Pick by lane (required; owner's go-ahead 15 Dec 2026).** Every Short belongs to one lane, written in `research.lane`:
+     | lane | what it is | how often | our results so far (15 Dec) |
+     |---|---|---|---|
+     | `rivalry` | Indian side vs Indian side: states, cities, languages, cuisines, teams, airports. People have a side and defend it | **2 of every 3** | 45.8% stayed, 1,336 median views; holds the record (Ep 24, 8.9K) |
+     | `size-distance` | how big / how many fit / how far | up to 1 in 3 | 43.9%, 1,121 |
+     | `surprise` | any other everyday India fact with a wrong common guess | at most 1 in 6 | 35.8%, 951 |
+     These are small samples. When "By lane" in `research/performance/latest.md` has 8+ videos per lane and says otherwise, tell the owner.
+   - **Compare 3 ideas before choosing.** Take at least 3 from `topics/plan.md` (or your own), check each one's real answer, and write
+     `research.candidates`: one line each with the guess, the real answer and why it won or lost. Choose the one where (1) the common guess is most
+     clearly wrong, (2) the most viewers have a side in it, and (3) the finish is closest or most unexpected. Never repeat the angle of a "Worst 5" Short.
+   - If the subscribers line says more than 1,000 views per subscriber, the closing line should name the next matchup when it fits in the words.
    - Write down, in `episode.json` under `"research"`: `"refs"`, 2–3 of today's top Shorts you learn from (title, link, views, likes %,
      comments %, length, what made it work: the first-second visual, the question, the twist, the ending), `"comment_bait"` (what
      people argue about in their top comments, e.g. "which state is bigger", "you forgot X") and `"ours"` (from
@@ -86,20 +90,20 @@ YouTube refuses to pay channels whose videos look template-made with little vari
      else the oldest. Follow its question, format and angle: the owner's angle and lines are the heart of the episode (keep the facts sourced;
      if a number they gave can't be verified, use the verified figure and say so in your message). Then comment on the idea Issue with the
      episode Issue link and close it.
-   - Then `topics/requests.md`: if the owner left a request, do the top one and delete it from the list.
-   - Otherwise **today's planned question**: the `q` line in `channel/sigma_script.json` whose date is today (IST). That question is the
-     hook, word for word, with its clip id (`"clip": "qNN"`) if it's in the voice bank; if not recorded yet (or SIGMA is paused), VEDA asks it (India version, step 5).
-     If the research can't find 3 solid numbers for it, pick another topic and say so in your message.
-   - No plan for today? An older planned `q` question not yet in the LOG `Q` column (recorded ones first).
-   - Else pick from `topics/backlog.md`, or a timely angle (fresh official data this week).
+   - Then `topics/requests.md`: if the owner left a request, do the top one and delete it from the list. **Skip lines starting `long:`** (they belong to LONGFORM.md; leave them there).
+     For an owner idea or request, set `"owner_request": true` in `research`: it skips the lane mix in the gate, nothing else.
+   - Otherwise **`topics/plan.md`**: the list of matchups, best lanes first. Every guess and answer in it is unverified until you research it.
+     Delete the ones you use or rule out, and add any good new matchup you come across, so it always holds at least 10.
+   - The `q` lines in `channel/sigma_script.json` are only used when SIGMA is not paused, and they must pass the same lane, guess and gate rules.
+   - Then `topics/backlog.md`, or a timely angle (fresh official data this week).
    - Never repeat a topic in `episodes/LOG.md`, and don't use the same category as either of the last 2 episodes.
    - **Off-limits**: religion, caste, communities, politics, elections, parties or politicians, crime by group, health or medical advice,
      personal finance or investment advice, disasters or death tolls, anything that ranks people or states as "worse" in a demeaning way.
      Factual brand and company mentions are fine.
 
 3. **Pick the format**. **Every Short is `map`** (owner's decision, 12 Dec 2026). Variety comes from the **map shape**, not from
-   leaving the map: never the same shape (table below: fit inside, true size, people vs places, distance, where in India, map ranking)
-   as either of the last 2 episodes, and at least 3 different shapes in every 6 (write `"shape"` in episode.json → `"research"`).
+   leaving the map: never the same shape three times in a row. Write `"shape"` in episode.json → `"research"` as exactly one of
+   `fit`, `true-size`, `people`, `distance`, `where`, `ranking`.
    **Why (learned 12 Dec 2026):** Ep 32 "Is Mumbai one of the world's 10 biggest cities?" was made non-map only to follow the old
    "never 3 maps in a row" rule: it opened on a still text card and kept **22%** of viewers. Every non-map format so far sits at
    23–33% stayed, the map Shorts at 45–58%. A non-map format (`versus`, `ranking`, `guess` …) is allowed only if the owner asks for
@@ -171,9 +175,9 @@ YouTube refuses to pay channels whose videos look template-made with little vari
      above the speech bubble; if the fit looks messy, use fewer, more different-sized items.
      **Retention rules for map episodes (learned from Ep 17, 8 Dec: 51% stayed, ~1,160 views, then the feed stopped testing it):**
      - **Something moves in the first second**: put the first 1–2 `fit` items (or the route start / first highlight) in the hook's
-       map with numeric `at` in seconds (e.g. `"at": 1.0, "gap": 0.7`, and `"count": false` so the counter doesn't cover the question);
+       map with numeric `at` in seconds (e.g. `"at": 0.4, "gap": 0.7`; the first one must start by 0.6 s, and `"count": false` so the counter doesn't cover the question);
        then line 1 continues with `"from": 2`. Never 3 seconds of a still map.
-     - **15–18 s total. No `cta` card**: the last host line stays on the map and ends with the comment question (a choice between two
+     - **3 host lines, 15–18 s total. No `cta` card** (this replaces the `cta` and 18–24 s rules below, which are for non-map formats): the last host line stays on the map and ends with the comment question (a choice between two
        named things: "Which state is next: UP or Maharashtra?"). A dark card at the end makes people swipe before the end.
      - **Watch it happen, not labels appearing.** The visual must build up over time towards the answer: shapes dropping in with a
        count (`fit`), one shape sliding onto another (`overlay`), a route with a km counter (`route`), or places lighting up **one at a
@@ -183,7 +187,11 @@ YouTube refuses to pay channels whose videos look template-made with little vari
        line 2 builds towards the answer, and the answer itself lands at about 9–12 s, close to the end, followed only by the comment question.
        No separate "twist" fact after the reveal: the surprise *is* the reveal.
      - The reveal (`card`) lands before ~12 s.
-     **What has worked so far (update as results come in):** Ep 17, true-size countries dropping INTO India (`fit`): 1,163 views,
+  **The Ep 24 recipe (our record: 8.9K views, 70% "Stayed to watch" in Studio; use it for every `rivalry`):** the obvious favourite lights up
+     first → line 1 knocks it out at once with its number ("Bollywood? Only 226. Fourth place!") → line 2 raises a stronger rival, with
+     places lighting up one by one → line 3 lands the winner by a small margin and asks people to pick between the top two ("Tamil or Telugu?").
+     Keep it friendly: celebrate the winner, never mock the loser.
+        **What has worked so far (update as results come in):** Ep 17, true-size countries dropping INTO India (`fit`): 1,163 views,
      51% stayed, viewers watched ~77% of it on average, 9 likes. Ep 18, a Europe-only map with an area race in bars (`tally`): 1,083 views
      but 47.5% stayed and only ~7 s of 17 s watched on average. Ep 19, India vs Africa population (non-map): 1,037 views, 37% stayed.
      Ep 20 (metro rain, `pins`) and Ep 21 (coffee states, `highlight`), 9 Dec: **under 40% stayed**: the answers were easy to guess and
@@ -250,6 +258,15 @@ YouTube refuses to pay channels whose videos look template-made with little vari
    (it prints line start times) plus `0` (the very first frame: the question and the `tease` must be big and readable there, and the real number must NOT appear before line 2), one in the hook and one in the Last Word.
    Open `work/preview.jpg`: text fits, nothing overlaps, the total (`T_END`) is 18–24 s (trim words if not),
    numbers are right, the header shows the format. If it printed "note: ... not in the voice bank", fix the clip id or drop it.
+
+6b. **The quality gate (required, every Short).** Run `python3 engine/quality_gate.py episodes/<folder>` before rendering, and again after.
+   It checks the lane mix, the wrong-guess test, 3 compared ideas, motion by 0.6 s, hook length, the hidden answer, 3 short lines, a closing
+   question and the final length. `publish_github.py` refuses to publish an episode that fails. **Fix the episode, never the gate**: don't edit
+   `engine/quality_gate.py`, `channel/lanes.json` or an older episode to get through, and never write a field that isn't true.
+   Then judge what a script can't. Look at the preview at 0, 0.6, 1 and 2 s and answer honestly in `research.self_check` (one line each):
+   (a) with the sound off, is the question clear within 1 second? (b) does a viewer already have a side or a guess? (c) is the answer still
+   unknown at 8 s? (d) would someone from the losing side comment? Any "no" means rewrite. If it still isn't good after 2 rewrites, switch to
+   another idea from `topics/plan.md`. Three good Shorts a day is the target, so start again with a better idea rather than publish a weak one.
 
 7. **Render**: `python3 engine/make_episode.py episodes/<folder>`. The file ends in `_sigma.mp4` when SIGMA's voice was used.
 

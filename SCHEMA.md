@@ -16,7 +16,14 @@ One folder per episode: `episodes/epNN_<slug>/episode.json`. See ep01–ep03 for
     "stat": "1,411 → 3,682",       // Shorts (required): the real number, ≤ 14 chars. NOT shown in the hook when "tease" is set (website uses it); revealed by line 2
     "stat_label": "wild tigers in India · 2006 → 2022"   // Shorts: ≤ 40 chars under the tease
   },
-  "research": {"refs": ["…"], "comment_bait": "…", "ours": "…"},   // RUNBOOK step 1b (not shown in the video)
+  "research": {                    // RUNBOOK steps 1b, 2, 6b (not shown in the video; checked by engine/quality_gate.py)
+    "lane": "rivalry",             // rivalry | size-distance | surprise
+    "shape": "ranking",            // fit | true-size | people | distance | where | ranking
+    "sides": ["Tamil", "Telugu", "Hindi"],   // rivalry: the sides people defend; the last line names at least one
+    "candidates": ["idea · guess · real answer · why it won or lost", "…", "…"],   // at least 3
+    "guess_test": {"most_people_guess": "…", "real_answer": "…", "why_they_are_wrong": "…"},
+    "refs": ["…", "…"], "comment_bait": "…", "ours": "…", "self_check": ["a …", "b …", "c …", "d …"]
+  },
  "format": "myth",                // map | classic | myth | versus | then-now | ranking | guess | viewer | tracker (RUNBOOK step 3); "long" for long-form
   "welcome": false,                // Shorts: false (no intro beat; the engine skips it on Shorts unless "beat"). Long-form: true = full VEDA / REGINALD / TARA intros.
   "lines": [ LINE, LINE, ... ],    // Shorts: 3 lines + the cta (18–24 s total): clue → REVEAL (bigstat) → twist → guess-prompt cta; long-form: see LONGFORM.md

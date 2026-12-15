@@ -21,10 +21,16 @@ since Shorts-feed watch time doesn't count toward it) and shows the depth that Y
      and show its most surprising number as a teaser within 10 s (no slow intro). If our last deep dive's biggest drop was in a
      particular kind of chapter (a list of numbers, a slow history part), don't build one like it again.
 
+   - **Long videos come from winning Shorts** (owner's go-ahead, 15 Dec 2026): expand the Short with the best stayed % and views that has no deep
+     dive yet, on the same question, so the Short can send people to it. In your message, remind the owner to set it as the Short's
+     "Related video" in YouTube Studio (the uploader can't), with both links.
+   - **Thumbnail**: our first deep dives got about 1.5% clicks. Promise one surprising thing in 3 words or fewer next to one huge number, and
+     don't repeat the title.
+
 1. **Topic**: first an open Issue labelled `idea` marked "Long-form" (oldest, or one dated this week; then comment the episode Issue link
    on it and close it), else this week's planned long-form question (the `L` line in `channel/sigma_script.json` dated today, or the newest one not yet in the
    LOG `Q` column; use its clip if it's in the bank),
-   else a request marked `long:` in `topics/requests.md`, else your own broad question. Prefer subjects the recent Shorts did well on
+   else (also before the planned `L` line whenever SIGMA is paused) a request marked `long:` in `topics/requests.md` (delete it once made), else your own broad question. Prefer subjects the recent Shorts did well on
    (TRACKER.md "Views 48h" column) and expand them.
    **Search first**: a new channel's long-form views come mostly from YouTube search, not the home feed. The question must be one
    people actually type: a specific "how / why / how much" about one thing ("How does India feed 140 crore people every day?",

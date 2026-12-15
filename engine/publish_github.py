@@ -28,6 +28,11 @@ def main():
     ep_dir = os.path.abspath(sys.argv[1].rstrip('/'))
     slot = sys.argv[sys.argv.index('--slot') + 1] if '--slot' in sys.argv else 'Manual'
     epj = os.path.join(ep_dir, 'episode.json'); EP = json.load(open(epj)); n = int(EP['ep'])
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import quality_gate
+    if not EP.get('github'):       # new episodes only; a re-publish of an existing one isn't blocked
+        bad = quality_gate.check(ep_dir)
+        if bad: raise SystemExit('QUALITY GATE: not published. Fix these and re-run:\n- ' + '\n- '.join(bad))
     vids = sorted(glob.glob(os.path.join(ep_dir, 'out', '*.mp4')), key=os.path.getmtime)
     txts = sorted(glob.glob(os.path.join(ep_dir, 'out', '*_upload.txt')), key=os.path.getmtime)
     if not vids: raise SystemExit('no mp4 in out/ — render first')

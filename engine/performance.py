@@ -18,6 +18,7 @@ usage: python3 engine/performance.py [--dry-run] [--force]   (--force ignores th
 Needs env YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN.
 """
 import datetime as dt, glob, json, os, re, statistics, sys
+from quality_gate import lane_of
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'research', 'performance')
@@ -76,7 +77,7 @@ def live_episodes():
         pub = dt.datetime.fromisoformat(u.get('publish_at') or u['published'].replace(' ', 'T') + '+05:30')
         n = int(E['ep']); meta = L.get(n, {})
         eps.append({'ep': n, 'video_id': u['video_id'], 'url': u.get('url'), 'title': E.get('title', ''), 'published': pub,
-                    'long': is_long(E), 'format': E.get('format') or meta.get('format', ''), 'category': meta.get('category', ''),
+                    'long': is_long(E), 'lane': lane_of(E), 'format': E.get('format') or meta.get('format', ''), 'category': meta.get('category', ''),
                     'chapters': (E.get('github') or {}).get('chapters') or [],
                     'guess': ((E.get('research') or {}).get('guess_test') or {}).get('most_people_guess', '')})
     return sorted(eps, key=lambda e: e['ep'])
@@ -154,6 +155,7 @@ def groups(rows, key):
 
 def render(D):
     rows = list(D['videos'].values())
+    for r in rows: r['lane'] = r.get('lane') or lane_of(r)
     pending = sorted([r for r in rows if not r['long'] and r.get('age_h', 0) >= MIN_AGE_H and r.get('complete') is False], key=lambda r: -r['ep'])
     S = sorted([r for r in rows if not r['long'] and r.get('age_h', 0) >= MIN_AGE_H and r.get('complete') is not False], key=lambda r: (r.get('stayed_pct') is None, -(r.get('stayed_pct') or 0), -r['views']))
     Lg = sorted([r for r in rows if r['long'] and r.get('age_h', 0) >= MIN_AGE_H], key=lambda r: -r['ep'])
@@ -168,7 +170,7 @@ def render(D):
     if S and D.get('mode') == 'analytics':
         recent = sorted(S, key=lambda r: -r['ep'])[:21]    # the last ~week of Shorts: what works with today's style
         L += ['## What to repeat and what to avoid (Shorts)', '', f'Groups use our latest {len(recent)} judged Shorts.', '']
-        for title, key in (('By format', 'format'), ('By category', 'category')):
+        for title, key in (('By lane', 'lane'), ('By format', 'format'), ('By category', 'category')):
             G = groups(recent, key)
             if G:
                 L += [f'**{title}** (median stayed % · median views · count · best one)', '']
@@ -228,7 +230,7 @@ def main():
         key = f"{e['ep']:02d}"; prev = D['videos'].get(key) or {}
         age_h = (NOW - e['published']).total_seconds() / 3600
         p = pub.get(e['video_id'], {})
-        row = {**prev, 'ep': e['ep'], 'title': e['title'], 'url': e['url'], 'long': e['long'], 'format': e['format'],
+        row = {**prev, 'ep': e['ep'], 'title': e['title'], 'url': e['url'], 'long': e['long'], 'lane': e['lane'], 'format': e['format'],
                'category': e['category'], 'guess': e['guess'], 'published': e['published'].isoformat(), 'age_h': round(age_h, 1),
                **{k: p[k] for k in ('views', 'likes', 'comments', 'secs') if k in p}}
         done = bool(prev.get('final'))
