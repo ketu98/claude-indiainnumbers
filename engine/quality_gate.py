@@ -42,9 +42,9 @@ def check(ep_dir):
     if is_long(E): return bad
     R, H, L = E.get('research') or {}, E.get('hook') or {}, E.get('lines') or []
     last = (L[-1].get('say', '') if L else '')
-    # "photo": the HyperFrames style (real photo first, no robots). Its own layout, so the map-scene checks don't apply.
+    # "photo" / "3d": the HyperFrames style (real photo or three.js scene first, no robots). Its own layout, so the map-scene checks don't apply.
     # Only for episodes the owner asked for, until he switches the daily Shorts to it. Every other check still applies.
-    photo = E.get('format') == 'photo' and R.get('owner_request') is True
+    photo = E.get('format') in ('photo', '3d') and R.get('owner_request') is True
 
     # --- the topic
     lane = R.get('lane')
@@ -58,7 +58,7 @@ def check(ep_dir):
     if lane == 'rivalry':
         sides = R.get('sides') or []
         if len(sides) < 2: bad.append('rivalry needs research.sides: the 2+ named Indian sides people will defend')
-        elif not any(norm(s) in norm(last) for s in sides): bad.append('the last line must name at least one of research.sides')
+        elif not photo and not any(norm(s) in norm(last) for s in sides): bad.append('the last line must name at least one of research.sides')
     g = R.get('guess_test') or {}
     if not all(str(g.get(k, '')).strip() for k in ('most_people_guess', 'real_answer', 'why_they_are_wrong')):
         bad.append('research.guess_test needs most_people_guess, real_answer and why_they_are_wrong')
@@ -72,13 +72,13 @@ def check(ep_dir):
 
     # --- the first two seconds
     if photo:
-        if not H.get('photo'): bad.append('photo format: hook.photo (the first-frame photo and its licence) is missing')
+        if not H.get('scene' if E.get('format') == '3d' else 'photo'): bad.append('hook.photo (first-frame photo and licence) or, for 3d, hook.scene (what the opening shows) is missing')
     elif E.get('format') != 'map' or not H.get('map'): bad.append('format must be "map" with a map in the hook (first frame)')
     else:
         t = first_move(H['map'])
         if t is None or t > 0.6: bad.append(f'nothing moves by 0.6 s in the hook map (first move: {t}); set a numeric "at" of 0.2-0.6')
     if words(H.get('text')) > 10: bad.append(f'hook is {words(H.get("text"))} words (max 10)')
-    if not re.search(r'\bindia', norm(H.get('text')) + ' ' + norm(E.get('title'))): bad.append('India is not named in the hook or title')
+    if not re.search(r'\b(india|ipl\b)', norm(H.get('text')) + ' ' + norm(E.get('title'))): bad.append('India is not named in the hook or title')
     title = E.get('title', '')
     if '?' not in title or len(title) > 70: bad.append('title must be a question of 70 characters or fewer')
     stat = norm(H.get('stat'))

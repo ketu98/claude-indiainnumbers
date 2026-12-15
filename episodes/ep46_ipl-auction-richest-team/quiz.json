@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Which team has the most money for the IPL 2027 auction?",
+  "options": [
+   "Mumbai",
+   "Chennai",
+   "Lucknow",
+   "Kolkata"
+  ],
+  "answer": 2,
+  "why": "Lucknow has ₹50.85 crore."
+ },
+ {
+  "q": "Which team has the least?",
+  "options": [
+   "Gujarat",
+   "Bengaluru",
+   "Punjab",
+   "Rajasthan"
+  ],
+  "answer": 0,
+  "why": "Gujarat has ₹9.05 crore."
+ },
+ {
+  "q": "How much do the defending champions, Bengaluru, have?",
+  "options": [
+   "₹9.05 crore",
+   "₹14.15 crore",
+   "₹28.05 crore",
+   "₹41.65 crore"
+  ],
+  "answer": 1,
+  "why": "Bengaluru has ₹14.15 crore."
+ },
+ {
+  "q": "Which team is second richest?",
+  "options": [
+   "Delhi",
+   "Hyderabad",
+   "Mumbai",
+   "Kolkata"
+  ],
+  "answer": 3,
+  "why": "Kolkata has ₹41.65 crore."
+ },
+ {
+  "q": "How much does Mumbai have?",
+  "options": [
+   "₹14.15 crore",
+   "₹30.25 crore",
+   "₹40.15 crore",
+   "₹50.85 crore"
+  ],
+  "answer": 1,
+  "why": "Mumbai has ₹30.25 crore."
+ },
+ {
+  "q": "Where is the IPL 2027 auction held?",
+  "options": [
+   "Mumbai",
+   "Abu Dhabi",
+   "Goa",
+   "Jeddah"
+  ],
+  "answer": 2,
+  "why": "It is in Goa on 16 December 2026."
+ },
+ {
+  "q": "Whose retirement added ₹3.40 crore to Lucknow's purse?",
+  "options": [
+   "Mitchell Marsh",
+   "Ben Stokes",
+   "Cameron Green",
+   "Trent Boult"
+  ],
+  "answer": 0,
+  "why": "Mitchell Marsh retired from the IPL days before the auction."
+ },
+ {
+  "q": "How much do all ten teams have together?",
+  "options": [
+   "₹105.30 crore",
+   "₹205.30 crore",
+   "₹305.30 crore",
+   "₹405.30 crore"
+  ],
+  "answer": 2,
+  "why": "The ten purses add up to ₹305.30 crore."
+ },
+ {
+  "q": "How much more does Lucknow have than Gujarat?",
+  "options": [
+   "₹9.20 crore",
+   "₹22.80 crore",
+   "₹41.80 crore",
+   "₹50.85 crore"
+  ],
+  "answer": 2,
+  "why": "50.85 minus 9.05 is 41.80."
+ },
+ {
+  "q": "How much does Chennai have?",
+  "options": [
+   "₹24.60 crore",
+   "₹28.05 crore",
+   "₹39.50 crore",
+   "₹41.65 crore"
+  ],
+  "answer": 1,
+  "why": "Chennai has ₹28.05 crore."
+ }
+]

@@ -1,0 +1,101 @@
+{
+ "ep": 46,
+ "slug": "ipl-auction-richest-team",
+ "format": "3d",
+ "topic": "Which IPL team has the most money for the 2027 auction?",
+ "research": {
+  "lane": "rivalry",
+  "owner_request": true,
+  "shape": "ranking",
+  "sides": [
+   "Lucknow Super Giants",
+   "Kolkata Knight Riders",
+   "Sunrisers Hyderabad",
+   "Delhi Capitals",
+   "Mumbai Indians",
+   "Chennai Super Kings",
+   "Rajasthan Royals",
+   "Punjab Kings",
+   "Royal Challengers Bengaluru",
+   "Gujarat Titans"
+  ],
+  "candidates": [
+   "IPL 2027 auction purses · guess Mumbai or Chennai · Lucknow 50.85 crore · WON: the auction is on 16 Dec, ten fan bases, a clear ranking",
+   "2026 India box-office record · lost: figures were a month old",
+   "India-US trade deal · lost: politics is off-limits"
+  ],
+  "guess_test": {
+   "most_people_guess": "Mumbai or Chennai, the most famous teams",
+   "real_answer": "Lucknow with 50.85 crore; Mumbai is 5th with 30.25 and Chennai 6th with 28.05",
+   "why_they_are_wrong": "The purse is what's left after paying retained players, so fame doesn't decide it"
+  },
+  "refs": [
+   "DARK MERIDIAN https://youtube.com/shorts/ZmqFLpM4QVU · viewers wait for their own state, here their own team",
+   "geoglobalman https://youtube.com/shorts/4bpZMaYfnzk · plain ranking question"
+  ],
+  "comment_bait": "who buys Ben Stokes?",
+  "ours": "HOT-TOPIC TEST: HyperFrames + three.js. 3D gavel and coins in the first second, poorest to richest. Compare with Ep 44 (photo opening) and Ep 43 (old map style)."
+ },
+ "hook": {
+  "text": "Is your IPL team broke?",
+  "stat": "₹50.85 crore",
+  "stat_label": "Lucknow's auction purse",
+  "scene": "3D auction gavel slams and gold coins fly out"
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "VEDA",
+   "say": "Gujarat has just nine crore. Bengaluru, the champions: only fourteen!"
+  },
+  {
+   "spk": "VEDA",
+   "say": "Punjab, Rajasthan, Chennai, Mumbai: twenty-five to thirty."
+  },
+  {
+   "spk": "VEDA",
+   "say": "Delhi, Hyderabad, Kolkata: around forty."
+  },
+  {
+   "spk": "VEDA",
+   "say": "And the richest? Lucknow! Over fifty crore!"
+  },
+  {
+   "spk": "VEDA",
+   "say": "So... who's buying Ben Stokes?"
+  }
+ ],
+ "title": "Is Your IPL Team Broke? 2027 Auction Money, Ranked 💰",
+ "description": "How much can each IPL team spend at the 2027 auction in Goa on 16 December?\n\n1. Lucknow Super Giants: ₹50.85 crore\n2. Kolkata Knight Riders: ₹41.65 crore\n3. Sunrisers Hyderabad: ₹40.15 crore\n4. Delhi Capitals: ₹39.50 crore\n5. Mumbai Indians: ₹30.25 crore\n6. Chennai Super Kings: ₹28.05 crore\n7. Rajasthan Royals: ₹27.05 crore\n8. Punjab Kings: ₹24.60 crore\n9. Royal Challengers Bengaluru: ₹14.15 crore\n10. Gujarat Titans: ₹9.05 crore\n\nFigures as reported on the evening of 15 December 2026, after the BCCI raised the Lucknow and Punjab purses. Who do you think buys Ben Stokes?\n\nNot affiliated with the IPL or any team.",
+ "hashtags": [
+  "#IPL2027",
+  "#IPLAuction",
+  "#IPL",
+  "#Cricket",
+  "#BenStokes"
+ ],
+ "youtube": {
+  "tags": [
+   "ipl 2027 auction",
+   "ipl auction 2027",
+   "ipl purse remaining",
+   "ipl 2027 purse",
+   "richest ipl team",
+   "lsg purse",
+   "rcb purse",
+   "csk purse",
+   "mi purse",
+   "ben stokes ipl 2027"
+  ]
+ },
+ "sources": [
+  {
+   "name": "Business Upturn: revised purses of all 10 teams (15 Dec 2026)",
+   "url": "https://businessupturn.com/sports/cricket/ipl/bcci-raises-lsg-and-punjab-kings-purses-before-ipl-2027-auction-after-player-withdrawals/"
+  },
+  {
+   "name": "NewsX: updated purses, Punjab 24.60 and Gujarat 9.05 crore",
+   "url": "https://www.newsx.com/sports/ipl-2027-auction-1-day-to-go-282-players-10-teams-massive-bidding-war-awaits-check-full-squads-purse-slots-live-streaming-details-and-all-you-need-to-know-299269/"
+  }
+ ]
+}
