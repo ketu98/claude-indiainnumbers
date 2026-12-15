@@ -1,0 +1,246 @@
+{
+ "ep": 47,
+ "slug": "state-most-forest",
+ "format": "map",
+ "topic": "Which Indian state has the most forest?",
+ "research": {
+  "lane": "rivalry",
+  "shape": "ranking",
+  "sides": [
+   "Madhya Pradesh",
+   "Arunachal",
+   "Chhattisgarh"
+  ],
+  "candidates": [
+   "Most forest by area · guess Kerala, Assam or Arunachal (green Northeast) · Madhya Pradesh 77,073 km², Arunachal 65,882, Chhattisgarh 55,812 (ISFR 2023, PIB) · WON: official numbers, wrong guess, famous green state finishes 2nd, two proud sides",
+   "Most mangoes · guess Maharashtra (Alphonso) · Uttar Pradesh 6,147 thousand t vs Andhra 4,986 (2024-25, Dataful) · lost: no verifiable Maharashtra figure, source is a secondary aggregator, and mango exports (Ep 28) was recent",
+   "Most bananas · guess Kerala or Tamil Nadu · Andhra Pradesh 5.68 mn t vs Maharashtra 4.96 (2022-23) · lost: only a news report for 2 states, no official table, year is old"
+  ],
+  "guess_test": {
+   "most_people_guess": "Kerala, Assam or Arunachal Pradesh (the famously green Northeast and Western Ghats)",
+   "real_answer": "Madhya Pradesh, 77,073 km² of forest cover (ISFR 2023); Arunachal 65,882 is second and Chhattisgarh 55,812 third",
+   "why_they_are_wrong": "People link forests with the green hills of the Northeast and Kerala; the biggest forest area is in central India's Madhya Pradesh, a big state with tiger reserves"
+  },
+  "refs": [
+   "geoglobalman 'Which State Is the Coldest in India?' https://youtube.com/shorts/4bpZMaYfnzk · 5.2M views, plain 'which state' question on India's map",
+   "FactFleet 'Top 5 Indian YouTubers and Their States!' https://youtube.com/shorts/0yjOT6CkWnI · 762K views, 0.077% comments, 32 s · state pride drives comments"
+  ],
+  "comment_bait": "people defend their own state ('Kerala is greener!', 'what about Mizoram by percentage?'); end on Madhya Pradesh vs Arunachal",
+  "ours": "Ep 24 recipe (49.6% stayed, 8.9K views): favourite knocked out at once, a rival rises, narrow winner, pick a side. Rivalry lane 45.9% stayed. Avoids easy-guess maps like Ep 21.",
+  "self_check": [
+   "a yes: the question fills the first frame and Arunachal lights up at 0.3 s",
+   "b yes: viewers guess Kerala or the Northeast",
+   "c yes: Madhya Pradesh first appears at about 10 s",
+   "d yes: Arunachal fans lose by about 11,000 km² and will argue percentage vs area"
+  ]
+ },
+ "hook": {
+  "text": "Which Indian state has the most forest?",
+  "lines": [
+   "Which Indian state",
+   "has the",
+   "most forest?"
+  ],
+  "stat": "77,073 km²",
+  "stat_label": "forest cover of Madhya Pradesh · ISFR 2023",
+  "map": {
+   "type": "map",
+   "view": "india",
+   "states": true,
+   "highlight": [
+    {
+     "id": "state:Arunachal Pradesh",
+     "color": [
+      120,
+      230,
+      140
+     ],
+     "at": 0.3,
+     "label": "Arunachal?",
+     "label_at": [
+      94.6,
+      29.6
+     ],
+     "size": 38
+    },
+    {
+     "id": "state:Kerala",
+     "color": [
+      255,
+      120,
+      170
+     ],
+     "at": 1.0,
+     "label": "Kerala?",
+     "label_at": [
+      74.6,
+      9.6
+     ],
+     "size": 38
+    }
+   ],
+   "cy": 985,
+   "zoom": 1.08
+  }
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "REGINALD",
+   "say": "Green Arunachal? Sixty-six thousand. Only second!",
+   "cap": "ARUNACHAL? 65,882 km². Only SECOND!",
+   "visual": {
+    "type": "map",
+    "states": true,
+    "view": "northeast",
+    "highlight": [
+     {
+      "id": "state:Arunachal Pradesh",
+      "color": [
+       120,
+       230,
+       140
+      ],
+      "at": 0
+     },
+     {
+      "id": "state:Arunachal Pradesh",
+      "color": [
+       120,
+       230,
+       140
+      ],
+      "at": "65,882",
+      "label": "Arunachal 65,882 km²",
+      "label_at": [
+       94.4,
+       28.9
+      ],
+      "size": 40
+     }
+    ]
+   }
+  },
+  {
+   "spk": "TARA",
+   "say": "Chhattisgarh: fifty-six thousand! But a central state beats both.",
+   "cap": "CHHATTISGARH: 55,812 km²! But a CENTRAL state beats both.",
+   "visual": {
+    "type": "map",
+    "states": true,
+    "view": {
+     "lon": 82.0,
+     "lat": 21.5,
+     "km": 1300
+    },
+    "highlight": [
+     {
+      "id": "state:Chhattisgarh",
+      "color": [
+       90,
+       200,
+       255
+      ],
+      "at": "CHHATTISGARH:",
+      "label": "Chhattisgarh 55,812 km²",
+      "label_at": [
+       82.0,
+       21.6
+      ],
+      "size": 42
+     }
+    ]
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Madhya Pradesh! Seventy-seven thousand! Madhya Pradesh or Arunachal?",
+   "cap": "MADHYA PRADESH! 77,073 km². Madhya Pradesh or ARUNACHAL?",
+   "visual": {
+    "type": "map",
+    "states": true,
+    "view": "india",
+    "highlight": [
+     {
+      "id": "state:Arunachal Pradesh",
+      "color": [
+       120,
+       230,
+       140
+      ],
+      "at": 0
+     },
+     {
+      "id": "state:Chhattisgarh",
+      "color": [
+       90,
+       200,
+       255
+      ],
+      "at": 0
+     },
+     {
+      "id": "state:Madhya Pradesh",
+      "color": [
+       255,
+       214,
+       120
+      ],
+      "at": "PRADESH!",
+      "label": "Madhya Pradesh",
+      "label_at": [
+       78.3,
+       23.6
+      ],
+      "size": 46
+     }
+    ],
+    "card": {
+     "kicker": "Most forest cover, Indian states · 2023",
+     "big": "77,073 km²",
+     "sub": "Arunachal 65,882 · Chhattisgarh 55,812",
+     "at": "seventy-seven",
+     "sub_at": "Arunachal",
+     "y": 330
+    }
+   }
+  }
+ ],
+ "title": "Which Indian State Has the Most Forest? 🌳",
+ "description": "Most people guess Kerala or the green Northeast. Not quite. In the India State of Forest Report 2023, Madhya Pradesh has the most forest cover of any state: 77,073 square kilometres. Arunachal Pradesh is second with 65,882 and Chhattisgarh third with 55,812. Counted as a share of its own area, Mizoram leads (85.34%). Madhya Pradesh or Arunachal: which one is greener?",
+ "hashtags": [
+  "#MadhyaPradesh",
+  "#Arunachal",
+  "#Forests",
+  "#Maps",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "which state has the most forest in india",
+   "forest cover india state wise",
+   "madhya pradesh forest",
+   "arunachal pradesh forest",
+   "india state of forest report 2023",
+   "indian states compared",
+   "india forest facts",
+   "greenest state in india",
+   "chhattisgarh forest",
+   "india map facts"
+  ]
+ },
+ "sources": [
+  {
+   "name": "PIB, MoEFCC: India State of Forest Report 2023 released (21 Dec 2024): forest cover MP 77,073 km², Arunachal 65,882, Chhattisgarh 55,812; Mizoram 85.34% of its area; India 7,15,343 km² (21.76%)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2086742"
+  },
+  {
+   "name": "Forest Survey of India: India State of Forest Report 2023 (full report)",
+   "url": "https://fsi.nic.in/forest-report-2023"
+  },
+  {
+   "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
+   "url": "https://github.com/datameet/maps"
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Which state has the most forest cover by area (ISFR 2023)?",
+  "options": [
+   "Kerala",
+   "Madhya Pradesh",
+   "Assam",
+   "Arunachal Pradesh"
+  ],
+  "answer": 1,
+  "why": "Madhya Pradesh has 77,073 km² of forest cover."
+ },
+ {
+  "q": "What is Arunachal Pradesh's forest cover?",
+  "options": [
+   "77,073 km²",
+   "55,812 km²",
+   "65,882 km²",
+   "85,724 km²"
+  ],
+  "answer": 2,
+  "why": "Arunachal Pradesh has 65,882 km², second among states."
+ },
+ {
+  "q": "Which state is third by forest cover area?",
+  "options": [
+   "Chhattisgarh",
+   "Odisha",
+   "Maharashtra",
+   "Mizoram"
+  ],
+  "answer": 0,
+  "why": "Chhattisgarh has 55,812 km²."
+ },
+ {
+  "q": "Which state leads by forest cover as a share of its own area?",
+  "options": [
+   "Madhya Pradesh",
+   "Arunachal Pradesh",
+   "Mizoram",
+   "Chhattisgarh"
+  ],
+  "answer": 2,
+  "why": "Mizoram has 85.34% of its area under forest cover (Lakshadweep, a union territory, is higher at 91.33%)."
+ },
+ {
+  "q": "What share of India's area is forest cover?",
+  "options": [
+   "10.5%",
+   "21.76%",
+   "33%",
+   "41.2%"
+  ],
+  "answer": 1,
+  "why": "Forest cover is 7,15,343 km², or 21.76%."
+ },
+ {
+  "q": "What share of India's area is forest plus tree cover?",
+  "options": [
+   "25.17%",
+   "15.3%",
+   "40%",
+   "3.41%"
+  ],
+  "answer": 0,
+  "why": "Forest and tree cover total 8,27,357 km², or 25.17%."
+ },
+ {
+  "q": "How much did forest cover grow between 2021 and 2023?",
+  "options": [
+   "156 km²",
+   "1,560 km²",
+   "15,600 km²",
+   "16 km²"
+  ],
+  "answer": 0,
+  "why": "Forest cover rose by 156 km²."
+ },
+ {
+  "q": "Which state is third in forest plus tree cover?",
+  "options": [
+   "Chhattisgarh",
+   "Maharashtra",
+   "Odisha",
+   "Karnataka"
+  ],
+  "answer": 1,
+  "why": "Maharashtra has 65,383 km² of forest and tree cover."
+ },
+ {
+  "q": "How many states and union territories have more than 33% forest cover?",
+  "options": [
+   "8",
+   "12",
+   "19",
+   "28"
+  ],
+  "answer": 2,
+  "why": "Nineteen states and UTs are above 33%."
+ },
+ {
+  "q": "What is Madhya Pradesh's forest plus tree cover?",
+  "options": [
+   "85,724 km²",
+   "67,083 km²",
+   "77,073 km²",
+   "65,383 km²"
+  ],
+  "answer": 0,
+  "why": "Madhya Pradesh has 85,724 km² of forest and tree cover."
+ }
+]

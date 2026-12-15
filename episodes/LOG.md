@@ -48,3 +48,4 @@
 | 44 | 2026-12-15 | nature | photo | short | - | - | Which Indian state has the most tigers? | Which Indian State Has the Most Bengal Tigers? 🐯 |
 | 45 | 2026-12-15 | geography | map | short | - | - | Is Kanyakumari closer to Delhi or to Indonesia? | Is India's Kanyakumari Closer to Delhi or Indonesia? 🗺️ |
 | 46 | 2026-12-15 | cricket | 3d | short | - | - | Which IPL team has the most money for the 2027 auction? | Is Your IPL Team Broke? 2027 Auction Money, Ranked 💰 |
+| 47 | 2026-12-16 | nature | map | short | - | - | Which Indian state has the most forest? | Which Indian State Has the Most Forest? 🌳 |
