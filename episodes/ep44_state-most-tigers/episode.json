@@ -104,5 +104,26 @@
   "slot": "Manual",
   "voice": "VEDA",
   "kind": "short"
+ },
+ "upload": {
+  "video_id": "IZTUlH4Sgq8",
+  "url": "https://youtube.com/shorts/IZTUlH4Sgq8",
+  "video_file": "2026-12-15_12-52_ep44_state-most-tigers_veda.mp4",
+  "slot": null,
+  "slot_mode": "now",
+  "uploaded": "2026-12-15 12:53",
+  "publish_at": "2026-12-15T12:53+05:30",
+  "title": "Which Indian State Has the Most Bengal Tigers? 🐯",
+  "hashtags": [
+   "#Tiger",
+   "#BengalTiger",
+   "#MadhyaPradesh",
+   "#Shorts",
+   "#Wildlife",
+   "#India",
+   "#IndiaInNumbers"
+  ],
+  "error": null,
+  "published": "2026-12-15 12:53"
  }
 }
