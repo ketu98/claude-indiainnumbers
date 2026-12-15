@@ -97,5 +97,15 @@
    "name": "NewsX: updated purses, Punjab 24.60 and Gujarat 9.05 crore",
    "url": "https://www.newsx.com/sports/ipl-2027-auction-1-day-to-go-282-players-10-teams-massive-bidding-war-awaits-check-full-squads-purse-slots-live-streaming-details-and-all-you-need-to-know-299269/"
   }
- ]
+ ],
+ "github": {
+  "issue": 47,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-15_20-13_ep46_ipl-auction-richest-team_veda.mp4",
+  "video_file": "2026-12-15_20-13_ep46_ipl-auction-richest-team_veda.mp4",
+  "path": "videos/2026-12/2026-12-15_20-13_ep46_ipl-auction-richest-team_veda.mp4",
+  "made": "2026-12-15 20:13",
+  "slot": "Manual",
+  "voice": "VEDA",
+  "kind": "short"
+ }
 }
