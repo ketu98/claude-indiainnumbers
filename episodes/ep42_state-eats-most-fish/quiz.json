@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Which Indian state eats the most fish per person (2024-25)?",
+  "options": [
+   "Kerala",
+   "Tripura",
+   "West Bengal",
+   "Odisha"
+  ],
+  "answer": 1,
+  "why": "Tripura leads the states with 28.51 kg per person a year."
+ },
+ {
+  "q": "How much fish does a person in Tripura eat in a year, on average?",
+  "options": [
+   "12.5 kg",
+   "19.4 kg",
+   "28.5 kg",
+   "113 kg"
+  ],
+  "answer": 2,
+  "why": "The 2024-25 figure is 28.51 kg."
+ },
+ {
+  "q": "Which state is second?",
+  "options": [
+   "Kerala",
+   "Odisha",
+   "Chhattisgarh",
+   "West Bengal"
+  ],
+  "answer": 0,
+  "why": "Kerala follows with 27.07 kg per person."
+ },
+ {
+  "q": "Which landlocked state is just ahead of West Bengal?",
+  "options": [
+   "Bihar",
+   "Jharkhand",
+   "Telangana",
+   "Chhattisgarh"
+  ],
+  "answer": 3,
+  "why": "Chhattisgarh eats 19.80 kg per person, against 19.36 kg in West Bengal."
+ },
+ {
+  "q": "Where does West Bengal stand among the states?",
+  "options": [
+   "First",
+   "Second",
+   "Fourth",
+   "Tenth"
+  ],
+  "answer": 2,
+  "why": "West Bengal is fourth with 19.36 kg."
+ },
+ {
+  "q": "What is unusual about Tripura's first place?",
+  "options": [
+   "It has no sea coast",
+   "It is India's largest state",
+   "It is an island",
+   "It banned fishing"
+  ],
+  "answer": 0,
+  "why": "Tripura is landlocked, yet it leads with 28.51 kg."
+ },
+ {
+  "q": "How big is the gap between Tripura and Kerala?",
+  "options": [
+   "About 0.1 kg",
+   "About 1.4 kg",
+   "About 8 kg",
+   "About 15 kg"
+  ],
+  "answer": 1,
+  "why": "28.51 minus 27.07 is 1.44 kg."
+ },
+ {
+  "q": "What share of Tripura's people eat fish, according to the 2024 study?",
+  "options": [
+   "53.5%",
+   "72.1%",
+   "85%",
+   "99.35%"
+  ],
+  "answer": 3,
+  "why": "The WorldFish and ICAR study put it at 99.35%."
+ },
+ {
+  "q": "Which state has the highest share of people eating fish every day?",
+  "options": [
+   "Tripura",
+   "Kerala",
+   "West Bengal",
+   "Assam"
+  ],
+  "answer": 1,
+  "why": "In Kerala, 53.5% of people ate fish daily."
+ },
+ {
+  "q": "Why are the Andaman and Nicobar Islands not first in this list?",
+  "options": [
+   "They eat no fish",
+   "Their data is missing",
+   "They export it all",
+   "They are a union territory, not a state"
+  ],
+  "answer": 3,
+  "why": "They eat about 113 kg per person, but this ranking covers states only."
+ }
+]

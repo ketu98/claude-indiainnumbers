@@ -1,0 +1,276 @@
+{
+ "ep": 42,
+ "slug": "state-eats-most-fish",
+ "format": "map",
+ "topic": "Which Indian state eats the most fish per person?",
+ "research": {
+  "lane": "rivalry",
+  "shape": "ranking",
+  "sides": [
+   "Bengal",
+   "Kerala",
+   "Tripura"
+  ],
+  "candidates": [
+   "Most fish per person · guess West Bengal or Kerala · Tripura 28.51 kg, Kerala 27.07, West Bengal only 4th · WON: two huge proud sides, the winner has no coast, margin under 1.5 kg",
+   "Second most spoken language · guess Tamil or Telugu · Bengali 9.72 crore (Census 2011) · lost: data is 15 years old and culture was the last category",
+   "Most tigers · guess West Bengal · Madhya Pradesh 785 (2022) · lost: 'Tiger State' is well known, and a new count is due in 2027"
+  ],
+  "guess_test": {
+   "most_people_guess": "West Bengal or Kerala, the two famous fish-loving states",
+   "real_answer": "Tripura, 28.51 kg per person in 2024-25; Kerala 27.07; West Bengal 4th among states with 19.36, behind Chhattisgarh 19.80",
+   "why_they_are_wrong": "People connect fish with the coast; Tripura is landlocked and lives on river and pond fish"
+  },
+  "refs": [
+   "DARK MERIDIAN 'Indian Army me sabse zyada jawan kahan se' https://youtube.com/shorts/ZmqFLpM4QVU · 3.7M, 2.23% likes, 0.171% comments · state vs state, viewers wait for their own state",
+   "geoglobalman 'Which State Is the Coldest in India?' https://youtube.com/shorts/4bpZMaYfnzk · 5.1M · plain 'which state' question on a map"
+  ],
+  "comment_bait": "people defend their own state and cuisine; end on Bengal vs Kerala fish curry",
+  "ours": "Ep 24 recipe (49.5% stayed, 8.9K views): favourite knocked out at once, rival rises, narrow winner, pick a side. Avoids Ep 21's easy-to-guess food map (42%).",
+  "self_check": [
+   "a yes: the question fills the first frame and Bengal lights up at 0.3 s",
+   "b yes: Bengal and Kerala are the two states everyone names",
+   "c yes: Tripura first appears at about 11 s",
+   "d yes: Bengal finishes 4th and Kerala loses by under 1.5 kg"
+  ]
+ },
+ "hook": {
+  "text": "Which Indian state eats the most fish?",
+  "lines": [
+   "Which Indian state",
+   "eats the",
+   "most fish?"
+  ],
+  "stat": "28.5 kg",
+  "stat_label": "fish per person a year in Tripura · 2024-25",
+  "map": {
+   "type": "map",
+   "view": "india",
+   "states": true,
+   "highlight": [
+    {
+     "id": "state:West Bengal",
+     "color": [
+      255,
+      120,
+      170
+     ],
+     "at": 0.3,
+     "label": "Bengal?",
+     "label_at": [
+      87.2,
+      20.6
+     ],
+     "size": 38
+    },
+    {
+     "id": "state:Kerala",
+     "color": [
+      120,
+      230,
+      140
+     ],
+     "at": 1.0,
+     "label": "Kerala?",
+     "label_at": [
+      74.6,
+      9.6
+     ],
+     "size": 38
+    }
+   ],
+   "cy": 985,
+   "zoom": 1.08
+  }
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "REGINALD",
+   "say": "West Bengal? Nineteen kilos. Even landlocked Chhattisgarh eats more!",
+   "cap": "WEST BENGAL? 19 kg. Even landlocked CHHATTISGARH eats more!",
+   "visual": {
+    "type": "map",
+    "states": true,
+    "cy": 680,
+    "view": {
+     "lon": 84.6,
+     "lat": 22.6,
+     "km": 1500
+    },
+    "highlight": [
+     {
+      "id": "state:West Bengal",
+      "color": [
+       255,
+       120,
+       170
+      ],
+      "at": 0
+     },
+     {
+      "id": "state:West Bengal",
+      "color": [
+       255,
+       120,
+       170
+      ],
+      "at": "19",
+      "label": "Bengal 19.4 kg",
+      "label_at": [
+       87.6,
+       24.9
+      ],
+      "size": 44
+     },
+     {
+      "id": "state:Chhattisgarh",
+      "color": [
+       90,
+       200,
+       255
+      ],
+      "at": "CHHATTISGARH",
+      "label": "Chhattisgarh 19.8 kg",
+      "label_at": [
+       82.0,
+       20.6
+      ],
+      "size": 44
+     }
+    ]
+   }
+  },
+  {
+   "spk": "TARA",
+   "say": "Kerala? Twenty-seven kilos! But one state still beats it.",
+   "cap": "KERALA? 27 kg! But ONE state still beats it.",
+   "visual": {
+    "type": "map",
+    "states": true,
+    "cy": 680,
+    "view": {
+     "lon": 77.4,
+     "lat": 11.4,
+     "km": 1250
+    },
+    "highlight": [
+     {
+      "id": "state:Kerala",
+      "color": [
+       120,
+       230,
+       140
+      ],
+      "at": 0
+     },
+     {
+      "id": "state:Kerala",
+      "color": [
+       120,
+       230,
+       140
+      ],
+      "at": "27",
+      "label": "Kerala 27.1 kg",
+      "label_at": [
+       76.4,
+       10.4
+      ],
+      "size": 50
+     }
+    ]
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Tripura! Twenty-eight and a half, with no coast! Bengal or Kerala: whose curry wins?",
+   "cap": "TRIPURA! 28.5 kg, with NO coast! Bengal or Kerala: whose curry wins?",
+   "visual": {
+    "type": "map",
+    "states": true,
+    "cy": 760,
+    "view": {
+     "lon": 90.7,
+     "lat": 23.8,
+     "km": 760
+    },
+    "highlight": [
+     {
+      "id": "state:West Bengal",
+      "color": [
+       255,
+       120,
+       170
+      ],
+      "at": 0
+     },
+     {
+      "id": "state:Tripura",
+      "color": [
+       255,
+       214,
+       120
+      ],
+      "at": "TRIPURA!",
+      "label": "Tripura",
+      "label_at": [
+       90.5,
+       22.95
+      ],
+      "size": 50
+     }
+    ],
+    "card": {
+     "kicker": "Most fish per person, Indian states",
+     "big": "28.5 kg",
+     "sub": "Kerala 27.1 · Bengal 19.4 (2024-25)",
+     "at": "28.5",
+     "sub_at": "NO",
+     "y": 330
+    }
+   }
+  }
+ ],
+ "title": "Which Indian State Eats the Most Fish? 🐟",
+ "description": "Most people say West Bengal or Kerala. Both are wrong. Tripura, which has no coastline, eats the most fish per person of any Indian state: 28.51 kg a year in 2024-25 (provisional). Kerala is just behind with 27.07 kg, while West Bengal is fourth with 19.36 kg, after landlocked Chhattisgarh (19.80 kg). Union territories are not counted here: the Andaman and Nicobar Islands eat even more. Bengal or Kerala: whose fish curry wins?",
+ "hashtags": [
+  "#Tripura",
+  "#Kerala",
+  "#WestBengal",
+  "#FishCurry",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "which state eats most fish in india",
+   "fish consumption in india state wise",
+   "tripura fish",
+   "kerala fish curry",
+   "bengali fish curry",
+   "west bengal vs kerala",
+   "india food map",
+   "indian states compared",
+   "india facts map",
+   "per capita fish consumption india"
+  ]
+ },
+ "sources": [
+  {
+   "name": "Department of Fisheries, Government of India: Handbook on Fisheries Statistics 2025, Table 3.3",
+   "url": "https://www.dof.gov.in/static/uploads/2026/05/ed7bc7e6cab04413cde70999596c9fe2.pdf"
+  },
+  {
+   "name": "Fisheries India: per-capita figures for 2024-25 from the Handbook (Nov 2026)",
+   "url": "https://fisheriesindia.com/2026/11/8-in-10-fish-sold-fresh-where-indias-catch-goes.html"
+  },
+  {
+   "name": "WorldFish and ICAR: Tripura has India's highest share of fish eaters (Feb 2024)",
+   "url": "https://www.worldfishcenter.org/press-release/tripura-reigns-supreme-indias-fish-consumption-league-new-study-shows"
+  },
+  {
+   "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
+   "url": "https://github.com/datameet/maps"
+  }
+ ]
+}

@@ -43,3 +43,4 @@
 | 39 | 2026-12-14 | geography | long | long | - | - | How big is India, really? | How Big Is India? Its True Size vs Europe, USA & China 🗺️ |
 | 40 | 2026-12-14 | cities | map | short | - | - | Is Port Blair closer to Chennai or to Bangkok? | Is Port Blair Closer to Chennai or to Bangkok? 🗺️ |
 | 41 | 2026-12-15 | culture | map | short | - | - | Which Indian state has the most UNESCO World Heritage Sites? | Which Indian State Has the Most World Heritage Sites? 🗺️ |
+| 42 | 2026-12-15 | food | map | short | - | - | Which Indian state eats the most fish per person? | Which Indian State Eats the Most Fish? 🐟 |

@@ -8,7 +8,6 @@ Keep every matchup friendly: things people are proud of, never "worst" lists, an
 - Which Indian language has the most speakers after Hindi? (guess: Tamil or Telugu · check Bengali, Marathi · Census 2011 language tables)
 - Howrah or Mumbai CSMT: which is India's busiest railway station? (check platforms, trains and passengers a day · Indian Railways)
 - Which city has India's longest metro after Delhi? (guess: Mumbai · check Bengaluru, Hyderabad · metro operators, MoHUA)
-- Which Indian state eats the most fish per person? (guess: Kerala or West Bengal · check Tripura, Goa · Dept of Fisheries, NSS)
 - Which state grows the most spices? (guess: Kerala · check Madhya Pradesh, Gujarat · Spices Board)
 - Which state grows the most mangoes? (guess: Maharashtra for Alphonso · check Uttar Pradesh, Andhra Pradesh · agriculture ministry)
 - Which state grows the most rice? (guess: West Bengal or Punjab · check Telangana, Uttar Pradesh · agriculture ministry)

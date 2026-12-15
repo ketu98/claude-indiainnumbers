@@ -1,0 +1,14 @@
+TITLE
+Which Indian State Eats the Most Fish? 🐟
+
+DESCRIPTION
+Most people say West Bengal or Kerala. Both are wrong. Tripura, which has no coastline, eats the most fish per person of any Indian state: 28.51 kg a year in 2024-25 (provisional). Kerala is just behind with 27.07 kg, while West Bengal is fourth with 19.36 kg, after landlocked Chhattisgarh (19.80 kg). Union territories are not counted here: the Andaman and Nicobar Islands eat even more. Bengal or Kerala: whose fish curry wins?
+
+Source: Department of Fisheries, Government of India: Handbook on Fisheries Statistics 2025, Table 3.3 — https://www.dof.gov.in/static/uploads/2026/05/ed7bc7e6cab04413cde70999596c9fe2.pdf
+Source: Fisheries India: per-capita figures for 2024-25 from the Handbook (Nov 2026) — https://fisheriesindia.com/2026/11/8-in-10-fish-sold-fresh-where-indias-catch-goes.html
+Source: WorldFish and ICAR: Tripura has India's highest share of fish eaters (Feb 2024) — https://www.worldfishcenter.org/press-release/tripura-reigns-supreme-indias-fish-consumption-league-new-study-shows
+Source: Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0) — https://github.com/datameet/maps
+#Tripura #Kerala #WestBengal #FishCurry #India
+
+HOOK LINE
+"Which Indian state eats the most fish?"
