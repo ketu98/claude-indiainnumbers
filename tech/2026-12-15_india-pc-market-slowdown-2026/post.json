@@ -1,0 +1,136 @@
+{
+ "slug": "india-pc-market-slowdown-2026",
+ "title": "Why are Indians buying fewer laptops and PCs in 2026?",
+ "date": "2026-12-15",
+ "topic": "computers",
+ "charts": [
+  {
+   "type": "vs",
+   "title": "PCs shipped in India, July–September",
+   "subtitle": "million units · IDC",
+   "a": [
+    "Q3 2025",
+    4.99
+   ],
+   "b": [
+    "Q3 2026",
+    4.54
+   ],
+   "unit": " M",
+   "decimals": 2,
+   "highlight": "b",
+   "pill": {
+    "text": "-8.9% in a year"
+   }
+  },
+  {
+   "type": "vs",
+   "title": "Consumer vs business PC shipments, Q3 2026 growth",
+   "subtitle": "% change on a year earlier · IDC",
+   "a": [
+    "Consumer",
+    -16.3
+   ],
+   "b": [
+    "Commercial",
+    0.4
+   ],
+   "unit": "%",
+   "decimals": 1,
+   "highlight": "a"
+  },
+  {
+   "type": "bars",
+   "title": "PC vendors in India · Q3 2026",
+   "subtitle": "% of units shipped · IDC",
+   "unit": "%",
+   "decimals": 1,
+   "items": [
+    [
+     "HP",
+     25.1
+    ],
+    [
+     "Lenovo",
+     20.2
+    ],
+    [
+     "Acer Group",
+     14.3
+    ],
+    [
+     "Dell",
+     13.7
+    ],
+    [
+     "ASUS",
+     11.0
+    ]
+   ],
+   "highlight": 0
+  },
+  {
+   "type": "fact",
+   "kicker": "Notebooks above US$1,000 (about ₹92,700) · Q3 2026 · IDC",
+   "big": "+70.3%",
+   "lines": [
+    {
+     "text": "AI notebooks: +82.3%"
+    },
+    {
+     "text": "Overall market: -8.9%"
+    }
+   ]
+  },
+  {
+   "type": "bigstat",
+   "value": 22,
+   "suffix": "%",
+   "label": "fall Omdia forecasts for India's PC market in the second half of 2026",
+   "then": {
+    "text": "Omdia, 1 October 2026 (forecast)"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "IDC — India's PC market declines 8.9% YoY in 3Q 2026 (14 Dec 2026)",
+   "url": "https://www.idc.com/resource-center/blog/india-pc-market-decline-3q-2026/"
+  },
+  {
+   "name": "Omdia — India's PC market growth set to reverse with 22% decline forecast in 2H26 (1 Oct 2026)",
+   "url": "https://omdia.tech.informa.com/pr/2026/sep/indias-pc-market-growth-set-to-reverse-with-22percent-decline-forecast-in-2h26"
+  },
+  {
+   "name": "Omdia — Global PC shipments fall 21% in 3Q26 (9 Oct 2026)",
+   "url": "https://omdia.tech.informa.com/pr/2026/oct/global-pc-shipments-fall-21percent-in-3q26-as-pull-forward-demand-subsides"
+  },
+  {
+   "name": "Digital Citizen — Global PC shipments fall more than 20 percent in Q3 2026 (9 Oct 2026)",
+   "url": "https://www.digitalcitizen.life/global-pc-shipments-fall-more-than-20-percent-in-q3-2026-as-hp-and-lenovo-take-heavy-hits/"
+  },
+  {
+   "name": "Deccan Herald / PTI — Rupee falls 15 paise to close at 92.73 (11 Dec 2026)",
+   "url": "https://www.deccanherald.com/business/rupee-falls-15-paise-to-close-at-9273-against-us-dollar-4249713"
+  }
+ ],
+ "hero": {
+  "big": "−8.9%",
+  "label": "fewer PCs shipped in India, July–September 2026 vs a year earlier (IDC)"
+ },
+ "flow": {
+  "title": "Why India's PC market turned down",
+  "steps": [
+   "Memory and component prices rise in 2026",
+   "Buyers and dealers stock up early to beat price rises",
+   "Dealer shelves fill and stock stops moving",
+   "Households delay purchases at higher prices",
+   "Consumer shipments fall 16.3% while premium laptops grow"
+  ]
+ },
+ "photos": [
+  "laptop computer shop India",
+  "laptop on desk",
+  "desktop computer office India"
+ ]
+}

@@ -1,0 +1,112 @@
+[
+ {
+  "q": "How much did India's PC shipments fall in July–September 2026 (IDC)?",
+  "options": [
+   "16.3%",
+   "3.2%",
+   "22%",
+   "8.9%"
+  ],
+  "answer": 3,
+  "why": "IDC: down 8.9% to 4.5 million units."
+ },
+ {
+  "q": "How much did consumer PC shipments fall in Q3 2026?",
+  "options": [
+   "0.4%",
+   "8.9%",
+   "16.3%",
+   "20.1%"
+  ],
+  "answer": 2,
+  "why": "Consumer shipments fell 16.3% to 2.3 million."
+ },
+ {
+  "q": "What happened to commercial (business) PC shipments?",
+  "options": [
+   "Fell 15%",
+   "Rose 0.4%",
+   "Rose 16%",
+   "Fell 8.9%"
+  ],
+  "answer": 1,
+  "why": "Commercial grew a marginal 0.4% to 2.2 million."
+ },
+ {
+  "q": "Which vendor had the largest share in India in Q3 2026?",
+  "options": [
+   "Lenovo",
+   "Dell",
+   "HP",
+   "ASUS"
+  ],
+  "answer": 2,
+  "why": "HP led with 25.1% (1.14 million units), though its shipments fell 13.6%."
+ },
+ {
+  "q": "Which major vendor grew shipments in Q3 2026?",
+  "options": [
+   "Lenovo",
+   "Dell",
+   "Acer Group",
+   "HP"
+  ],
+  "answer": 0,
+  "why": "Lenovo grew 3.1% to 919 thousand units."
+ },
+ {
+  "q": "How much did notebooks above US$1,000 grow, according to IDC?",
+  "options": [
+   "7.3%",
+   "15.1%",
+   "43.8%",
+   "70.3%"
+  ],
+  "answer": 3,
+  "why": "Premium notebooks grew 70.3% while the market shrank."
+ },
+ {
+  "q": "What did Omdia forecast for India's PC market in the second half of 2026?",
+  "options": [
+   "A 14% rise",
+   "A 2.6% rise",
+   "No change",
+   "A 22% decline"
+  ],
+  "answer": 3,
+  "why": "Omdia forecast a 22% decline in 2H26."
+ },
+ {
+  "q": "How much did the global PC market fall in Q3 2026 according to IDC?",
+  "options": [
+   "20.1%",
+   "8.9%",
+   "2.6%",
+   "7%"
+  ],
+  "answer": 0,
+  "why": "IDC estimated a 20.1% fall; Omdia said 21.2%."
+ },
+ {
+  "q": "Which statement about why demand fell matches the article?",
+  "options": [
+   "Windows 10 support ended",
+   "Fewer people need laptops",
+   "Dealer stocking reached saturation as prices rose",
+   "Import duties were doubled"
+  ],
+  "answer": 2,
+  "why": "IDC cites rising prices and channel stocking that reached saturation."
+ },
+ {
+  "q": "What does Omdia expect for India's full-year 2026 PC market?",
+  "options": [
+   "20 million units, up 10%",
+   "15.4 million units, down 2.6%",
+   "4.1 million units, up 14%",
+   "9 million units, down 22%"
+  ],
+  "answer": 1,
+  "why": "Omdia expects 15.4 million units in 2026, down 2.6% from 2025."
+ }
+]
