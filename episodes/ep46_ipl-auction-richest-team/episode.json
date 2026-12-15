@@ -107,5 +107,26 @@
   "slot": "Manual",
   "voice": "VEDA",
   "kind": "short"
+ },
+ "upload": {
+  "video_id": "Y1AamDlKlTs",
+  "url": "https://youtube.com/shorts/Y1AamDlKlTs",
+  "video_file": "2026-12-15_20-13_ep46_ipl-auction-richest-team_veda.mp4",
+  "slot": null,
+  "slot_mode": "now",
+  "uploaded": "2026-12-15 20:16",
+  "publish_at": "2026-12-15T20:16+05:30",
+  "title": "Is Your IPL Team Broke? 2027 Auction Money, Ranked 💰",
+  "hashtags": [
+   "#IPL2027",
+   "#IPLAuction",
+   "#IPL",
+   "#Shorts",
+   "#Cricket",
+   "#BenStokes",
+   "#IndiaInNumbers"
+  ],
+  "error": null,
+  "published": "2026-12-15 20:16"
  }
 }
