@@ -1,0 +1,112 @@
+[
+ {
+  "q": "What is India's revised coastline length (2025)?",
+  "options": [
+   "11,098.81 km",
+   "7,516.6 km",
+   "9,200 km",
+   "6,100 km"
+  ],
+  "answer": 0,
+  "why": "The revised figure is 11,098.81 km."
+ },
+ {
+  "q": "What was the older coastline figure used since the 1970s?",
+  "options": [
+   "5,422.6 km",
+   "7,516.6 km",
+   "8,118 km",
+   "11,084.5 km"
+  ],
+  "answer": 1,
+  "why": "The old figure was 7,516.6 km."
+ },
+ {
+  "q": "Which state has the longest coastline among the states?",
+  "options": [
+   "Tamil Nadu",
+   "Andhra Pradesh",
+   "Gujarat",
+   "Maharashtra"
+  ],
+  "answer": 2,
+  "why": "Gujarat has 2,340.62 km."
+ },
+ {
+  "q": "Which territory has the longest coastline of all states and UTs?",
+  "options": [
+   "Lakshadweep",
+   "Puducherry",
+   "Daman and Diu",
+   "Andaman and Nicobar Islands"
+  ],
+  "answer": 3,
+  "why": "The Andaman and Nicobar Islands have 3,083.50 km."
+ },
+ {
+  "q": "Which state moved to second place among mainland states after the revision?",
+  "options": [
+   "Tamil Nadu",
+   "Kerala",
+   "Odisha",
+   "Karnataka"
+  ],
+  "answer": 0,
+  "why": "Tamil Nadu (1,068.69 km) overtook Andhra Pradesh (1,053.07 km)."
+ },
+ {
+  "q": "Which state's coastline grew about 4.6 times?",
+  "options": [
+   "Goa",
+   "West Bengal",
+   "Kerala",
+   "Karnataka"
+  ],
+  "answer": 1,
+  "why": "West Bengal went from 157.5 km to 721.02 km."
+ },
+ {
+  "q": "Why did the measured length grow?",
+  "options": [
+   "The sea receded",
+   "New land was reclaimed",
+   "Larger-scale maps capture more detail",
+   "Borders changed"
+  ],
+  "answer": 2,
+  "why": "Higher-scale data shows bays, inlets and island shores that older maps smoothed out."
+ },
+ {
+  "q": "How many offshore islands and islets were counted in the new measurement?",
+  "options": [
+   "239",
+   "1,059",
+   "3,500",
+   "1,298"
+  ],
+  "answer": 3,
+  "why": "1,059 islands plus 239 islets make 1,298."
+ },
+ {
+  "q": "How many coastal states and Union Territories does India have?",
+  "options": [
+   "13",
+   "9",
+   "11",
+   "15"
+  ],
+  "answer": 0,
+  "why": "Nine states and four Union Territories make 13."
+ },
+ {
+  "q": "Which line is used to measure the coastline?",
+  "options": [
+   "Low-Water Line",
+   "High-Water Line",
+   "Baseline of EEZ",
+   "Contour line"
+  ],
+  "answer": 1,
+  "why": "The coastline is measured at the High-Water Line."
+ }
+]

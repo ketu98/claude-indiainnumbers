@@ -1,0 +1,99 @@
+{
+ "slug": "how-long-is-indias-coastline",
+ "title": "How long is India's coastline?",
+ "date": "2026-12-15",
+ "category": "geography",
+ "topic": "coastline",
+ "charts": [
+  {
+   "type": "bigstat",
+   "value": 11098.81,
+   "decimals": 2,
+   "label": "km: India's coastline, revised 2025",
+   "then": {
+    "text": "Old figure 7,516.6 km · Ministry of Earth Sciences / PIB"
+   }
+  },
+  {
+   "type": "vs",
+   "title": "India's coastline: old vs revised",
+   "subtitle": "km · Rajya Sabha reply and PIB, 4 Dec 2025",
+   "a": [
+    "Old (1970s)",
+    7516.6
+   ],
+   "b": [
+    "Revised (2025)",
+    11098.81
+   ],
+   "unit": " km",
+   "decimals": 1,
+   "highlight": "b",
+   "pill": {
+    "text": "+47.7% (calculated)"
+   }
+  },
+  {
+   "type": "bars",
+   "title": "Longest coastlines, revised",
+   "subtitle": "km · Rajya Sabha reply and PIB, 4 Dec 2025",
+   "unit": " km",
+   "decimals": 0,
+   "items": [
+    [
+     "Andaman & Nicobar",
+     3083.5
+    ],
+    [
+     "Gujarat",
+     2340.62
+    ],
+    [
+     "Tamil Nadu",
+     1068.69
+    ],
+    [
+     "Andhra Pradesh",
+     1053.07
+    ],
+    [
+     "Maharashtra",
+     877.97
+    ]
+   ],
+   "highlight": 1
+  },
+  {
+   "type": "fact",
+   "kicker": "West Bengal's coastline · Rajya Sabha reply and PIB, 4 Dec 2025",
+   "big": "157.5 → 721 km",
+   "lines": [
+    {
+     "text": "About 4.6 times longer (calculated)"
+    },
+    {
+     "text": "Larger-scale maps show more bays and creeks"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "PIB (Ministry of Earth Sciences): revised coastline length, 4 Dec 2025",
+   "url": "https://www.moes.gov.in/sites/default/files/PIB2198800.pdf"
+  },
+  {
+   "name": "Rajya Sabha Unstarred Question 589, 4 Dec 2025",
+   "url": "https://moes.gov.in/sites/default/files/589English.pdf"
+  },
+  {
+   "name": "Survey of India: Length of Coastline of India",
+   "url": "https://www.surveyofindia.gov.in/webroot/UserFiles/files/Length%20of%20Coastline%20of%20India.pdf"
+  }
+ ],
+ "photos": [
+  "Marine Drive Mumbai coast",
+  "Marina Beach Chennai",
+  "Rann of Kutch Gujarat coast"
+ ]
+}
