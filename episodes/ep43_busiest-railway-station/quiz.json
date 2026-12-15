@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Which station had the most passengers in 2023-24?",
+  "options": [
+   "Thane",
+   "Howrah",
+   "New Delhi",
+   "Mumbai CSMT"
+  ],
+  "answer": 0,
+  "why": "Thane had about 9.3 crore passengers."
+ },
+ {
+  "q": "About how many passengers did Thane have?",
+  "options": [
+   "3.9 crore",
+   "9.3 crore",
+   "6.1 crore",
+   "15 crore"
+  ],
+  "answer": 1,
+  "why": "The count was about 9.3 crore."
+ },
+ {
+  "q": "Which station ranked second?",
+  "options": [
+   "Howrah",
+   "Sealdah",
+   "Kalyan",
+   "Panvel"
+  ],
+  "answer": 2,
+  "why": "Kalyan had about 8.3 crore."
+ },
+ {
+  "q": "Where did Howrah rank?",
+  "options": [
+   "First",
+   "Second",
+   "Seventh",
+   "Third"
+  ],
+  "answer": 3,
+  "why": "Howrah had about 6.1 crore, third place."
+ },
+ {
+  "q": "How many passengers did Mumbai CSMT have?",
+  "options": [
+   "About 5.1 crore",
+   "About 1 crore",
+   "About 8.3 crore",
+   "About 9.3 crore"
+  ],
+  "answer": 0,
+  "why": "CSMT had about 5.1 crore."
+ },
+ {
+  "q": "Where did New Delhi rank by passengers?",
+  "options": [
+   "First",
+   "Seventh",
+   "Third",
+   "Fifth"
+  ],
+  "answer": 1,
+  "why": "New Delhi had about 3.9 crore, seventh."
+ },
+ {
+  "q": "Which station earned the most ticket revenue in the same categorisation?",
+  "options": [
+   "Thane",
+   "Kalyan",
+   "New Delhi",
+   "Howrah"
+  ],
+  "answer": 2,
+  "why": "New Delhi earned about ₹3,337 crore."
+ },
+ {
+  "q": "Which station ranked sixth?",
+  "options": [
+   "Tambaram",
+   "Dadar",
+   "Chennai Central",
+   "Panvel"
+  ],
+  "answer": 3,
+  "why": "Panvel had about 4.6 crore passengers."
+ },
+ {
+  "q": "Which Chennai-area station ranked eighth?",
+  "options": [
+   "Tambaram",
+   "Chennai Central",
+   "Egmore",
+   "Guindy"
+  ],
+  "answer": 0,
+  "why": "Tambaram had about 3.2 crore passengers."
+ },
+ {
+  "q": "Thane's yearly count works out to about how many a day?",
+  "options": [
+   "25,000",
+   "2.5 lakh",
+   "10 lakh",
+   "50 lakh"
+  ],
+  "answer": 1,
+  "why": "9.3 crore divided by 365 is about 2.5 lakh."
+ }
+]

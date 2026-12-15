@@ -6,8 +6,6 @@ Keep every matchup friendly: things people are proud of, never "worst" lists, an
 
 ## rivalry (2 of every 3 Shorts)
 - Which Indian language has the most speakers after Hindi? (guess: Tamil or Telugu · check Bengali, Marathi · Census 2011 language tables)
-- Howrah or Mumbai CSMT: which is India's busiest railway station? (check platforms, trains and passengers a day · Indian Railways)
-- Which city has India's longest metro after Delhi? (guess: Mumbai · check Bengaluru, Hyderabad · metro operators, MoHUA)
 - Which state grows the most spices? (guess: Kerala · check Madhya Pradesh, Gujarat · Spices Board)
 - Which state grows the most mangoes? (guess: Maharashtra for Alphonso · check Uttar Pradesh, Andhra Pradesh · agriculture ministry)
 - Which state grows the most rice? (guess: West Bengal or Punjab · check Telangana, Uttar Pradesh · agriculture ministry)
@@ -28,7 +26,6 @@ Keep every matchup friendly: things people are proud of, never "worst" lists, an
 ## size-distance (up to 1 in 3; the matchup should surprise, and prefer one with an Indian side on each end)
 - Is Rajasthan bigger than Germany?
 - Is Srinagar closer to Kanyakumari or to Moscow? (check straight-line distances)
-- Is Guwahati closer to Delhi or to Hanoi? (check straight-line distances)
 - How many Sri Lankas fit inside Tamil Nadu?
 - Which is longer: Gujarat's coast or Italy's west coast? (only with comparable measurements, otherwise drop)
 

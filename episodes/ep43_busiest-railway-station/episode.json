@@ -1,0 +1,269 @@
+{
+ "ep": 43,
+ "slug": "busiest-railway-station",
+ "format": "map",
+ "topic": "Which Indian railway station handles the most passengers?",
+ "research": {
+  "lane": "rivalry",
+  "shape": "where",
+  "sides": [
+   "Mumbai",
+   "Kolkata",
+   "Delhi"
+  ],
+  "candidates": [
+   "Busiest railway station · guess Howrah, Mumbai CSMT or New Delhi · Thane 9.3 crore (2023-24), Kalyan 8.3, Howrah 6.1, New Delhi 3.9 · WON: all three famous names lose, everyone has a station to defend",
+   "Longest metro after Delhi · guess Mumbai · Mumbai and Bengaluru swapped second place in 2026 · lost: easy guess and the answer keeps changing with each new line",
+   "Is Guwahati closer to Delhi or Hanoi · guess Delhi · Delhi, by a small margin · lost: the common guess is right"
+  ],
+  "guess_test": {
+   "most_people_guess": "Howrah, Mumbai CSMT or New Delhi",
+   "real_answer": "Thane, 9.3 crore passengers in 2023-24; Kalyan 8.3, Howrah 6.1, CSMT 5.1, New Delhi 3.9 (7th)",
+   "why_they_are_wrong": "They think of the famous terminals; suburban stations next to Mumbai carry far more daily commuters"
+  },
+  "refs": [
+   "DARK MERIDIAN 'Indian Army me sabse zyada jawan kahan se' https://youtube.com/shorts/ZmqFLpM4QVU · 3.7M views, 2.23% likes, 0.172% comments, 85 s · India map, viewers wait for their own state",
+   "Map Contest 'How Many Countries Fit Inside South America?' https://youtube.com/shorts/V73_AZm7wcI · 721K views, 0.42% likes, 16 s · shapes move from the first second, answer only at the end"
+  ],
+  "comment_bait": "people defend their own city's station; end on Mumbai vs Kolkata rush",
+  "ours": "Ep 24 recipe (49.5% stayed, 8.9K views): favourite knocked out, rival rises, winner last, pick a side. Avoids Ep 31's label ranking (34.1%).",
+  "self_check": [
+   "a yes: the question fills the first frame and New Delhi pins at 0.3 s",
+   "b yes: people name New Delhi, Howrah or CSMT",
+   "c yes: Thane first appears at about 11 s",
+   "d yes: Howrah and Delhi fans lose to a Mumbai-area station"
+  ]
+ },
+ "hook": {
+  "text": "Which is India's busiest railway station?",
+  "lines": [
+   "Which is India's",
+   "busiest railway",
+   "station?"
+  ],
+  "stat": "9.3 crore",
+  "stat_label": "passengers at Thane station · 2023-24",
+  "map": {
+   "type": "map",
+   "view": "india",
+   "states": true,
+   "cy": 985,
+   "zoom": 1.08,
+   "pins": [
+    {
+     "ll": [
+      77.22,
+      28.64
+     ],
+     "text": "New Delhi?",
+     "at": 0.3,
+     "dx": 0,
+     "dy": -46,
+     "size": 40
+    },
+    {
+     "ll": [
+      88.34,
+      22.58
+     ],
+     "text": "Howrah?",
+     "at": 0.7,
+     "dx": 0,
+     "dy": -46,
+     "size": 40
+    },
+    {
+     "ll": [
+      72.84,
+      18.94
+     ],
+     "text": "CSMT?",
+     "at": 1.1,
+     "dx": 0,
+     "dy": -46,
+     "size": 40
+    }
+   ]
+  }
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "REGINALD",
+   "say": "New Delhi? Under four crore a year. Only seventh, old chap!",
+   "cap": "NEW DELHI? 3.9 crore a year. Only SEVENTH!",
+   "visual": {
+    "type": "map",
+    "states": true,
+    "cy": 700,
+    "view": {
+     "lon": 78.2,
+     "lat": 27.2,
+     "km": 1100
+    },
+    "pins": [
+     {
+      "ll": [
+       77.22,
+       28.64
+      ],
+      "text": "New Delhi",
+      "at": 0,
+      "dx": 0,
+      "dy": -70,
+      "size": 56
+     },
+     {
+      "ll": [
+       77.22,
+       28.64
+      ],
+      "text": "3.9 crore · 7th",
+      "at": "3.9",
+      "dx": 0,
+      "dy": 84,
+      "size": 52
+     }
+    ]
+   }
+  },
+  {
+   "spk": "TARA",
+   "say": "Howrah? Six point one crore! But two stations still beat it.",
+   "cap": "HOWRAH? 6.1 crore! But TWO stations still beat it.",
+   "visual": {
+    "type": "map",
+    "states": true,
+    "cy": 700,
+    "view": {
+     "lon": 86.8,
+     "lat": 22.9,
+     "km": 900
+    },
+    "pins": [
+     {
+      "ll": [
+       88.34,
+       22.58
+      ],
+      "text": "Howrah",
+      "at": 0,
+      "dx": 0,
+      "dy": -70,
+      "size": 56
+     },
+     {
+      "ll": [
+       88.34,
+       22.58
+      ],
+      "text": "6.1 crore · 3rd",
+      "at": "6.1",
+      "dx": 0,
+      "dy": 84,
+      "size": 52
+     }
+    ]
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Thane, next to Mumbai! Nine point three crore! Mumbai or Kolkata: whose rush wins?",
+   "cap": "THANE, next to Mumbai! 9.3 crore! Mumbai or Kolkata: whose rush wins?",
+   "visual": {
+    "type": "map",
+    "states": true,
+    "cy": 800,
+    "view": {
+     "lon": 74.6,
+     "lat": 19.0,
+     "km": 900
+    },
+    "pins": [
+     {
+      "ll": [
+       72.84,
+       18.94
+      ],
+      "text": "Mumbai CSMT 5.1",
+      "at": 0,
+      "dx": 80,
+      "dy": 92,
+      "size": 40
+     },
+     {
+      "ll": [
+       73.13,
+       19.24
+      ],
+      "text": "Kalyan 8.3",
+      "at": 0.4,
+      "dx": 170,
+      "dy": 4,
+      "size": 40
+     },
+     {
+      "ll": [
+       72.98,
+       19.19
+      ],
+      "text": "Thane",
+      "at": "THANE,",
+      "dx": 0,
+      "dy": -96,
+      "size": 68
+     }
+    ],
+    "card": {
+     "kicker": "Passengers in a year, 2023-24",
+     "big": "9.3 crore",
+     "sub": "at Thane · Howrah 6.1 · New Delhi 3.9",
+     "at": "9.3",
+     "sub_at": "Mumbai",
+     "y": 330
+    }
+   }
+  }
+ ],
+ "title": "Which Is India's Busiest Railway Station? 🚆",
+ "description": "Most people say Howrah, CSMT or New Delhi. It is none of them. By Indian Railways' passenger count for 2023-24, Thane, next to Mumbai, was first with about 9.3 crore passengers, followed by Kalyan (8.3 crore) and Howrah (6.1 crore). Mumbai CSMT had 5.1 crore and New Delhi 3.9 crore. Daily footfall estimates measure differently and can rank stations differently. Mumbai or Kolkata: whose station rush is crazier?",
+ "hashtags": [
+  "#IndianRailways",
+  "#Thane",
+  "#Mumbai",
+  "#Howrah",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "busiest railway station in india",
+   "thane railway station",
+   "howrah station",
+   "mumbai csmt",
+   "new delhi railway station",
+   "mumbai local",
+   "indian railways facts",
+   "india top 10 railway stations",
+   "mumbai vs kolkata",
+   "india facts map"
+  ]
+ },
+ "sources": [
+  {
+   "name": "Free Press Journal: Indian Railways' 2023-24 station passenger figures (10 Oct 2026)",
+   "url": "https://www.freepressjournal.in/mumbai/thane-railway-station-tops-indias-busiest-stations-list-with-93-crore-passengers-kalyan-ranks-second"
+  },
+  {
+   "name": "Aaj Tak: Railways' list of the 100 busiest stations, 2023-24 (8 Oct 2026)",
+   "url": "https://www.aajtak.in/business/utility/photo/india-busiest-railway-station-thane-check-top-ten-list-tutd-2664160-2026-10-08"
+  },
+  {
+   "name": "Main Media: Ministry of Railways station categorisation, earnings and passengers (Sep 2024)",
+   "url": "https://english.mainmedia.in/these-are-the-countrys-and-bihars-highest-earning-railway-stations/"
+  },
+  {
+   "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
+   "url": "https://github.com/datameet/maps"
+  }
+ ]
+}
