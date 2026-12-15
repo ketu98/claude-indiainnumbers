@@ -94,5 +94,15 @@
    "name": "Map data: DataMeet India states (CC BY 4.0)",
    "url": "https://github.com/datameet/maps"
   }
- ]
+ ],
+ "github": {
+  "issue": 45,
+  "video": "https://github.com/ketu98/claude-indiainnumbers/blob/main/videos/2026-12/2026-12-15_12-52_ep44_state-most-tigers_veda.mp4",
+  "video_file": "2026-12-15_12-52_ep44_state-most-tigers_veda.mp4",
+  "path": "videos/2026-12/2026-12-15_12-52_ep44_state-most-tigers_veda.mp4",
+  "made": "2026-12-15 12:52",
+  "slot": "Manual",
+  "voice": "VEDA",
+  "kind": "short"
+ }
 }
