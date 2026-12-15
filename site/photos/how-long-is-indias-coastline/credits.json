@@ -9,5 +9,16 @@
   "desc": "Marine Drive Mumbai",
   "file": "1.jpg",
   "query": "Marine Drive Mumbai coast"
+ },
+ {
+  "title": "File:MGR Memorial, Marina Beach.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/MGR_Memorial%2C_Marina_Beach.jpg/1280px-MGR_Memorial%2C_Marina_Beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:MGR_Memorial,_Marina_Beach.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dey.sandip",
+  "desc": "A crow flies over the MGR memorial at Marina beach in Chennai, India.",
+  "file": "2.jpg",
+  "query": "Marina Beach Chennai"
  }
 ]
