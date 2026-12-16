@@ -1,0 +1,263 @@
+{
+ "ep": 48,
+ "slug": "state-most-mangoes",
+ "format": "map",
+ "topic": "Which Indian state grows the most mangoes?",
+ "research": {
+  "lane": "rivalry",
+  "shape": "where",
+  "sides": [
+   "Uttar Pradesh",
+   "Andhra Pradesh",
+   "Maharashtra"
+  ],
+  "candidates": [
+   "Most mangoes by state · guess Maharashtra (Alphonso) · Uttar Pradesh ~6.1 mn t (26.6%), Andhra ~5.0, Maharashtra only ~0.5 (APEDA 2024, matches the Ministry series on CEIC; APEDA page confirms UP first) · WON: the famous mango state finishes far down, two real rivals (UP vs Andhra), a clear gap, a state people defend",
+   "Most bananas · guess Kerala or Tamil Nadu · Andhra Pradesh 5.68 mn t vs Maharashtra 4.96 (2022-23, one news report) · lost: no official table, old year, only 2 states sourced",
+   "Most spoken language after Hindi · guess Tamil or Telugu · Bengali ~8% then Marathi (Census 2011) · lost: 15-year-old data, many viewers already guess Bengali, no fresh official table"
+  ],
+  "guess_test": {
+   "most_people_guess": "Maharashtra (famous for Alphonso) or a southern state",
+   "real_answer": "Uttar Pradesh, about 6.1 million tonnes (26.6% of India); Andhra Pradesh is second with about 5.0 million; Maharashtra grows only about 0.5 million (APEDA, 2024)",
+   "why_they_are_wrong": "Alphonso is the mango people name, but Uttar Pradesh's huge orchard belt around Lucknow and Saharanpur grows far more tonnes; Maharashtra is about a tenth of Andhra's output"
+  },
+  "refs": [
+   "geoglobalman 'Which State Is the Coldest in India?' https://youtube.com/shorts/4bpZMaYfnzk · 5.2M views, a plain 'which state' question on India's map",
+   "FactFleet 'Top 5 Indian YouTubers and Their States!' https://youtube.com/shorts/0yjOT6CkWnI · 762K views, 32 s · state pride drives the comments"
+  ],
+  "comment_bait": "people defend their own mango: 'Alphonso is the king', 'Dasheri/Langra from UP', 'Banganapalli from Andhra'; end on Uttar Pradesh vs Andhra",
+  "ours": "Ep 24 recipe (49.6% stayed, 8.9K views): favourite knocked out at once, a stronger rival rises, narrow-ish winner, pick a side. Rivalry lane 45.8% stayed. Avoids easy-guess maps like Ep 21 and the 🔴 nature/business groups.",
+  "self_check": [
+   "a yes: the question fills the first frame and Maharashtra lights up at 0.3 s",
+   "b yes: most viewers guess Maharashtra for Alphonso, others back their own state's mango",
+   "c yes: Uttar Pradesh first appears at about 10 s",
+   "d yes: Maharashtra and Andhra fans will argue Alphonso and Banganapalli against raw tonnes"
+  ]
+ },
+ "hook": {
+  "text": "Which Indian state grows the most mangoes?",
+  "lines": [
+   "Which Indian state",
+   "grows the most",
+   "mangoes?"
+  ],
+  "stat": "6.1 mn tonnes",
+  "stat_label": "mangoes grown by Uttar Pradesh · 2024",
+  "map": {
+   "type": "map",
+   "view": "india",
+   "states": true,
+   "highlight": [
+    {
+     "id": "state:Maharashtra",
+     "color": [
+      255,
+      214,
+      120
+     ],
+     "at": 0.3,
+     "label": "Maharashtra?",
+     "label_at": [
+      75.6,
+      19.4
+     ],
+     "size": 38
+    },
+    {
+     "id": "state:Gujarat",
+     "color": [
+      255,
+      120,
+      170
+     ],
+     "at": 1.0,
+     "label": "Gujarat?",
+     "label_at": [
+      71.6,
+      22.6
+     ],
+     "size": 38
+    }
+   ],
+   "cy": 985,
+   "zoom": 1.08
+  }
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "REGINALD",
+   "say": "Alphonso's Maharashtra? Only half a million tonnes!",
+   "cap": "ALPHONSO'S Maharashtra? Only ~0.5 million tonnes!",
+   "visual": {
+    "type": "map",
+    "states": true,
+    "view": "india",
+    "highlight": [
+     {
+      "id": "state:Maharashtra",
+      "color": [
+       255,
+       214,
+       120
+      ],
+      "at": 0
+     },
+     {
+      "id": "state:Maharashtra",
+      "color": [
+       255,
+       214,
+       120
+      ],
+      "at": "half",
+      "label": "Maharashtra 0.5 mn t",
+      "label_at": [
+       75.6,
+       19.4
+      ],
+      "size": 36
+     }
+    ]
+   }
+  },
+  {
+   "spk": "TARA",
+   "say": "Andhra Pradesh: five million! But one state beats it.",
+   "cap": "ANDHRA PRADESH: ~5.0 million! But one state beats it.",
+   "visual": {
+    "type": "map",
+    "states": true,
+    "view": "india",
+    "highlight": [
+     {
+      "id": "state:Maharashtra",
+      "color": [
+       255,
+       214,
+       120
+      ],
+      "at": 0,
+      "label": "Maharashtra 0.5 mn t",
+      "label_at": [
+       75.6,
+       19.4
+      ],
+      "size": 30
+     },
+     {
+      "id": "state:Andhra Pradesh",
+      "color": [
+       90,
+       200,
+       255
+      ],
+      "at": "Andhra",
+      "label": "Andhra ~5.0 mn t",
+      "label_at": [
+       79.6,
+       15.7
+      ],
+      "size": 38
+     }
+    ]
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Uttar Pradesh! Over six million tonnes, a quarter of India's mangoes. UP or Andhra?",
+   "cap": "UTTAR PRADESH! ~6.1 million tonnes, 26.6% of India. UP or ANDHRA?",
+   "visual": {
+    "type": "map",
+    "states": true,
+    "view": "india",
+    "highlight": [
+     {
+      "id": "state:Maharashtra",
+      "color": [
+       255,
+       214,
+       120
+      ],
+      "at": 0
+     },
+     {
+      "id": "state:Andhra Pradesh",
+      "color": [
+       90,
+       200,
+       255
+      ],
+      "at": 0
+     },
+     {
+      "id": "state:Uttar Pradesh",
+      "color": [
+       120,
+       230,
+       140
+      ],
+      "at": "Pradesh!",
+      "label": "Uttar Pradesh",
+      "label_at": [
+       80.8,
+       26.9
+      ],
+      "size": 46
+     }
+    ],
+    "card": {
+     "kicker": "Most mangoes, Indian states · 2024",
+     "big": "6.1 mn tonnes",
+     "sub": "Andhra ~5.0 · Maharashtra ~0.5",
+     "at": "Six",
+     "sub_at": "Andhra",
+     "y": 330
+    },
+    "cy": 800,
+    "zoom": 1.3
+   }
+  }
+ ],
+ "title": "Which Indian State Grows the Most Mangoes? 🥭",
+ "description": "Most people guess Maharashtra, home of the Alphonso. Not even close. Uttar Pradesh grew about 6.1 million tonnes of mangoes in 2024, around 26.6% of India's crop (APEDA). Andhra Pradesh was second with about 5.0 million tonnes, while Maharashtra grew only about 0.5 million. Bihar and Karnataka each grew about 1.6 million. Uttar Pradesh or Andhra: whose mango wins?",
+ "hashtags": [
+  "#Mangoes",
+  "#UttarPradesh",
+  "#AndhraPradesh",
+  "#Maps",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "which state grows the most mangoes in india",
+   "mango production india state wise",
+   "uttar pradesh mango",
+   "andhra pradesh mango",
+   "maharashtra alphonso production",
+   "india mango facts",
+   "indian states compared",
+   "largest mango producing state",
+   "india agriculture facts",
+   "india map facts"
+  ]
+ },
+ "sources": [
+  {
+   "name": "APEDA: Mango page: 'Uttar Pradesh ranks first in mango production with a share of 26.56% ... in 2024-25'; major states UP, Andhra Pradesh, Bihar, Karnataka, Gujarat, West Bengal, Telangana",
+   "url": "https://apeda.gov.in/Mango"
+  },
+  {
+   "name": "APEDA AgriExchange state-wise production (2024), as tabulated by The Maps Daily: UP 6,147 thousand t, Andhra 4,986, Bihar 1,586, Karnataka 1,575, Maharashtra 513; India about 23.1 million t",
+   "url": "https://themapsdaily.com/posts/in-mango-production"
+  },
+  {
+   "name": "Ministry of Agriculture & Farmers Welfare horticulture series via CEIC: Andhra Pradesh 4,985 thousand t (2024); Maharashtra about 0.49-0.54 million t; Uttar Pradesh about 5.8-6.1 million t",
+   "url": "https://www.ceicdata.com/en/india/production-of-horticulture-crops-in-major-states-fruits-mango"
+  },
+  {
+   "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
+   "url": "https://github.com/datameet/maps"
+  }
+ ]
+}

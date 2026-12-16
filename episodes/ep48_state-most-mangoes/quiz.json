@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Which state grew the most mangoes in 2024?",
+  "options": [
+   "Maharashtra",
+   "Uttar Pradesh",
+   "Karnataka",
+   "Gujarat"
+  ],
+  "answer": 1,
+  "why": "Uttar Pradesh grew about 6.1 million tonnes."
+ },
+ {
+  "q": "About what share of India's mangoes does Uttar Pradesh grow?",
+  "options": [
+   "About 5%",
+   "About 12%",
+   "About 27%",
+   "About 50%"
+  ],
+  "answer": 2,
+  "why": "APEDA gives Uttar Pradesh a share of about 26.6%."
+ },
+ {
+  "q": "Which state is second, with about 5.0 million tonnes?",
+  "options": [
+   "Andhra Pradesh",
+   "Bihar",
+   "Tamil Nadu",
+   "Telangana"
+  ],
+  "answer": 0,
+  "why": "Andhra Pradesh grew about 5.0 million tonnes."
+ },
+ {
+  "q": "About how much did Maharashtra grow?",
+  "options": [
+   "0.5 million tonnes",
+   "2 million tonnes",
+   "4 million tonnes",
+   "6 million tonnes"
+  ],
+  "answer": 0,
+  "why": "Maharashtra grew only about 0.5 million tonnes."
+ },
+ {
+  "q": "Roughly what share of India's crop is Maharashtra's?",
+  "options": [
+   "About 2%",
+   "About 10%",
+   "About 20%",
+   "About 30%"
+  ],
+  "answer": 0,
+  "why": "0.5 of about 23 million tonnes is around 2%."
+ },
+ {
+  "q": "About how many million tonnes of mangoes did India grow in 2024?",
+  "options": [
+   "About 5",
+   "About 12",
+   "About 23",
+   "About 60"
+  ],
+  "answer": 2,
+  "why": "The states' figures add up to about 23 million tonnes."
+ },
+ {
+  "q": "Which fruit is Maharashtra best known for?",
+  "options": [
+   "Alphonso mango",
+   "Banganapalli mango",
+   "Langra mango",
+   "Dasheri mango"
+  ],
+  "answer": 0,
+  "why": "Maharashtra is best known for the Alphonso."
+ },
+ {
+  "q": "Which two states each grew about 1.6 million tonnes?",
+  "options": [
+   "Bihar and Karnataka",
+   "Gujarat and Kerala",
+   "Assam and Punjab",
+   "Goa and Odisha"
+  ],
+  "answer": 0,
+  "why": "Bihar and Karnataka each grew about 1.6 million tonnes."
+ },
+ {
+  "q": "Roughly how many times Maharashtra's output is Andhra Pradesh's?",
+  "options": [
+   "About 2 times",
+   "About 5 times",
+   "About 10 times",
+   "About 50 times"
+  ],
+  "answer": 2,
+  "why": "5.0 divided by 0.5 is about 10."
+ },
+ {
+  "q": "What do tonne-based rankings measure?",
+  "options": [
+   "Fame",
+   "Price",
+   "Volume",
+   "Taste"
+  ],
+  "answer": 2,
+  "why": "Rankings by tonnes measure volume, not fame or price."
+ }
+]
