@@ -1,0 +1,14 @@
+TITLE
+Which Indian State Grows the Most Mangoes? 🥭
+
+DESCRIPTION
+Most people guess Maharashtra, home of the Alphonso. Not even close. Uttar Pradesh grew about 6.1 million tonnes of mangoes in 2024, around 26.6% of India's crop (APEDA). Andhra Pradesh was second with about 5.0 million tonnes, while Maharashtra grew only about 0.5 million. Bihar and Karnataka each grew about 1.6 million. Uttar Pradesh or Andhra: whose mango wins?
+
+Source: APEDA: Mango page: 'Uttar Pradesh ranks first in mango production with a share of 26.56% ... in 2024-25'; major states UP, Andhra Pradesh, Bihar, Karnataka, Gujarat, West Bengal, Telangana — https://apeda.gov.in/Mango
+Source: APEDA AgriExchange state-wise production (2024), as tabulated by The Maps Daily: UP 6,147 thousand t, Andhra 4,986, Bihar 1,586, Karnataka 1,575, Maharashtra 513; India about 23.1 million t — https://themapsdaily.com/posts/in-mango-production
+Source: Ministry of Agriculture & Farmers Welfare horticulture series via CEIC: Andhra Pradesh 4,985 thousand t (2024); Maharashtra about 0.49-0.54 million t; Uttar Pradesh about 5.8-6.1 million t — https://www.ceicdata.com/en/india/production-of-horticulture-crops-in-major-states-fruits-mango
+Source: Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0) — https://github.com/datameet/maps
+#Mangoes #UttarPradesh #AndhraPradesh #Maps #India
+
+HOOK LINE
+"Which Indian state grows the most mangoes?"
