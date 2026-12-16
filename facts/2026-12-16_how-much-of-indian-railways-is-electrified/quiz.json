@@ -1,0 +1,112 @@
+[
+ {
+  "q": "What share of India's broad gauge network was electrified by November 2025, per PIB?",
+  "options": [
+   "98.0%",
+   "99.2%",
+   "99.6%",
+   "95.0%"
+  ],
+  "answer": 1,
+  "why": "PIB says about 99.2% (69,427 of 70,001 RKM)."
+ },
+ {
+  "q": "How many route km had been electrified by Nov 2025?",
+  "options": [
+   "62,253",
+   "65,000",
+   "69,427",
+   "70,001"
+  ],
+  "answer": 2,
+  "why": "The backgrounder gives 69,427 RKM."
+ },
+ {
+  "q": "What was the size of India's broad gauge network, in RKM, in the PIB backgrounder?",
+  "options": [
+   "70,001",
+   "68,000",
+   "75,500",
+   "62,253"
+  ],
+  "answer": 0,
+  "why": "The base is 70,001 RKM."
+ },
+ {
+  "q": "Roughly how many route km were electrified in 2014?",
+  "options": [
+   "11,801",
+   "41,801",
+   "31,445",
+   "21,801"
+  ],
+  "answer": 3,
+  "why": "About 21,801 RKM in 2014."
+ },
+ {
+  "q": "Electrified length grew roughly how many times between 2014 and March 2026?",
+  "options": [
+   "1.5",
+   "3.2",
+   "6",
+   "10"
+  ],
+  "answer": 1,
+  "why": "69,873 divided by 21,801 is about 3.2 (calculated)."
+ },
+ {
+  "q": "Which country tops the UIC electrification list quoted by PIB?",
+  "options": [
+   "China",
+   "India",
+   "Switzerland",
+   "Japan"
+  ],
+  "answer": 2,
+  "why": "Switzerland is at 100%."
+ },
+ {
+  "q": "What share of China's rail network is electrified in that list?",
+  "options": [
+   "52%",
+   "60%",
+   "67%",
+   "82%"
+  ],
+  "answer": 3,
+  "why": "China is at 82%."
+ },
+ {
+  "q": "How many crore passengers did Indian Railways carry in 2025-26?",
+  "options": [
+   "741",
+   "650",
+   "805",
+   "590"
+  ],
+  "answer": 0,
+  "why": "The Ministry reported 741 crore."
+ },
+ {
+  "q": "What was the record freight loading in 2025-26?",
+  "options": [
+   "1,588 million tonnes",
+   "1,617 million tonnes",
+   "1,670 million tonnes",
+   "1,800 million tonnes"
+  ],
+  "answer": 2,
+  "why": "PIB reports 1,670 million tonnes."
+ },
+ {
+  "q": "On roughly how many route km is Kavach commissioned?",
+  "options": [
+   "1,000",
+   "3,100",
+   "24,400",
+   "85,000"
+  ],
+  "answer": 1,
+  "why": "Over 3,100 route km, with 24,400 km more under way."
+ }
+]

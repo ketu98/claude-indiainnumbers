@@ -1,0 +1,20 @@
+{
+ "slug": "how-much-of-indian-railways-is-electrified",
+ "title": "How much of Indian Railways is electrified?",
+ "date": "2026-12-16",
+ "category": "transport",
+ "topic": "railways",
+ "charts": [
+  {"type": "bigstat", "value": 99.2, "decimals": 1, "label": "% of broad gauge network electrified, Nov 2025", "then": {"text": "Later statement: 99.6% by Mar 2026 · PIB, IANS"}},
+  {"type": "vs", "title": "Electrified route km, 2014 vs 2026", "subtitle": "RKM · Government statement via IANS, Apr 2026", "a": ["2014", 21801], "b": ["Mar 2026", 69873], "unit": " km", "decimals": 0, "highlight": "b", "pill": {"text": "About 3.2 times (calculated)"}},
+  {"type": "bars", "title": "Share of rail network electrified", "subtitle": "% · UIC report, June 2025, quoted by PIB; India Nov 2025", "unit": "%", "decimals": 0, "items": [["Switzerland", 100], ["India", 99.2], ["China", 82], ["Spain", 67], ["Japan", 64], ["France", 60], ["Russia", 52], ["UK", 39]], "highlight": 1},
+  {"type": "fact", "kicker": "Passengers carried in 2025-26 · Ministry of Railways", "big": "741 crore", "lines": [{"text": "Freight loading: record 1,670 million tonnes"}, {"text": "Kavach commissioned on over 3,100 route km"}]}
+ ],
+ "sources": [
+  {"name": "PIB Backgrounder: Indian Railways electrification, 6 Jan 2026", "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2211852"},
+  {"name": "PIB (Ministry of Railways): achievements in 2025-26, 4 Apr 2026", "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2248962"},
+  {"name": "IANS: Indian Railways reach 99.6 pc electrification, 741 crore passengers in 2025-26", "url": "https://ianslive.in/indian-railways-reach-996-pc-electrification-transports-741-crore-passengers-in-2025-26--20260415142908"},
+  {"name": "Indian Railways Annual Report and Accounts 2023-24", "url": "https://indianrailways.gov.in/railwayboard/uploads/directorate/stat_econ/2025/Indian%20Railways%20Annual%20Report%20%20Accounts%202023-24%20-English.pdf"}
+ ],
+ "photos": ["Electric locomotive Indian Railways", "Vande Bharat Express", "Indian Railways overhead electrification"]
+}
