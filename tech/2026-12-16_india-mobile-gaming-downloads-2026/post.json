@@ -1,0 +1,23 @@
+{
+ "slug": "india-mobile-gaming-downloads-2026",
+ "title": "Why does India download so many mobile games but spend so little on them?",
+ "date": "2026-12-16",
+ "topic": "gaming",
+ "charts": [
+  {"type": "bigstat", "value": 2, "suffix": " billion", "label": "mobile game downloads in India, April–June 2026 (up 14.2% on the quarter)", "then": {"text": "Sensor Tower"}},
+  {"type": "fact", "kicker": "Game revenue, Q2 2026 · Sensor Tower", "big": "₹980 crore", "lines": [{"text": "US$106 million, up 3.7% on the quarter"}, {"text": "About ₹5 per download (calculated)"}]},
+  {"type": "vs", "title": "Android share of game downloads", "subtitle": "% of downloads · Mintegral, Jan–Apr 2026", "a": ["World", 85.9], "b": ["India", 97.5], "unit": "%", "decimals": 1, "highlight": "b", "pill": {"text": "Android-heavy"}},
+  {"type": "bars", "title": "India's share of world game downloads", "subtitle": "% of global downloads · Mintegral, Jan–Apr 2026", "unit": "%", "decimals": 1, "items": [["Android", 17.8], ["iOS", 2.8]], "highlight": 0},
+  {"type": "bigstat", "value": 75, "suffix": "%", "label": "of games analysed keep fewer than 3% of players after 30 days", "then": {"text": "Mintegral"}}
+ ],
+ "sources": [
+  {"name": "Indian Television — India's mobile gaming market rebounds as downloads hit 2 billion in Q2 (Sensor Tower, 1 Aug 2026)", "url": "https://indiantelevision.com/iworld/indias-mobile-gaming-market-rebounds-as-downloads-hit-2-billion-in-q2/"},
+  {"name": "Indian Television — India's gaming edge is cheap installs but player retention lags (Mintegral, 14 Jul 2026)", "url": "https://indiantelevision.com/iworld/indias-gaming-edge-is-cheap-installs-but-player-retention-lags-report/"},
+  {"name": "Outlook Respawn — India mobile app revenue jumps 33% in Q1 2026 (Sensor Tower, 23 Apr 2026)", "url": "https://respawn.outlookindia.com/gaming/gaming-news/end-of-free-to-play-india-mobile-app-revenue-jumps-33-in-q1-2026"},
+  {"name": "Deccan Herald — Best of 2026: most downloaded iOS gaming apps in India (10 Dec 2026)", "url": "https://www.deccanherald.com/technology/best-of-2026-most-downloaded-ios-gaming-apps-on-apple-app-store-in-india-4249211"},
+  {"name": "Deccan Herald — Rupee falls 15 paise to close at 92.73 against US dollar (Dec 2026)", "url": "https://www.deccanherald.com/business/rupee-falls-15-paise-to-close-at-9273-against-us-dollar-4249713"}
+ ],
+ "hero": {"big": "2 billion", "label": "mobile game downloads in India in one quarter, but only about ₹980 crore of revenue (Sensor Tower)"},
+ "flow": {"title": "Why big downloads do not mean big revenue", "steps": ["Android installs in India cost about 20x less than the global average", "Developers buy installs in huge numbers", "97.5% of downloads are on Android, against 85.9% worldwide", "75% of games keep fewer than 3% of players after 30 days", "About 2 billion downloads earn only about ₹5 each"]},
+ "photos": ["mobile gaming India", "people playing games on smartphone India", "Ludo board game"]
+}

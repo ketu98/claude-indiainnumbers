@@ -1,0 +1,12 @@
+[
+{"q":"Roughly how many mobile game downloads did India see in April–June 2026 (Sensor Tower)?","options":["500 million","1 billion","2 billion","5 billion"],"answer":2,"why":"Sensor Tower counted about 2 billion game downloads in Q2 2026."},
+{"q":"By how much did Indian game downloads rise on the previous quarter in Q2 2026?","options":["4.2%","14.2%","33%","78%"],"answer":1,"why":"Downloads rose 14.2% quarter on quarter, while global downloads fell 4.2%."},
+{"q":"About how much game revenue did India generate in Q2 2026?","options":["US$106 million","US$345 million","US$1 billion","US$24 million"],"answer":0,"why":"Gaming revenue crossed US$106 million, about ₹980 crore."},
+{"q":"Roughly how much revenue per download does that give (calculated)?","options":["₹0.5","₹5","₹50","₹500"],"answer":1,"why":"US$106 million over 2 billion downloads is about 5 US cents, roughly ₹5."},
+{"q":"What share of India's game downloads are on Android (Mintegral)?","options":["70%","85.9%","97.5%","100%"],"answer":2,"why":"Android is 97.5% of India's downloads against 85.9% worldwide."},
+{"q":"What share of the world's Android game downloads does India have?","options":["2.8%","9.5%","17.8%","40%"],"answer":2,"why":"India accounts for 17.8% of global Android game downloads."},
+{"q":"How much cheaper is Android user acquisition in India than the global average?","options":["About 2x","About 5x","About 10x","About 20x"],"answer":3,"why":"Mintegral says it costs roughly 20 times less."},
+{"q":"What share of games analysed fail to reach 3% retention after 30 days?","options":["25%","50%","75%","90%"],"answer":2,"why":"75% of games fail to reach 3% Day-30 retention, fewer than one in 33 players."},
+{"q":"Which game is expected to pass 1 billion total downloads in India in Q3 2026?","options":["Free Fire","Ludo King","BGMI","Subway Surfers"],"answer":1,"why":"Sensor Tower says Ludo King, India's most downloaded game, is expected to pass 1 billion downloads."},
+{"q":"How much did India's total app revenue reach in Q2 2026 (Sensor Tower)?","options":["US$106 million","US$200 million","US$345 million","US$800 million"],"answer":2,"why":"All app revenue hit a record US$345 million, about ₹3,200 crore."}
+]
