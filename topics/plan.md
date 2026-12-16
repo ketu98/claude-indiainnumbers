@@ -9,7 +9,6 @@ Keep every matchup friendly: things people are proud of, never "worst" lists, an
 - Which state grows the most spices? (guess: Kerala · check Madhya Pradesh, Gujarat · Spices Board)
 - Which state grows the most rice? (guess: West Bengal or Punjab · check Telangana, Uttar Pradesh · agriculture ministry)
 - Which state drinks the most milk per person? (guess: Gujarat or Punjab · check Haryana, Rajasthan · NSS consumption survey)
-- Which state has the longest coastline? (guess: Tamil Nadu or Kerala · check Gujarat, newly measured figures · MHA / Survey of India)
 - Which state has the most international airports? (guess: Maharashtra · check Kerala, Uttar Pradesh, Tamil Nadu · AAI)
 - Delhi or Mumbai: which airport flies to more cities? (check current routes · airport operators, AAI)
 - Mumbai or Chennai: whose IPL team has more titles? (check after the latest season; only if it is a tie or a surprise · IPL)

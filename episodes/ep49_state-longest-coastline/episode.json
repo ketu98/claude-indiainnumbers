@@ -1,0 +1,310 @@
+{
+ "ep": 49,
+ "slug": "state-longest-coastline",
+ "format": "map",
+ "topic": "Which Indian state has the longest coastline?",
+ "research": {
+  "lane": "rivalry",
+  "shape": "ranking",
+  "sides": [
+   "Gujarat",
+   "Tamil Nadu",
+   "Andhra Pradesh"
+  ],
+  "candidates": [
+   "Longest coastline by state · guess Tamil Nadu or Kerala · Gujarat 2,340.62 km (revised 2025) vs Tamil Nadu 1,068.69 and Andhra 1,053.07, Kerala 600.15 (PIB/MoES Dec 2025 + Survey of India) · WON: fresh official 2025 re-measurement, three states with fans, a favourite (Kerala) knocked out, TN vs Andhra only 16 km apart for 2nd",
+   "Most spoken language after Hindi · guess Tamil or Telugu · Bengali 9.72 crore, Marathi 8.30, Telugu 8.11, Tamil 6.90 (Census 2011, via Wikipedia transcription of Statement 1) · lost: 15-year-old data, many already guess Bengali, no official page opened",
+   "Most international airports by state · guess Maharashtra · lists in search results disagree on counts and 'international' status, no official table opened · lost: no solid sourced numbers"
+  ],
+  "guess_test": {
+   "most_people_guess": "Tamil Nadu or Kerala (the famous long beaches); those who know Gujarat guess about 1,600 km",
+   "real_answer": "Gujarat, 2,340.62 km after the 2025 re-measurement, more than double Tamil Nadu (1,068.69) and Andhra Pradesh (1,053.07); Kerala only 600.15 km",
+   "why_they_are_wrong": "Gujarat's creeks and gulfs add huge length when measured at 1:250,000 instead of the old 1:4.5 million scale; the south's famous beaches are far shorter"
+  },
+  "refs": [
+   "Map Contest 'How Many Countries Fit in the Pacific? (True Size)' https://youtube.com/shorts/fZOMi3fYMPo · 617K views, 16 s · a map moving from frame 0 and a count people can't call",
+   "geoglobalman 'Which State Is the Coldest in India?' https://youtube.com/shorts/4bpZMaYfnzk · 5.3M views · a plain 'which Indian state' question on the map"
+  ],
+  "comment_bait": "people defend their coast: 'Tamil Nadu has Marina', 'Kerala is God's own country', 'Gujarat creeks count?'; end on Gujarat or Tamil Nadu",
+  "ours": "Ep 24 recipe (49.6% stayed, 8.9K views): favourite lit and knocked out at once, rivals rise one by one, winner lands last, pick a side. Rivalry lane 45.8% stayed. Avoids easy-guess labels maps (Ep 20/21) and 🔴 nature/business.",
+  "self_check": [
+   "a yes: the question fills the frame and Kerala lights up at 0.3 s",
+   "b yes: viewers back Tamil Nadu, Kerala or Maharashtra",
+   "c yes: Gujarat first lights at about 10 s",
+   "d yes: Tamil Nadu and Kerala fans will argue creeks vs beaches"
+  ]
+ },
+ "hook": {
+  "text": "Which Indian state has the longest coastline?",
+  "lines": [
+   "Which Indian state",
+   "has the longest",
+   "coastline?"
+  ],
+  "stat": "2,341 km",
+  "stat_label": "Gujarat's coastline · India, 2025",
+  "map": {
+   "type": "map",
+   "view": "india",
+   "states": true,
+   "highlight": [
+    {
+     "id": "state:Kerala",
+     "color": [
+      90,
+      200,
+      255
+     ],
+     "at": 0.3,
+     "label": "Kerala?",
+     "label_at": [
+      73.6,
+      9.4
+     ],
+     "size": 34
+    },
+    {
+     "id": "state:Tamil Nadu",
+     "color": [
+      255,
+      120,
+      170
+     ],
+     "at": 0.9,
+     "label": "Tamil Nadu?",
+     "label_at": [
+      80.9,
+      9.0
+     ],
+     "size": 34
+    }
+   ],
+   "cy": 985,
+   "zoom": 1.08
+  }
+ },
+ "welcome": false,
+ "lines": [
+  {
+   "spk": "REGINALD",
+   "say": "Kerala? Only six hundred kilometres, old chap!",
+   "cap": "KERALA? Only ~600 km, old chap!",
+   "visual": {
+    "type": "map",
+    "states": true,
+    "view": "india",
+    "highlight": [
+     {
+      "id": "state:Tamil Nadu",
+      "color": [
+       255,
+       120,
+       170
+      ],
+      "at": 0
+     },
+     {
+      "id": "state:Kerala",
+      "color": [
+       90,
+       200,
+       255
+      ],
+      "at": 0,
+      "label": "Kerala 600 km",
+      "label_at": [
+       76.2,
+       10.2
+      ],
+      "size": 32
+     }
+    ]
+   }
+  },
+  {
+   "spk": "TARA",
+   "say": "Maharashtra, eight seventy-eight. Andhra and Tamil Nadu? Just over one thousand!",
+   "cap": "MAHARASHTRA 878. ANDHRA and TAMIL NADU? Just over 1,000!",
+   "visual": {
+    "type": "map",
+    "states": true,
+    "view": "india",
+    "highlight": [
+     {
+      "id": "state:Kerala",
+      "color": [
+       90,
+       200,
+       255
+      ],
+      "at": 0,
+      "label": "Kerala 600",
+      "label_at": [
+       76.2,
+       10.2
+      ],
+      "size": 28
+     },
+     {
+      "id": "state:Maharashtra",
+      "color": [
+       255,
+       214,
+       120
+      ],
+      "at": "Maharashtra,",
+      "label": "Maharashtra 878",
+      "label_at": [
+       75.4,
+       19.3
+      ],
+      "size": 30
+     },
+     {
+      "id": "state:Andhra Pradesh",
+      "color": [
+       120,
+       230,
+       140
+      ],
+      "at": "Andhra",
+      "label": "Andhra 1,053",
+      "label_at": [
+       79.7,
+       15.9
+      ],
+      "size": 30
+     },
+     {
+      "id": "state:Tamil Nadu",
+      "color": [
+       255,
+       120,
+       170
+      ],
+      "at": "Tamil",
+      "label": "Tamil Nadu 1,069",
+      "label_at": [
+       78.6,
+       10.9
+      ],
+      "size": 30
+     }
+    ]
+   }
+  },
+  {
+   "spk": "VEDA",
+   "say": "Gujarat! Over two thousand three hundred kilometres. Gujarat or Tamil Nadu?",
+   "cap": "GUJARAT! 2,341 km. GUJARAT or TAMIL NADU?",
+   "visual": {
+    "type": "map",
+    "states": true,
+    "view": "india",
+    "highlight": [
+     {
+      "id": "state:Kerala",
+      "color": [
+       90,
+       200,
+       255
+      ],
+      "at": 0
+     },
+     {
+      "id": "state:Maharashtra",
+      "color": [
+       255,
+       214,
+       120
+      ],
+      "at": 0
+     },
+     {
+      "id": "state:Andhra Pradesh",
+      "color": [
+       120,
+       230,
+       140
+      ],
+      "at": 0
+     },
+     {
+      "id": "state:Tamil Nadu",
+      "color": [
+       255,
+       120,
+       170
+      ],
+      "at": 0
+     },
+     {
+      "id": "state:Gujarat",
+      "color": [
+       190,
+       110,
+       255
+      ],
+      "at": "Gujarat!",
+      "label": "Gujarat",
+      "label_at": [
+       65.6,
+       19.6
+      ],
+      "size": 46
+     }
+    ],
+    "card": {
+     "kicker": "Longest coastline, Indian states · 2025",
+     "big": "Gujarat 2,341 km",
+     "sub": "Tamil Nadu 1,069 · Andhra 1,053",
+     "at": "Two",
+     "sub_at": "kilometres",
+     "y": 330
+    },
+    "cy": 800,
+    "zoom": 1.3
+   }
+  }
+ ],
+ "title": "Which Indian State Has the Longest Coastline? 🌊",
+ "description": "Most people guess Tamil Nadu or Kerala. Think again. India's coastline was re-measured in 2025 (Survey of India and National Hydrographic Office, announced by the Ministry of Ports, Shipping and Waterways): one state now has 2,340.62 km, more than double Tamil Nadu (1,068.69 km) and Andhra Pradesh (1,053.07 km). Maharashtra has 877.97 km and Kerala just 600.15 km. India's total grew from 7,516.6 km to 11,098.81 km. Which coast is your favourite?",
+ "hashtags": [
+  "#IndianCoast",
+  "#Gujarat",
+  "#Maps",
+  "#India"
+ ],
+ "youtube": {
+  "tags": [
+   "which indian state has the longest coastline",
+   "longest coastline in india",
+   "india coastline revised 2025",
+   "gujarat coastline length",
+   "tamil nadu coastline",
+   "kerala coastline",
+   "india coastline 11098 km",
+   "indian states compared",
+   "india geography facts",
+   "india map facts"
+  ]
+ },
+ "sources": [
+  {
+   "name": "PIB / Ministry of Earth Sciences, Parliament reply (4 Dec 2025): coastline re-assessed from 7,516.6 km to 11,098.81 km by NHO with Survey of India; state-wise lengths; circular of Ministry of Ports, Shipping and Waterways dated 29 April 2025",
+   "url": "https://www.moes.gov.in/sites/default/files/PIB2198800.pdf"
+  },
+  {
+   "name": "Survey of India, 'Length of Coastline of India' (revised state-wise lengths; scale 1:250,000 vs 1:4,500,000)",
+   "url": "https://www.surveyofindia.gov.in/webroot/UserFiles/files/Length%20of%20Coastline%20of%20India.pdf"
+  },
+  {
+   "name": "DeshGujarat (5 May 2025): Gujarat's coastline revised from about 1,600 km to 2,340.62 km",
+   "url": "https://deshgujarat.com/2025/05/05/its-official-gujarats-coastline-is-no-longer-1600-km-its-revised-to-2340-62-km-now/"
+  },
+  {
+   "name": "Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0)",
+   "url": "https://github.com/datameet/maps"
+  }
+ ]
+}

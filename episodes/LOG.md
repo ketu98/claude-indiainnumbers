@@ -50,3 +50,4 @@
 | 46 | 2026-12-15 | cricket | 3d | short | - | - | Which IPL team has the most money for the 2027 auction? | Is Your IPL Team Broke? 2027 Auction Money, Ranked 💰 |
 | 47 | 2026-12-16 | nature | map | short | - | - | Which Indian state has the most forest? | Which Indian State Has the Most Forest? 🌳 |
 | 48 | 2026-12-16 | food | map | short | - | - | Which Indian state grows the most mangoes? | Which Indian State Grows the Most Mangoes? 🥭 |
+| 49 | 2026-12-16 | geography | map | short | - | - | Which Indian state has the longest coastline? | Which Indian State Has the Longest Coastline? 🌊 |

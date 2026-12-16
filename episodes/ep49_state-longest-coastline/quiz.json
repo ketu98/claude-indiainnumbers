@@ -1,0 +1,112 @@
+[
+ {
+  "q": "Which Indian state has the longest coastline (2025 revision)?",
+  "options": [
+   "Tamil Nadu",
+   "Gujarat",
+   "Kerala",
+   "Maharashtra"
+  ],
+  "answer": 1,
+  "why": "Gujarat has 2,340.62 km."
+ },
+ {
+  "q": "About how long is Gujarat's revised coastline?",
+  "options": [
+   "1,215 km",
+   "1,600 km",
+   "2,341 km",
+   "3,100 km"
+  ],
+  "answer": 2,
+  "why": "The revised figure is 2,340.62 km."
+ },
+ {
+  "q": "What is India's total coastline after the re-assessment?",
+  "options": [
+   "7,516.6 km",
+   "9,200 km",
+   "11,098.81 km",
+   "15,000 km"
+  ],
+  "answer": 2,
+  "why": "It rose from 7,516.6 km to 11,098.81 km."
+ },
+ {
+  "q": "Which state is second, at 1,068.69 km?",
+  "options": [
+   "Andhra Pradesh",
+   "Tamil Nadu",
+   "Maharashtra",
+   "Odisha"
+  ],
+  "answer": 1,
+  "why": "Tamil Nadu is just ahead of Andhra's 1,053.07 km."
+ },
+ {
+  "q": "How long is Kerala's coastline?",
+  "options": [
+   "About 600 km",
+   "About 1,100 km",
+   "About 900 km",
+   "About 350 km"
+  ],
+  "answer": 0,
+  "why": "Kerala has 600.15 km."
+ },
+ {
+  "q": "Which body re-assessed the coastline with the Survey of India?",
+  "options": [
+   "ISRO",
+   "National Hydrographic Office",
+   "IMD",
+   "NITI Aayog"
+  ],
+  "answer": 1,
+  "why": "The NHO worked with the Survey of India."
+ },
+ {
+  "q": "What scale did the new measurement use?",
+  "options": [
+   "1:4,500,000",
+   "1:1,000,000",
+   "1:250,000",
+   "1:50"
+  ],
+  "answer": 2,
+  "why": "The new one is 1:250,000 versus the old 1:4,500,000."
+ },
+ {
+  "q": "Maharashtra's revised coastline is about...",
+  "options": [
+   "878 km",
+   "1,500 km",
+   "450 km",
+   "2,000 km"
+  ],
+  "answer": 0,
+  "why": "Maharashtra has 877.97 km."
+ },
+ {
+  "q": "Gujarat's old official coastline figure was...",
+  "options": [
+   "600 km",
+   "1,214.70 km",
+   "2,340 km",
+   "3,000 km"
+  ],
+  "answer": 1,
+  "why": "The old figure was 1,214.70 km."
+ },
+ {
+  "q": "Which state's coastline rose from 157.5 km to 721.02 km?",
+  "options": [
+   "Goa",
+   "Odisha",
+   "West Bengal",
+   "Karnataka"
+  ],
+  "answer": 2,
+  "why": "West Bengal's length rose sharply."
+ }
+]

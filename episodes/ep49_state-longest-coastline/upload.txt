@@ -1,0 +1,14 @@
+TITLE
+Which Indian State Has the Longest Coastline? 🌊
+
+DESCRIPTION
+Most people guess Tamil Nadu or Kerala. Think again. India's coastline was re-measured in 2025 (Survey of India and National Hydrographic Office, announced by the Ministry of Ports, Shipping and Waterways): one state now has 2,340.62 km, more than double Tamil Nadu (1,068.69 km) and Andhra Pradesh (1,053.07 km). Maharashtra has 877.97 km and Kerala just 600.15 km. India's total grew from 7,516.6 km to 11,098.81 km. Which coast is your favourite?
+
+Source: PIB / Ministry of Earth Sciences, Parliament reply (4 Dec 2025): coastline re-assessed from 7,516.6 km to 11,098.81 km by NHO with Survey of India; state-wise lengths; circular of Ministry of Ports, Shipping and Waterways dated 29 April 2025 — https://www.moes.gov.in/sites/default/files/PIB2198800.pdf
+Source: Survey of India, 'Length of Coastline of India' (revised state-wise lengths; scale 1:250,000 vs 1:4,500,000) — https://www.surveyofindia.gov.in/webroot/UserFiles/files/Length%20of%20Coastline%20of%20India.pdf
+Source: DeshGujarat (5 May 2025): Gujarat's coastline revised from about 1,600 km to 2,340.62 km — https://deshgujarat.com/2025/05/05/its-official-gujarats-coastline-is-no-longer-1600-km-its-revised-to-2340-62-km-now/
+Source: Map data: Natural Earth (public domain) and DataMeet India states (CC BY 4.0) — https://github.com/datameet/maps
+#IndianCoast #Gujarat #Maps #India
+
+HOOK LINE
+"Which Indian state has the longest coastline?"
