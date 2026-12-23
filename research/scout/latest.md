@@ -1,4 +1,4 @@
-# Niche scout · 2026-12-22
+# Niche scout · 2026-12-23
 
 Top Shorts in our niche published in the last 10 days, ranked by views per day (YouTube Data API, region IN).
 Breakout = views more than 5x the channel's subscribers (a small channel the algorithm is pushing). Use this to pick the angle,
@@ -6,117 +6,117 @@ title, hook and length; copy the formula, never the video. Full data: the dated 
 
 | # | Views/day | Views | Likes % | Comm. % | Len | Channel (subs) | Title |
 |---|---|---|---|---|---|---|---|
-| 1 | 1,701,387 | 13,063,347 | 1.34 | 0.058 | 31s | ImperialAnimationz (67,200) 🔥 | [THEY CALLED GERMANY WEAK… 🇩🇪💀 #countryballs #shorts](https://youtube.com/shorts/R-NebINCNg8) |
-| 2 | 1,506,875 | 13,196,465 | 2.59 | 0.129 | 111s | info views (34,200) 🔥 | [Top 10 States With the Most Soldiers in the Indian Army!🪖](https://youtube.com/shorts/1kTukCPAFTc) |
-| 3 | 1,455,713 | 6,844,295 | 0.63 | 0.012 | 16s | USIBall (1,370,000) | [Ayo Sholat Jumat 🕋 | #countryballs #shorts #parody #lucu](https://youtube.com/shorts/dQyQcTxPcWA) |
-| 4 | 1,401,842 | 4,099,190 | 0.44 | 0.013 | 20s | Realm Drama (6,880) 🔥 | [They Erased Poland From the Map 🇵🇱 #countryballs #shorts](https://youtube.com/shorts/y-gWqIAd34o) |
-| 5 | 1,144,930 | 3,045,701 | 0.24 | 0.006 | 15s | ClownZ (116,000) 🔥 | [Indonesia Is So wide #countryballs  #map](https://youtube.com/shorts/OXeUn9mJ91Q) |
-| 6 | 865,712 | 535,209 | 0.32 | 0.004 | 15s | ClownZ (116,000) | [USA Is So wide #countryballs  #map](https://youtube.com/shorts/Mc5ice47X6c) |
-| 7 | 865,252 | 1,436,469 | 0.24 | 0.002 | 15s | ClownZ (116,000) 🔥 | [Brazil is so long #countryballs  #map](https://youtube.com/shorts/LPAhGxT2vR4) |
-| 8 | 764,518 | 1,571,688 | 0.26 | 0.001 | 18s | NDTV India (27,600,000) | [Syed Suhail| CM Kamal Yojana के नाम पर शुरू हो गई फर्जी वेबसाइट #short](https://youtube.com/shorts/BifDvBvZ7iU) |
-| 9 | 713,398 | 1,570,601 | 1.19 | 2.44 | 30s | Mapazo World (29,700) 🔥 | [If your flag has GREEN… it DISAPPEARS 🟢😳 #shorts](https://youtube.com/shorts/A33jksomHQM) |
-| 10 | 708,029 | 2,163,466 | 0.64 | 0.012 | 81s | NDTV India (27,600,000) | [Syed Suhail | India EU Trade Deal | गाड़ियों से घड़ियों तक सस्ता क्या-](https://youtube.com/shorts/kMAzqwcoPAM) |
-| 11 | 634,250 | 2,158,521 | 10.79 | 0.246 | 75s | Think With Yash (1,360,000) | [India ki kya aukaat hai?😏 #shorts](https://youtube.com/shorts/UIhVVY7hC6E) |
-| 12 | 629,090 | 4,124,047 | 1.17 | 0.031 | 29s | ImperialAnimationz (67,200) 🔥 | [THEY ERASED POLAND… 🇵🇱💀](https://youtube.com/shorts/WyFxSq21vrE) |
-| 13 | 603,274 | 2,321,161 | 0.0 | 0.004 | 47s | All Time Evolution  (6,330) 🔥 | [Narendra Modi Evolution (1952-2026) 🇮🇳 #narendramodi #pm #shorts](https://youtube.com/shorts/eI4YG-VxdSQ) |
-| 14 | 587,993 | 685,863 | 0.56 | 0.016 | 19s | Austro-Canadian_Editz (124,000) 🔥 | [Countries that Expanded over time #countryballs #geography](https://youtube.com/shorts/ZDikuKaEPs8) |
-| 15 | 582,218 | 3,271,113 | 2.41 | 0.105 | 50s | The Aarish Theory (29,600) 🔥 | [India’s New Superhero In Doomsday! 🤯 #shorts #movie #marvelmovies](https://youtube.com/shorts/magDoSI6FyM) |
-| 16 | 555,012 | 1,438,839 | 0.0 | 0.0 | 28s | Manish Saini (4,260) 🔥 | [air india plane taj mahal viral video #shorts](https://youtube.com/shorts/2ckUuET96lY) |
-| 17 | 551,511 | 3,396,786 | 0.43 | 0.006 | 16s | Map Contest (6,370) 🔥 | [How Many Countries Fit in the Pacific? (True Size) #shorts](https://youtube.com/shorts/fZOMi3fYMPo) |
-| 18 | 549,279 | 1,328,455 | 0.59 | 0.023 | 25s | Geography Room (5,290) 🔥 | [Asia vs all other countries. Who has more people #comparison #countryb](https://youtube.com/shorts/giV91ZeUkmU) |
-| 19 | 520,297 | 961,713 | 0.0 | 0.003 | 23s | Map  Master  (13,300) 🔥 | [Chile Reached Russia… and Disappeared Into Just One Corner! #shorts #s](https://youtube.com/shorts/yPVVo_B4dCY) |
-| 20 | 515,870 | 2,772,832 | 0.7 | 0.01 | 81s | NDTV India (27,600,000) | [Syed Suhail | India EU Trade Deal से सस्ता क्या होगा? देखें पूरी लिस्ट](https://youtube.com/shorts/5xLYnqTeMvQ) |
-| 21 | 507,884 | 493,536 | 0.37 | 0.003 | 46s | NakshaLogic (1,380) 🔥 | [Banarasi Paan Se Mysore Dosa Tak – Naam Ka Maalik Kaun? 👑🇮🇳](https://youtube.com/shorts/ydBHhGXhOLk) |
-| 22 | 499,595 | 766,977 | 0.31 | 0.004 | 15s | ClownZ (116,000) 🔥 | [Indonesia Is So wide+Brazil is so long #countryballs](https://youtube.com/shorts/iecftgS1wRc) |
-| 23 | 494,829 | 4,750,577 | 0.47 | 0.007 | 16s | Gosudarst (1,360,000) | [TALLEST STATUES BY COUNTRY 🗿🤔 #countryballs](https://youtube.com/shorts/4qiaZTYVNM0) |
-| 24 | 487,908 | 2,437,688 | 0.76 | 0.029 | 81s | NDTV India (27,600,000) | [Syed Suhail | India EU Trade Deal से कौन-कौन सी चीजों के घटेंगे दाम? प](https://youtube.com/shorts/3C3yHM3JLG0) |
-| 25 | 487,238 | 3,976,288 | 0.41 | 0.003 | 29s | El Mundo Revuelto (5,800) 🔥 | [¿Cuántos PAÍSES caben en MÉXICO? 🇲🇽😱 #shorts](https://youtube.com/shorts/6W1vj_WBggQ) |
-| 26 | 485,173 | 2,594,577 | 0.68 | 0.022 | 81s | NDTV India (27,600,000) | [Syed Suhail | India EU Trade Deal | 1 मिनट में देखें क्या-क्या सस्ता ह](https://youtube.com/shorts/UpOFAe7vuZo) |
-| 27 | 476,147 | 2,415,503 | 3.37 | 0.023 | 75s | FactTechz (21,700,000) | [India Going BACKWARDS? Will ‘NEVER ALLOW’ Self Driving Cars in India -](https://youtube.com/shorts/2kqfM6S_8n8) |
-| 28 | 467,169 | 814,471 | 0.32 | 0.002 | 29s | Atlas Of War (5,050) 🔥 | [How many COUNTRIES fit in CHINA? 🇨🇳😱 #shorts](https://youtube.com/shorts/5gp0sVWN-HA) |
-| 29 | 460,215 | 1,046,810 | 0.41 | 0.006 | 13s | NDTV India (27,600,000) | [Syed Suhail | UP Elections 2027: CM कमल योजना में किसने अटकाया रोड़ा? ](https://youtube.com/shorts/19cHk60AJ8Y) |
-| 30 | 459,799 | 2,147,385 | 0.4 | 0.007 | 21s | Martini Official (543,000) | [Vì sao sở hữu siêu xe ở Ấn Độ là cực hình #sieuxe #shorts](https://youtube.com/shorts/WU8lMPPc_v0) |
-| 31 | 458,940 | 685,378 | 1.37 | 0.391 | 39s | Mapazo (42,100) 🔥 | [¿Tu bandera tiene un ANIMAL? 🦅 DESAPARECE (uno lo esconde DETRÁS) #sho](https://youtube.com/shorts/Iq_mrYLYNNE) |
-| 32 | 453,274 | 270,790 | 0.75 | 0.033 | 11s | GeoTurkAnimation (1,140,000) | [Countries Biggest EXTENT! 🔥 12 #countryballs](https://youtube.com/shorts/6nDnJFSFnWY) |
-| 33 | 390,132 | 3,127,405 | 3.64 | 0.104 | 21s | ALFAAZ STATUS  (6,220) 🔥 | [What If Indian Notes Featured Freedom Fighters? (Concept Only) #shorts](https://youtube.com/shorts/WantameKk8Y) |
-| 34 | 383,364 | 1,078,152 | 0.42 | 0.0 | 11s | Skip overly generic tags (3,570) 🔥 | [har har Mahadev 🙏🏻❤️ #indianyoutuber #mahadiv #likeandsubscribe #13mil](https://youtube.com/shorts/hN2kRVPXPGU) |
-| 35 | 371,353 | 522,461 | 1.15 | 0.028 | 18s | Vexorian (96,100) 🔥 | [Ummmm... USA 💀🇲🇽🇺🇸 #countryballs #shorts](https://youtube.com/shorts/JFY6ljrSAOM) |
-| 36 | 366,738 | 822,335 | 0.55 | 0.018 | 16s | Map Contest (6,370) 🔥 | [How Many Countries Fit Inside the Soviet Union? (True Size) #shorts](https://youtube.com/shorts/JR9CPF1bBLw) |
-| 37 | 366,328 | 1,729,966 | 3.76 | 0.028 | 180s | Lyrical Moksha (27,700) 🔥 | [रामायण में जावा, महाभारत में ग्रीस? 🌏 श्लोक खुद गवाह हैं | #ramayana #](https://youtube.com/shorts/JnXOwX8Ddxw) |
-| 38 | 360,206 | 1,168,135 | 0.36 | 0.007 | 16s | Map Contest (6,370) 🔥 | [Biggest First: How Many Countries Fit in the Atlantic? (True Size) #sh](https://youtube.com/shorts/R1MGs-TDWdo) |
-| 39 | 353,902 | 2,003,105 | 0.44 | 0.006 | 47s | NakshaLogic (1,380) 🔥 | [Har State Apna Khana Wapas Le Le Toh Delhi Ka Kya Hoga? 🍛🇮🇳](https://youtube.com/shorts/jCseUw9yUt4) |
-| 40 | 347,954 | 804,741 | 0.68 | 0.064 | 20s | Realm Drama (6,880) 🔥 | [They Thought Sweden Was Just a Kid 🇸🇪💀 #countryballs #shorts](https://youtube.com/shorts/e0JpWcVbyrU) |
+| 1 | 2,045,514 | 2,948,520 | 0.67 | 0.024 | 25s | Spheroid (5,900) 🔥 | [They Tried to Erase Three Countries... 🇱🇹🇱🇻🇪🇪 #countryballs #shorts](https://youtube.com/shorts/4LtELW7cudo) |
+| 2 | 1,574,537 | 13,589,309 | 1.33 | 0.058 | 31s | ImperialAnimationz (71,900) 🔥 | [THEY CALLED GERMANY WEAK… 🇩🇪💀 #countryballs #shorts](https://youtube.com/shorts/R-NebINCNg8) |
+| 3 | 1,448,082 | 14,061,046 | 2.57 | 0.126 | 111s | info views (36,400) 🔥 | [Top 10 States With the Most Soldiers in the Indian Army!🪖](https://youtube.com/shorts/1kTukCPAFTc) |
+| 4 | 1,061,104 | 4,113,646 | 0.44 | 0.013 | 20s | Realm Drama (7,950) 🔥 | [They Erased Poland From the Map 🇵🇱 #countryballs #shorts](https://youtube.com/shorts/y-gWqIAd34o) |
+| 5 | 966,032 | 3,570,384 | 0.32 | 0.001 | 31s | Peta Animasi (1,020) 🔥 | [Berapa Negara Asia Tenggara Muat di India? 🇮🇳🇮🇩 #shorts](https://youtube.com/shorts/OICj_J4z8CY) |
+| 6 | 849,127 | 3,067,707 | 0.24 | 0.006 | 15s | ClownZ (116,000) 🔥 | [Indonesia Is So wide #countryballs  #map](https://youtube.com/shorts/OXeUn9mJ91Q) |
+| 7 | 818,192 | 2,329,026 | 0.0 | 0.004 | 24s | Rythula Farms (187,000) 🔥 | [ఇండియాలోని అరుదైన నల్ల కోడి రహస్యం!  #farming #agriculture](https://youtube.com/shorts/MPr4X680bo4) |
+| 8 | 706,060 | 1,844,787 | 0.21 | 0.002 | 15s | ClownZ (116,000) 🔥 | [Brazil is so long #countryballs  #map](https://youtube.com/shorts/LPAhGxT2vR4) |
+| 9 | 578,446 | 2,776,667 | 0.0 | 0.004 | 47s | All Time Evolution  (7,790) 🔥 | [Narendra Modi Evolution (1952-2026) 🇮🇳 #narendramodi #pm #shorts](https://youtube.com/shorts/eI4YG-VxdSQ) |
+| 10 | 578,331 | 2,318,083 | 0.63 | 0.011 | 81s | NDTV India (27,600,000) | [Syed Suhail | India EU Trade Deal | गाड़ियों से घड़ियों तक सस्ता क्या-](https://youtube.com/shorts/kMAzqwcoPAM) |
+| 11 | 574,778 | 1,729,163 | 0.27 | 0.0 | 18s | NDTV India (27,600,000) | [Syed Suhail| CM Kamal Yojana के नाम पर शुरू हो गई फर्जी वेबसाइट #short](https://youtube.com/shorts/BifDvBvZ7iU) |
+| 12 | 571,614 | 4,291,783 | 1.16 | 0.031 | 29s | ImperialAnimationz (71,900) 🔥 | [THEY ERASED POLAND… 🇵🇱💀](https://youtube.com/shorts/WyFxSq21vrE) |
+| 13 | 548,740 | 949,751 | 0.0 | 0.005 | 151s | FADU FUN  (169,000) 🔥 | [Hardik ka last over, Surya ka karishma! India world champion 🇮🇳 #short](https://youtube.com/shorts/CZhnNP2vzJw) |
+| 14 | 514,346 | 2,240,430 | 10.74 | 0.244 | 75s | Think With Yash (1,360,000) | [India ki kya aukaat hai?😏 #shorts](https://youtube.com/shorts/UIhVVY7hC6E) |
+| 15 | 506,155 | 1,596,510 | 1.21 | 2.438 | 30s | Mapazo World (31,000) 🔥 | [If your flag has GREEN… it DISAPPEARS 🟢😳 #shorts](https://youtube.com/shorts/A33jksomHQM) |
+| 16 | 488,627 | 3,474,955 | 0.44 | 0.006 | 16s | Map Contest (6,710) 🔥 | [How Many Countries Fit in the Pacific? (True Size) #shorts](https://youtube.com/shorts/fZOMi3fYMPo) |
+| 17 | 455,814 | 244,224 | 0.0 | 0.103 | 17s | Country Legends (151,000) | [Poland Countryball Size Comparison #shorts #Poland #countryballs](https://youtube.com/shorts/7wi9nOGzQ1I) |
+| 18 | 448,356 | 1,511,478 | 0.57 | 0.021 | 25s | Geography Room (5,780) 🔥 | [Asia vs all other countries. Who has more people #comparison #countryb](https://youtube.com/shorts/giV91ZeUkmU) |
+| 19 | 445,367 | 2,683,616 | 3.27 | 0.022 | 75s | FactTechz (21,700,000) | [India Going BACKWARDS? Will ‘NEVER ALLOW’ Self Driving Cars in India -](https://youtube.com/shorts/2kqfM6S_8n8) |
+| 20 | 444,883 | 782,226 | 0.48 | 0.048 | 24s | Realm Drama (7,950) 🔥 | [Mexico Wanted California Back. Spain Had an Idea. 💀 #shorts](https://youtube.com/shorts/LdJc5UTIWcw) |
+| 21 | 440,883 | 2,789,767 | 0.7 | 0.01 | 81s | NDTV India (27,600,000) | [Syed Suhail | India EU Trade Deal से सस्ता क्या होगा? देखें पूरी लिस्ट](https://youtube.com/shorts/5xLYnqTeMvQ) |
+| 22 | 440,704 | 2,776,588 | 0.67 | 0.022 | 81s | NDTV India (27,600,000) | [Syed Suhail | India EU Trade Deal | 1 मिनट में देखें क्या-क्या सस्ता ह](https://youtube.com/shorts/UpOFAe7vuZo) |
+| 23 | 440,476 | 4,014,273 | 0.41 | 0.003 | 29s | El Mundo Revuelto (6,070) 🔥 | [¿Cuántos PAÍSES caben en MÉXICO? 🇲🇽😱 #shorts](https://youtube.com/shorts/6W1vj_WBggQ) |
+| 24 | 414,204 | 2,464,029 | 0.76 | 0.029 | 81s | NDTV India (27,600,000) | [Syed Suhail | India EU Trade Deal से कौन-कौन सी चीजों के घटेंगे दाम? प](https://youtube.com/shorts/3C3yHM3JLG0) |
+| 25 | 391,708 | 2,202,071 | 0.0 | 0.001 | 41s | MYSTERY ECONOMY (2,990) 🔥 | [निहंगों की पगड़ी में छिपा था ये खतरनाक हथियार! 😱 | चक्रम का रहस्य #sho](https://youtube.com/shorts/IvFyHI31nGE) |
+| 26 | 389,289 | 611,512 | 0.31 | 0.003 | 15s | ClownZ (116,000) 🔥 | [USA Is So wide #countryballs  #map](https://youtube.com/shorts/Mc5ice47X6c) |
+| 27 | 383,012 | 704,152 | 1.99 | 0.054 | 75s | AtlasTrails Stories. (2,480) 🔥 | [Biggest Movie Superstar From Every Indian State! 🤯 #1 Has ₹10,000 Cr 🇮](https://youtube.com/shorts/EwnZj1QjJcE) |
+| 28 | 368,893 | 708,782 | 0.0 | 0.001 | 48s | I am Harshit  (412,000) | [What Did India's Map Look Like in 1947? 🇮🇳🔥 #shorts](https://youtube.com/shorts/hCNl32wnGD0) |
+| 29 | 366,557 | 911,926 | 0.31 | 0.004 | 15s | ClownZ (116,000) 🔥 | [Indonesia Is So wide+Brazil is so long #countryballs](https://youtube.com/shorts/iecftgS1wRc) |
+| 30 | 354,294 | 955,187 | 0.31 | 0.002 | 29s | Atlas Of War (5,490) 🔥 | [How many COUNTRIES fit in CHINA? 🇨🇳😱 #shorts](https://youtube.com/shorts/5gp0sVWN-HA) |
+| 31 | 348,187 | 975,275 | 0.0 | 0.003 | 23s | Map  Master  (13,900) 🔥 | [Chile Reached Russia… and Disappeared Into Just One Corner! #shorts #s](https://youtube.com/shorts/yPVVo_B4dCY) |
+| 32 | 344,968 | 211,101 | 0.42 | 0.03 | 16s | Map Contest (6,710) 🔥 | [How Many Countries Fit Inside Vietnam? (True Size) #shorts](https://youtube.com/shorts/cO0BD8pOZx4) |
+| 33 | 339,880 | 720,228 | 0.57 | 0.016 | 19s | Austro-Canadian_Editz (124,000) 🔥 | [Countries that Expanded over time #countryballs #geography](https://youtube.com/shorts/ZDikuKaEPs8) |
+| 34 | 338,257 | 2,250,918 | 0.32 | 0.007 | 16s | TheCountrylog (34,900) 🔥 | [Countries Smallest VS Largest](https://youtube.com/shorts/_QjV5oC04Nc) |
+| 35 | 332,429 | 1,886,558 | 3.73 | 0.028 | 180s | Lyrical Moksha (28,200) 🔥 | [रामायण में जावा, महाभारत में ग्रीस? 🌏 श्लोक खुद गवाह हैं | #ramayana #](https://youtube.com/shorts/JnXOwX8Ddxw) |
+| 36 | 330,299 | 505,151 | 0.0 | 0.084 | 68s | Army Balls Nutshell (783,000) | [What If Every Country Combined Into India? 😱🇮🇳 (Part 5) | Countryballs](https://youtube.com/shorts/ZQfNB7uzSJo) |
+| 37 | 326,631 | 676,648 | 1.59 | 0.508 | 29s | SwordedNations (10,000) 🔥 | [THEY BULLIED BELGIUM ... 💀🇧🇪🇳🇱🇫🇷🇪🇸🇮🇹🇱🇺  #countryballs #polandball #fra](https://youtube.com/shorts/BgUdJjNHUS8) |
+| 38 | 325,526 | 1,050,547 | 0.41 | 0.006 | 13s | NDTV India (27,600,000) | [Syed Suhail | UP Elections 2027: CM कमल योजना में किसने अटकाया रोड़ा? ](https://youtube.com/shorts/19cHk60AJ8Y) |
+| 39 | 324,716 | 225,918 | 0.31 | 0.044 | 29s | Nation Games (1,170) 🔥 | [If you dig a HOLE from INDIA… where do you LAND? 🇮🇳🕳️ #shorts](https://youtube.com/shorts/8KzxHAalQPQ) |
+| 40 | 323,222 | 870,825 | 0.69 | 0.021 | 60s | TheFunPast (1,780) 🔥 | [What If India Didn't Exist? 😂🇮🇳🇵🇰 | India vs Pakistan #shorts](https://youtube.com/shorts/7qeDaN5jjZU) |
 
 ## What people comment on the top Shorts
 
-**THEY CALLED GERMANY WEAK… 🇩🇪💀 #countryballs #shorts** (7,619 comments)
-- Germany promised not to start a war💪 Who wins? UK🇬🇧 or Germany🇩🇪 Which country next?👇
-- - "Germany takes France" -So it ended.... right? "Germany starts attacking the countries that didn't even speak" WHAT DID THEY DO-
-- "I promised i'd never start one. I never said i would finish one" 🔥🔥
-- Technically Germany didn’t start anything. France tried to attack him first and then the other countries attacked and he defended and then he fought back. He ne
-- "I promised i'd never start one, i never said i wouldnt finish one."
+**They Tried to Erase Three Countries... 🇱🇹🇱🇻🇪🇪 #countryballs #shorts** (703 comments)
+- 🇱🇹🇱🇻🇪🇪🇱🇹🇱🇻🇪🇪 🇱🇹🇱🇻🇪🇪Lithuania Latvia Estonia. I am Lithuanian
+- For those who don't know, in 1989 about 2 million Baltic region people holded hands from Vilnus through Riga to Tallin, such a historical moment!
+- my family went there and hollded hands
+- This is a real trio…
+- Fun fact:everyone thinks that they were the first ones to leave USSR,but actually first was lithuania,and after lithuania,second to leave was georgia,after come
 
-**Top 10 States With the Most Soldiers in the Indian Army!🪖** (16,976 comments)
+**THEY CALLED GERMANY WEAK… 🇩🇪💀 #countryballs #shorts** (7,872 comments)
+- Germany promised not to start a war💪 Who wins? UK🇬🇧 or Germany🇩🇪 Which country next?👇
+- "I promised i'd never start one. I never said i would finish one" 🔥🔥
+- - "Germany takes France" -So it ended.... right? "Germany starts attacking the countries that didn't even speak" WHAT DID THEY DO-
+- Technically Germany didn’t start anything. France tried to attack him first and then the other countries attacked and he defended and then he fought back. He ne
+- No German artist with small mustache is coming back
+
+**Top 10 States With the Most Soldiers in the Indian Army!🪖** (17,728 comments)
 - Mera Hai Uttar Pradesh❤❤❤❤
-- Update karne ke baad 1. Uttar Pradesh – 162,724 (18,407 JCOs; 144,317 OR) 2. Punjab – 90,290 (8,158 JCOs; 82,132 OR) 3. Maharashtra – 84,373 (6,338 JCOs; 78,035
 - JAI HIND
 - उसे कहते है Indian Army 🫡 ऐसे state wise वीडियो बनाना अच्छी बात नहीं वो किसी भी राज्य का जवान नहीं बल्कि भारतीय जवान है और उस जवान को पूरे हिंदुस्तान में गर्व औ
-- My father is an Indian Army from odisha
+- I am Punjabi but I will still say this iconic line “ UP ke vaasi hore hai bade sahasi” 👏🏻
+- Uttar Pradesh ❤l love my indian army 🪖🫡 Jai hind sir 🙏🫡😊
 
-**Ayo Sholat Jumat 🕋 | #countryballs #shorts #parody #lucu** (855 comments)
-- Mewhile pas ayah ku pulang kerja buat jumat
-- info aja ya... setau ku cewek boleh ikut, tapi lebih di wajibkan untuk sholat dzuhur di rumah
-- Baru sadar kalo besok jum'at🗿🗿🗿🗿👍👍👍
-- Yang nonton hari jumat 👇
-- ALHAMDULILLAH BARU UP!😁
-
-**They Erased Poland From the Map 🇵🇱 #countryballs #shorts** (536 comments)
+**They Erased Poland From the Map 🇵🇱 #countryballs #shorts** (541 comments)
 - Polska: “I always come back!”
 - ''Poland has not yet perished, so long as we still live.''
 - Reason why poland is invaded always first is cuz it literaly a road, same with kingdom of hungary
 - “ my country may be gone but my people aren’t”
-- This man: 5 countries in 9 minutes
+- Poland: IM BACK! *not even 20 years later* Germany: so, im going to invade you
 
-**Indonesia Is So wide #countryballs  #map** (181 comments)
+**Berapa Negara Asia Tenggara Muat di India? 🇮🇳🇮🇩 #shorts** (40 comments)
+- hai
 - 
-- Hi
+- Bang bikin Malaysia aman India dan baladea plis cukup out maladea
+- bukannya luas vatikan 0,44 ya? kok malah jutaan? mana six seven lagi
+- kenapa gak letak vatican city
+
+**Indonesia Is So wide #countryballs  #map** (182 comments)
+- 
 - Do philippines 😢🎉 plz ❤🎉
+- Hi
 - Do canada pls ❤❤❤❤
-- Hi I'm from Indonesia😆😆😆🇮🇩🇮🇩🇮🇩
+- halo❤
 
-**USA Is So wide #countryballs  #map** (21 comments)
-- Pls do Philippines
-- Algeria please
-- Perú plis 🇵🇪🇵🇪🇵🇪
+**ఇండియాలోని అరుదైన నల్ల కోడి రహస్యం!  #farming #agriculture** (100 comments)
+- FREE ADS FOR FARMERS! మీ దగ్గర వ్యవసాయ ఉత్పత్తులు లేదా వ్యవసాయ పరికరాలు ఉన్నాయా? 🚜🌾 Contact: itsaiworld.com@gmail.com
+- Ekkada dorukutundi
+- Yes this is true because this is just so nice
+- Mana India lo ekkada dorukutai
+- Kadaknath fowls are real. First identified in deep forests of Madhya pradesh.
+
+**Brazil is so long #countryballs  #map** (36 comments)
 - 
-- Ecuador es la mitad del mundo los demás somos la del país que toca el cielo no las estrellas perdón
-
-**Brazil is so long #countryballs  #map** (29 comments)
+- No tomas la voz Chile
+- Brasil ele fica com Tordesilhas??
 - 
 - (^○^)
-- 
-- Tá errado. O longo e de caburaí-roraima até santa vitória do palmar -RS que e o mais ao norte e santa vitória do palmar o mais a sul. Esse aí e do litoral.
-- A Indonésia tem cinco milhões km quadrados de reta
 
-**Syed Suhail| CM Kamal Yojana के नाम पर शुरू हो गई फर्जी वेबसाइट #short** (8 comments)
-- Hii
-- ❤️❤️
-- 150
-- Guruji ko parnam guruji maa ko parnam guruji rajkosh khali na karo yougi moodi guruji 🙏❤️🌹🪔🪔
-- BJP ka jhuth abhi se samne aa gaya hai, kuchh bhi Milne vala nhi hai
+**Narendra Modi Evolution (1952-2026) 🇮🇳 #narendramodi #pm #shorts** (106 comments)
+- 🔱हर हर महादेव 🔱 🚩जय माता दी🚩 🙏सादर सुप्रभात 🙏 🕉️ शुभ शुक्रवार 🕉️ 💐 जय श्री राम 💐
+- Har har Mahadev🎉❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤
+- Jay hind 🇮🇳 sir ji 🥰
+- 🙏🙏🙏🇮🇳🕉🪷हर.हर.महादेव🔱🔱🔱🚩🚩🚩🙋🙋🙋
+- जय हिन्द जय भारत
 
-**If your flag has GREEN… it DISAPPEARS 🟢😳 #shorts** (38,325 comments)
-- Team Survived Here 👇 Edit: THANKS FOR 3 THOUSAND LIKES AND SO MANY REPLIES THIS IS MY FIRST TIME SEEING THIS!
-- Aussies are still here
-- Team survived here 👇
-- Brazil: YOU KNOW I COUNT AS A GREEN SHIT??
-- Canada: i survived too aswell
-
-**Syed Suhail | India EU Trade Deal | गाड़ियों से घड़ियों तक सस्ता क्या-** (249 comments)
+**Syed Suhail | India EU Trade Deal | गाड़ियों से घड़ियों तक सस्ता क्या-** (265 comments)
 - डीजल पेट्रोल गैस या दवाईयां स्कूल फीस इनको भी सस्ता करादे भाई 😂😂😂
 - भाई शराब में नहीं पीता शराब किसी को पीना भी नहीं चाहिए उसे तो जितना चाहो उतनामहंगा कर लो
-- सरकार इतनी निकम्मी है कि शराब ओर बियर जिससे उनको फायदा होता है वह जरूर सस्ती होगी बाकी सब पेट्रोल ग़ैश फोन का recharge or sakkar khane ki sab mahgi hogi par daru
 - डीजल पेट्रोल स्कूल फीस कम हो जाएगी क्या
+- मोदीजी तो कहते है स्वदेशी अपनाओ ?????
 - किसानों के ट्रैक्टर का दाम कम करवाओतो जान
 
 ## Long-form in our niche (last 30 days, 4–30 min)
@@ -126,56 +126,56 @@ search), the thumbnail promise, the length, and what the comments argue about.
 
 | # | Views/day | Views | Likes % | Comm. % | Len | Channel (subs) | Title |
 |---|---|---|---|---|---|---|---|
-| 1 | 1,581,459 | 15,505,896 | 3.56 | 0.171 | 9:47 | NOT YOUR TYPE (10,300,000) | [Indian Schools & Ghost Stories | FT. Types Of Ghosts ](https://youtube.com/watch?v=izb6NYvXu0U) |
-| 2 | 1,003,033 | 20,660,274 | 2.18 | 0.115 | 18:29 | Dhruv Rathee (33,400,000) | [Delimitation FRAUD | Why Modi Wants To Redraw India | Dhruv Rathee](https://youtube.com/watch?v=4IjQ0kw1rdk) |
-| 3 | 384,104 | 552,751 | 0.97 | 0.014 | 18:19 | V R Facts In Telugu (1,820,000) | [🚨PSL 462 Crores OFFER to Virat Kohli Explained | IPL 2027 Auction & IP](https://youtube.com/watch?v=30tCQ2FMPB8) |
-| 4 | 238,506 | 1,563,583 | 1.1 | 0.094 | 12:13 | Jatin Sapru (1,090,000) | [IPL vs PSL - can there REALLY be a COMPARISON? | Analysis | Jatin Sapr](https://youtube.com/watch?v=s57J_k0odLg) |
-| 5 | 176,807 | 613,733 | 0.58 | 0.047 | 13:27 | MobiShiksha-Karan Sir  (455,000) | [Gorkhaland Statehood Demand | Darjeeling Protest | Darjeeling Separate](https://youtube.com/watch?v=NIDrxWdDVwo) |
-| 6 | 99,440 | 2,637,983 | 0.92 | 0.121 | 17:36 | Economics Explained (2,900,000) | [AI Is Speedrunning India's Economic Demise](https://youtube.com/watch?v=4hPRHFTY08I) |
-| 7 | 86,396 | 46,211 | 1.55 | 0.071 | 10:59 | Groww Edge (134,000) | [India's Railways Are Buying a Brain for Every Engine](https://youtube.com/watch?v=KAJHpb0zhm0) |
-| 8 | 79,802 | 1,161,580 | 1.75 | 0.051 | 15:37 | Zem TV (6,150,000) | [The World's Craziest Roads and Interchanges, Explained](https://youtube.com/watch?v=DVkWgaseq5k) |
-| 9 | 37,845 | 116,438 | 0.44 | 0.059 | 12:22 | DOKIOVERSE (186) 🔥 | [The Secret Code Behind Indian Train Numbers 🔥 | Indian Railways](https://youtube.com/watch?v=wneY7IJ0k5I) |
-| 10 | 30,299 | 237,144 | 2.26 | 0.078 | 5:30 | Duker Gaming (98,200) | [Indian Esports Players Will HATE OB56 Update! | New META Shift Explain](https://youtube.com/watch?v=gwx65E5IIzg) |
-| 11 | 29,532 | 282,836 | 1.23 | 0.064 | 13:07 | Trakin AI Hindi (18,000) 🔥 | [ChatGPT Explained in Hindi! Free vs ₹399 vs ₹1,999 (8 Live Tests) ⚡️ K](https://youtube.com/watch?v=YMHNacwjS34) |
-| 12 | 22,118 | 84,183 | 0.35 | 0.015 | 14:34 | Boss Wallah (Telugu) (5,570,000) | [UPI పనిచేయదా? బ్యాంకింగ్ సేవలు బంద్? | Bank Fraud Alert | Cyber Securi](https://youtube.com/watch?v=Qb-svd496ro) |
-| 13 | 20,036 | 488,574 | 0.75 | 0.08 | 8:51 | DD News (8,270,000) | [Decode: Delimitation Bill — बदल जाएगा India का Political Map? | Sudhir](https://youtube.com/watch?v=47eGHe7cCnE) |
-| 14 | 17,877 | 278,847 | 0.24 | 0.004 | 18:49 | Boss Wallah (Hindi) (452,000) | [Post Office RD vs SBI RD 2026: ₹5,000 जमा करने पर कितना मिलेगा? | Inve](https://youtube.com/watch?v=xyBE0PkjUXo) |
-| 15 | 14,326 | 207,341 | 0.75 | 0.051 | 16:44 | GS Booster by Anup (64,900) 🔥 | [Bangladesh Threatens India! Ganga Water Treaty Crisis, Siliguri Corrid](https://youtube.com/watch?v=ZIbL2CXHLII) |
+| 1 | 959,828 | 20,684,684 | 2.18 | 0.114 | 18:29 | Dhruv Rathee (33,400,000) | [Delimitation FRAUD | Why Modi Wants To Redraw India | Dhruv Rathee](https://youtube.com/watch?v=4IjQ0kw1rdk) |
+| 2 | 248,386 | 594,060 | 0.96 | 0.013 | 18:19 | V R Facts In Telugu (1,820,000) | [🚨PSL 462 Crores OFFER to Virat Kohli Explained | IPL 2027 Auction & IP](https://youtube.com/watch?v=30tCQ2FMPB8) |
+| 3 | 211,561 | 1,588,478 | 1.1 | 0.093 | 12:13 | Jatin Sapru (1,090,000) | [IPL vs PSL - can there REALLY be a COMPARISON? | Analysis | Jatin Sapr](https://youtube.com/watch?v=s57J_k0odLg) |
+| 4 | 159,441 | 705,340 | 0.58 | 0.046 | 13:27 | MobiShiksha-Karan Sir  (457,000) | [Gorkhaland Statehood Demand | Darjeeling Protest | Darjeeling Separate](https://youtube.com/watch?v=NIDrxWdDVwo) |
+| 5 | 96,765 | 2,659,207 | 0.92 | 0.121 | 17:36 | Economics Explained (2,900,000) | [AI Is Speedrunning India's Economic Demise](https://youtube.com/watch?v=4hPRHFTY08I) |
+| 6 | 50,620 | 75,298 | 1.43 | 0.068 | 10:59 | Groww Edge (134,000) | [India's Railways Are Buying a Brain for Every Engine](https://youtube.com/watch?v=KAJHpb0zhm0) |
+| 7 | 38,368 | 154,599 | 0.41 | 0.063 | 12:22 | DOKIOVERSE (237) 🔥 | [The Secret Code Behind Indian Train Numbers 🔥 | Indian Railways](https://youtube.com/watch?v=wneY7IJ0k5I) |
+| 8 | 27,522 | 289,799 | 1.23 | 0.063 | 13:07 | Trakin AI Hindi (19,200) 🔥 | [ChatGPT Explained in Hindi! Free vs ₹399 vs ₹1,999 (8 Live Tests) ⚡️ K](https://youtube.com/watch?v=YMHNacwjS34) |
+| 9 | 27,247 | 239,215 | 2.25 | 0.079 | 5:30 | Duker Gaming (98,300) | [Indian Esports Players Will HATE OB56 Update! | New META Shift Explain](https://youtube.com/watch?v=gwx65E5IIzg) |
+| 10 | 19,286 | 488,660 | 0.75 | 0.08 | 8:51 | DD News (8,280,000) | [Decode: Delimitation Bill — बदल जाएगा India का Political Map? | Sudhir](https://youtube.com/watch?v=47eGHe7cCnE) |
+| 11 | 17,297 | 286,270 | 0.24 | 0.003 | 18:49 | Boss Wallah (Hindi) (452,000) | [Post Office RD vs SBI RD 2026: ₹5,000 जमा करने पर कितना मिलेगा? | Inve](https://youtube.com/watch?v=xyBE0PkjUXo) |
+| 12 | 13,442 | 207,350 | 0.75 | 0.051 | 16:44 | GS Booster by Anup (64,900) 🔥 | [Bangladesh Threatens India! Ganga Water Treaty Crisis, Siliguri Corrid](https://youtube.com/watch?v=ZIbL2CXHLII) |
+| 13 | 12,205 | 79,160 | 0.21 | 0.025 | 7:49 | GeoGremlins (113) 🔥 | [How Big Is India? (It's Not What You Think)](https://youtube.com/watch?v=FCvgBETYSR4) |
+| 14 | 11,896 | 285,098 | 0.2 | 0.003 | 5:26 | D.srivastava (725) 🔥 | [How Indian Railway AC Coaches Are Made 🚆 | Inside a Modern Train Manuf](https://youtube.com/watch?v=-4HulVJIVq8) |
+| 15 | 11,779 | 134,831 | 0.41 | 0.135 | 10:15 | Global Lens Media (699) 🔥 | [India Developed, Pakistan Didn't : 5 Key Reasons](https://youtube.com/watch?v=7prCf4uuuNw) |
 
-**Indian Schools & Ghost Stories | FT. Types Of Ghosts ** (26,544 comments)
-- Aajao matiks me harane https://lr.matiks.org/?c=nyt2?fn=75smart
-- Bro is gaining ghost knowledge after shifting in Kolkata 😳👻💀☠️
-- Part 2 phele chaiye ya face reveal ????
-- Bro's Animations are getting more 18+ day by day 💀
-- Not your type ❌ Noty our type ✅
-
-**Delimitation FRAUD | Why Modi Wants To Redraw India | Dhruv Rathee** (23,668 comments)
+**Delimitation FRAUD | Why Modi Wants To Redraw India | Dhruv Rathee** (23,682 comments)
 - Population ke hisab se schools ❌ Population ke hisab se jobs ❌ Population ke hisab se courts ❌ Population ke hisab se buses ❌ Population ke hisab se trains ❌ Po
 - Jiska mujhe tha intezaar woh video aa gayi aa gayi.😂😂😂 Thanks for 15k likes people
 - Feeling sad for Our Country! 🇮🇳
 - Humne School ki Sankhya badane ki baat ki thi 😔 Inhone apni Sankhya bada diya 😢😢
-- A black day in Indian democracy..
+- Power of dhruv bro, video aate hi dekhliya😊😊
 
-**🚨PSL 462 Crores OFFER to Virat Kohli Explained | IPL 2027 Auction & IP** (75 comments)
+**🚨PSL 462 Crores OFFER to Virat Kohli Explained | IPL 2027 Auction & IP** (79 comments)
 - sheru bhai reels chusi inspire ainaru 🤣🤣
-- sidharth jhoon is definitely not middle class 😂
-- 6:50 ikkadi nundi goosebumps kallallo neellu vostunnayi anna nuvvu ayanagurinchi quote chestunte How great am i to be his fan Nuvvu quote chesina "RARE LEGEND" 
 - మనం భూమి మీద ఉన్నాం, భూమి ని ఎంత పెట్టి ఐనా కొంటాం అంటే ok, కానీ భూమి కె వెలుగు ఇచ్చే సూర్యుడినే కొంటా అంటే ఎలా బ్రో, ఇది వరల్డ్ బిగ్గెస్ట్ జోక్ కాదా 😂😂😂😂
+- 6:50 ikkadi nundi goosebumps kallallo neellu vostunnayi anna nuvvu ayanagurinchi quote chestunte How great am i to be his fan Nuvvu quote chesina "RARE LEGEND" 
 - గుడ్ ఈవెనింగ్ రాజా
+- King 👑👑👑
 
-**IPL vs PSL - can there REALLY be a COMPARISON? | Analysis | Jatin Sapr** (1,472 comments)
+**IPL vs PSL - can there REALLY be a COMPARISON? | Analysis | Jatin Sapr** (1,475 comments)
 - Sir its too brutal ... Please do it again
 - Rizzu and Bobzy getting paid 2 crore as marquee players of their country 😂
-- directly and indirectly 101 baar paxtan ko gareeb boldiya🤣😂🤣
 - Guess what even if 11 Indians will play in teams people will still watch Ipl rather than any league Cuz this league reached heights on shoulder of Indian stars 
+- directly and indirectly 101 baar paxtan ko gareeb boldiya🤣😂🤣
 - I am glad BCCI has not responded to any of this yet. These things will have absolutely no impact on IPL Or the BCCI. The valuation of each team in IPL is not ev
 
-**Gorkhaland Statehood Demand | Darjeeling Protest | Darjeeling Separate** (289 comments)
-- रास्ता के चक्कर में पास्ता मिल गया 😂
+**Gorkhaland Statehood Demand | Darjeeling Protest | Darjeeling Separate** (325 comments)
 - Mai Bihari hu 2017 me mai darjiling hi thi or gorkhaland ki mang ko lekar protest ko mai wha dekhi thi or strike me mai bhi fasi thi or kisi tarah wha se ham sa
-- Next level explanation ham Country alag krne ki bath nahi kr rahe ham India me hi apna state mang re hai ~ Jai gorkha
-- Ans -A सर्वोच्च न्यायालय ने भी Pradeep Chaudhary बनाम Union of India (2009) में स्पष्ट किया कि राज्य विधानसभा की राय संसद पर बाध्यकारी नहीं है।
+- रास्ता के चक्कर में पास्ता मिल गया 😂
 - Thank you for making video in favour of Gorkhaland to create as a 29th state of India.
+- बहुती ही बढिया विश्लेषण बहुत बहुत धन्यवाद आँपको 🙏
+- 0:10 GORKHALAND Chaiye Sir 119 purana haii iski mang😢 गोरखालैंड (या दार्जिलिंग के लिए एक अलग प्रशासनिक इकाई) की मांग 119 साल पुरानी है, जिसकी शुरुआत सबसे पहले व
+
+**AI Is Speedrunning India's Economic Demise** (3,214 comments)
+- Position yourself for the AI revolution, for free: https://80000hours.org/economicsexplained
+- 'they don't provide you a living wage when they needed you, what makes you think they'll provide you one when they don't?'
+- I don't understand. if AI and mchines replace all the jobs, who is going to pay for all of those AI tokens and machines?
+- The true purpose of AI is to allow wealth to access skill while restricting skill from acquiring wealth.
+- Robots are expensive to replace and prone to malfunction in at high tempratures. Molotov cocktails are cheap to make and cause high tempratures
 
 Our own numbers in depth (stayed %, retention, subscribers): research/performance/latest.md
 
@@ -183,18 +183,18 @@ Our own numbers in depth (stayed %, retention, subscribers): research/performanc
 
 | Published | Age (days) | Len | Views | Likes | Comments | Title |
 |---|---|---|---|---|---|---|
-| 2026-12-16 | 5.5 | 19s | 1,689 | 6 | 0 | Which Indian State Has the Longest Coastline? 🌊 |
-| 2026-12-16 | 5.8 | 18s | 1,472 | 4 | 0 | Which Indian State Grows the Most Mangoes? 🥭 |
-| 2026-12-16 | 6.0 | 18s | 1,506 | 10 | 0 | Which Indian State Has the Most Forest? 🌳 |
-| 2026-12-15 | 6.5 | 18s | 163 | 3 | 0 | Is Your IPL Team Broke? 2027 Auction Money, Ranked 💰 |
-| 2026-12-15 | 6.5 | 17s | 1,282 | 2 | 0 | Is India's Kanyakumari Closer to Delhi or Indonesia? 🗺️ |
-| 2026-12-15 | 6.8 | 19s | 2,389 | 14 | 2 | Which Is India's Busiest Railway Station? 🚆 |
-| 2026-12-15 | 6.8 | 17s | 1,368 | 10 | 0 | Which Indian State Has the Most Bengal Tigers? 🐯 |
-| 2026-12-15 | 7.0 | 19s | 1,346 | 5 | 1 | Which Indian State Eats the Most Fish? 🐟 |
-| 2026-12-15 | 7.0 | 18s | 410 | 2 | 0 | Which Indian State Has the Most World Heritage Sites? 🗺️ |
-| 2026-12-14 | 7.5 | 18s | 1,105 | 6 | 0 | Is Port Blair Closer to Chennai or to Bangkok? 🗺️ |
-| 2026-12-14 | 7.7 | 313s | 7 | 0 | 0 | How Big Is India? Its True Size vs Europe, USA & China 🗺️ |
-| 2026-12-14 | 7.7 | 19s | 1,166 | 4 | 0 | How Many Frances Fit Inside India? 🗺️ |
-| 2026-12-14 | 7.7 | 19s | 1,260 | 0 | 0 | Does India's Maharashtra Have More People Than Japan? 🇯🇵 |
-| 2026-12-14 | 7.7 | 18s | 1,167 | 5 | 0 | Is India's Uttar Pradesh Bigger Than the UK? 🗺️ |
-| 2026-12-14 | 7.7 | 16s | 1,573 | 4 | 0 | Is Kolkata Closer to Mumbai or to Bangkok? ✈️ |
+| 2026-12-16 | 6.5 | 19s | 1,690 | 6 | 0 | Which Indian State Has the Longest Coastline? 🌊 |
+| 2026-12-16 | 6.7 | 18s | 1,474 | 4 | 0 | Which Indian State Grows the Most Mangoes? 🥭 |
+| 2026-12-16 | 6.9 | 18s | 1,510 | 10 | 0 | Which Indian State Has the Most Forest? 🌳 |
+| 2026-12-15 | 7.5 | 18s | 164 | 3 | 0 | Is Your IPL Team Broke? 2027 Auction Money, Ranked 💰 |
+| 2026-12-15 | 7.5 | 17s | 1,282 | 2 | 0 | Is India's Kanyakumari Closer to Delhi or Indonesia? 🗺️ |
+| 2026-12-15 | 7.7 | 19s | 2,394 | 14 | 2 | Which Is India's Busiest Railway Station? 🚆 |
+| 2026-12-15 | 7.8 | 17s | 1,378 | 10 | 0 | Which Indian State Has the Most Bengal Tigers? 🐯 |
+| 2026-12-15 | 7.9 | 19s | 1,347 | 5 | 1 | Which Indian State Eats the Most Fish? 🐟 |
+| 2026-12-15 | 7.9 | 18s | 410 | 2 | 0 | Which Indian State Has the Most World Heritage Sites? 🗺️ |
+| 2026-12-14 | 8.5 | 18s | 1,109 | 6 | 0 | Is Port Blair Closer to Chennai or to Bangkok? 🗺️ |
+| 2026-12-14 | 8.6 | 313s | 9 | 0 | 0 | How Big Is India? Its True Size vs Europe, USA & China 🗺️ |
+| 2026-12-14 | 8.7 | 19s | 1,167 | 4 | 0 | How Many Frances Fit Inside India? 🗺️ |
+| 2026-12-14 | 8.7 | 19s | 1,260 | 0 | 0 | Does India's Maharashtra Have More People Than Japan? 🇯🇵 |
+| 2026-12-14 | 8.7 | 18s | 1,169 | 5 | 0 | Is India's Uttar Pradesh Bigger Than the UK? 🗺️ |
+| 2026-12-14 | 8.7 | 16s | 1,580 | 4 | 0 | Is Kolkata Closer to Mumbai or to Bangkok? ✈️ |
